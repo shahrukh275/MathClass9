@@ -1,0 +1,1079 @@
+{
+ "chapter": 1,
+ "title": {
+  "bn": "বাস্তব সংখ্যা",
+  "en": "Real Numbers"
+ },
+ "book_pages": [
+  1,
+  20
+ ],
+ "pages_inspected": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8
+ ],
+ "coverage": {
+  "pages_total": 20,
+  "inspected": 8,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH01-T01",
+   "bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস",
+   "en": "Classification of Real Numbers",
+   "pages": [
+    2,
+    3
+   ]
+  },
+  {
+   "id": "CH01-T02",
+   "bn": "বাস্তব সংখ্যার মৌলিক বিধি ও অসমতার বিধি",
+   "en": "Field Axioms and Inequality Laws",
+   "pages": [
+    4
+   ]
+  },
+  {
+   "id": "CH01-T03",
+   "bn": "অমূলদ সংখ্যা প্রমাণ",
+   "en": "Proving Irrationality",
+   "pages": [
+    4,
+    5
+   ]
+  },
+  {
+   "id": "CH01-T04",
+   "bn": "দশমিক ভগ্নাংশ",
+   "en": "Decimal Fractions",
+   "pages": [
+    5,
+    6,
+    7
+   ]
+  },
+  {
+   "id": "CH01-T05",
+   "bn": "আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তর",
+   "en": "Converting Recurring Decimals to Common Fractions",
+   "pages": [
+    7,
+    8
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "বাস্তব সংখ্যার শ্রেণিবিন্যাস করতে পারবে।",
+   "বাস্তব সংখ্যাকে দশমিক ভগ্নাংশে প্রকাশ করে আসন্ন মান নির্ণয় করতে পারবে।",
+   "দশমিক ভগ্নাংশের শ্রেণিবিন্যাস করতে পারবে।",
+   "আবৃত্ত দশমিক ভগ্নাংশ ব্যাখ্যা করতে পারবে এবং ভগ্নাংশকে আবৃত্ত দশমিকে প্রকাশ করতে পারবে।",
+   "আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে রূপান্তর করতে পারবে।",
+   "অসীম অনাবৃত্ত দশমিক ভগ্নাংশ ব্যাখ্যা করতে পারবে।",
+   "সদৃশ ও বিসদৃশ দশমিক ভগ্নাংশ ব্যাখ্যা করতে পারবে।",
+   "আবৃত্ত দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ করতে পারবে এবং এতদসংক্রান্ত সমস্যার সমাধান করতে পারবে।"
+  ],
+  "en": [
+   "Classify real numbers.",
+   "Express a real number as a decimal fraction and find its approximate value.",
+   "Classify decimal fractions.",
+   "Explain recurring decimal fractions and express a fraction as a recurring decimal.",
+   "Convert a recurring decimal fraction into a common fraction.",
+   "Explain infinite non-recurring decimal fractions.",
+   "Explain like and unlike decimal fractions.",
+   "Add, subtract, multiply and divide recurring decimal fractions and solve related problems."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "স্বাভাবিক সংখ্যা, পূর্ণসংখ্যা ও ভগ্নাংশের প্রাথমিক ধারণা।",
+   "মৌলিক উৎপাদক নির্ণয় ও লসাগু-গসাগু।",
+   "দীর্ঘ ভাগ প্রক্রিয়া এবং ভাগশেষের ধারণা।",
+   "বীজগাণিতিক রাশির সাধারণ সূচক নিয়ম।"
+  ],
+  "en": [
+   "Basic ideas of natural numbers, integers and fractions.",
+   "Prime factorisation, LCM and GCD.",
+   "Long division and the idea of a remainder.",
+   "Elementary index rules for algebraic expressions."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH01-CON001",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "স্বাভাবিক সংখ্যা",
+    "en": "Natural Number"
+   },
+   "body": {
+    "bn": "1, 2, 3, 4, … ইত্যাদি স্বাভাবিক সংখ্যা বা ধনাত্মক অখণ্ড সংখ্যা। 2, 3, 5, 7, … ইত্যাদি মৌলিক সংখ্যা এবং 4, 6, 8, 9, … ইত্যাদি যৌগিক সংখ্যা। দুইটি স্বাভাবিক সংখ্যার গ.সা.গু. 1 হলে এদের পরস্পরের সহমৌলিক সংখ্যা বলা হয়; যেমন 6 ও 35 পরস্পরের সহমৌলিক।",
+    "en": "1, 2, 3, 4, … are natural numbers, that is, positive whole numbers. 2, 3, 5, 7, … are prime numbers and 4, 6, 8, 9, … are composite numbers. If the GCD of two natural numbers is 1, they are called co-prime; for example 6 and 35 are co-prime."
+   }
+  },
+  {
+   "id": "CH01-CON002",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "পূর্ণসংখ্যা",
+    "en": "Integer"
+   },
+   "body": {
+    "bn": "শূন্যসহ সকল ধনাত্মক ও ঋণাত্মক অখণ্ড সংখ্যাকে পূর্ণসংখ্যা বলা হয়। অর্থাৎ …, −3, −2, −1, 0, 1, 2, 3, … ইত্যাদি পূর্ণসংখ্যা।",
+    "en": "All positive and negative whole numbers together with zero are called integers. That is, …, −3, −2, −1, 0, 1, 2, 3, … are integers."
+   }
+  },
+  {
+   "id": "CH01-CON003",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "ভগ্নাংশ সংখ্যা",
+    "en": "Fractional Number"
+   },
+   "body": {
+    "bn": "p/q আকারের কোনো সংখ্যাকে (সাধারণ) ভগ্নাংশ সংখ্যা বা সংক্ষেপে ভগ্নাংশ বলা হয়, যেখানে q ≠ 0, q ≠ 1 এবং q দ্বারা p নিঃশেষে বিভাজ্য নয়। যেমন 1/2, 3/2, −5/3, 4/6 ইত্যাদি সাধারণ ভগ্নাংশ।",
+    "en": "Any number of the form p/q is called a (common) fractional number or simply a fraction, where q ≠ 0, q ≠ 1 and p is not exactly divisible by q. For example 1/2, 3/2, −5/3, 4/6 are common fractions."
+   }
+  },
+  {
+   "id": "CH01-CON004",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "প্রকৃত ও অপ্রকৃত ভগ্নাংশ",
+    "en": "Proper and Improper Fractions"
+   },
+   "body": {
+    "bn": "কোনো (সাধারণ) ভগ্নাংশ p/q এর ক্ষেত্রে p < q হলে ভগ্নাংশটিকে প্রকৃত ভগ্নাংশ এবং p > q হলে ভগ্নাংশটিকে অপ্রকৃত ভগ্নাংশ বলা হয়। যেমন 1/2, 1/3, 2/3, 1/4, … প্রকৃত ভগ্নাংশ এবং 3/2, 4/3, 5/3, 5/4, … অপ্রকৃত ভগ্নাংশ।",
+    "en": "For a (common) fraction p/q, if p < q the fraction is called a proper fraction and if p > q it is called an improper fraction. For example 1/2, 1/3, 2/3, 1/4, … are proper fractions and 3/2, 4/3, 5/3, 5/4, … are improper fractions."
+   }
+  },
+  {
+   "id": "CH01-CON005",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "মূলদ সংখ্যা",
+    "en": "Rational Number"
+   },
+   "body": {
+    "bn": "p/q আকারের কোনো সংখ্যাকে মূলদ সংখ্যা বলা হয়, যখন p ও q পূর্ণসংখ্যা এবং q ≠ 0। যেমন 3/1 = 3, 11/2 = 5.5, 5/3 = 1.666… ইত্যাদি মূলদ সংখ্যা। যে কোনো মূলদ সংখ্যাকে দুইটি সহমৌলিক সংখ্যার অনুপাত হিসেবেও লেখা যায়। সকল পূর্ণসংখ্যা ও ভগ্নাংশই মূলদ সংখ্যা।",
+    "en": "Any number of the form p/q is called a rational number, where p and q are integers and q ≠ 0. For example 3/1 = 3, 11/2 = 5.5, 5/3 = 1.666… are rational numbers. Every rational number can also be written as the ratio of two co-prime numbers. All integers and fractions are rational numbers."
+   }
+  },
+  {
+   "id": "CH01-CON006",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "অমূলদ সংখ্যা",
+    "en": "Irrational Number"
+   },
+   "body": {
+    "bn": "যে সংখ্যাকে p/q আকারে প্রকাশ করা যায় না, যেখানে p ও q পূর্ণসংখ্যা এবং q ≠ 0, সে সংখ্যাকে অমূলদ সংখ্যা বলা হয়। পূর্ণবর্গ নয় এমন যে কোনো স্বাভাবিক সংখ্যার বর্গমূল কিংবা তার ভগ্নাংশ একটি অমূলদ সংখ্যা। যেমন √2 = 1.414213…, √3 = 1.732…, √5/2 = 1.118… ইত্যাদি অমূলদ সংখ্যা। কোনো অমূলদ সংখ্যাকে দুইটি পূর্ণসংখ্যার অনুপাত হিসেবে প্রকাশ করা যায় না।",
+    "en": "A number that cannot be expressed in the form p/q, where p and q are integers and q ≠ 0, is called an irrational number. The square root of any natural number that is not a perfect square, or a fraction of it, is irrational. For example √2 = 1.414213…, √3 = 1.732…, √5/2 = 1.118… are irrational numbers. No irrational number can be expressed as the ratio of two integers."
+   }
+  },
+  {
+   "id": "CH01-CON007",
+   "kind": "definition",
+   "page": 2,
+   "title": {
+    "bn": "দশমিক ভগ্নাংশ",
+    "en": "Decimal Fractional Number"
+   },
+   "body": {
+    "bn": "মূলদ সংখ্যা ও অমূলদ সংখ্যাকে দশমিক দিয়ে প্রকাশ করা হলে একে দশমিক ভগ্নাংশ বলা হয়। যেমন 3 = 3.0, 5/2 = 2.5, 10/3 = 3.3333…, √3 = 1.732… ইত্যাদি দশমিক ভগ্নাংশ। দশমিক বিন্দুর পর অঙ্ক সংখ্যা সসীম হলে এদেরকে সসীম দশমিক ভগ্নাংশ এবং অঙ্ক সংখ্যা অসীম হলে এদেরকে অসীম দশমিক ভগ্নাংশ বলা হয়।",
+    "en": "When a rational or irrational number is expressed using decimals, it is called a decimal fractional number. For example 3 = 3.0, 5/2 = 2.5, 10/3 = 3.3333…, √3 = 1.732… are decimal fractions. If the number of digits after the decimal point is finite they are called finite decimal fractions, and if the digits are infinite they are called infinite decimal fractions."
+   }
+  },
+  {
+   "id": "CH01-CON008",
+   "kind": "definition",
+   "page": 5,
+   "title": {
+    "bn": "সসীম দশমিক ভগ্নাংশ",
+    "en": "Finite Decimal Fraction"
+   },
+   "body": {
+    "bn": "কোনো সসীম দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকে সসীম সংখ্যক অঙ্ক থাকে। যেমন 0.12, 1.023, 7.832, 54.67, … ইত্যাদি সসীম দশমিক ভগ্নাংশ।",
+    "en": "In a finite decimal fraction the digits to the right of the decimal point are finite in number. For example 0.12, 1.023, 7.832, 54.67, … are finite decimal fractions."
+   }
+  },
+  {
+   "id": "CH01-CON009",
+   "kind": "definition",
+   "page": 5,
+   "title": {
+    "bn": "আবৃত্ত দশমিক ভগ্নাংশ",
+    "en": "Recurring Decimal Fraction"
+   },
+   "body": {
+    "bn": "কোনো আবৃত্ত দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকের অঙ্কগুলোর সব অথবা পরপর থাকা কিছু অংশ বারবার আসতে থাকে। যেমন 3.333…, 2.454545…, 5.127657657… ইত্যাদি আবৃত্ত দশমিক ভগ্নাংশ।",
+    "en": "In a recurring decimal fraction all of the digits after the decimal point, or a consecutive block of them, repeat again and again. For example 3.333…, 2.454545…, 5.127657657… are recurring decimal fractions."
+   }
+  },
+  {
+   "id": "CH01-CON010",
+   "kind": "definition",
+   "page": 6,
+   "title": {
+    "bn": "অসীম দশমিক ভগ্নাংশ",
+    "en": "Infinite Decimal Fraction"
+   },
+   "body": {
+    "bn": "কোনো অসীম দশমিক ভগ্নাংশে দশমিক বিন্দুর ডানদিকের অঙ্ক কখনো শেষ হয় না, অর্থাৎ অঙ্কগুলো সসীম হবে না এবং অংশবিশেষ বারবার আসবে না। যেমন √2 = 1.4142135624…, √7 = 2.6457513111… ইত্যাদি অসীম দশমিক ভগ্নাংশ।",
+    "en": "In an infinite decimal fraction the digits after the decimal point never end, that is, they are not finite and no block of them repeats. For example √2 = 1.4142135624…, √7 = 2.6457513111… are infinite decimal fractions."
+   }
+  },
+  {
+   "id": "CH01-CON011",
+   "kind": "rule",
+   "page": 6,
+   "title": {
+    "bn": "মূলদতা যাচাইয়ের মন্তব্য",
+    "en": "Key Remark on Rationality"
+   },
+   "body": {
+    "bn": "সসীম দশমিক ও আবৃত্ত দশমিক ভগ্নাংশ হলো মূলদ সংখ্যা এবং অসীম দশমিক ভগ্নাংশ (যা অনাবৃত্ত) হলো অমূলদ সংখ্যা। কোনো ভগ্নাংশের লব ও হরকে স্বাভাবিক সংখ্যায় প্রকাশ করতে পারলে ঐ ভগ্নাংশটি মূলদ সংখ্যা।",
+    "en": "Finite decimals and recurring decimals are rational numbers, while an infinite decimal that is not recurring is an irrational number. If the numerator and denominator of a fraction can both be expressed as natural numbers, that fraction is a rational number."
+   }
+  },
+  {
+   "id": "CH01-CON012",
+   "kind": "definition",
+   "page": 3,
+   "title": {
+    "bn": "বাস্তব সংখ্যা",
+    "en": "Real Number"
+   },
+   "body": {
+    "bn": "সকল মূলদ সংখ্যা এবং অমূলদ সংখ্যাকে বাস্তব সংখ্যা বলা হয়। যেমন 0, ±1, ±2, ±3, …; ±1/2, ±3/2, ±4/3, …; √2, √3, √5, √7, …; 1.23, 0.415, 1.3333…, 0.62, 4.120345061… ইত্যাদি বাস্তব সংখ্যা।",
+    "en": "All rational numbers together with all irrational numbers are called real numbers. For example 0, ±1, ±2, ±3, …; ±1/2, ±3/2, ±4/3, …; √2, √3, √5, √7, …; 1.23, 0.415, 1.3333…, 0.62, 4.120345061… are real numbers."
+   }
+  },
+  {
+   "id": "CH01-CON013",
+   "kind": "definition",
+   "page": 3,
+   "title": {
+    "bn": "ধনাত্মক, ঋণাত্মক ও অঋণাত্মক সংখ্যা",
+    "en": "Positive, Negative and Non-negative Numbers"
+   },
+   "body": {
+    "bn": "শূন্য থেকে বড় সকল বাস্তব সংখ্যাকে ধনাত্মক সংখ্যা এবং শূন্য থেকে ছোট সকল বাস্তব সংখ্যাকে ঋণাত্মক সংখ্যা বলা হয়। শূন্যসহ সকল ধনাত্মক সংখ্যাকে অঋণাত্মক সংখ্যা বলা হয়। যেমন 2, 1/3, √2 ধনাত্মক; −2, −1/2, −√2 ঋণাত্মক এবং 0, 3, 1/2, √3 অঋণাত্মক।",
+    "en": "Every real number greater than zero is a positive number and every real number less than zero is a negative number. All positive numbers together with zero are non-negative numbers. For example 2, 1/3, √2 are positive; −2, −1/2, −√2 are negative; and 0, 3, 1/2, √3 are non-negative."
+   }
+  },
+  {
+   "id": "CH01-CON014",
+   "kind": "classification",
+   "page": 3,
+   "title": {
+    "bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস চিত্র",
+    "en": "Classification Tree of Real Numbers"
+   },
+   "body": {
+    "bn": "বাস্তব সংখ্যা = মূলদ ∪ অমূলদ। মূলদ = পূর্ণসংখ্যা ∪ ভগ্নাংশ। পূর্ণসংখ্যা = ধনাত্মক ∪ {0} ∪ ঋণাত্মক; ধনাত্মক পূর্ণসংখ্যা = মৌলিক ∪ যৌগিক ∪ {1}। ভগ্নাংশ = সাধারণ ∪ দশমিক; সাধারণ = প্রকৃত ∪ অপ্রকৃত; দশমিক = সসীম ∪ অসীম; অসীম = আবৃত্ত ∪ অনাবৃত্ত (অমূলদ)।",
+    "en": "Real numbers = rational ∪ irrational. Rational = integers ∪ fractions. Integers = positive ∪ {0} ∪ negative; positive integers = primes ∪ composites ∪ {1}. Fractions = common ∪ decimal; common = proper ∪ improper; decimal = finite ∪ infinite; infinite = recurring ∪ non-recurring (irrational)."
+   },
+   "diagram": "real_number_tree"
+  },
+  {
+   "id": "CH01-CON015",
+   "kind": "property",
+   "page": 4,
+   "title": {
+    "bn": "যোগ ও গুণনের মৌলিক বিধি",
+    "en": "Field Axioms of Addition and Multiplication"
+   },
+   "body": {
+    "bn": "১. a, b বাস্তব হলে (i) a + b বাস্তব ও (ii) ab বাস্তব [আবদ্ধতা]। ২. (i) a + b = b + a ও (ii) ab = ba [বিনিময়]। ৩. (i) (a + b) + c = a + (b + c) ও (ii) (ab)c = a(bc) [সংযোগ]। ৪. কেবল দুইটি বাস্তব সংখ্যা 0 ও 1 আছে যেখানে 0 ≠ 1, a + 0 = 0 + a = a এবং a·1 = 1·a = a [অভেদক]। ৫. a + (−a) = 0 এবং a ≠ 0 হলে a·(1/a) = 1 [বিপরীত]। ৬. a(b + c) = ab + ac [বণ্টন]।",
+    "en": "1. If a, b are real then (i) a + b is real and (ii) ab is real [closure]. 2. (i) a + b = b + a and (ii) ab = ba [commutative]. 3. (i) (a + b) + c = a + (b + c) and (ii) (ab)c = a(bc) [associative]. 4. There are exactly two real numbers 0 and 1 with 0 ≠ 1, a + 0 = 0 + a = a and a·1 = 1·a = a [identity]. 5. a + (−a) = 0 and, if a ≠ 0, a·(1/a) = 1 [inverse]. 6. a(b + c) = ab + ac [distributive]."
+   }
+  },
+  {
+   "id": "CH01-CON016",
+   "kind": "property",
+   "page": 4,
+   "title": {
+    "bn": "অসমতা সংক্রান্ত বিধি",
+    "en": "Laws of Inequality"
+   },
+   "body": {
+    "bn": "৭. a, b বাস্তব হলে a < b অথবা a = b অথবা a > b (ত্রিকোটিত্ব)। ৮. a, b, c বাস্তব এবং a < b হলে a + c < b + c। ৯. a, b, c বাস্তব এবং a < b হলে (i) c > 0 হলে ac < bc এবং (ii) c < 0 হলে ac > bc (অসমতার দিক উল্টে যায়)।",
+    "en": "7. If a, b are real then a < b or a = b or a > b (trichotomy). 8. If a, b, c are real and a < b then a + c < b + c. 9. If a, b, c are real and a < b then (i) ac < bc when c > 0 and (ii) ac > bc when c < 0 (the inequality reverses)."
+   }
+  },
+  {
+   "id": "CH01-CON017",
+   "kind": "theorem",
+   "page": 4,
+   "title": {
+    "bn": "প্রতিজ্ঞা: √2 একটি অমূলদ সংখ্যা",
+    "en": "Theorem: √2 is an Irrational Number"
+   },
+   "body": {
+    "bn": "প্রমাণ (বিরোধ পদ্ধতি): ধরি √2 মূলদ, অর্থাৎ √2 = p/q যেখানে p ও q পরস্পর সহমৌল স্বাভাবিক সংখ্যা এবং q > 1। বর্গ করে, 2 = p²/q², অর্থাৎ 2q = p²/q। এখানে 2q পূর্ণসংখ্যা কিন্তু p²/q পূর্ণসংখ্যা নয়, কারণ p ও q সহমৌল এবং q > 1। সুতরাং 2q ≠ p²/q, অর্থাৎ √2 ≠ p/q। অতএব √2 একটি অমূলদ সংখ্যা।",
+    "en": "Proof (by contradiction): suppose √2 is rational, i.e. √2 = p/q where p and q are co-prime natural numbers with q > 1. Squaring gives 2 = p²/q², that is 2q = p²/q. Here 2q is an integer but p²/q is not, since p and q are co-prime and q > 1. Hence 2q ≠ p²/q, that is √2 ≠ p/q. Therefore √2 is irrational."
+   }
+  },
+  {
+   "id": "CH01-CON018",
+   "kind": "rule",
+   "page": 6,
+   "title": {
+    "bn": "পৌনঃপুনিক বিন্দু ও আবৃত্তাংশ",
+    "en": "Recurrence Dot and the Recurring Block"
+   },
+   "body": {
+    "bn": "আবৃত্ত দশমিক ভগ্নাংশে যেসব অঙ্ক বারবার আসে সেগুলোকে আবৃত্ত অঙ্ক বা আবৃত্তাংশ বলে। পাঠ্যপুস্তকে আবৃত্তাংশের প্রথম ও শেষ অঙ্কের উপর পৌনঃপুনিক বিন্দু দেওয়া হয়; এক অঙ্ক আবৃত্ত হলে কেবল তার উপর বিন্দু বসে। এই ডেকে বিন্দুর বদলে সর্বত্র সম্প্রসারিত রূপ লেখা হয়েছে — যেমন 2.555…, 3.124124…, 4.23511212… — যাতে যেকোনো ফন্টে অর্থ স্পষ্ট থাকে। দশমিক বিন্দুর পর আবৃত্তাংশ ছাড়া অন্য অঙ্ক না থাকলে বিশুদ্ধ পৌনঃপুনিক (যেমন 1.333…) এবং এক বা একাধিক অঙ্ক থাকলে মিশ্র পৌনঃপুনিক (যেমন 4.23511212…)।",
+    "en": "In a recurring decimal the digits that repeat are called the recurring digits or recurring block. The textbook places a recurrence dot over the first and last recurring digits (over a single digit when only one recurs). In this deck the dot is replaced everywhere by the expanded form — 2.555…, 3.124124…, 4.23511212… — so the meaning survives in every font. If nothing follows the decimal point except the recurring block the fraction is pure recurring (e.g. 1.333…); if one or more other digits come first it is mixed recurring (e.g. 4.23511212…)."
+   }
+  },
+  {
+   "id": "CH01-CON019",
+   "kind": "rule",
+   "page": 7,
+   "title": {
+    "bn": "কোন ভগ্নাংশ আবৃত্ত হবে",
+    "en": "When a Fraction Gives a Recurring Decimal"
+   },
+   "body": {
+    "bn": "ভগ্নাংশের হরে 2, 5 ছাড়া অন্য কোনো মৌলিক গুণনীয়ক (উৎপাদক) থাকলে, সেই হর দ্বারা লবকে ভাগ করলে কখনো নিঃশেষে বিভাজ্য হবে না। ভাগশেষ পর্বক্রমে 1, 2, …, 9 ছাড়া অন্য কিছু হতে পারে না, সুতরাং এক পর্যায়ে ভাগশেষগুলো বারবার একই সংখ্যা হতে থাকবে। আবৃত্তাংশের অঙ্ক সংখ্যা সর্বদা হরে যে সংখ্যা থাকে, এর চেয়ে ছোট হয়।",
+    "en": "If the denominator of a fraction has a prime factor other than 2 or 5, dividing the numerator by that denominator never terminates. The remainders can only be 1, 2, …, 9, so at some stage the remainders repeat. The number of digits in the recurring block is always less than the denominator."
+   }
+  },
+  {
+   "id": "CH01-CON020",
+   "kind": "method",
+   "page": 8,
+   "title": {
+    "bn": "আবৃত্ত দশমিকে সাধারণ ভগ্নাংশে রূপান্তরের নিয়ম",
+    "en": "Rule: Recurring Decimal to Common Fraction"
+   },
+   "body": {
+    "bn": "(i) দশমিক বিন্দুর পর যতটি অঙ্ক আছে, ততটি শূন্য 1-এর ডানে বসিয়ে আবৃত্ত দশমিককে গুণ করা হয়। (ii) দশমিক বিন্দুর পর যতটি অনাবৃত্ত অঙ্ক আছে, ততটি শূন্য 1-এর ডানে বসিয়ে আবার গুণ করা হয়। (iii) প্রথম গুণফল থেকে দ্বিতীয় গুণফল বিয়োগ করা হয়; এতে ডানপক্ষে পূর্ণসংখ্যা পাওয়া যায়। (iv) ভগ্নাংশের হরে আবৃত্ত অঙ্কের সংখ্যার সমান সংখ্যক 9 এবং অনাবৃত্ত অঙ্কের সংখ্যার সমান সংখ্যক 0 বসিয়ে প্রাপ্ত বিয়োগফলকে ভাগ করা হয়।",
+    "en": "(i) Multiply the recurring decimal by 1 followed by as many zeros as there are digits after the decimal point. (ii) Multiply again by 1 followed by as many zeros as there are non-recurring digits after the decimal point. (iii) Subtract the second product from the first; the right side becomes an integer. (iv) Divide the resulting difference by a denominator made of as many 9s as there are recurring digits followed by as many 0s as there are non-recurring digits."
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH01-F001",
+   "page": 8,
+   "label": {
+    "bn": "বিশুদ্ধ পৌনঃপুনিক",
+    "en": "Pure recurring"
+   },
+   "expr": "0.aaa… = a/9 ;   0.abab… = ab/99 ;   0.abcabc… = abc/999",
+   "note": {
+    "bn": "আবৃত্ত অঙ্কের সংখ্যার সমান 9 হরে বসে।",
+    "en": "The denominator has as many 9s as recurring digits."
+   }
+  },
+  {
+   "id": "CH01-F002",
+   "page": 8,
+   "label": {
+    "bn": "মিশ্র পৌনঃপুনিক",
+    "en": "Mixed recurring"
+   },
+   "expr": "0.abbb… = (ab − a)/90 ;   0.abcbc… = (abc − a)/990",
+   "note": {
+    "bn": "অনাবৃত্ত অঙ্কের সংখ্যার সমান 0 এবং আবৃত্ত অঙ্কের সংখ্যার সমান 9 হরে বসে।",
+    "en": "The denominator has as many 0s as non-recurring digits and as many 9s as recurring digits."
+   }
+  },
+  {
+   "id": "CH01-F003",
+   "page": 8,
+   "label": {
+    "bn": "সাধারণ নিয়ম",
+    "en": "General rule"
+   },
+   "expr": "x = N/(10^n − 10^m)",
+   "note": {
+    "bn": "N = (আবৃত্ত দশমিক × 10^n) − (আবৃত্ত দশমিক × 10^m); n = দশমিকের পর মোট অঙ্ক, m = অনাবৃত্ত অঙ্ক।",
+    "en": "N = (recurring decimal × 10^n) − (recurring decimal × 10^m); n = total digits after the point, m = non-recurring digits."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH01-TH001",
+   "page": 4,
+   "title": {
+    "bn": "√2 অমূলদ",
+    "en": "√2 is irrational"
+   },
+   "statement": {
+    "bn": "√2 একটি অমূলদ সংখ্যা।",
+    "en": "√2 is an irrational number."
+   },
+   "method": {
+    "bn": "বিরোধ পদ্ধতি",
+    "en": "Proof by contradiction"
+   },
+   "proof_ref": "CH01-CON017"
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH01-EX001",
+   "page": 4,
+   "source": {
+    "bn": "উদাহরণ ১",
+    "en": "Example 1"
+   },
+   "problem": {
+    "bn": "√3 এবং 4 এর মধ্যে দুইটি অমূলদ সংখ্যা নির্ণয় করো।",
+    "en": "Find two irrational numbers between √3 and 4."
+   },
+   "steps": {
+    "bn": [
+     "√3 = 1.7320508…",
+     "মনে করি, √3 ও 4 এর মধ্যে দুইটি অমূলদ সংখ্যা a ও b, যেখানে a = √3 + 1 এবং b = √3 + 2।",
+     "স্পষ্টত: a ও b উভয়ই অমূলদ এবং উভয়ই √3 ও 4 এর মধ্যে অবস্থিত, কারণ √3 < √3 + 1 < √3 + 2 < 4।",
+     "∴ a ও b দুইটি নির্ণেয় অমূলদ সংখ্যা।"
+    ],
+    "en": [
+     "√3 = 1.7320508…",
+     "Let a and b be two irrational numbers between √3 and 4, where a = √3 + 1 and b = √3 + 2.",
+     "Clearly a and b are both irrational and both lie between √3 and 4, since √3 < √3 + 1 < √3 + 2 < 4.",
+     "∴ a and b are the two required irrational numbers."
+    ]
+   },
+   "answer": {
+    "bn": "√3 + 1 এবং √3 + 2 (অসীমভাবে এমন সংখ্যা নির্ণয় করা যায়)",
+    "en": "√3 + 1 and √3 + 2 (infinitely many such numbers can be found)"
+   }
+  },
+  {
+   "id": "CH01-EX002",
+   "page": 5,
+   "source": {
+    "bn": "উদাহরণ ২",
+    "en": "Example 2"
+   },
+   "problem": {
+    "bn": "প্রমাণ কর যে, কোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হবে।",
+    "en": "Prove that adding 1 to the product of any four consecutive natural numbers gives a perfect square."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি, চারটি ক্রমিক স্বাভাবিক সংখ্যা যথাক্রমে x, x + 1, x + 2, x + 3।",
+     "গুণফলের সাথে 1 যোগ করলে পাই: x(x + 1)(x + 2)(x + 3) + 1",
+     "= x(x + 3)(x + 1)(x + 2) + 1",
+     "= (x² + 3x)(x² + 3x + 2) + 1",
+     "= a(a + 2) + 1  [x² + 3x = a ধরে]",
+     "= a² + 2a + 1 = (a + 1)²",
+     "= (x² + 3x + 1)²",
+     "যা একটি পূর্ণবর্গ সংখ্যা।"
+    ],
+    "en": [
+     "Let the four consecutive natural numbers be x, x + 1, x + 2, x + 3.",
+     "Adding 1 to their product gives: x(x + 1)(x + 2)(x + 3) + 1",
+     "= x(x + 3)(x + 1)(x + 2) + 1",
+     "= (x² + 3x)(x² + 3x + 2) + 1",
+     "= a(a + 2) + 1  [put x² + 3x = a]",
+     "= a² + 2a + 1 = (a + 1)²",
+     "= (x² + 3x + 1)²",
+     "which is a perfect square."
+    ]
+   },
+   "answer": {
+    "bn": "সুতরাং যেকোনো চারটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ সংখ্যা হয়।",
+    "en": "Hence adding 1 to the product of any four consecutive natural numbers gives a perfect square."
+   }
+  },
+  {
+   "id": "CH01-EX003",
+   "page": 7,
+   "source": {
+    "bn": "উদাহরণ ৩",
+    "en": "Example 3"
+   },
+   "problem": {
+    "bn": "3/11 এবং 95/37 কে দশমিক ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 3/11 and 95/37 as decimal fractions."
+   },
+   "steps": {
+    "bn": [
+     "3/11: 11)30(0.2727… → ভাগশেষ 3 আবার আসে, তাই অঙ্ক 27 বারবার আসে।",
+     "∴ 3/11 = 0.2727… = 0.2727…",
+     "95/37: 37)95(2.567567… → ভাগশেষ 21 আবার আসে, তাই 567 বারবার আসে।",
+     "∴ 95/37 = 2.567567… = 2.567567…"
+    ],
+    "en": [
+     "3/11: 11)30(0.2727… → the remainder 3 returns, so the block 27 repeats.",
+     "∴ 3/11 = 0.2727… = 0.2727…",
+     "95/37: 37)95(2.567567… → the remainder 21 returns, so the block 567 repeats.",
+     "∴ 95/37 = 2.567567… = 2.567567…"
+    ]
+   },
+   "answer": {
+    "bn": "3/11 = 0.2727… ; 95/37 = 2.567567…",
+    "en": "3/11 = 0.2727… ; 95/37 = 2.567567…"
+   }
+  },
+  {
+   "id": "CH01-EX004",
+   "page": 8,
+   "source": {
+    "bn": "উদাহরণ ৪",
+    "en": "Example 4"
+   },
+   "problem": {
+    "bn": "0.33…, 0.2424… এবং 42.347878… কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 0.33…, 0.2424… and 42.347878… as common fractions."
+   },
+   "steps": {
+    "bn": [
+     "0.33… = 0.3333… ; 0.33… × 10 = 3.333… এবং 0.33… × 1 = 0.333…; বিয়োগ করে, 0.33… × 9 = 3 → 0.33… = 3/9 = 1/3।",
+     "0.2424… = 0.242424… ; × 100 = 24.2424…, × 1 = 0.2424…; বিয়োগ করে, 0.2424… × 99 = 24 → 0.2424… = 24/99 = 8/33।",
+     "42.347878… = 42.34787878… ; × 10000 = 423478.7878…, × 100 = 4234.7878…; বিয়োগ করে, × 9900 = 423478 − 4234 = 419244 → 42.347878… = 419244/9900 = 34937/825 = 42 287/825।"
+    ],
+    "en": [
+     "0.33… = 0.3333… ; 0.33… × 10 = 3.333… and 0.33… × 1 = 0.333…; subtracting, 0.33… × 9 = 3 → 0.33… = 3/9 = 1/3.",
+     "0.2424… = 0.242424… ; × 100 = 24.2424…, × 1 = 0.2424…; subtracting, 0.2424… × 99 = 24 → 0.2424… = 24/99 = 8/33.",
+     "42.347878… = 42.34787878… ; × 10000 = 423478.7878…, × 100 = 4234.7878…; subtracting, × 9900 = 423478 − 4234 = 419244 → 42.347878… = 419244/9900 = 34937/825 = 42 287/825।"
+    ]
+   },
+   "answer": {
+    "bn": "0.33… = 1/3 ; 0.2424… = 8/33 ; 42.347878… = 42 287/825",
+    "en": "0.33… = 1/3 ; 0.2424… = 8/33 ; 42.347878… = 42 287/825"
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "√2 অমূলদ হলেও 2 মূলদ — বর্গমূলের চিহ্ন দেখেই অমূলদ বলা যায় না; সংখ্যাটি পূর্ণবর্গ কি না দেখতে হবে।",
+   "আবৃত্ত দশমিকে হরে ভুল সংখ্যক 9 বা 0 বসানো; মিশ্র পৌনঃপুনিকে অনাবৃত্ত অংশ বিয়োগ করতে ভুলে যাওয়া।",
+   "0.99… = 1 — এটি সঠিক; 0.99… কে 1 এর চেয়ে ছোট ভাবা ভুল।",
+   "q ≠ 1 শর্ত ভুলে যাওয়া: p/q আকারে q = 1 হলে সেটি ভগ্নাংশ নয়, পূর্ণসংখ্যা।",
+   "a < b এবং ঋণাত্মক c দিয়ে গুণ করলে অসমতার চিহ্ন উল্টাতে ভুলে যাওয়া।"
+  ],
+  "en": [
+   "√2 is irrational but 2 is rational — an irrational number cannot be identified merely by the presence of a square-root sign; check whether the number is a perfect square.",
+   "Using the wrong number of 9s or 0s in the denominator of a recurring decimal; forgetting to subtract the non-recurring part in a mixed recurring decimal.",
+   "0.99… = 1 is correct; treating 0.99… as less than 1 is a mistake.",
+   "Forgetting q ≠ 1: if q = 1 in p/q the number is an integer, not a fraction.",
+   "Forgetting to reverse the inequality sign when multiplying a < b by a negative c."
+  ]
+ },
+ "concept_check": [
+  {
+   "q": {
+    "bn": "0.55… = কত?",
+    "en": "What is 0.55…?"
+   },
+   "a": {
+    "bn": "5/9",
+    "en": "5/9"
+   }
+  },
+  {
+   "q": {
+    "bn": "0.1212… = কত?",
+    "en": "What is 0.1212…?"
+   },
+   "a": {
+    "bn": "12/99 = 4/33",
+    "en": "12/99 = 4/33"
+   }
+  },
+  {
+   "q": {
+    "bn": "√9 মূলদ না অমূলদ?",
+    "en": "Is √9 rational or irrational?"
+   },
+   "a": {
+    "bn": "মূলদ, কারণ √9 = 3",
+    "en": "Rational, because √9 = 3"
+   }
+  },
+  {
+   "q": {
+    "bn": "√2 ও √3 এর মধ্যে একটি অমূলদ সংখ্যা লেখো।",
+    "en": "Write one irrational number between √2 and √3."
+   },
+   "a": {
+    "bn": "√2.5 বা 1.6 (যেকোনো যুক্তিসঙ্গত উত্তর)",
+    "en": "√2.5 or 1.6 (any valid answer)"
+   }
+  }
+ ],
+ "exercises": {
+  "bn": "অনুশীলনী ১ (পাঠ্যপুস্তক, পৃষ্ঠা ৯–২০): সৃজনশীল ও বহুনির্বাচনি প্রশ্ন। এখানে পাঠ্যপুস্তকের কাজ (পৃষ্ঠা ৩, ৫, ৬) ও অনুশীলনীর ধাঁচে অতিরিক্ত অনুশীলন দেওয়া হলো।",
+  "en": "Exercise 1 (textbook, pages 9–20): creative and multiple-choice questions. Additional practice in the pattern of the textbook activities (pages 3, 5, 6) and the exercise is given here."
+ },
+ "questions": [
+  {
+   "id": "CH01-Q0001",
+   "marks": 2,
+   "source": {
+    "type": "textbook_activity",
+    "ref": {
+     "bn": "কাজ, পৃষ্ঠা ৫",
+     "en": "Activity, page 5"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON017",
+    "CH01-TH001"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, √3 একটি অমূলদ সংখ্যা।",
+    "en": "Prove that √3 is an irrational number."
+   },
+   "solution": {
+    "given": {
+     "bn": "√3 একটি বাস্তব সংখ্যা।",
+     "en": "√3 is a real number."
+    },
+    "required": {
+     "bn": "√3 অমূলদ — প্রমাণ করতে হবে।",
+     "en": "To prove that √3 is irrational."
+    },
+    "concept": {
+     "bn": "বিরোধ পদ্ধতি: ধরি সংখ্যাটি মূলদ, অর্থাৎ p/q আকারে লেখা যায়; তারপর দেখাই এটি অসম্ভব।",
+     "en": "Proof by contradiction: assume the number is rational, i.e. can be written as p/q, then show this is impossible."
+    },
+    "formula": {
+     "bn": "√3 = p/q, p ও q সহমৌল স্বাভাবিক সংখ্যা, q > 1",
+     "en": "√3 = p/q with p, q co-prime natural numbers, q > 1"
+    },
+    "steps": {
+     "bn": [
+      "ধরি, √3 মূলদ সংখ্যা এবং √3 = p/q, যেখানে p ও q পরস্পর সহমৌল স্বাভাবিক সংখ্যা এবং q > 1।",
+      "উভয়পক্ষে বর্গ করে পাই, 3 = p²/q² → 3q = p²/q।",
+      "এখন 3q একটি পূর্ণসংখ্যা, কিন্তু p²/q পূর্ণসংখ্যা নয়; কারণ p ও q সহমৌল এবং q > 1।",
+      "সুতরাং 3q ≠ p²/q, অর্থাৎ √3 ≠ p/q — যা আমাদের অনুমানের বিপরীত।",
+      "∴ √3 একটি অমূলদ সংখ্যা। (প্রমাণিত)"
+     ],
+     "en": [
+      "Suppose √3 is rational and √3 = p/q, where p and q are co-prime natural numbers with q > 1.",
+      "Squaring both sides, 3 = p²/q² → 3q = p²/q.",
+      "Now 3q is an integer but p²/q is not, because p and q are co-prime and q > 1.",
+      "Hence 3q ≠ p²/q, that is √3 ≠ p/q — contradicting our assumption.",
+      "∴ √3 is an irrational number. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "√3 অমূলদ সংখ্যা (প্রমাণিত)।",
+     "en": "√3 is irrational (proved)."
+    },
+    "check": {
+     "bn": "√3 = 1.7320508… — অসীম অনাবৃত্ত দশমিক, যা অমূলদ হওয়ার সাথে সঙ্গতিপূর্ণ।",
+     "en": "√3 = 1.7320508… — an infinite non-recurring decimal, consistent with being irrational."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: লব-হর সহমৌল ধরে q² ভাগ",
+      "en": "Alternative: co-prime p, q and divisibility of q²"
+     },
+     "steps": {
+      "bn": [
+       "ধরি √3 = p/q, p ও q সহমৌল।",
+       "তাহলে 3q² = p², অর্থাৎ p², 3 দ্বারা বিভাজ্য → p, 3 দ্বারা বিভাজ্য।",
+       "ধরি p = 3k; তাহলে 3q² = 9k² → q² = 3k² → q, 3 দ্বারা বিভাজ্য।",
+       "তাহলে p ও q উভয়ই 3 দ্বারা বিভাজ্য — কিন্তু p, q সহমৌল ছিল। পরস্পরবিরোধী।",
+       "∴ √3 অমূলদ।"
+      ],
+      "en": [
+       "Assume √3 = p/q with p, q co-prime.",
+       "Then 3q² = p², so p² is divisible by 3 → p is divisible by 3.",
+       "Let p = 3k; then 3q² = 9k² → q² = 3k² → q is divisible by 3.",
+       "Then both p and q are divisible by 3, contradicting that they are co-prime.",
+       "∴ √3 is irrational."
+      ]
+     },
+     "answer": {
+      "bn": "√3 অমূলদ (প্রমাণিত)।",
+      "en": "√3 is irrational (proved)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0002",
+   "marks": 3,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ১)",
+     "en": "SSC board-pattern practice (Chapter 1)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON020",
+    "CH01-F001",
+    "CH01-F002"
+   ],
+   "text": {
+    "bn": "0.4747… এবং 2.13535… কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 0.4747… and 2.13535… as common fractions."
+   },
+   "solution": {
+    "given": {
+     "bn": "দুইটি আবৃত্ত দশমিক: 0.4747… ও 2.13535…",
+     "en": "Two recurring decimals: 0.4747… and 2.13535…"
+    },
+    "required": {
+     "bn": "সাধারণ ভগ্নাংশে প্রকাশ।",
+     "en": "Express as common fractions."
+    },
+    "concept": {
+     "bn": "আবৃত্ত অঙ্কের সংখ্যার সমান 9 এবং অনাবৃত্ত অঙ্কের সংখ্যার সমান 0 হরে বসিয়ে, (সম্পূর্ণ সংখ্যা − অনাবৃত্ত অংশ) লবে বসানো হয়।",
+     "en": "Put as many 9s as recurring digits and as many 0s as non-recurring digits in the denominator; the numerator is (whole number − non-recurring part)."
+    },
+    "formula": {
+     "bn": "0.4747… = 47/99 ;   0.abcbc… = (abc − a)/990",
+     "en": "0.4747… = 47/99 ;   0.abcbc… = (abc − a)/990"
+    },
+    "steps": {
+     "bn": [
+      "ধরি x = 0.4747… = 0.4747… → 100x = 47.4747… → 100x − x = 47 → 99x = 47 → x = 47/99।",
+      "ধরি y = 2.13535… = 2.1353535… → 1000y = 2135.3535…, 10y = 21.3535… → 990y = 2135 − 21 = 2114 → y = 2114/990 = 1057/495 = 2 67/495।",
+      "∴ 0.4747… = 47/99 এবং 2.13535… = 2 67/495।"
+     ],
+     "en": [
+      "Let x = 0.4747… = 0.4747… → 100x = 47.4747… → 100x − x = 47 → 99x = 47 → x = 47/99.",
+      "Let y = 2.13535… = 2.1353535… → 1000y = 2135.3535…, 10y = 21.3535… → 990y = 2135 − 21 = 2114 → y = 2114/990 = 1057/495 = 2 67/495.",
+      "∴ 0.4747… = 47/99 and 2.13535… = 2 67/495."
+     ]
+    },
+    "answer": {
+     "bn": "47/99 এবং 2 67/495",
+     "en": "47/99 and 2 67/495"
+    },
+    "check": {
+     "bn": "47 ÷ 99 = 0.4747… এবং 1057 ÷ 495 = 2.13535… — যাচাই সম্পন্ন।",
+     "en": "47 ÷ 99 = 0.4747… and 1057 ÷ 495 = 2.13535… — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্রে সরাসরি বসানো",
+      "en": "Alternative: substitute directly into the formula"
+     },
+     "steps": {
+      "bn": [
+       "বিশুদ্ধ পৌনঃপুনিকে: 0.4747… = 47/99 (আবৃত্ত অঙ্ক ২টি → হরে 99)।",
+       "মিশ্র পৌনঃপুনিকে: 2.13535… = (2135 − 21)/990 = 2114/990 = 1057/495।"
+      ],
+      "en": [
+       "For pure recurring: 0.4747… = 47/99 (two recurring digits → denominator 99).",
+       "For mixed recurring: 2.13535… = (2135 − 21)/990 = 2114/990 = 1057/495."
+      ]
+     },
+     "answer": {
+      "bn": "47/99 ; 1057/495",
+      "en": "47/99 ; 1057/495"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ১)",
+     "en": "SSC board-pattern practice (Chapter 1)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON019"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, 7/12 কে সসীম দশমিক ভগ্নাংশে প্রকাশ করা সম্ভব নয়।",
+    "en": "Show that 7/12 cannot be expressed as a finite decimal fraction."
+   },
+   "solution": {
+    "given": {
+     "bn": "ভগ্নাংশ 7/12, হর 12 = 2² × 3",
+     "en": "Fraction 7/12, denominator 12 = 2² × 3"
+    },
+    "required": {
+     "bn": "সসীম দশমিকে প্রকাশ অসম্ভব — প্রমাণ।",
+     "en": "To prove it is not a finite decimal."
+    },
+    "concept": {
+     "bn": "হরে 2 ও 5 ছাড়া অন্য মৌলিক উৎপাদক থাকলে ভাগ কখনো শেষ হয় না।",
+     "en": "If the denominator has a prime factor other than 2 and 5, the division never terminates."
+    },
+    "formula": {
+     "bn": "12 = 2² × 3 ; 3 ∉ {2, 5}",
+     "en": "12 = 2² × 3 ; 3 ∉ {2, 5}"
+    },
+    "steps": {
+     "bn": [
+      "12 = 2 × 2 × 3, অর্থাৎ হরে 3 মৌলিক উৎপাদক আছে যা 2 বা 5 নয়।",
+      "কোনো ভগ্নাংশ সসীম দশমিক হবে যদি ও কেবল যদি তার হরের মৌলিক উৎপাদকগুলো কেবল 2 ও 5 হয় (কারণ 10 = 2 × 5)।",
+      "যেহেতু 12-এ 3 আছে, 7 ÷ 12 এর ভাগ কখনো নিঃশেষে বিভাজ্য হবে না।",
+      "প্রকৃতপক্ষে 7/12 = 0.58333… = 0.5833…, যা আবৃত্ত।",
+      "∴ 7/12 কে সসীম দশমিক ভগ্নাংশে প্রকাশ করা সম্ভব নয়। (প্রমাণিত)"
+     ],
+     "en": [
+      "12 = 2 × 2 × 3, so the denominator contains the prime factor 3, which is neither 2 nor 5.",
+      "A fraction gives a finite decimal if and only if every prime factor of its denominator is 2 or 5 (since 10 = 2 × 5).",
+      "Since 12 contains 3, the division 7 ÷ 12 never terminates.",
+      "Indeed 7/12 = 0.58333… = 0.5833…, which is recurring.",
+      "∴ 7/12 cannot be expressed as a finite decimal fraction. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "7/12 = 0.5833… — আবৃত্ত, সসীম নয়।",
+     "en": "7/12 = 0.5833… — recurring, not finite."
+    },
+    "check": {
+     "bn": "7 ÷ 12 = 0.58333… — হাতে ভাগ করে যাচাই করা যায়।",
+     "en": "7 ÷ 12 = 0.58333… — can be checked by long division."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: হর 10-এর ঘাত দিয়ে গুণ",
+      "en": "Alternative: multiply denominator to a power of 10"
+     },
+     "steps": {
+      "bn": [
+       "সসীম দশমিক হলে 7/12 = m/10ⁿ হবে, অর্থাৎ 7 × 10ⁿ = 12m।",
+       "এখানে বামপক্ষে 3-এর ঘাত নেই (10ⁿ = 2ⁿ5ⁿ), কিন্তু ডানপক্ষে 3 আছে।",
+       "কোনো n-এর জন্য এটি সম্ভব নয়।",
+       "∴ 7/12 সসীম দশমিক নয়।"
+      ],
+      "en": [
+       "If finite, then 7/12 = m/10ⁿ, i.e. 7 × 10ⁿ = 12m.",
+       "The left side has no factor 3 (10ⁿ = 2ⁿ5ⁿ) but the right side has 3.",
+       "This is impossible for any n.",
+       "∴ 7/12 is not a finite decimal."
+      ]
+     },
+     "answer": {
+      "bn": "প্রমাণিত।",
+      "en": "Proved."
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0004",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example_variant",
+    "ref": {
+     "bn": "উদাহরণ ২ (পৃষ্ঠা ৫)-এর ধাঁচ",
+     "en": "Pattern of Example 2 (page 5)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON015"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, ক্রমিক চারটি স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে যোগফল একটি পূর্ণবর্গ হয়।",
+    "en": "Prove that the product of four consecutive natural numbers increased by 1 is a perfect square."
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি ক্রমিক স্বাভাবিক সংখ্যা x, x + 1, x + 2, x + 3",
+     "en": "Four consecutive natural numbers x, x + 1, x + 2, x + 3"
+    },
+    "required": {
+     "bn": "x(x+1)(x+2)(x+3) + 1 পূর্ণবর্গ — প্রমাণ।",
+     "en": "To prove x(x+1)(x+2)(x+3) + 1 is a perfect square."
+    },
+    "concept": {
+     "bn": "জোড়া বদলে দুইটি দ্বিঘাত রাশি তৈরি করে প্রতিস্থাপন ব্যবহার।",
+     "en": "Regroup into two quadratic factors and use substitution."
+    },
+    "formula": {
+     "bn": "(a + 1)² = a² + 2a + 1",
+     "en": "(a + 1)² = a² + 2a + 1"
+    },
+    "steps": {
+     "bn": [
+      "x(x + 1)(x + 2)(x + 3) + 1",
+      "= x(x + 3) · (x + 1)(x + 2) + 1",
+      "= (x² + 3x)(x² + 3x + 2) + 1",
+      "= a(a + 2) + 1  [a = x² + 3x]",
+      "= a² + 2a + 1 = (a + 1)² = (x² + 3x + 1)²",
+      "যা একটি পূর্ণবর্গ। (প্রমাণিত)"
+     ],
+     "en": [
+      "x(x + 1)(x + 2)(x + 3) + 1",
+      "= x(x + 3) · (x + 1)(x + 2) + 1",
+      "= (x² + 3x)(x² + 3x + 2) + 1",
+      "= a(a + 2) + 1  [a = x² + 3x]",
+      "= a² + 2a + 1 = (a + 1)² = (x² + 3x + 1)²",
+      "which is a perfect square. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "(x² + 3x + 1)²",
+     "en": "(x² + 3x + 1)²"
+    },
+    "check": {
+     "bn": "x = 1 হলে: 1·2·3·4 + 1 = 25 = 5², এবং (1 + 3 + 1)² = 25 ✓",
+     "en": "For x = 1: 1·2·3·4 + 1 = 25 = 5², and (1 + 3 + 1)² = 25 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মধ্যপদ ধরে প্রতিস্থাপন",
+      "en": "Alternative: substitute the middle pair"
+     },
+     "steps": {
+      "bn": [
+       "ধরি y = x² + 3x + 1 (মধ্যপদ)।",
+       "তাহলে x(x+3) = y − 1 এবং (x+1)(x+2) = y + 1।",
+       "গুণফল + 1 = (y − 1)(y + 1) + 1 = y² − 1 + 1 = y²।",
+       "∴ যোগফল পূর্ণবর্গ।"
+      ],
+      "en": [
+       "Let y = x² + 3x + 1 (the middle term).",
+       "Then x(x+3) = y − 1 and (x+1)(x+2) = y + 1.",
+       "Product + 1 = (y − 1)(y + 1) + 1 = y² − 1 + 1 = y².",
+       "∴ the sum is a perfect square."
+      ]
+     },
+     "answer": {
+      "bn": "y² = (x² + 3x + 1)²",
+      "en": "y² = (x² + 3x + 1)²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0005",
+   "marks": 2,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ১)",
+     "en": "SSC board-pattern practice (Chapter 1)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON006",
+    "CH01-CON001"
+   ],
+   "text": {
+    "bn": "√5 এবং √6 এর মধ্যে দুইটি অমূলদ সংখ্যা নির্ণয় করো।",
+    "en": "Find two irrational numbers between √5 and √6."
+   },
+   "solution": {
+    "given": {
+     "bn": "√5 = 2.2360679… এবং √6 = 2.4494897…",
+     "en": "√5 = 2.2360679… and √6 = 2.4494897…"
+    },
+    "required": {
+     "bn": "মধ্যবর্তী দুইটি অমূলদ সংখ্যা।",
+     "en": "Two irrational numbers between them."
+    },
+    "concept": {
+     "bn": "অমূলদ সংখ্যার সাথে মূলদ যোগ করলে অমূলদ পাওয়া যায়; মাঝের মান বেছে নিতে হবে।",
+     "en": "Adding a rational to an irrational gives an irrational; choose values in between."
+    },
+    "formula": {
+     "bn": "a = √5 + 0.1, b = √5 + 0.2",
+     "en": "a = √5 + 0.1, b = √5 + 0.2"
+    },
+    "steps": {
+     "bn": [
+      "√6 − √5 ≈ 2.4495 − 2.2361 = 0.2134, তাই 0.1 ও 0.2 যোগ করলে মান √6 এর কম থাকবে।",
+      "a = √5 + 0.1 = 2.3360679… (অমূলদ)",
+      "b = √5 + 0.2 = 2.4360679… (অমূলদ)",
+      "√5 < a < b < √6 শর্ত সিদ্ধ হয়।",
+      "∴ নির্ণেয় সংখ্যা: √5 + 0.1 এবং √5 + 0.2।"
+     ],
+     "en": [
+      "√6 − √5 ≈ 2.4495 − 2.2361 = 0.2134, so adding 0.1 and 0.2 keeps the values below √6.",
+      "a = √5 + 0.1 = 2.3360679… (irrational)",
+      "b = √5 + 0.2 = 2.4360679… (irrational)",
+      "The condition √5 < a < b < √6 is satisfied.",
+      "∴ the required numbers are √5 + 0.1 and √5 + 0.2."
+     ]
+    },
+    "answer": {
+     "bn": "√5 + 0.1, √5 + 0.2",
+     "en": "√5 + 0.1, √5 + 0.2"
+    },
+    "check": {
+     "bn": "2.2361 < 2.3361 < 2.4361 < 2.4495 ✓",
+     "en": "2.2361 < 2.3361 < 2.4361 < 2.4495 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: √(মধ্যবর্তী পূর্ণবর্গ নয় এমন)",
+      "en": "Alternative: use a non-square in between"
+     },
+     "steps": {
+      "bn": [
+       "√5 = √5.00 এবং √6 = √6.00; লক্ষ করি √5.29 = 2.3 মূলদ।",
+       "√5.5 = 2.345… অমূলদ এবং √5 < √5.5 < √6।",
+       "অনুরূপে √5.8 = 2.408… অমূলদ।",
+       "∴ √5.5 ও √5.8।"
+      ],
+      "en": [
+       "√5 = √5.00 and √6 = √6.00; note √5.29 = 2.3 is rational.",
+       "√5.5 = 2.345… is irrational and √5 < √5.5 < √6.",
+       "Similarly √5.8 = 2.408… is irrational.",
+       "∴ √5.5 and √5.8."
+      ]
+     },
+     "answer": {
+      "bn": "√5.5, √5.8",
+      "en": "√5.5, √5.8"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "বাস্তব সংখ্যা = মূলদ + অমূলদ।",
+   "মূলদ = p/q (p, q পূর্ণসংখ্যা, q ≠ 0); অমূলদকে p/q আকারে লেখা যায় না।",
+   "সসীম ও আবৃত্ত দশমিক মূলদ; অসীম অনাবৃত্ত দশমিক অমূলদ।",
+   "হরে 2, 5 ছাড়া অন্য মৌলিক উৎপাদক থাকলে ভগ্নাংশ আবৃত্ত হয়।",
+   "বিশুদ্ধ পৌনঃপুনিক: a/9, ab/99 …; মিশ্র পৌনঃপুনিক: (ab − a)/90 …",
+   "√2, √3, √5 অমূলদ — বিরোধ পদ্ধতিতে প্রমাণ করা যায়।",
+   "যোগ-গুণের ৬টি মৌলিক বিধি ও অসমতার ৩টি বিধি মনে রাখতে হবে।"
+  ],
+  "en": [
+   "Real numbers = rational + irrational.",
+   "Rational = p/q (p, q integers, q ≠ 0); an irrational number cannot be written as p/q.",
+   "Finite and recurring decimals are rational; infinite non-recurring decimals are irrational.",
+   "A fraction recurs when its denominator has a prime factor other than 2 and 5.",
+   "Pure recurring: a/9, ab/99 …; mixed recurring: (ab − a)/90 …",
+   "√2, √3, √5 are irrational — provable by contradiction.",
+   "Remember the six field axioms and the three laws of inequality."
+  ]
+ }
+}
