@@ -176,3 +176,26 @@ Two defects found by these new checks and fixed in the generator:
 Also fixed: formula slides overflowed their cards when a chapter had more than
 five formulas (chapter 11 has eight); formulas now paginate four to a slide, and
 the long Bengali cover title of chapter 11 now sizes itself to fit.
+
+
+## Render pass — the first time the decks were looked at
+
+LibreOffice Impress was installed in this environment and every deck was converted
+to PDF and inspected (`Scripts/validation/render_check.py`, results in
+`Render-Check.md`). All 18 decks: page count equals slide count, 0 text blocks
+outside the page, 0 colliding text blocks.
+
+Defects found by looking, and fixed:
+
+* the language-switch button label was repainted in the theme's hyperlink colour,
+  making white-on-teal into navy-on-teal. External links now attach to the shape,
+  not the run.
+* solution-step panels were a fixed 3.6 in tall, so a three-line solution sat at the
+  top of a mostly empty box. Panels are now sized from the line count and the
+  answer/check cards follow them.
+* the "view alternative solution" button was pinned at 5.08 in and drifted away from
+  the answer it belongs to; it now sits beside the answer row.
+* the formula slide printed its section name as both kicker and title.
+* the new frequency-polygon figure put its tick labels on top of the bars, which
+  `validate_decks.py` reported as 16 spilled-text problems. Tick labels moved below
+  the axis; back to 0 structural problems.

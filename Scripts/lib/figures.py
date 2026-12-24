@@ -43,6 +43,8 @@ def _poly(slide, box, pts, close=True, fill=None, line=INK, width=1.5):
     if fill is None:
         shape.fill.background()
     else:
+        if isinstance(fill, str):
+            fill = RGBColor.from_string(fill)
         shape.fill.solid()
         shape.fill.fore_color.rgb = fill
     shape.line.color.rgb = line
@@ -63,7 +65,7 @@ def _seg(slide, box, x1, y1, x2, y2, dash=False, width=1.5, color=INK):
 
 def _label(slide, box, at, text, dx=0.0, dy=0.0, size=13, color=INK, bold=True):
     x, y, w, h = box
-    tw, th = 0.5, 0.28
+    tw, th = 0.5, 0.24
     tb = slide.shapes.add_textbox(Inches(x + (at[0] + dx) * w - tw / 2),
                                  Inches(y + (at[1] + dy) * h - th / 2),
                                  Inches(tw), Inches(th))
