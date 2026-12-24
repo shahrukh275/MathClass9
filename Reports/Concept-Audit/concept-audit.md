@@ -219,20 +219,18 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 13 — সসীম ধারা / Finite Series
 
-* Textbook pages: 249–265 (17 pages), pages actually read: 6 (35%)
+* Textbook pages: 249–265 (17 pages), pages actually read: 17 (100%)
 
-* Items: 12         Concepts, 9 formulas, 0 theorems, 4 worked examples, 5 questions
+* Items: 13         Concepts, 11 formulas, 0 theorems, 8 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 250, 252, 254, 255, 256, 257, 260, 262, 263, 264, 265
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH13-T02 (সমান্তর ধারা) has no concept carrying its own id prefix
-* note: CH13-T03 (স্বাভাবিক সংখ্যার সমষ্টি, বর্গ ও ঘন) has no concept carrying its own id prefix
+* note: CH13-T03 (স্বাভাবিক সংখ্যার বর্গ ও ঘনের সমষ্টি) has no concept carrying its own id prefix
 * note: CH13-T04 (গুণোত্তর ধারা) has no concept carrying its own id prefix
 
 ### Chapter 14 — অনুপাত, সদৃশতা ও প্রতিসমতা / Ratio, Similarity and Symmetry

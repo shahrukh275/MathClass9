@@ -11,7 +11,7 @@ chapter,title_bn,title_en,book_pages,pages_total,pages_inspected,inspected_list,
 10,দূরত্ব ও উচ্চতা,Distance and Elevation,197-204,8,8,197 198 199 200 201 202 203 204,5,7,5,0,7,10,10,COMPLETE
 11,বীজগাণিতিক অনুপাত ও সমানুপাত,Algebraic Ratio and Proportion,205-223,19,6,205 206 207 210 213 215,4,13,8,2,2,5,5,PARTIAL
 12,দুই চলকবিশিষ্ট সরল সহসমীকরণ,Simple Simultaneous Equations in Two Variables,224-248,25,6,224 225 227 230 233 236,4,10,4,0,3,5,5,PARTIAL
-13,সসীম ধারা,Finite Series,249-265,17,6,249 251 253 258 259 261,4,12,9,0,4,5,5,PARTIAL
+13,সসীম ধারা,Finite Series,249-265,17,17,249 250 251 252 253 254 255 256 257 258 259 260 261 262 263 264 265,4,13,11,0,8,8,1,COMPLETE
 14,"অনুপাত, সদৃশতা ও প্রতিসমতা","Ratio, Similarity and Symmetry",266-284,19,4,266 267 268 269,3,5,5,2,3,3,3,PARTIAL
 15,ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য,Area Related Theorems and Constructions,285-293,9,9,285 286 287 288 289 290 291 292 293,5,9,8,4,3,11,11,COMPLETE
 16,পরিমিতি,Mensuration,294-325,32,32,294 295 296 297 298 299 300 301 302 303 304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319 320 321 322 323 324 325,6,23,15,4,20,10,2,COMPLETE

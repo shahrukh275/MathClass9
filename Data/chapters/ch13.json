@@ -1,227 +1,1232 @@
 {
  "chapter": 13,
- "title": {"bn": "সসীম ধারা", "en": "Finite Series"},
- "book_pages": [249, 265],
- "pages_inspected": [249, 251, 253, 258, 259, 261],
- "coverage": {"pages_total": 17, "inspected": 6, "status": "PARTIAL"},
+ "title": {
+  "bn": "সসীম ধারা",
+  "en": "Finite Series"
+ },
+ "book_pages": [
+  249,
+  265
+ ],
+ "pages_inspected": [
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265
+ ],
+ "coverage": {
+  "pages_total": 17,
+  "inspected": 17,
+  "status": "COMPLETE"
+ },
  "topics": [
-  {"id": "CH13-T01", "bn": "অনুক্রম ও ধারা", "en": "Sequence and Series", "pages": [249, 251]},
-  {"id": "CH13-T02", "bn": "সমান্তর ধারা", "en": "Arithmetic Series", "pages": [251, 253]},
-  {"id": "CH13-T03", "bn": "স্বাভাবিক সংখ্যার সমষ্টি, বর্গ ও ঘন", "en": "Sums of Naturals, Squares and Cubes", "pages": [253, 258]},
-  {"id": "CH13-T04", "bn": "গুণোত্তর ধারা", "en": "Geometric Series", "pages": [259, 261]}
+  {
+   "id": "CH13-T01",
+   "bn": "অনুক্রম ও ধারা",
+   "en": "Sequence and series",
+   "pages": [
+    249,
+    251
+   ]
+  },
+  {
+   "id": "CH13-T02",
+   "bn": "সমান্তর ধারা",
+   "en": "Arithmetic series",
+   "pages": [
+    251,
+    258
+   ]
+  },
+  {
+   "id": "CH13-T03",
+   "bn": "স্বাভাবিক সংখ্যার বর্গ ও ঘনের সমষ্টি",
+   "en": "Sums of squares and cubes",
+   "pages": [
+    257,
+    259
+   ]
+  },
+  {
+   "id": "CH13-T04",
+   "bn": "গুণোত্তর ধারা",
+   "en": "Geometric series",
+   "pages": [
+    259,
+    265
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["অনুক্রম ও ধারা বর্ণনা করতে ও এদের পার্থক্য নির্ণয় করতে পারবে।", "সমান্তর ধারা ব্যাখ্যা করতে পারবে।", "সমান্তর ধারার নির্দিষ্টতম পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সূত্র গঠন করতে পারবে এবং সূত্র প্রয়োগ করে গাণিতিক সমস্যা সমাধান করতে পারবে।", "স্বাভাবিক সংখ্যার বর্গ ও ঘনের সমষ্টি নির্ণয় করতে পারবে।", "গুণোত্তর ধারার নির্দিষ্টতম পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সূত্র গঠন করতে ও প্রয়োগ করতে পারবে।"],
-  "en": ["Describe sequences and series and their difference.", "Explain arithmetic series.", "Derive and use the formulas for the nth term and the sum of n terms of an arithmetic series.", "Find the sums of squares and cubes of natural numbers.", "Derive and use the formulas for the nth term and sum of a geometric series."]
+  "bn": [
+   "অনুক্রম ও ধারা বর্ণনা করতে ও এদের পার্থক্য নির্ণয় করতে পারবে।",
+   "সমান্তর ধারা ব্যাখ্যা করতে পারবে এবং নির্দিষ্ট পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সূত্র গঠন ও প্রয়োগ করতে পারবে।",
+   "স্বাভাবিক সংখ্যার বর্গ ও ঘনের সমষ্টি নির্ণয় করতে পারবে।",
+   "গুণোত্তর ধারার নির্দিষ্ট পদ ও নির্দিষ্ট সংখ্যক পদের সমষ্টি নির্ণয়ের সূত্র গঠন ও প্রয়োগ করতে পারবে।",
+   "ধারার বিভিন্ন সূত্র প্রয়োগ করে গাণিতিক সমস্যা সমাধান করতে পারবে।"
+  ],
+  "en": [
+   "Describe sequences and series and distinguish between them.",
+   "Explain an arithmetic series and derive and apply the formulae for its nth term and the sum of n terms.",
+   "Find the sums of squares and cubes of the natural numbers.",
+   "Derive and apply the formulae for the nth term and the sum of n terms of a geometric series.",
+   "Solve problems by applying the formulae of series."
+  ]
  },
  "prerequisites": {
-  "bn": ["বীজগাণিতিক রাশির সরলীকরণ ও সূচকের নিয়ম।", "উৎপাদকে বিশ্লেষণ ও (a − b)(a + b) ধরনের সূত্র।", "ভগ্নাংশ ও অনুপাতের ধারণা।"],
-  "en": ["Simplifying algebraic expressions and the laws of indices.", "Factorisation and identities such as (a − b)(a + b).", "Fractions and ratio."]
+  "bn": [
+   "বীজগাণিতিক রাশি ও সমীকরণ সমাধান (অধ্যায় ৩ ও ৫)।",
+   "সূচক ও লগারিদমের নিয়ম (অধ্যায় ৪)।",
+   "পাটিগণিতের যোগ-বিয়োগ-গুণ-ভাগ ও অনুপাত।"
+  ],
+  "en": [
+   "Algebraic expressions and solving equations (Chapters 3 and 5).",
+   "Laws of exponents and logarithms (Chapter 4).",
+   "Arithmetic operations and ratio."
+  ]
  },
  "concepts": [
-  {"id": "CH13-CON001", "kind": "definition", "page": 249,
-   "title": {"bn": "অনুক্রম (Sequence)", "en": "Sequence"},
-   "body": {"bn": "প্রতিটি স্বাভাবিক সংখ্যা n এর দ্বিগুণ সংখ্যা 2n এর সাথে সম্পর্কিত। অর্থাৎ স্বাভাবিক সংখ্যার সেট {1, 2, 3, …} থেকে একটি নিয়মের মাধ্যমে যোগাবোধক জোড় সংখ্যার সেট {2, 4, 6, …} পাওয়া যায়। এই সাজানো জোড়সংখ্যার সেটটি একটি অনুক্রম। সুতরাং, কতগুলো রাশি একটি বিশেষ নিয়মে ক্রমান্বয়ে এমনভাবে সাজানো হয় যে প্রত্যেক রাশি তার পূর্বের পদ ও পরের পদের সাথে কীভাবে সম্পর্কিত তা জানা যায় — এভাবে সাজানো রাশিগুলোর সেটকে অনুক্রম (Sequence) বলা হয়।",
-            "en": "Every natural number n is paired with its double 2n: from the set {1, 2, 3, …} a rule produces the set of even numbers {2, 4, 6, …}. That arranged set of even numbers is a sequence. So when quantities are arranged by a definite rule such that the relation of each term to the one before and after is known, the arranged set is called a sequence."}},
-  {"id": "CH13-CON002", "kind": "definition", "page": 251,
-   "title": {"bn": "ধারা, সসীম ও অসীম ধারা", "en": "Series, finite and infinite"},
-   "body": {"bn": "ধারার পাশাপাশি দুইটি পদের প্রাপ্ত বিয়োগফলকে সাধারণ অন্তর বলা হয়। ধারার পদ সংখ্যা নির্দিষ্ট হলে একে সসীম বা সান্ত ধারা (Finite Series) বলে। উল্লেখ্য, সমান্তর ধারার পদসংখ্যা নির্দিষ্ট না হলে একে অসীম বা অন্তর ধারা (Infinite Series) বলে। যেমন, 1 + 4 + 7 + 10 + ⋯ একটি অসীম ধারা।",
-            "en": "The difference obtained between two consecutive terms of a series is called the common difference. If the number of terms is fixed the series is finite; if not, as in 1 + 4 + 7 + 10 + ⋯, it is an infinite series."}},
-  {"id": "CH13-CON003", "kind": "definition", "page": 251,
-   "title": {"bn": "সমান্তর ধারা ও সাধারণ অন্তর", "en": "Arithmetic series and common difference"},
-   "body": {"bn": "যে ধারায় পরপর দুইটি পদের বিয়োগফল সর্বদা সমান হয়, তাকে সমান্তর ধারা বলে। যেমন 1, 3, 5, 7, 9, 11 ধারায় দ্বিতীয় পদ − প্রথম পদ = 3 − 1 = 2, তৃতীয় − দ্বিতীয় = 5 − 3 = 2, …, ষষ্ঠ − পঞ্চম = 11 − 9 = 2। সমান্তর ধারায় সাধারণত প্রথম পদকে a দ্বারা এবং সাধারণ অন্তরকে d দ্বারা প্রকাশ করা হয়। তাহলে প্রথম পদ a হলে দ্বিতীয় পদ a + d, তৃতীয় পদ a + 2d ইত্যাদি; সুতরাং ধারাটি হবে a + (a + d) + (a + 2d) + ⋯।",
-            "en": "A series in which the difference of any two consecutive terms is always the same is an arithmetic series. In 1, 3, 5, 7, 9, 11 the differences are all 2. The first term is written a and the common difference d, so the second term is a + d, the third a + 2d, and the series is a + (a + d) + (a + 2d) + ⋯."}},
-  {"id": "CH13-CON004", "kind": "formula", "page": 251,
-   "title": {"bn": "সমান্তর ধারার n তম পদ", "en": "nth term of an arithmetic series"},
-   "body": {"bn": "মনে করি, কোনো সমান্তর ধারার প্রথম পদ a ও সাধারণ অন্তর d। তাহলে ধারাটির প্রথম পদ = a = a + (1 − 1)d, দ্বিতীয় পদ = a + d = a + (2 − 1)d, তৃতীয় পদ = a + 2d = a + (3 − 1)d, চতুর্থ পদ = a + 3d = a + (4 − 1)d … ∴ n তম পদ = a + (n − 1)d। এই n তম পদকেই সমান্তর ধারার সাধারণ পদ বলা হয়। প্রথম পদ a ও সাধারণ অন্তর d জানা থাকলে n = 1, 2, 3, 4, ⋯ বসিয়ে পরিবর্তক্রমে প্রত্যেকটি পদ নির্ণয় করা যায়। যেমন প্রথম পদ 3 ও সাধারণ অন্তর 2 হলে n তম পদ = 3 + (n − 1) × 2 = 2n + 1।",
-            "en": "With first term a and common difference d, the nth term is a + (n − 1)d. This is the general term of the arithmetic series: putting n = 1, 2, 3, 4, ⋯ gives each term in turn. For example with a = 3 and d = 2, the nth term is 3 + (n − 1) × 2 = 2n + 1."}},
-  {"id": "CH13-CON005", "kind": "formula", "page": 253,
-   "title": {"bn": "সমান্তর ধারার প্রথম n পদের সমষ্টি", "en": "Sum of n terms of an arithmetic series"},
-   "body": {"bn": "সমান্তর ধারার প্রথম n-সংখ্যক পদের সমষ্টি Sₙ = (n/2){2a + (n − 1)d}। পাঠ্যপুস্তকে এই সূত্রটি (4) নং সূত্র হিসেবে প্রয়োগ করা হয়েছে: n তম পদ a + (n − 1)d জেনে প্রথম পদ a ও শেষ পদ জানা থাকলে সমষ্টি = (n/2)(প্রথম পদ + শেষ পদ) — উভয় রূপেই ব্যবহার করা যায়।",
-            "en": "The sum of the first n terms of an arithmetic series is Sₙ = (n/2){2a + (n − 1)d}. The textbook applies this as formula (4); since the nth term is a + (n − 1)d, it may also be written as (n/2)(first term + last term)."}},
-  {"id": "CH13-CON006", "kind": "derivation", "page": 253,
-   "title": {"bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার সমষ্টি", "en": "Sum of the first n natural numbers"},
-   "body": {"bn": "মনে করি, n সংখ্যক স্বাভাবিক সংখ্যার সমষ্টি Sₙ, অর্থাৎ Sₙ = 1 + 2 + 3 + ⋯ + (n − 1) + n। ধারাটিকে প্রথম পদ হতে এবং বিপরীতক্রমে শেষ পদ হতে লিখে পাওয়া যায় Sₙ = 1 + 2 + ⋯ + (n − 1) + n … (1) এবং Sₙ = n + (n − 1) + ⋯ + 2 + 1 … (2)। যোগ করে, 2Sₙ = (n + 1) + (n + 1) + ⋯ (n সংখ্যক পদ) = n(n + 1)। ∴ Sₙ = n(n + 1)/2।",
-            "en": "Let Sₙ = 1 + 2 + 3 + ⋯ + (n − 1) + n. Writing the series forwards (1) and backwards (2) and adding gives 2Sₙ = n(n + 1), the term (n + 1) appearing n times. ∴ Sₙ = n(n + 1)/2."}},
-  {"id": "CH13-CON007", "kind": "formula", "page": 258,
-   "title": {"bn": "বর্গের সমষ্টির সূত্র", "en": "Sum of squares"},
-   "body": {"bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি 1² + 2² + 3² + ⋯ + n² = n(n + 1)(2n + 1)/6। পাঠ্যপুস্তকের প্রয়োজনীয় সূত্রের তালিকায় এটি দ্বিতীয় সূত্র।",
-            "en": "The sum of the squares of the first n natural numbers is 1² + 2² + 3² + ⋯ + n² = n(n + 1)(2n + 1)/6, listed as the second required formula in the textbook."}},
-  {"id": "CH13-CON008", "kind": "derivation", "page": 258,
-   "title": {"bn": "ঘনের সমষ্টি ও বিশেষ চমৎকারিত্ব", "en": "Sum of cubes and a special result"},
-   "body": {"bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার ঘনের সমষ্টি নির্ণয়ে (r + 1)² − (r − 1)² = 4r ব্যবহার করে উভয়পক্ষকে r² দ্বারা গুণ করা হয়: (r + 1)²r² − r²(r − 1)² = 4r³। r = 1, 2, 3, ⋯, n বসিয়ে যোগ করলে (n + 1)²n² − 1²·0² = 4(1³ + 2³ + ⋯ + n³), অর্থাৎ 4Sₙ = n²(n + 1)²। ∴ Sₙ = n²(n + 1)²/4 = {n(n + 1)/2}²। বিশেষ চমৎকারিত্ব: 1³ + 2³ + 3³ + ⋯ + n³ = (1 + 2 + 3 + ⋯ + n)²।",
-            "en": "Using (r + 1)² − (r − 1)² = 4r and multiplying by r², (r + 1)²r² − r²(r − 1)² = 4r³. Summing for r = 1, 2, 3, ⋯, n telescopes to (n + 1)²n² = 4(1³ + 2³ + ⋯ + n³), so Sₙ = n²(n + 1)²/4 = {n(n + 1)/2}². In particular 1³ + 2³ + ⋯ + n³ = (1 + 2 + ⋯ + n)²."}},
-  {"id": "CH13-CON009", "kind": "definition", "page": 259,
-   "title": {"bn": "গুণোত্তর ধারা ও সাধারণ অনুপাত", "en": "Geometric series and common ratio"},
-   "body": {"bn": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে, অর্থাৎ যেকোনো পদকে এর পূর্ববর্তী পদ দ্বারা ভাগ করে ভাগফল সর্বদা সমান পাওয়া গেলে, সে ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে। যেমন 2 + 4 + 8 + 16 + 32 ধারায় প্রথম পদ 2; 4/2 = 8/4 = 16/8 = 32/16 = 2, তাই সাধারণ অনুপাত 2। প্রথম পদকে a ও সাধারণ অনুপাতকে r দ্বারা প্রকাশ করা হয়; তাহলে ধারা হবে a + ar + ar² + ar³ + ⋯। পদসংখ্যা নির্দিষ্ট না থাকলে একে অসীম গুণোত্তর ধারা বলে।",
-            "en": "If the ratio of any term of a series to the term before it is always the same, the series is geometric and that ratio is the common ratio. In 2 + 4 + 8 + 16 + 32 each ratio is 2. With first term a and common ratio r the series is a + ar + ar² + ar³ + ⋯; with no fixed number of terms it is an infinite geometric series."}},
-  {"id": "CH13-CON010", "kind": "formula", "page": 259,
-   "title": {"bn": "গুণোত্তর ধারার n তম পদ", "en": "nth term of a geometric series"},
-   "body": {"bn": "গুণোত্তর ধারার প্রথম পদ a হলে দ্বিতীয় পদ ar, তৃতীয় পদ ar², চতুর্থ পদ ar³ ইত্যাদি; সুতরাং n তম পদ = ar^(n−1)। যেমন 27, 9, 3, ⋯ ধারার সাধারণ অনুপাত r = 1/3, তাই দশম পদ = ar^(10−1) = 27 × (1/3)⁹ = 1/729।",
-            "en": "With first term a the terms are ar, ar², ar³, ⋯, so the nth term is ar^(n−1). For 27, 9, 3, ⋯ the common ratio is 1/3 and the tenth term is 27 × (1/3)⁹ = 1/729."}},
-  {"id": "CH13-CON011", "kind": "derivation", "page": 261,
-   "title": {"bn": "গুণোত্তর ধারার সমষ্টি", "en": "Sum of a geometric series"},
-   "body": {"bn": "মনে করি, গুণোত্তর ধারার প্রথম পদ a, সাধারণ অনুপাত r এবং পদসংখ্যা n। যদি n সংখ্যক পদের সমষ্টি Sₙ হয়, তবে Sₙ = a + ar + ar² + ⋯ + ar^(n−2) + ar^(n−1) … (1)। (1) কে r দ্বারা গুণ করে, rSₙ = ar + ar² + ⋯ + ar^(n−1) + arⁿ … (2)। বিয়োগ করে, Sₙ − rSₙ = a − arⁿ, অর্থাৎ Sₙ(1 − r) = a(1 − rⁿ)। ∴ Sₙ = a(1 − rⁿ)/(1 − r), যখন r < 1। আবার (2) থেকে (1) বিয়োগ করে, rSₙ − Sₙ = arⁿ − a ⟹ Sₙ(r − 1) = a(rⁿ − 1)। ∴ Sₙ = a(rⁿ − 1)/(r − 1), যখন r > 1।",
-            "en": "With first term a, common ratio r and n terms: Sₙ = a + ar + ⋯ + ar^(n−1) … (1). Multiply by r: rSₙ = ar + ⋯ + arⁿ … (2). Subtracting gives Sₙ(1 − r) = a(1 − rⁿ), so Sₙ = a(1 − rⁿ)/(1 − r) when r < 1. Subtracting (1) from (2) gives Sₙ(r − 1) = a(rⁿ − 1), so Sₙ = a(rⁿ − 1)/(r − 1) when r > 1."}},
-  {"id": "CH13-CON012", "kind": "property", "page": 261,
-   "title": {"bn": "r = 1 হলে বিশেষ ক্ষেত্র", "en": "The case r = 1"},
-   "body": {"bn": "লক্ষণীয়: সাধারণ অনুপাত r = 1 হলে প্রত্যেক পদ = a এবং ধারাটি সমান্তর হয়। সুতরাং এক্ষেত্রে Sₙ = a + a + a + ⋯ n পদ পর্যন্ত = an।",
-            "en": "Note: if the common ratio r = 1 every term equals a and the series is arithmetic, so Sₙ = a + a + ⋯ (n terms) = an."}}
- ],
- "formulas": [
-  {"id": "CH13-F001", "page": 251, "label": {"bn": "সমান্তর ধারার n তম পদ", "en": "nth term of an AP"},
-   "expr": "aₙ = a + (n − 1)d",
-   "note": {"bn": "a = প্রথম পদ, d = সাধারণ অন্তর।", "en": "a = first term, d = common difference."}},
-  {"id": "CH13-F002", "page": 253, "label": {"bn": "সমান্তর ধারার সমষ্টি", "en": "Sum of an AP"},
-   "expr": "Sₙ = (n/2){2a + (n − 1)d} = (n/2)(প্রথম পদ + শেষ পদ)",
-   "note": {"bn": "পাঠ্যপুস্তকের (4) নং সূত্র।", "en": "Formula (4) in the textbook."}},
-  {"id": "CH13-F003", "page": 253, "label": {"bn": "স্বাভাবিক সংখ্যার সমষ্টি", "en": "Sum of natural numbers"},
-   "expr": "1 + 2 + 3 + ⋯ + n = n(n + 1)/2",
-   "note": {"bn": "বিপরীতক্রমে লিখে যোগ করে প্রমাণ।", "en": "Proved by writing in reverse order and adding."}},
-  {"id": "CH13-F004", "page": 258, "label": {"bn": "বর্গের সমষ্টি", "en": "Sum of squares"},
-   "expr": "1² + 2² + 3² + ⋯ + n² = n(n + 1)(2n + 1)/6",
-   "note": {"bn": "প্রয়োজনীয় সূত্র ২।", "en": "Required formula 2."}},
-  {"id": "CH13-F005", "page": 258, "label": {"bn": "ঘনের সমষ্টি", "en": "Sum of cubes"},
-   "expr": "1³ + 2³ + 3³ + ⋯ + n³ = {n(n + 1)/2}²",
-   "note": {"bn": "= (1 + 2 + ⋯ + n)² — বিশেষ চমৎকারিত্ব।", "en": "= (1 + 2 + ⋯ + n)², the special result."}},
-  {"id": "CH13-F006", "page": 259, "label": {"bn": "গুণোত্তর ধারার n তম পদ", "en": "nth term of a GP"},
-   "expr": "aₙ = a·r^(n − 1)",
-   "note": {"bn": "r = সাধারণ অনুপাত।", "en": "r = common ratio."}},
-  {"id": "CH13-F007", "page": 261, "label": {"bn": "গুণোত্তর ধারার সমষ্টি (r < 1)", "en": "Sum of a GP (r < 1)"},
-   "expr": "Sₙ = a(1 − rⁿ)/(1 − r)",
-   "note": {"bn": "|r| < 1 হলে এই রূপ।", "en": "Use this form when |r| < 1."}},
-  {"id": "CH13-F008", "page": 261, "label": {"bn": "গুণোত্তর ধারার সমষ্টি (r > 1)", "en": "Sum of a GP (r > 1)"},
-   "expr": "Sₙ = a(rⁿ − 1)/(r − 1)",
-   "note": {"bn": "r > 1 হলে এই রূপ।", "en": "Use this form when r > 1."}},
-  {"id": "CH13-F009", "page": 261, "label": {"bn": "r = 1 এর বিশেষ ক্ষেত্র", "en": "Special case r = 1"},
-   "expr": "Sₙ = an",
-   "note": {"bn": "প্রত্যেক পদ a; ধারাটি সমান্তর।", "en": "Every term is a; the series is arithmetic."}}
+  {
+   "id": "CH13-CON001",
+   "kind": "definition",
+   "page": 249,
+   "topic": "CH13-T01",
+   "title": {
+    "bn": "অনুক্রম",
+    "en": "Sequence"
+   },
+   "body": {
+    "bn": "প্রতিদিনের জীবনে ‘ক্রম’ বহুল প্রচলিত: দোকানের তাকে ভোগ্যপণ্য সাজানো, নাটক ও অনুষ্ঠানের ঘটনাবলি সাজানো — সব ক্ষেত্রেই ক্রমের ধারণা ব্যবহৃত হয়। স্বাভাবিক সংখ্যার সেট {১, ২, ৩, …} থেকে একটি নিয়মের মাধ্যমে যোগাযোগের জোড় সংখ্যার সেট {২, ৪, ৬, …} পাওয়া যায়; এভাবে সাজানো সংখ্যার সেটই একটি অনুক্রম। সুতরাং, কতগুলো রাশি একটি বিশেষ নিয়মে ক্রমান্বয়ে সাজানো হলে যে প্রত্যেক রাশি তার পূর্বের পদ ও পরের পদের সাথে সম্পর্কিত, তাকে অনুক্রম (Sequence) বলা হয়।",
+    "en": "Order is everywhere in daily life: goods on a shop shelf, scenes in a play. From the natural numbers {1, 2, 3, …} a rule produces the even numbers {2, 4, 6, …}, and a set of numbers arranged in that way is a sequence: a number of quantities arranged by a definite rule, each related to the term before and after it."
+   }
+  },
+  {
+   "id": "CH13-CON002",
+   "kind": "definition",
+   "page": 250,
+   "topic": "CH13-T01",
+   "title": {
+    "bn": "সাধারণ পদ ও অনুক্রমের প্রতীক",
+    "en": "General term and notation"
+   },
+   "body": {
+    "bn": "উপরের সম্পর্কটিকে ফাংশন বলে এবং f(n) = 2n লেখা হয়; এই অনুক্রমের সাধারণ পদ 2n, যেখানে n = 1, 2, 3, …। সাধারণ পদের সাহায্যে অনুক্রম লেখার পদ্ধতি হলো {2n}, n = 1, 2, 3, … বা {2n}∞n=১। অনুক্রমের প্রথম রাশিকে প্রথম পদ, দ্বিতীয় রাশিকে দ্বিতীয় পদ, তৃতীয় রাশিকে তৃতীয় পদ ইত্যাদি বলা হয়; যেমন 1, 3, 5, 7, … অনুক্রমের প্রথম পদ 1, দ্বিতীয় পদ 3। অনুক্রম সসীমও হতে পারে, যেমন 1, ½, ⅓, …, ১ ⁄ n।",
+    "en": "The relation is a function and is written f(n) = 2n; the general term is 2n with n = 1, 2, 3, …. A sequence is written through its general term as {2n}, n = 1, 2, 3, …. The first quantity is the first term, the second the second term, and so on: in 1, 3, 5, 7, … the first term is 1 and the second is 3. A sequence can also be finite, such as 1, ½, ⅓, …, 1 ⁄ n."
+   }
+  },
+  {
+   "id": "CH13-CON003",
+   "kind": "definition",
+   "page": 250,
+   "topic": "CH13-T01",
+   "title": {
+    "bn": "ধারা ও সসীম-অসীম ধারা",
+    "en": "Series, finite and infinite"
+   },
+   "body": {
+    "bn": "কোনো অনুক্রমের পদগুলোকে পরপর + চিহ্ন দ্বারা যুক্ত করলে একটি ধারা (Series) পাওয়া যায়; যেমন 1 + 3 + 5 + 7 + … একটি ধারা, আবার 2 + 4 + 8 + 16 + … একটি ধারা। ধারার পরপর দুইটি পদের অনুপাত সমান। আবার ধারার পরপর দুইটি পদের সম্পর্কের উপর নির্ভর করে ধারাটি সমান্তর ধারা বা গুণোত্তর ধারা হয়। ধারার পদসংখ্যা নির্দিষ্ট না হলে একে অসীম বা অন্তর্গত ধারা (Infinite Series) বলে; যেমন 1 + 4 + 7 + 10 + … একটি অসীম ধারা।",
+    "en": "Writing the terms of a sequence one after another separated by + gives a series, such as 1 + 3 + 5 + 7 + … or 2 + 4 + 8 + 16 + …. Depending on how consecutive terms relate, a series is arithmetic or geometric. If the number of terms is not fixed the series is infinite, such as 1 + 4 + 7 + 10 + …."
+   }
+  },
+  {
+   "id": "CH13-CON004",
+   "kind": "definition",
+   "page": 250,
+   "topic": "CH13-T02",
+   "title": {
+    "bn": "সমান্তর ধারা ও সাধারণ অন্তর",
+    "en": "Arithmetic series and common difference"
+   },
+   "body": {
+    "bn": "কোনো ধারার যেকোনো পাশাপাশি দুইটি পদের পার্থক্য সবসময় সমান হলে সেই ধারাকে সমান্তর ধারা বলে। যেমন 1 + 3 + 5 + 7 + 9 + 11 এ দ্বিতীয় পদ − প্রথম পদ = 3 − 1 = 2, তৃতীয় − দ্বিতীয় = 5 − 3 = 2, এবং এভাবে প্রতিটি ক্ষেত্রে পার্থক্য 2, ∴ ধারাটি সমান্তর। এই ধারায় পাশাপাশি দুইটি পদের প্রাপ্ত বিয়োগফলকে সাধারণ অন্তর বলা হয়। সমান্তর ধারায় সাধারণত প্রথম পদকে a এবং সাধারণ অন্তরকে d দ্বারা প্রকাশ করা হয়; তাহলে ধারা হবে a + (a + d) + (a + 2d) + …।",
+    "en": "A series in which the difference of any two consecutive terms is always the same is arithmetic. In 1 + 3 + 5 + 7 + 9 + 11 the differences are 2, 2, 2, … so the series is arithmetic and that constant difference is the common difference. The first term is written a and the common difference d, giving a + (a + d) + (a + 2d) + …."
+   }
+  },
+  {
+   "id": "CH13-CON005",
+   "kind": "formula",
+   "page": 251,
+   "topic": "CH13-T02",
+   "title": {
+    "bn": "সমান্তর ধারার n তম পদ",
+    "en": "nth term of an arithmetic series"
+   },
+   "body": {
+    "bn": "প্রথম পদ a ও সাধারণ অন্তর d হলে ধারার প্রথম পদ = a = a + (1 − 1)d, দ্বিতীয় পদ = a + d = a + (2 − 1)d, তৃতীয় পদ = a + 2d = a + (3 − 1)d, …, n তম পদ = a + (n − 1)d। এই n তম পদকেই সমান্তর ধারার সাধারণ পদ বলা হয়। যেমন প্রথম পদ 3 ও সাধারণ অন্তর 2 হলে n তম পদ = 3 + (n − 1) × 2 = 2n + 1।",
+    "en": "With first term a and common difference d: first term a = a + (1 − 1)d, second a + d = a + (2 − 1)d, third a + 2d, …, so the nth term is a + (n − 1)d, which is the general term. For a = 3 and d = 2 the nth term is 3 + 2(n − 1) = 2n + 1."
+   }
+  },
+  {
+   "id": "CH13-CON006",
+   "kind": "derivation",
+   "page": 252,
+   "topic": "CH13-T02",
+   "title": {
+    "bn": "সমান্তর ধারার n সংখ্যক পদের সমষ্টি",
+    "en": "Sum of n terms of an arithmetic series"
+   },
+   "body": {
+    "bn": "ধারার প্রথম পদ a, শেষ পদ p, সাধারণ অন্তর d ও পদসংখ্যা n হলে সমষ্টি S_n = a + (a + d) + (a + 2d) + … + (p − 2d) + (p − d) + p। এখন ধারাটিকে প্রথম পদ হতে শেষ পদ এবং বিপরীতক্রমে শেষ পদ হতে প্রথম পদ লিখে যোগ করলে 2S_n = (a + p) + (a + p) + … + (a + p), যেখানে n সংখ্যক পদ আছে। ∴ 2S_n = n(a + p) এবং S_n = n ⁄ 2 (a + p)। আবার n তম পদ p = a + (n − 1)d বসিয়ে পাই S_n = n ⁄ 2 {2a + (n − 1)d}। প্রথম পদ, শেষ পদ ও পদসংখ্যা জানা থাকলে প্রথম সূত্র এবং প্রথম পদ, সাধারণ অন্তর ও পদসংখ্যা জানা থাকলে দ্বিতীয় সূত্র ব্যবহার করা হয়।",
+    "en": "With first term a, last term p and n terms, write S_n forwards and backwards and add: each of the n pairs sums to a + p, so 2S_n = n(a + p) and S_n = n ⁄ 2 (a + p). Substituting p = a + (n − 1)d gives S_n = n ⁄ 2 {2a + (n − 1)d}. Use the first form when the last term is known and the second when the common difference is known."
+   }
+  },
+  {
+   "id": "CH13-CON007",
+   "kind": "derivation",
+   "page": 253,
+   "topic": "CH13-T02",
+   "title": {
+    "bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার সমষ্টি",
+    "en": "Sum of the first n natural numbers"
+   },
+   "body": {
+    "bn": "ধরি S_n = 1 + 2 + 3 + … + (n − 1) + n। ধারাটিকে প্রথম পদ হতে শেষ পদ এবং বিপরীতক্রমে শেষ পদ হতে প্রথম পদ লিখে যোগ করলে 2S_n = (n + 1) + (n + 1) + … + (n + 1), যেখানে n সংখ্যক পদ, ∴ 2S_n = n(n + 1) এবং S_n = n(n + 1) ⁄ 2। এই সূত্র ব্যবহার করে সহজে যোগফল পাওয়া যায়; যেমন প্রথম 50টি স্বাভাবিক সংখ্যার যোগফল S₅₀ = 50 × 51 ⁄ 2 = 1275।",
+    "en": "Let S_n = 1 + 2 + 3 + … + n. Adding the series to its reverse gives n pairs each equal to n + 1, so 2S_n = n(n + 1) and S_n = n(n + 1) ⁄ 2. For example the first 50 natural numbers add to 50 × 51 ⁄ 2 = 1275."
+   }
+  },
+  {
+   "id": "CH13-CON008",
+   "kind": "derivation",
+   "page": 257,
+   "topic": "CH13-T03",
+   "title": {
+    "bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার বর্গের সমষ্টি",
+    "en": "Sum of the squares of the first n natural numbers"
+   },
+   "body": {
+    "bn": "আমরা জানি r³ − 3r² + 3r − 1 = (r − 1)³, বা r³ − (r − 1)³ = 3r² − 3r + 1। এই অভেদটিতে r = 1, 2, 3, …, n বসিয়ে পাই 1³ − 0³ = 3·1² − 3·1 + 1, 2³ − 1³ = 3·2² − 3·2 + 1, …, n³ − (n − 1)³ = 3n² − 3n + 1। যোগ করে পাই n³ − 0³ = 3(1² + 2² + … + n²) − 3(1 + 2 + … + n) + n। 1 + 2 + … + n = n(n + 1) ⁄ 2 বসিয়ে সরল করলে 3S_n = n(n + 1)(2n + 1) ⁄ 2, ∴ S_n = n(n + 1)(2n + 1) ⁄ 6।",
+    "en": "From r³ − (r − 1)³ = 3r² − 3r + 1, substitute r = 1, 2, …, n and add: n³ = 3(1² + … + n²) − 3(1 + … + n) + n. With 1 + … + n = n(n + 1) ⁄ 2 this simplifies to 3S_n = n(n + 1)(2n + 1) ⁄ 2, so S_n = n(n + 1)(2n + 1) ⁄ 6."
+   }
+  },
+  {
+   "id": "CH13-CON009",
+   "kind": "derivation",
+   "page": 258,
+   "topic": "CH13-T03",
+   "title": {
+    "bn": "প্রথম n সংখ্যক স্বাভাবিক সংখ্যার ঘনের সমষ্টি",
+    "en": "Sum of the cubes of the first n natural numbers"
+   },
+   "body": {
+    "bn": "আমরা জানি (r + 1)² − (r − 1)² = (r² + 2r + 1) − (r² − 2r + 1) = 4r; উভয়পক্ষকে r² দ্বারা গুণ করে (r + 1)²r² − r²(r − 1)² = 4r³। r = 1, 2, …, n বসিয়ে যোগ করলে (n + 1)²n² − 1²·0² = 4(1³ + 2³ + … + n³), ∴ S_n = n²(n + 1)² ⁄ 4 = {n(n + 1) ⁄ 2}²। বিশেষ দ্রষ্টব্য: 1³ + 2³ + … + n³ = (1 + 2 + … + n)²।",
+    "en": "Since (r + 1)² − (r − 1)² = 4r, multiplying by r² gives (r + 1)²r² − r²(r − 1)² = 4r³. Adding for r = 1, …, n gives (n + 1)²n² = 4(1³ + … + n³), so S_n = n²(n + 1)² ⁄ 4 = {n(n + 1) ⁄ 2}². In particular 1³ + 2³ + … + n³ = (1 + 2 + … + n)²."
+   }
+  },
+  {
+   "id": "CH13-CON010",
+   "kind": "definition",
+   "page": 259,
+   "topic": "CH13-T04",
+   "title": {
+    "bn": "গুণোত্তর ধারা ও সাধারণ অনুপাত",
+    "en": "Geometric series and common ratio"
+   },
+   "body": {
+    "bn": "কোনো ধারার যেকোনো পদ ও এর পূর্ববর্তী পদের অনুপাত সব সময় সমান হলে, সেই ধারাটিকে গুণোত্তর ধারা বলে এবং ভাগফলকে সাধারণ অনুপাত বলে। যেমন 2 + 4 + 8 + 16 + 32 ধারায় দ্বিতীয় ⁄ প্রথম = 4 ⁄ 2 = 2, তৃতীয় ⁄ দ্বিতীয় = 8 ⁄ 4 = 2, …, ∴ ধারাটি গুণোত্তর এবং সাধারণ অনুপাত 2। ভৌত ও জীব বিজ্ঞানের বিভিন্ন ক্ষেত্রে, ব্যাংক ও বীমা প্রতিষ্ঠানে এবং বিভিন্ন প্রযুক্তি বিদ্যায় গুণোত্তর ধারার ব্যাপক প্রয়োগ আছে। প্রথম পদকে a ও সাধারণ অনুপাতকে r দ্বারা প্রকাশ করলে ধারা হবে a + ar + ar² + ar³ + …।",
+    "en": "A series in which the ratio of any term to the one before it is always the same is geometric, and that ratio is the common ratio. In 2 + 4 + 8 + 16 + 32 each ratio is 2. Geometric series are used in physics and biology, in banking and insurance and in technology. With first term a and common ratio r the series is a + ar + ar² + ar³ + …."
+   }
+  },
+  {
+   "id": "CH13-CON011",
+   "kind": "formula",
+   "page": 260,
+   "topic": "CH13-T04",
+   "title": {
+    "bn": "গুণোত্তর ধারার n তম পদ",
+    "en": "nth term of a geometric series"
+   },
+   "body": {
+    "bn": "প্রথম পদ a ও সাধারণ অনুপাত r হলে প্রথম পদ = a = ar^(1−1), দ্বিতীয় পদ = ar = ar^(2−1), তৃতীয় পদ = ar² = ar^(3−1), …, n তম পদ = ar^(n−1)। এই n তম পদকেই গুণোত্তর ধারার সাধারণ পদ বলা হয়। যেমন 2 + 4 + 8 + 16 + … ধারার দশম পদ = 2 × 2^(10−1) = 2 × 2⁹ = 1024।",
+    "en": "With first term a and ratio r the terms are a = ar⁰, ar = ar¹, ar², …, so the nth term is ar^(n−1), the general term. In 2 + 4 + 8 + 16 + … the tenth term is 2 × 2⁹ = 1024."
+   }
+  },
+  {
+   "id": "CH13-CON012",
+   "kind": "formula",
+   "page": 261,
+   "topic": "CH13-T04",
+   "title": {
+    "bn": "গুণোত্তর ধারার n সংখ্যক পদের সমষ্টি",
+    "en": "Sum of n terms of a geometric series"
+   },
+   "body": {
+    "bn": "ধরি S_n = a + ar + ar² + … + ar^(n−1)। r দিয়ে গুণ করলে rS_n = ar + ar² + ar³ + … + ar^n। বিয়োগ করে পাই S_n − rS_n = a − ar^n, বা S_n(1 − r) = a(1 − r^n), ∴ S_n = a(1 − r^n) ⁄ (1 − r), যখন r < 1। আবার প্রথমটি থেকে দ্বিতীয়টি বিয়োগ করলে rS_n − S_n = ar^n − a, ∴ S_n = a(r^n − 1) ⁄ (r − 1), যখন r > 1। দুটি রূপই একই মান দেয়; সুবিধামত r < 1 হলে প্রথমটি, r > 1 হলে দ্বিতীয়টি ব্যবহার করা হয়।",
+    "en": "Let S_n = a + ar + … + ar^(n−1); multiplying by r and subtracting gives S_n(1 − r) = a(1 − r^n), so S_n = a(1 − r^n) ⁄ (1 − r) when r < 1. Subtracting the other way gives S_n = a(r^n − 1) ⁄ (r − 1) when r > 1. Both forms agree; use the one that keeps the numbers positive."
+   }
+  },
+  {
+   "id": "CH13-CON013",
+   "kind": "note",
+   "page": 261,
+   "topic": "CH13-T04",
+   "title": {
+    "bn": "বিশেষ ক্ষেত্র r = 1",
+    "en": "The special case r = 1"
+   },
+   "body": {
+    "bn": "লক্ষণীয়, সাধারণ অনুপাত r = 1 হলে প্রত্যেক পদ = a এবং ধারাটি সমান্তর হয়; সেক্ষেত্রে S_n = a + a + a + … + n পদ পর্যন্ত = an। তাই r = 1 হলে গুণোত্তর ধারার সমষ্টির সূত্রে হর শূন্য হয়ে যায়, ফলে সেই সূত্র ব্যবহার করা যায় না — তখন সরাসরি S_n = an লিখতে হয়।",
+    "en": "When the common ratio is 1 every term equals a, the series is also arithmetic, and S_n = a + a + … (n terms) = an. The geometric formula then divides by zero, so the direct result S_n = an must be used instead."
+   }
+  }
  ],
  "theorems": [],
+ "formulas": [
+  {
+   "id": "CH13-F001",
+   "page": 251,
+   "label": {
+    "bn": "সমান্তর ধারার n তম পদ",
+    "en": "nth term, AP"
+   },
+   "expr": "a_n = a + (n − 1)d",
+   "note": {
+    "bn": "a = প্রথম পদ, d = সাধারণ অন্তর।",
+    "en": "a = first term, d = common difference."
+   }
+  },
+  {
+   "id": "CH13-F002",
+   "page": 252,
+   "label": {
+    "bn": "সমষ্টি (শেষ পদ জানা)",
+    "en": "Sum with last term"
+   },
+   "expr": "S_n = n ⁄ 2 (a + p)",
+   "note": {
+    "bn": "p = শেষ পদ।",
+    "en": "p = last term."
+   }
+  },
+  {
+   "id": "CH13-F003",
+   "page": 252,
+   "label": {
+    "bn": "সমষ্টি (অন্তর জানা)",
+    "en": "Sum with difference"
+   },
+   "expr": "S_n = n ⁄ 2 {2a + (n − 1)d}",
+   "note": {
+    "bn": "প্রথম পদ ও অন্তর জানা থাকলে।",
+    "en": "Use when a and d are known."
+   }
+  },
+  {
+   "id": "CH13-F004",
+   "page": 253,
+   "label": {
+    "bn": "স্বাভাবিক সংখ্যার সমষ্টি",
+    "en": "Sum of naturals"
+   },
+   "expr": "1 + 2 + … + n = n(n + 1) ⁄ 2",
+   "note": {
+    "bn": "গাউসের যুগ্ম-জোড়া পদ্ধতিতে প্রমাণ।",
+    "en": "Proved by Gauss's pairing method."
+   }
+  },
+  {
+   "id": "CH13-F005",
+   "page": 257,
+   "label": {
+    "bn": "বর্গের সমষ্টি",
+    "en": "Sum of squares"
+   },
+   "expr": "1² + 2² + … + n² = n(n + 1)(2n + 1) ⁄ 6",
+   "note": {
+    "bn": "r³ − (r − 1)³ অভেদ থেকে।",
+    "en": "From the identity r³ − (r − 1)³."
+   }
+  },
+  {
+   "id": "CH13-F006",
+   "page": 258,
+   "label": {
+    "bn": "ঘনের সমষ্টি",
+    "en": "Sum of cubes"
+   },
+   "expr": "1³ + 2³ + … + n³ = {n(n + 1) ⁄ 2}²",
+   "note": {
+    "bn": "(r + 1)²r² − r²(r − 1)² = 4r³ থেকে।",
+    "en": "From (r + 1)²r² − r²(r − 1)² = 4r³."
+   }
+  },
+  {
+   "id": "CH13-F007",
+   "page": 258,
+   "label": {
+    "bn": "বিশেষ সম্পর্ক",
+    "en": "Special identity"
+   },
+   "expr": "1³ + 2³ + … + n³ = (1 + 2 + … + n)²",
+   "note": {
+    "bn": "পাঠ্যবইয়ের বিশেষ দ্রষ্টব্য।",
+    "en": "The textbook's special note."
+   }
+  },
+  {
+   "id": "CH13-F008",
+   "page": 260,
+   "label": {
+    "bn": "গুণোত্তর ধারার n তম পদ",
+    "en": "nth term, GP"
+   },
+   "expr": "a_n = ar^(n−1)",
+   "note": {
+    "bn": "r = সাধারণ অনুপাত।",
+    "en": "r = common ratio."
+   }
+  },
+  {
+   "id": "CH13-F009",
+   "page": 261,
+   "label": {
+    "bn": "সমষ্টি (r < 1)",
+    "en": "Sum when r < 1"
+   },
+   "expr": "S_n = a(1 − r^n) ⁄ (1 − r)",
+   "note": {
+    "bn": "r < 1 হলে এই রূপ সুবিধাজনক।",
+    "en": "Convenient when r < 1."
+   }
+  },
+  {
+   "id": "CH13-F010",
+   "page": 261,
+   "label": {
+    "bn": "সমষ্টি (r > 1)",
+    "en": "Sum when r > 1"
+   },
+   "expr": "S_n = a(r^n − 1) ⁄ (r − 1)",
+   "note": {
+    "bn": "r > 1 হলে এই রূপ সুবিধাজনক।",
+    "en": "Convenient when r > 1."
+   }
+  },
+  {
+   "id": "CH13-F011",
+   "page": 261,
+   "label": {
+    "bn": "সমষ্টি (r = 1)",
+    "en": "Sum when r = 1"
+   },
+   "expr": "S_n = an",
+   "note": {
+    "bn": "r = 1 হলে সূত্রের হর শূন্য হয়, ∴ সরাসরি an।",
+    "en": "With r = 1 the formula divides by zero, so S_n = an."
+   }
+  }
+ ],
  "examples": [
-  {"id": "CH13-EX001", "page": 251, "source": {"bn": "উদাহরণ ২", "en": "Example 2"},
-   "problem": {"bn": "5 + 8 + 11 + 14 + ⋯ ধারাটির কোন পদ 383?", "en": "Which term of 5 + 8 + 11 + 14 + ⋯ is 383?"},
-   "steps": {"bn": ["প্রথম পদ a = 5, সাধারণ অন্তর d = 8 − 5 = 3", "মনে করি n তম পদ 383", "a + (n − 1)d = 383 ⟹ 5 + (n − 1)3 = 383", "⟹ 3n + 2 = 383 ⟹ 3n = 381 ⟹ n = 127", "∴ 127 তম পদ 383"],
-             "en": ["a = 5, d = 8 − 5 = 3", "Let the nth term be 383", "5 + (n − 1)3 = 383", "⟹ 3n + 2 = 383 ⟹ n = 127", "∴ the 127th term is 383"]},
-   "answer": {"bn": "127 তম পদ", "en": "the 127th term"}},
-  {"id": "CH13-EX002", "page": 253, "source": {"bn": "উদাহরণ ৩", "en": "Example 3"},
-   "problem": {"bn": "প্রথম 50টি স্বাভাবিক সংখ্যার যোগফল নির্ণয় করো।", "en": "Find the sum of the first 50 natural numbers."},
-   "steps": {"bn": ["সূত্র: Sₙ = n(n + 1)/2", "S₅₀ = 50(50 + 1)/2 = 25 × 51 = 1275", "∴ প্রথম 50টি স্বাভাবিক সংখ্যার যোগফল 1275"],
-             "en": ["Formula: Sₙ = n(n + 1)/2", "S₅₀ = 50 × 51/2 = 25 × 51 = 1275", "∴ the sum is 1275"]},
-   "answer": {"bn": "1275", "en": "1275"}},
-  {"id": "CH13-EX003", "page": 253, "source": {"bn": "উদাহরণ ৮", "en": "Example 8"},
-   "problem": {"bn": "1 + 2 + 3 + 4 + ⋯ + 99 = কত?", "en": "Find 1 + 2 + 3 + 4 + ⋯ + 99."},
-   "steps": {"bn": ["প্রথম পদ a = 1, সাধারণ অন্তর d = 2 − 1 = 1, শেষ পদ p = 99", "∴ এটি একটি সমান্তর ধারা", "n তম পদ 99 ধরলে, a + (n − 1)d = 99 ⟹ 1 + (n − 1)1 = 99 ⟹ n = 99", "S₉₉ = (99/2){2 × 1 + (99 − 1) × 1} = (99/2)(2 + 98) = 99 × 50 = 4950"],
-             "en": ["a = 1, d = 1, last term 99", "So it is an arithmetic series", "1 + (n − 1) = 99 ⟹ n = 99", "S₉₉ = (99/2){2 + 98} = 99 × 50 = 4950"]},
-   "answer": {"bn": "4950", "en": "4950"}},
-  {"id": "CH13-EX004", "page": 261, "source": {"bn": "উদাহরণ ১০", "en": "Example 10"},
-   "problem": {"bn": "12 + 24 + 48 + ⋯ + 768 ধারাটির সমষ্টি কত?", "en": "Find the sum 12 + 24 + 48 + ⋯ + 768."},
-   "steps": {"bn": ["প্রথম পদ a = 12, সাধারণ অনুপাত r = 24/12 = 2 > 1", "∴ ধারাটি গুণোত্তর", "n তম পদ 768 ধরলে, ar^(n−1) = 768 ⟹ 12 × 2^(n−1) = 768 ⟹ 2^(n−1) = 64 = 2⁶ ⟹ n = 7", "S₇ = a(rⁿ − 1)/(r − 1) = 12(2⁷ − 1)/(2 − 1) = 12 × 127 = 1524"],
-             "en": ["a = 12, r = 2 > 1, so geometric", "12 × 2^(n−1) = 768 ⟹ 2^(n−1) = 64 ⟹ n = 7", "S₇ = 12(2⁷ − 1)/(2 − 1) = 12 × 127 = 1524"]},
-   "answer": {"bn": "1524", "en": "1524"}}
+  {
+   "id": "CH13-EX001",
+   "page": 251,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 251",
+    "en": "Worked example · page 251"
+   },
+   "problem": {
+    "bn": "1 + 3 + 5 + 7 + 9 + 11 ধারাটি সমান্তর কি না যাচাই করো।",
+    "en": "Check whether 1 + 3 + 5 + 7 + 9 + 11 is an arithmetic series."
+   },
+   "steps": {
+    "bn": [
+     "দ্বিতীয় পদ − প্রথম পদ = ৩ − ১ = ২; তৃতীয় − দ্বিতীয় = ৫ − ৩ = ২; চতুর্থ − তৃতীয় = ৭ − ৫ = ২; পঞ্চম − চতুর্থ = ৯ − ৭ = ২; ষষ্ঠ − পঞ্চম = ১১ − ৯ = ২।",
+     "প্রত্যেক ক্ষেত্রে পার্থক্য ২, ∴ ধারাটি একটি সমান্তর ধারা এবং সাধারণ অন্তর ২।"
+    ],
+    "en": [
+     "Second − first = 3 − 1 = 2; third − second = 5 − 3 = 2; fourth − third = 7 − 5 = 2; fifth − fourth = 2; sixth − fifth = 2.",
+     "Every difference is 2, so the series is arithmetic with common difference 2."
+    ]
+   },
+   "answer": {
+    "bn": "সমান্তর ধারা; d = ২",
+    "en": "arithmetic, d = 2"
+   }
+  },
+  {
+   "id": "CH13-EX002",
+   "page": 251,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 251",
+    "en": "Worked example · page 251"
+   },
+   "problem": {
+    "bn": "5 + 8 + 11 + 14 + … ধারার কোন পদ 383?",
+    "en": "Which term of 5 + 8 + 11 + 14 + … is 383?"
+   },
+   "steps": {
+    "bn": [
+     "প্রথম পদ a = ৫, সাধারণ অন্তর d = ৮ − ৫ = ১১ − ৮ = ৩, ∴ ধারাটি সমান্তর।",
+     "ধরি n তম পদ = ৩৮৩; আমরা জানি n তম পদ = a + (n − 1)d।",
+     "∴ ৫ + (n − ১)৩ = ৩৮৩, বা ৫ + ৩n − ৩ = ৩৮৩, বা ৩n = ৩৮১, ∴ n = ১২৭।",
+     "∴ ধারার ১২৭ তম পদ ৩৮৩।"
+    ],
+    "en": [
+     "a = 5, d = 8 − 5 = 3, so the series is arithmetic.",
+     "Suppose the nth term is 383; the nth term is a + (n − 1)d.",
+     "So 5 + 3(n − 1) = 383, giving 3n = 381 and n = 127.",
+     "∴ 383 is the 127th term."
+    ]
+   },
+   "answer": {
+    "bn": "১২৭ তম পদ",
+    "en": "the 127th term"
+   }
+  },
+  {
+   "id": "CH13-EX003",
+   "page": 253,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 253",
+    "en": "Worked example · page 253"
+   },
+   "problem": {
+    "bn": "প্রথম 50টি স্বাভাবিক সংখ্যার যোগফল নির্ণয় করো।",
+    "en": "Find the sum of the first 50 natural numbers."
+   },
+   "steps": {
+    "bn": [
+     "আমরা জানি ১ + ২ + … + n = n(n + 1) ⁄ ২।",
+     "∴ S₅₀ = ৫০ × ৫১ ⁄ ২ = ২৫ × ৫১ = ১২৭৫।"
+    ],
+    "en": [
+     "We know 1 + 2 + … + n = n(n + 1) ⁄ 2.",
+     "∴ S₅₀ = 50 × 51 ⁄ 2 = 25 × 51 = 1275."
+    ]
+   },
+   "answer": {
+    "bn": "যোগফল ১২৭৫",
+    "en": "the sum is 1275"
+   }
+  },
+  {
+   "id": "CH13-EX004",
+   "page": 253,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 253",
+    "en": "Worked example · page 253"
+   },
+   "problem": {
+    "bn": "1 + 2 + 3 + 4 + … + 99 = কত?",
+    "en": "Find 1 + 2 + 3 + 4 + … + 99."
+   },
+   "steps": {
+    "bn": [
+     "প্রথম পদ a = ১, সাধারণ অন্তর d = ১, শেষ পদ p = ৯৯; ∴ ধারাটি সমান্তর।",
+     "ধরি n তম পদ = ৯৯; a + (n − 1)d = ৯৯, ∴ ১ + (n − ১)১ = ৯৯, ∴ n = ৯৯।",
+     "S_n = n ⁄ ২ (a + p) = ৯৯ ⁄ ২ (১ + ৯৯) = ৯৯ × ১০০ ⁄ ২ = ৪৯৫০।"
+    ],
+    "en": [
+     "Here a = 1, d = 1 and the last term p = 99, so the series is arithmetic.",
+     "a + (n − 1)d = 99 gives 1 + (n − 1) = 99, so n = 99.",
+     "S_n = n ⁄ 2 (a + p) = 99 ⁄ 2 (1 + 99) = 4950."
+    ]
+   },
+   "answer": {
+    "bn": "যোগফল ৪৯৫০",
+    "en": "the sum is 4950"
+   }
+  },
+  {
+   "id": "CH13-EX005",
+   "page": 254,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 254",
+    "en": "Worked example · page 254"
+   },
+   "problem": {
+    "bn": "7 + 12 + 17 + … ধারার প্রথম 30টি পদের সমষ্টি কত?",
+    "en": "Find the sum of the first 30 terms of 7 + 12 + 17 + …"
+   },
+   "steps": {
+    "bn": [
+     "প্রথম পদ a = ৭, সাধারণ অন্তর d = ১২ − ৭ = ৫; ∴ ধারাটি সমান্তর; পদসংখ্যা n = ৩০।",
+     "S_n = n ⁄ ২ {২a + (n − ১)d}।",
+     "∴ S₃₀ = ৩০ ⁄ ২ {২ × ৭ + (৩০ − ১)৫} = ১৫(১৪ + ১৪৫) = ১৫ × ১৫৯ = ২৩৮৫।"
+    ],
+    "en": [
+     "a = 7, d = 5, so the series is arithmetic and n = 30.",
+     "S_n = n ⁄ 2 {2a + (n − 1)d}.",
+     "∴ S₃₀ = 15{14 + 145} = 15 × 159 = 2385."
+    ]
+   },
+   "answer": {
+    "bn": "সমষ্টি ২৩৮৫",
+    "en": "the sum is 2385"
+   }
+  },
+  {
+   "id": "CH13-EX006",
+   "page": 254,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 254",
+    "en": "Worked example · page 254"
+   },
+   "problem": {
+    "bn": "রশিদ তার বেতন থেকে প্রথম মাসে 1200 টাকা সঞ্চয় করেন এবং পরবর্তী প্রতিমাসে এর পূর্ববর্তী মাসের তুলনায় 100 টাকা বেশি সঞ্চয় করেন। (ক) সমষ্টাটিকে n সংখ্যক পদ পর্যন্ত ধারায় প্রকাশ করো। (খ) তিনি 18 তম মাসে কত টাকা এবং প্রথম 18 মাসে মোট কত টাকা সঞ্চয় করেন? (গ) তিনি কত বছরে মোট 106200 টাকা সঞ্চয় করেন?",
+    "en": "Rashid saves 1200 taka in the first month and 100 taka more each following month. (a) Express the savings as a series. (b) How much does he save in the 18th month and in the first 18 months? (c) In how many years will he save 106200 taka?"
+   },
+   "steps": {
+    "bn": [
+     "প্রশ্নানুসারে প্রথম পদ a = ১২০০, সাধারণ অন্তর d = ১০০।",
+     "∴ ধারা: ১২০০ + ১৩০০ + ১৪০০ + …; n তম পদ = ১২০০ + (n − ১)১০০ = ১১০০ + ১০০n।",
+     "১৮ তম মাসে সঞ্চয় = a + (১৮ − ১)d = ১২০০ + ১৭০০ = ২৯০০ টাকা।",
+     "প্রথম ১৮ মাসের সমষ্টি = ১৮ ⁄ ২ {২ × ১২০০ + ১৭ × ১০০} = ৯(২৪০০ + ১৭০০) = ৩৬৯০০ টাকা।",
+     "১০৬২০০ টাকার জন্য: n ⁄ ২ {২৪০০ + (n − ১)১০০} = ১০৬২০০, ∴ n² + ২৩n − ২১২৪ = ০, ∴ (n + ৫৯)(n − ৩৬) = ০।",
+     "মাস ঋণাত্মক হয় না, ∴ n = ৩৬ মাস বা ৩ বছর।"
+    ],
+    "en": [
+     "Here a = 1200 and d = 100.",
+     "The series is 1200 + 1300 + 1400 + … with nth term 1100 + 100n.",
+     "Savings in the 18th month = 1200 + 17 × 100 = 2900 taka.",
+     "The first 18 months total 9(2400 + 1700) = 36900 taka.",
+     "For 106200 taka: n² + 23n − 2124 = 0, so (n + 59)(n − 36) = 0.",
+     "A negative number of months is impossible, so n = 36 months, that is 3 years."
+    ]
+   },
+   "answer": {
+    "bn": "প্রথম ১৮ মাসে ৩৬৯০০ টাকা; ৩ বছরে ১০৬২০০ টাকা",
+    "en": "36900 taka in 18 months; 106200 taka in 3 years"
+   }
+  },
+  {
+   "id": "CH13-EX007",
+   "page": 260,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 260",
+    "en": "Worked example · page 260"
+   },
+   "problem": {
+    "bn": "2 + 4 + 8 + 16 + … ধারার 10 তম পদ কত?",
+    "en": "Find the tenth term of 2 + 4 + 8 + 16 + …"
+   },
+   "steps": {
+    "bn": [
+     "প্রথম পদ a = ২, সাধারণ অনুপাত r = ৪ ⁄ ২ = ২, ∴ ধারাটি গুণোত্তর।",
+     "n তম পদ = ar^(n−1), ∴ ১০ তম পদ = ২ × ২^(১০−১) = ২ × ২⁹ = ১০২৪।"
+    ],
+    "en": [
+     "a = 2 and r = 4 ⁄ 2 = 2, so the series is geometric.",
+     "The nth term is ar^(n−1), so the tenth term is 2 × 2⁹ = 1024."
+    ]
+   },
+   "answer": {
+    "bn": "১০ তম পদ ১০২৪",
+    "en": "the tenth term is 1024"
+   }
+  },
+  {
+   "id": "CH13-EX008",
+   "page": 261,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 261",
+    "en": "Worked example · page 261"
+   },
+   "problem": {
+    "bn": "12 + 24 + 48 + … + 768 ধারার সমষ্টি কত?",
+    "en": "Find the sum of 12 + 24 + 48 + … + 768."
+   },
+   "steps": {
+    "bn": [
+     "প্রথম পদ a = ১২, সাধারণ অনুপাত r = ২৪ ⁄ ১২ = ২ > ১।",
+     "ধরি n তম পদ = ৭৬৮; ar^(n−1) = ৭৬৮, ∴ ১২ × ২^(n−1) = ৭৬৮, ∴ ২^(n−1) = ৬৪ = ২⁶, ∴ n = ৭।",
+     "সমষ্টি = a(r^n − ১) ⁄ (r − ১) = ১২(২⁷ − ১) ⁄ (২ − ১) = ১২ × ১২৭ = ১৫২৪।"
+    ],
+    "en": [
+     "a = 12 and r = 24 ⁄ 12 = 2 > 1.",
+     "With ar^(n−1) = 768, 2^(n−1) = 64 = 2⁶, so n = 7.",
+     "Sum = a(r^n − 1) ⁄ (r − 1) = 12(128 − 1) = 1524."
+    ]
+   },
+   "answer": {
+    "bn": "সমষ্টি ১৫২৪",
+    "en": "the sum is 1524"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "CH13-Q0001",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.১, প্রশ্ন ১ (পৃষ্ঠা 255)",
+     "en": "Exercise 13.1, question 1 (page 255)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON005",
+    "CH13-F001"
+   ],
+   "text": {
+    "bn": "13 + 20 + 27 + 34 + … + 111 ধারার পদসংখ্যা কত? (ক) 10 (খ) 13 (গ) 15 (ঘ) 20",
+    "en": "How many terms are there in 13 + 20 + 27 + 34 + … + 111? (a) 10 (b) 13 (c) 15 (d) 20"
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম পদ ১৩, শেষ পদ ১১১, সাধারণ অন্তর ৭।",
+     "en": "First term 13, last term 111, common difference 7."
+    },
+    "required": {
+     "bn": "পদসংখ্যা n",
+     "en": "the number of terms n"
+    },
+    "concept": {
+     "bn": "n তম পদ = a + (n − 1)d সূত্রে শেষ পদ বসিয়ে n নির্ণয় করা হয়।",
+     "en": "Put the last term into a + (n − 1)d and solve for n."
+    },
+    "formula": {
+     "bn": "a + (n − 1)d = 111",
+     "en": "a + (n − 1)d = 111"
+    },
+    "steps": {
+     "bn": [
+      "d = ২০ − ১৩ = ৭; ∴ ১৩ + (n − ১)৭ = ১১১।",
+      "বা, (n − ১)৭ = ৯৮, বা, n − ১ = ১৪, ∴ n = ১৫।",
+      "∴ ধারার পদসংখ্যা ১৫।"
+     ],
+     "en": [
+      "d = 20 − 13 = 7, so 13 + 7(n − 1) = 111.",
+      "Hence 7(n − 1) = 98 and n − 1 = 14, giving n = 15.",
+      "∴ the series has 15 terms."
+     ]
+    },
+    "answer": {
+     "bn": "১৫টি পদ (বিকল্প গ)",
+     "en": "15 terms (option c)"
+    },
+    "check": {
+     "bn": "১৩ + ১৪ × ৭ = ১৩ + ৯৮ = ১১১ ✓",
+     "en": "13 + 14 × 7 = 111 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0002",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.১, প্রশ্ন ৩ (পৃষ্ঠা 255)",
+     "en": "Exercise 13.1, question 3 (page 255)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON005",
+    "CH13-F001"
+   ],
+   "text": {
+    "bn": "7 + 13 + 19 + 25 + … ধারার 15 তম পদ কোনটি? (ক) 85 (খ) 91 (গ) 97 (ঘ) 104",
+    "en": "Which is the 15th term of 7 + 13 + 19 + 25 + …? (a) 85 (b) 91 (c) 97 (d) 104"
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম পদ ৭, সাধারণ অন্তর ৬।",
+     "en": "First term 7, common difference 6."
+    },
+    "required": {
+     "bn": "১৫ তম পদ",
+     "en": "the 15th term"
+    },
+    "concept": {
+     "bn": "সমান্তর ধারার n তম পদ = a + (n − 1)d।",
+     "en": "nth term of an AP: a + (n − 1)d."
+    },
+    "formula": {
+     "bn": "a₁₅ = a + 14d",
+     "en": "a₁₅ = a + 14d"
+    },
+    "steps": {
+     "bn": [
+      "a = ৭, d = ১৩ − ৭ = ৬।",
+      "∴ ১৫ তম পদ = ৭ + (১৫ − ১) × ৬ = ৭ + ৮৪ = ৯১।"
+     ],
+     "en": [
+      "a = 7 and d = 6.",
+      "∴ the 15th term is 7 + 14 × 6 = 91."
+     ]
+    },
+    "answer": {
+     "bn": "৯১ (বিকল্প খ)",
+     "en": "91 (option b)"
+    },
+    "check": {
+     "bn": "৭ + ১৪ × ৬ = ৯১ ✓",
+     "en": "7 + 14 × 6 = 91 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0003",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.১, প্রশ্ন ৪ (পৃষ্ঠা 255)",
+     "en": "Exercise 13.1, question 4 (page 255)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON006",
+    "CH13-F003"
+   ],
+   "text": {
+    "bn": "7 + 13 + 19 + 25 + … ধারার প্রথম 20টি পদের সমষ্টি কত? (ক) 141 (খ) 1210 (গ) 1280 (ঘ) 2560",
+    "en": "Find the sum of the first 20 terms of 7 + 13 + 19 + 25 + … (a) 141 (b) 1210 (c) 1280 (d) 2560"
+   },
+   "solution": {
+    "given": {
+     "bn": "a = ৭, d = ৬, n = ২০।",
+     "en": "a = 7, d = 6, n = 20."
+    },
+    "required": {
+     "bn": "প্রথম ২০টি পদের সমষ্টি",
+     "en": "the sum of the first 20 terms"
+    },
+    "concept": {
+     "bn": "S_n = n ⁄ 2 {2a + (n − 1)d}।",
+     "en": "S_n = n ⁄ 2 {2a + (n − 1)d}."
+    },
+    "formula": {
+     "bn": "S₂₀ = ২০ ⁄ ২ {১৪ + ১৯ × ৬}",
+     "en": "S₂₀ = 20 ⁄ 2 {14 + 19 × 6}"
+    },
+    "steps": {
+     "bn": [
+      "S₂₀ = ২০ ⁄ ২ {২ × ৭ + (২০ − ১)৬}",
+      "= ১০(১৪ + ১১৪) = ১০ × ১২৮ = ১২৮০।"
+     ],
+     "en": [
+      "S₂₀ = 10{14 + 114}",
+      "= 10 × 128 = 1280."
+     ]
+    },
+    "answer": {
+     "bn": "১২৮০ (বিকল্প গ)",
+     "en": "1280 (option c)"
+    },
+    "check": {
+     "bn": "শেষ পদ ৭ + ১৯ × ৬ = ১২১; ২০ ⁄ ২ (৭ + ১২১) = ১২৮০ ✓",
+     "en": "last term 121; 20 ⁄ 2 (7 + 121) = 1280 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0004",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.১, প্রশ্ন ১৩ (পৃষ্ঠা 256)",
+     "en": "Exercise 13.1, question 13 (page 256)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON006",
+    "CH13-F002"
+   ],
+   "text": {
+    "bn": "কোনো সমান্তর ধারার 12 তম পদ 77 হলে, এর প্রথম 23টি পদের সমষ্টি কত?",
+    "en": "The 12th term of an arithmetic series is 77. Find the sum of its first 23 terms."
+   },
+   "solution": {
+    "given": {
+     "bn": "১২ তম পদ = ৭৭, অর্থাৎ a + ১১d = ৭৭।",
+     "en": "The 12th term is 77, so a + 11d = 77."
+    },
+    "required": {
+     "bn": "প্রথম ২৩টি পদের সমষ্টি",
+     "en": "the sum of the first 23 terms"
+    },
+    "concept": {
+     "bn": "S_n = n ⁄ 2 {2a + (n − 1)d}; n = ২৩ হলে S₂₃ = ২৩(a + ১১d)।",
+     "en": "S_n = n ⁄ 2 {2a + (n − 1)d}; for n = 23 this is 23(a + 11d)."
+    },
+    "formula": {
+     "bn": "S₂₃ = ২৩(a + ১১d)",
+     "en": "S₂₃ = 23(a + 11d)"
+    },
+    "steps": {
+     "bn": [
+      "S₂₃ = ২৩ ⁄ ২ {২a + ২২d} = ২৩(a + ১১d)।",
+      "কিন্তু a + ১১d = ৭৭ [দেওয়া আছে]।",
+      "∴ S₂₃ = ২৩ × ৭৭ = ১৭৭১।"
+     ],
+     "en": [
+      "S₂₃ = 23 ⁄ 2 {2a + 22d} = 23(a + 11d).",
+      "But a + 11d = 77 is given.",
+      "∴ S₂₃ = 23 × 77 = 1771."
+     ]
+    },
+    "answer": {
+     "bn": "সমষ্টি ১৭৭১",
+     "en": "the sum is 1771"
+    },
+    "check": {
+     "bn": "S₂₃ = ২৩ × ৭৭ = ১৭৭১ ✓",
+     "en": "23 × 77 = 1771 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a ও d ধরিয়া সমাধান",
+      "en": "Alternative: solve for a and d"
+     },
+     "steps": {
+      "bn": [
+       "মনে করি a = ০, তাহলে d = ৭ এবং a + ১১d = ৭৭ সিদ্ধ হয়।",
+       "∴ S₂₃ = ২৩ ⁄ ২ {০ + ২২ × ৭} = ২৩ × ৭৭ = ১৭৭১।"
+      ],
+      "en": [
+       "Take a = 0, then d = 7 satisfies a + 11d = 77.",
+       "∴ S₂₃ = 23 ⁄ 2 (22 × 7) = 1771."
+      ]
+     },
+     "answer": {
+      "bn": "সমষ্টি ১৭৭১",
+      "en": "the sum is 1771"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH13-Q0005",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.১, প্রশ্ন ১৬ (পৃষ্ঠা 256)",
+     "en": "Exercise 13.1, question 16 (page 256)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON006",
+    "CH13-F003"
+   ],
+   "text": {
+    "bn": "2 + 4 + 6 + 8 + … ধারার প্রথম n সংখ্যক পদের সমষ্টি 2550 হলে, n এর মান নির্ণয় করো।",
+    "en": "The sum of the first n terms of 2 + 4 + 6 + 8 + … is 2550. Find n."
+   },
+   "solution": {
+    "given": {
+     "bn": "a = ২, d = ২, S_n = ২৫৫০।",
+     "en": "a = 2, d = 2, S_n = 2550."
+    },
+    "required": {
+     "bn": "n এর মান",
+     "en": "the value of n"
+    },
+    "concept": {
+     "bn": "S_n = n ⁄ 2 {2a + (n − 1)d}; এখানে ধারাটি প্রথম n জোড় সংখ্যার সমষ্টি, ∴ S_n = n(n + ১)।",
+     "en": "S_n = n ⁄ 2 {2a + (n − 1)d}, which here reduces to n(n + 1), the sum of the first n even numbers."
+    },
+    "formula": {
+     "bn": "n(n + ১) = ২৫৫০",
+     "en": "n(n + 1) = 2550"
+    },
+    "steps": {
+     "bn": [
+      "S_n = n ⁄ ২ {৪ + (n − ১)২} = n(n + ১)।",
+      "∴ n(n + ১) = ২৫৫০ = ৫০ × ৫১।",
+      "∴ n = ৫০।"
+     ],
+     "en": [
+      "S_n = n ⁄ 2 {4 + 2(n − 1)} = n(n + 1).",
+      "∴ n(n + 1) = 2550 = 50 × 51.",
+      "∴ n = 50."
+     ]
+    },
+    "answer": {
+     "bn": "n = ৫০",
+     "en": "n = 50"
+    },
+    "check": {
+     "bn": "৫০ × ৫১ = ২৫৫০ ✓",
+     "en": "50 × 51 = 2550 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0006",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.২, প্রশ্ন ৩ (পৃষ্ঠা 264)",
+     "en": "Exercise 13.2, question 3 (page 264)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON012",
+    "CH13-F010"
+   ],
+   "text": {
+    "bn": "3 + 9 + 27 + … ধারার প্রথম 20টি পদের সমষ্টি নির্ণয় করো।",
+    "en": "Find the sum of the first 20 terms of 3 + 9 + 27 + …"
+   },
+   "solution": {
+    "given": {
+     "bn": "a = ৩, r = ৩ > ১, n = ২০।",
+     "en": "a = 3, r = 3 > 1, n = 20."
+    },
+    "required": {
+     "bn": "প্রথম ২০টি পদের সমষ্টি",
+     "en": "the sum of the first 20 terms"
+    },
+    "concept": {
+     "bn": "গুণোত্তর ধারার সমষ্টি S_n = a(r^n − ১) ⁄ (r − ১), যখন r > ১।",
+     "en": "For a geometric series with r > 1, S_n = a(r^n − 1) ⁄ (r − 1)."
+    },
+    "formula": {
+     "bn": "S₂₀ = ৩(৩²⁰ − ১) ⁄ ২",
+     "en": "S₂₀ = 3(3²⁰ − 1) ⁄ 2"
+    },
+    "steps": {
+     "bn": [
+      "S₂₀ = ৩(৩²⁰ − ১) ⁄ (৩ − ১)",
+      "= ৩(৩৪৮৬৭৮৪৪০১ − ১) ⁄ ২ = ৩ × ৩৪৮৬৭৮৪৪০০ ⁄ ২",
+      "= ৩ × ১৭৪৩৩৯২২০০ = ৫২৩০১৭৬৬০০।"
+     ],
+     "en": [
+      "S₂₀ = 3(3²⁰ − 1) ⁄ 2",
+      "= 3(3486784401 − 1) ⁄ 2 = 3 × 1743392200",
+      "= 5230176600."
+     ]
+    },
+    "answer": {
+     "bn": "সমষ্টি ৫২৩০১৭৬৬০০",
+     "en": "the sum is 5230176600"
+    },
+    "check": {
+     "bn": "৩²⁰ = ৩৪৮৬৭৮৪৪০১ ✓; ফল পূর্ণসংখ্যা ✓",
+     "en": "3²⁰ = 3486784401 and the result is a whole number ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0007",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৩ ও ৪ (পৃষ্ঠা ২৬৫) (পৃষ্ঠা 265)",
+     "en": "Sample questions 3 and 4 (page 265) (page 265)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON009",
+    "CH13-F004"
+   ],
+   "text": {
+    "bn": "log2 + log4 + log8 + … ধারার সাধারণ অন্তর ও প্রথম 10টি পদের সমষ্টি নির্ণয় করো।",
+    "en": "For log2 + log4 + log8 + …, find the common difference and the sum of the first 10 terms."
+   },
+   "solution": {
+    "given": {
+     "bn": "পদগুলো: log২, log৪, log৮, … অর্থাৎ log২, ২log২, ৩log২, …",
+     "en": "The terms are log 2, log 4, log 8, … that is log 2, 2 log 2, 3 log 2, …"
+    },
+    "required": {
+     "bn": "সাধারণ অন্তর ও প্রথম ১০ পদের সমষ্টি",
+     "en": "the common difference and the sum of the first 10 terms"
+    },
+    "concept": {
+     "bn": "লগারিদমের নিয়মে log 2^n = n log 2, ∴ পদগুলো সমান্তর ধারা গঠন করে যার অন্তর log 2।",
+     "en": "Since log 2^n = n log 2, the terms form an AP with difference log 2."
+    },
+    "formula": {
+     "bn": "S_n = n ⁄ ২ {২a + (n − ১)d}",
+     "en": "S_n = n ⁄ 2 {2a + (n − 1)d}"
+    },
+    "steps": {
+     "bn": [
+      "log৪ = log২² = ২log২, log৮ = ৩log২; ∴ সাধারণ অন্তর d = ২log২ − log২ = log২।",
+      "a = log২, d = log২, n = ১০।",
+      "S₁₀ = ১০ ⁄ ২ {২log২ + ৯log২} = ৫ × ১১log২ = ৫৫log২।"
+     ],
+     "en": [
+      "log 4 = 2 log 2 and log 8 = 3 log 2, so d = log 2.",
+      "With a = log 2, d = log 2 and n = 10:",
+      "S₁₀ = 5{2 log 2 + 9 log 2} = 55 log 2."
+     ]
+    },
+    "answer": {
+     "bn": "d = log২; S₁₀ = ৫৫log২",
+     "en": "d = log 2; S₁₀ = 55 log 2"
+    },
+    "check": {
+     "bn": "১ + ২ + … + ১০ = ৫৫ ✓",
+     "en": "1 + 2 + … + 10 = 55 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH13-Q0008",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৩.২, প্রশ্ন ১৬ (পৃষ্ঠা 264)",
+     "en": "Exercise 13.2, question 16 (page 264)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH13-CON010",
+    "CH13-F006"
+   ],
+   "text": {
+    "bn": "(1³ + 2³ + 3³ + … + n³) ⁄ (1 + 2 + 3 + … + n) = 210 হলে, n এর মান কত?",
+    "en": "If (1³ + 2³ + … + n³) ⁄ (1 + 2 + … + n) = 210, find n."
+   },
+   "solution": {
+    "given": {
+     "bn": "ভগ্নাংশটির মান ২১০।",
+     "en": "The fraction equals 210."
+    },
+    "required": {
+     "bn": "n এর মান",
+     "en": "the value of n"
+    },
+    "concept": {
+     "bn": "ঘনের সমষ্টি = {n(n + 1) ⁄ 2}² এবং স্বাভাবিক সংখ্যার সমষ্টি = n(n + 1) ⁄ 2, ∴ ভাগফল = n(n + 1) ⁄ 2।",
+     "en": "The sum of cubes is {n(n + 1) ⁄ 2}² and the sum of naturals is n(n + 1) ⁄ 2, so the quotient is n(n + 1) ⁄ 2."
+    },
+    "formula": {
+     "bn": "n(n + ১) ⁄ ২ = ২১০",
+     "en": "n(n + 1) ⁄ 2 = 210"
+    },
+    "steps": {
+     "bn": [
+      "১³ + … + n³ = {n(n + ১) ⁄ ২}² এবং ১ + ২ + … + n = n(n + ১) ⁄ ২।",
+      "∴ ভাগফল = n(n + ১) ⁄ ২ = ২১০, ∴ n(n + ১) = ৪২০ = ২০ × ২১।",
+      "∴ n = ২০।"
+     ],
+     "en": [
+      "Since 1³ + … + n³ = {n(n + 1) ⁄ 2}² and 1 + … + n = n(n + 1) ⁄ 2,",
+      "the quotient is n(n + 1) ⁄ 2 = 210, so n(n + 1) = 420 = 20 × 21.",
+      "∴ n = 20."
+     ]
+    },
+    "answer": {
+     "bn": "n = ২০",
+     "en": "n = 20"
+    },
+    "check": {
+     "bn": "২০ × ২১ ⁄ ২ = ২১০ ✓",
+     "en": "20 × 21 ⁄ 2 = 210 ✓"
+    }
+   },
+   "alt": []
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "অনুক্রম ও ধারার পার্থক্য কী?",
+    "en": "What distinguishes a sequence from a series?"
+   },
+   "a": {
+    "bn": "সাজানো রাশিগুলোকে অনুক্রম বলে; তাদের যোগচিহ্ন দিয়ে যুক্ত করলে ধারা হয়।",
+    "en": "The arranged terms form a sequence; joined with + they form a series."
+   }
+  },
+  {
+   "q": {
+    "bn": "সমান্তর ধারার সাধারণ অন্তর কীভাবে পাওয়া যায়?",
+    "en": "How is the common difference of an AP found?"
+   },
+   "a": {
+    "bn": "যেকোনো পদ থেকে তার পূর্ববর্তী পদ বিয়োগ করে; ধ্রুবক হলে ধারাটি সমান্তর।",
+    "en": "Subtract any term from the next; if the result is constant the series is arithmetic."
+   }
+  },
+  {
+   "q": {
+    "bn": "গুণোত্তর ধারায় r = ১ হলে সমষ্টির সূত্র কেন চলে না?",
+    "en": "Why does the GP sum formula fail when r = 1?"
+   },
+   "a": {
+    "bn": "তখন হর (r − ১) শূন্য হয়; সেক্ষেত্রে S_n = an সরাসরি ব্যবহার করতে হয়।",
+    "en": "The denominator r − 1 becomes zero, so S_n = an is used directly."
+   }
+  },
+  {
+   "q": {
+    "bn": "১³ + ২³ + … + n³ এর সূত্র কী এবংএবং সমষ্টির সম্পর্ক কী?",
+    "en": "What is the formula for 1³ + 2³ + … + n³ and how does it relate to the sum of naturals?"
+   },
+   "a": {
+    "bn": "সূত্রটি {n(n + 1) ⁄ 2}², অর্থাৎ স্বাভাবিক সংখ্যার সমষ্টির বর্গ।",
+    "en": "It equals {n(n + 1) ⁄ 2}², the square of the sum of the natural numbers."
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["সমান্তর ধারায় n তম পদে (n − 1)d এর বদলে nd বসানো।", "গুণোত্তর ধারায় r < 1 না r > 1 তা না দেখে ভুল সূত্র প্রয়োগ করা।", "r = 1 হলে ভাগ করায় হর শূন্য হয়ে যাওয়া — সেখানে Sₙ = an ব্যবহার করতে হবে।", "বর্গ ও ঘনের সূত্র একসাথে গুলিয়ে ফেলা: 1³ + 2³ + ⋯ + n³ = {n(n + 1)/2}², কিন্তু বর্গের সূত্রে হরে 6।", "শেষ পদ ব্যবহার করে n বের না করে সরাসরি সমষ্টির সূত্রে শেষ পদ বসিয়ে ফেলা।"],
-  "en": ["Writing nd instead of (n − 1)d in the nth term of an AP.", "Using the wrong GP sum formula without checking whether r < 1 or r > 1.", "Dividing by zero when r = 1 — the case needs Sₙ = an.", "Mixing the squares and cubes formulas: cubes give {n(n + 1)/2}², squares divide by 6.", "Putting the last term straight into the sum formula without first finding n."]
+  "bn": [
+   "সমান্তর ধারায় n তম পদে (n − ১)d-এর বদলে nd ব্যবহার করা।",
+   "শেষ পদ জানা থাকলেও d ধরে S_n = n ⁄ 2{2a + (n − 1)d} ব্যবহার করা — S_n = n ⁄ 2(a + p) সহজ।",
+   "গুণোত্তর ধারায় r > ১ হলে r < ১-এর সূত্র ব্যবহার করে ঋণাত্মক ফল পাওয়া।",
+   "r = ১ হলে গুণোত্তর সমষ্টির সূত্র প্রয়োগ করতে যাওয়া (হর শূন্য)।",
+   "log2 + log4 + … ধারাকে গুণোত্তর ভাবা — এটি আসলে সমান্তর ধারা।",
+   "১³ + … + n³ = {n(n + 1) ⁄ 2}² সূত্রে বর্গ করতে ভুলে যাওয়া।"
+  ],
+  "en": [
+   "Using nd instead of (n − 1)d in the nth term of an AP.",
+   "Using n ⁄ 2 {2a + (n − 1)d} when the last term is known; n ⁄ 2 (a + p) is simpler then.",
+   "Using the r < 1 form when r > 1, which gives a negative result.",
+   "Applying the GP sum formula when r = 1, where the denominator vanishes.",
+   "Treating log 2 + log 4 + … as geometric; it is arithmetic.",
+   "Forgetting the square in 1³ + … + n³ = {n(n + 1) ⁄ 2}²."
+  ]
  },
- "concept_check": [
-  {"q": {"bn": "2, 5, 8, 11 ধারার সাধারণ অন্তর কত?", "en": "What is the common difference of 2, 5, 8, 11?"}, "a": {"bn": "3", "en": "3"}},
-  {"q": {"bn": "1 + 2 + ⋯ + 10 = ?", "en": "1 + 2 + ⋯ + 10 = ?"}, "a": {"bn": "55", "en": "55"}},
-  {"q": {"bn": "3, 6, 12, 24 ধারার সাধারণ অনুপাত কত?", "en": "What is the common ratio of 3, 6, 12, 24?"}, "a": {"bn": "2", "en": "2"}}
- ],
- "exercises": {
-  "bn": "অনুশীলনী ১৩.১ (সমান্তর ধারা) ও ১৩.২ (গুণোত্তর ধারা), পাঠ্যপুস্তক পৃষ্ঠা ২৪৯–২৬৫। এই ডেকে পৃষ্ঠা ২৪৯–২৬১ ব্যবহৃত; বাকি উদাহরণ ও অনুশীলনীর সব প্রশ্ন এখনো যুক্ত হয়নি।",
-  "en": "Exercises 13.1 (arithmetic) and 13.2 (geometric), textbook pages 249–265. This deck uses pages 249–261; the remaining examples and exercise questions are not yet included."
- },
- "questions": [
-  {"id": "CH13-Q0001", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ২ (পৃষ্ঠা ২৫১)", "en": "Example 2 (page 251)"}, "verified": true},
-   "concept_ids": ["CH13-CON004"],
-   "text": {"bn": "5 + 8 + 11 + 14 + ⋯ ধারাটির কোন পদ 383?", "en": "Which term of 5 + 8 + 11 + 14 + ⋯ is 383?"},
-   "solution": {"given": {"bn": "ধারা 5 + 8 + 11 + 14 + ⋯", "en": "the series 5 + 8 + 11 + 14 + ⋯"},
-    "required": {"bn": "কোন পদ 383", "en": "which term equals 383"},
-    "concept": {"bn": "সমান্তর ধারার n তম পদ a + (n − 1)d।", "en": "nth term of an AP is a + (n − 1)d."},
-    "formula": {"bn": "a + (n − 1)d = 383", "en": "a + (n − 1)d = 383"},
-    "steps": {"bn": ["a = 5, d = 3", "5 + (n − 1)3 = 383", "3n + 2 = 383 ⟹ n = 127"],
-              "en": ["a = 5, d = 3", "5 + (n − 1)3 = 383", "3n + 2 = 383 ⟹ n = 127"]},
-    "answer": {"bn": "127 তম পদ", "en": "the 127th term"},
-    "check": {"bn": "127 তম পদ = 5 + 126 × 3 = 5 + 378 = 383 ✓", "en": "5 + 126 × 3 = 383 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: সাধারণ পদ থেকে", "en": "Alternative: from the general term"},
-            "steps": {"bn": ["সাধারণ পদ = 2 + 3n (কারণ a − d = 2)", "2 + 3n = 383 ⟹ 3n = 381 ⟹ n = 127"],
-                      "en": ["General term = 2 + 3n (since a − d = 2)", "2 + 3n = 383 ⟹ n = 127"]},
-            "answer": {"bn": "127 তম পদ", "en": "127th term"}}]},
-
-  {"id": "CH13-Q0002", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৮ (পৃষ্ঠা ২৫৩)", "en": "Example 8 (page 253)"}, "verified": true},
-   "concept_ids": ["CH13-CON005"],
-   "text": {"bn": "1 + 2 + 3 + 4 + ⋯ + 99 = কত?", "en": "Find 1 + 2 + 3 + 4 + ⋯ + 99."},
-   "solution": {"given": {"bn": "ধারা 1 + 2 + ⋯ + 99", "en": "the series 1 + 2 + ⋯ + 99"},
-    "required": {"bn": "সমষ্টি", "en": "the sum"},
-    "concept": {"bn": "এটি সমান্তর ধারা; প্রথম পদ, সাধারণ অন্তর ও পদসংখ্যা নির্ণয় করে সূত্র প্রয়োগ।", "en": "It is an AP; find a, d and n, then apply the formula."},
-    "formula": {"bn": "Sₙ = (n/2){2a + (n − 1)d}", "en": "Sₙ = (n/2){2a + (n − 1)d}"},
-    "steps": {"bn": ["a = 1, d = 1, শেষ পদ 99", "1 + (n − 1)1 = 99 ⟹ n = 99", "S₉₉ = (99/2){2 + 98} = 99 × 50 = 4950"],
-              "en": ["a = 1, d = 1, last term 99", "1 + (n − 1) = 99 ⟹ n = 99", "S₉₉ = (99/2)(2 + 98) = 99 × 50 = 4950"]},
-    "answer": {"bn": "4950", "en": "4950"},
-    "check": {"bn": "গাউসের পদ্ধতি: (1 + 99) × 99/2 = 100 × 49.5 = 4950 ✓", "en": "Gauss pairing: (1 + 99) × 99/2 = 4950 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: প্রথম-শেষ জোড়া বেঁধে", "en": "Alternative: pair first and last"},
-            "steps": {"bn": ["(1 + 99) = (2 + 98) = ⋯ = 100 এবং এরূপ জোড়া 49টি", "মাঝের পদ 50 একা থাকে", "∴ যোগফল = 49 × 100 + 50 = 4950"],
-                      "en": ["Each pair (1 + 99), (2 + 98), ⋯ is 100, and there are 49 pairs", "The middle term 50 stands alone", "∴ sum = 49 × 100 + 50 = 4950"]},
-            "answer": {"bn": "4950", "en": "4950"}}]},
-
-  {"id": "CH13-Q0003", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ১০ (পৃষ্ঠা ২৬১)", "en": "Example 10 (page 261)"}, "verified": true},
-   "concept_ids": ["CH13-CON009", "CH13-CON011"],
-   "text": {"bn": "12 + 24 + 48 + ⋯ + 768 ধারাটির সমষ্টি কত?", "en": "Find the sum of 12 + 24 + 48 + ⋯ + 768."},
-   "solution": {"given": {"bn": "ধারা 12 + 24 + 48 + ⋯ + 768", "en": "the series 12 + 24 + 48 + ⋯ + 768"},
-    "required": {"bn": "সমষ্টি Sₙ", "en": "the sum"},
-    "concept": {"bn": "গুণোত্তর ধারা; r > 1 বলে Sₙ = a(rⁿ − 1)/(r − 1)।", "en": "Geometric with r > 1, so Sₙ = a(rⁿ − 1)/(r − 1)."},
-    "formula": {"bn": "ar^(n−1) = 768, Sₙ = a(rⁿ − 1)/(r − 1)", "en": "ar^(n−1) = 768, Sₙ = a(rⁿ − 1)/(r − 1)"},
-    "steps": {"bn": ["a = 12, r = 24/12 = 2", "12 × 2^(n−1) = 768 ⟹ 2^(n−1) = 64 = 2⁶ ⟹ n = 7", "S₇ = 12(2⁷ − 1)/(2 − 1) = 12 × 127 = 1524"],
-              "en": ["a = 12, r = 2", "12 × 2^(n−1) = 768 ⟹ n = 7", "S₇ = 12(2⁷ − 1)/(2 − 1) = 1524"]},
-    "answer": {"bn": "1524", "en": "1524"},
-    "check": {"bn": "পদগুলো যোগ করে: 12 + 24 + 48 + 96 + 192 + 384 + 768 = 1524 ✓", "en": "Adding the terms: 12 + 24 + 48 + 96 + 192 + 384 + 768 = 1524 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: পদগুলো সরাসরি যোগ", "en": "Alternative: add the terms directly"},
-            "steps": {"bn": ["পদসংখ্যা 7 ছোট, তাই সরাসরি যোগ করা সহজ", "12 + 24 = 36; + 48 = 84; + 96 = 180; + 192 = 372; + 384 = 756; + 768 = 1524"],
-                      "en": ["With only 7 terms, direct addition is easy", "12 + 24 = 36; + 48 = 84; + 96 = 180; + 192 = 372; + 384 = 756; + 768 = 1524"]},
-            "answer": {"bn": "1524", "en": "1524"}}]},
-
-  {"id": "CH13-Q0004", "marks": 3,
-   "source": {"type": "textbook_activity", "ref": {"bn": "কাজ (ক), পৃষ্ঠা ২৫৯", "en": "Activity (ka), page 259"}, "verified": true},
-   "concept_ids": ["CH13-CON006", "CH13-CON003"],
-   "text": {"bn": "প্রথম n সংখ্যক স্বাভাবিক জোড় সংখ্যার সমষ্টি নির্ণয় করো।", "en": "Find the sum of the first n even natural numbers."},
-   "solution": {"given": {"bn": "2, 4, 6, ⋯ ধারার প্রথম n পদ", "en": "the first n terms of 2, 4, 6, ⋯"},
-    "required": {"bn": "Sₙ", "en": "Sₙ"},
-    "concept": {"bn": "2, 4, 6, ⋯ সমান্তর ধারা যেখানে a = 2, d = 2।", "en": "2, 4, 6, ⋯ is an AP with a = 2, d = 2."},
-    "formula": {"bn": "Sₙ = (n/2){2a + (n − 1)d}", "en": "Sₙ = (n/2){2a + (n − 1)d}"},
-    "steps": {"bn": ["a = 2, d = 2", "Sₙ = (n/2){2 × 2 + (n − 1)2} = (n/2)(2n + 2)", "= n(n + 1)"],
-              "en": ["a = 2, d = 2", "Sₙ = (n/2){4 + (n − 1)2} = (n/2)(2n + 2)", "= n(n + 1)"]},
-    "answer": {"bn": "n(n + 1)", "en": "n(n + 1)"},
-    "check": {"bn": "n = 3 হলে 2 + 4 + 6 = 12 এবং 3 × 4 = 12 ✓", "en": "n = 3: 2 + 4 + 6 = 12 and 3 × 4 = 12 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: 2 কমন নিয়ে", "en": "Alternative: factor out 2"},
-            "steps": {"bn": ["2 + 4 + 6 + ⋯ (n পদ) = 2(1 + 2 + 3 + ⋯ + n)", "= 2 × n(n + 1)/2 = n(n + 1)"],
-                      "en": ["2 + 4 + ⋯ (n terms) = 2(1 + 2 + ⋯ + n)", "= 2 × n(n + 1)/2 = n(n + 1)"]},
-            "answer": {"bn": "n(n + 1)", "en": "n(n + 1)"}}]},
-
-  {"id": "CH13-Q0005", "marks": 4,
-   "source": {"type": "textbook_activity", "ref": {"bn": "কাজ, পৃষ্ঠা ২৬১", "en": "Activity, page 261"}, "verified": true},
-   "concept_ids": ["CH13-CON011", "CH13-CON009"],
-   "text": {"bn": "এক ব্যক্তি প্রতিদিন আগের দিনের দ্বিগুণ পয়সা পাবেন — প্রথম দিন 1 পয়সা, দ্বিতীয় দিন 2 পয়সা, তৃতীয় দিন 4 পয়সা। এক মাস 30 দিন ধরলে তিনি মোট কত টাকা পাবেন?",
-            "en": "A person receives double the previous day's amount each day: 1 paisa on day 1, 2 paisa on day 2, 4 paisa on day 3. Taking a month as 30 days, how much does he receive in total?"},
-   "solution": {"given": {"bn": "1 + 2 + 4 + ⋯ 30 পদ", "en": "1 + 2 + 4 + ⋯ for 30 days"},
-    "required": {"bn": "মোট টাকা", "en": "the total amount in taka"},
-    "concept": {"bn": "গুণোত্তর ধারা, a = 1, r = 2, n = 30; r > 1 বলে Sₙ = a(rⁿ − 1)/(r − 1)।", "en": "Geometric with a = 1, r = 2, n = 30; r > 1 so Sₙ = a(rⁿ − 1)/(r − 1)."},
-    "formula": {"bn": "S₃₀ = (2³⁰ − 1)/(2 − 1)", "en": "S₃₀ = (2³⁰ − 1)/(2 − 1)"},
-    "steps": {"bn": ["a = 1, r = 2, n = 30", "S₃₀ = 1(2³⁰ − 1)/(2 − 1) = 2³⁰ − 1 = 1,073,741,823 পয়সা", "১ টাকা = ১০০ পয়সা, ∴ = 10,737,418.23 টাকা"],
-              "en": ["a = 1, r = 2, n = 30", "S₃₀ = (2³⁰ − 1)/(2 − 1) = 1,073,741,823 paisa", "100 paisa = 1 taka, so = 10,737,418.23 taka"]},
-    "answer": {"bn": "1,073,741,823 পয়সা = 10,737,418.23 টাকা", "en": "1,073,741,823 paisa = 10,737,418.23 taka"},
-    "check": {"bn": "5 দিনে: 1 + 2 + 4 + 8 + 16 = 31 = 2⁵ − 1 ✓ — সূত্রের সাথে মিলে", "en": "For 5 days: 1 + 2 + 4 + 8 + 16 = 31 = 2⁵ − 1 ✓, matching the formula"}},
-   "alt": [{"title": {"bn": "বিকল্প: প্রতিদিনের হিসাব সাজিয়ে", "en": "Alternative: tabulate the days"},
-            "steps": {"bn": ["দিন 1: 1, দিন 2: 2, দিন 3: 4, … দিন n: 2^(n−1) পয়সা", "মোট = 1 + 2 + 4 + ⋯ + 2²⁹", "এটি 2³⁰ − 1 এর সমান (গুণোত্তর সমষ্টির সূত্র)", "∴ একই উত্তর 1,073,741,823 পয়সা"],
-                      "en": ["Day 1: 1, day 2: 2, day 3: 4, … day n: 2^(n−1) paisa", "Total = 1 + 2 + 4 + ⋯ + 2²⁹", "This equals 2³⁰ − 1 by the GP sum formula", "∴ the same answer, 1,073,741,823 paisa"]},
-            "answer": {"bn": "10,737,418.23 টাকা", "en": "10,737,418.23 taka"}}]}
- ],
  "summary": {
-  "bn": ["অনুক্রম = নিয়মে সাজানো রাশির সেট; ধারা = পদের যোগফল।", "পদসংখ্যা নির্দিষ্ট হলে সসীম ধারা, না হলে অসীম ধারা।", "সমান্তর ধারা: n তম পদ a + (n − 1)d, সমষ্টি Sₙ = (n/2){2a + (n − 1)d}।", "1 + 2 + ⋯ + n = n(n + 1)/2; 1² + 2² + ⋯ + n² = n(n + 1)(2n + 1)/6; 1³ + ⋯ + n³ = {n(n + 1)/2}²।", "গুণোত্তর ধারা: n তম পদ ar^(n−1); r < 1 হলে Sₙ = a(1 − rⁿ)/(1 − r), r > 1 হলে Sₙ = a(rⁿ − 1)/(r − 1)।", "r = 1 হলে Sₙ = an।"],
-  "en": ["A sequence is a rule-ordered set; a series is the sum of the terms.", "Fixed number of terms: finite series; otherwise infinite.", "AP: nth term a + (n − 1)d, sum Sₙ = (n/2){2a + (n − 1)d}.", "1 + 2 + ⋯ + n = n(n + 1)/2; squares = n(n + 1)(2n + 1)/6; cubes = {n(n + 1)/2}².", "GP: nth term ar^(n−1); Sₙ = a(1 − rⁿ)/(1 − r) for r < 1 and a(rⁿ − 1)/(r − 1) for r > 1.", "If r = 1, Sₙ = an."]
+  "bn": [
+   "অনুক্রম = নিয়মে সাজানো রাশি; ধারা = পদগুলোর যোগফল। পদসংখ্যা নির্দিষ্ট হলে সসীম, নাহলে অসীম।",
+   "সমান্তর ধারা: a_n = a + (n − ১)d এবং S_n = n ⁄ ২(a + p) = n ⁄ ২{২a + (n − ১)d}।",
+   "১ + ২ + … + n = n(n + ১) ⁄ ২; ১² + … + n² = n(n + ১)(২n + ১) ⁄ ৬; ১³ + … + n³ = {n(n + ১) ⁄ ২}²।",
+   "ঘনের সমষ্টি = স্বাভাবিক সংখ্যার সমষ্টির বর্গ — পাঠ্যবইয়ের বিশেষ দ্রষ্টব্য।",
+   "গুণোত্তর ধারা: a_n = ar^(n−১); r < ১ হলে S_n = a(১ − r^n) ⁄ (১ − r); r > ১ হলে S_n = a(r^n − ১) ⁄ (r − ১)।",
+   "r = ১ হলে S_n = an।"
+  ],
+  "en": [
+   "A sequence is a rule-ordered list of quantities; a series is their sum, finite or infinite.",
+   "AP: a_n = a + (n − 1)d and S_n = n ⁄ 2 (a + p) = n ⁄ 2 {2a + (n − 1)d}.",
+   "1 + 2 + … + n = n(n + 1) ⁄ 2; 1² + … + n² = n(n + 1)(2n + 1) ⁄ 6; 1³ + … + n³ = {n(n + 1) ⁄ 2}².",
+   "The sum of cubes equals the square of the sum of the naturals — the textbook's special note.",
+   "GP: a_n = ar^(n−1); S_n = a(1 − r^n) ⁄ (1 − r) for r < 1 and a(r^n − 1) ⁄ (r − 1) for r > 1.",
+   "When r = 1, S_n = an."
+  ]
+ },
+ "exercises": {
+  "bn": "এই ডেক অধ্যায় ১৩-এর ১৭টি পৃষ্ঠা (২৪৯–২৬৫) সম্পূর্ণ কভার করে: অনুক্রম ও ধারার ধারণা, সমান্তর ধারার n তম পদ ও সমষ্টির প্রতিপাদন, স্বাভাবিক সংখ্যার সমষ্টি, বর্গ ও ঘনের সমষ্টির প্রতিপাদন, গুণোত্তর ধারার n তম পদ ও সমষ্টি এবং r = ১ এর বিশেষ ক্ষেত্র। ৮টি উদাহরণ সম্পূর্ণ সমাধানসহ দেওয়া হয়েছে। অনুশীলনী ১৩.১ (পৃষ্ঠা ২৫৫–২৫৬, ২৪টি প্রশ্ন), ১৩.২ (পৃষ্ঠা ২৬৪, ১৭টি প্রশ্ন) ও নমুনা প্রশ্ন (পৃষ্ঠা ২৬৫) থেকে ৮টি প্রশ্ন সমাধান করা হয়েছে; বাকিগুলো ওই পৃষ্ঠাগুলো দেখে অনুশীলন করতে হবে।",
+  "en": "This deck covers all 17 pages of chapter 13 (249-265): sequences and series, the derivation of the nth term and sum of an AP, the sums of natural numbers, squares and cubes, the nth term and sum of a GP, and the case r = 1. Eight worked examples are given in full. Eight questions from Exercise 13.1 (pages 255-256, 24 questions), Exercise 13.2 (page 264, 17 questions) and the sample questions (page 265) are solved; the rest are to be practised from those pages."
  }
 }
