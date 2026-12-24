@@ -114,21 +114,18 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 07 — ব্যবহারিক জ্যামিতি / Practical Geometry
 
-* Textbook pages: 136–151 (16 pages), pages actually read: 6 (38%)
+* Textbook pages: 136–151 (16 pages), pages actually read: 16 (100%)
 
-* Items: 7         Concepts, 3 formulas, 3 theorems, 2 worked examples, 3 questions
+* Items: 12         Concepts, 6 formulas, 0 theorems, 4 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 137, 140, 142, 144, 145, 146, 147, 148, 149, 151
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH07-T01 (ত্রিভুজ অঙ্কন) has no concept carrying its own id prefix
-* note: CH07-T02 (চতুর্ভুজ ও বর্গক্ষেত্র অঙ্কন) has no concept carrying its own id prefix
-* note: CH07-T03 (অনুশীলনী ৭.১) has no concept carrying its own id prefix
+* note: CH07-T02 (চতুর্ভুজ, সামান্তরিক ও ট্রাপিজিয়াম অঙ্কন) has no concept carrying its own id prefix
+* note: CH07-T03 (অনুশীলনী ও নমুনা প্রশ্ন) has no concept carrying its own id prefix
 
 ### Chapter 08 — বৃত্ত / Circle
 
