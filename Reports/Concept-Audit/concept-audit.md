@@ -1,0 +1,149 @@
+# Concept completeness audit
+
+Chapters audited: 9. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
+
+`Concept completeness` is only PASS when every page of the chapter has been read. A chapter can pass traceability while failing completeness, and that distinction is the point of this report.
+
+### Chapter 01 — বাস্তব সংখ্যা / Real Numbers
+
+* Textbook pages: 1–20 (20 pages), pages actually read: 8 (40%)
+
+* Items: 20 concepts, 3 formulas, 1 theorems, 4 worked examples, 5 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH01-T03 (অমূলদ সংখ্যা প্রমাণ) has no concept carrying its own id prefix
+* note: CH01-T04 (দশমিক ভগ্নাংশ) has no concept carrying its own id prefix
+* note: CH01-T05 (আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তর) has no concept carrying its own id prefix
+
+### Chapter 02 — সেট ও ফাংশন / Sets and Functions
+
+* Textbook pages: 21–42 (22 pages), pages actually read: 9 (41%)
+
+* Items: 19 concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH02-T02 (সেটের প্রকারভেদ ও ভেনচিত্র) has no concept carrying its own id prefix
+* note: CH02-T03 (সেট প্রক্রিয়া ও শক্তি সেট) has no concept carrying its own id prefix
+* note: CH02-T04 (ক্রমজোড়, অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ) has no concept carrying its own id prefix
+
+### Chapter 03 — বীজগাণিতিক রাশি / Algebraic Expressions
+
+* Textbook pages: 43–74 (32 pages), pages actually read: 7 (22%)
+
+* Items: 12 concepts, 6 formulas, 1 theorems, 4 worked examples, 4 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH03-T02 (বর্গ সংবলিত সূত্রাবলি ও অনুসিদ্ধান্ত) has no concept carrying its own id prefix
+* note: CH03-T03 (ঘন সংবলিত সূত্রাবলি) has no concept carrying its own id prefix
+* note: CH03-T04 (সূত্রের প্রয়োগে মান নির্ণয় ও সরলীকরণ) has no concept carrying its own id prefix
+
+### Chapter 04 — সূচক ও লগারিদম / Exponents and Logarithms
+
+* Textbook pages: 75–92 (18 pages), pages actually read: 5 (28%)
+
+* Items: 13 concepts, 4 formulas, 1 theorems, 2 worked examples, 4 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH04-T02 (শূন্য, ঋণাত্মক ও ভগ্ন সূচক) has no concept carrying its own id prefix
+* note: CH04-T03 (লগারিদম ও তার সূত্রাবলি) has no concept carrying its own id prefix
+
+### Chapter 05 — এক চলকবিশিষ্ট সমীকরণ / Equations in One Variable
+
+* Textbook pages: 93–110 (18 pages), pages actually read: 7 (39%)
+
+* Items: 9 concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH05-T01 (এক চলকবিশিষ্ট সরল সমীকরণ) has no concept carrying its own id prefix
+* note: CH05-T02 (সমস্যা সমাধানে সরল সমীকরণ) has no concept carrying its own id prefix
+* note: CH05-T03 (এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ ও সমাধান) has no concept carrying its own id prefix
+* note: CH05-T04 (দ্বিঘাত সমীকরণের ব্যবহার) has no concept carrying its own id prefix
+
+### Chapter 11 — বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion
+
+* Textbook pages: 205–223 (19 pages), pages actually read: 6 (32%)
+
+* Items: 13 concepts, 8 formulas, 2 theorems, 2 worked examples, 5 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH11-T02 (সমানুপাত ও ক্রমিক সমানুপাতী) has no concept carrying its own id prefix
+* note: CH11-T03 (অনুপাতের রূপান্তর) has no concept carrying its own id prefix
+* note: CH11-T04 (k পদ্ধতি ও বীজগাণিতিক প্রয়োগ) has no concept carrying its own id prefix
+
+### Chapter 12 — দুই চলকবিশিষ্ট সরল সহসমীকরণ / Simple Simultaneous Equations in Two Variables
+
+* Textbook pages: 224–248 (25 pages), pages actually read: 6 (24%)
+
+* Items: 10 concepts, 4 formulas, 0 theorems, 3 worked examples, 5 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH12-T02 (প্রতিস্থাপন ও অপনয়ন পদ্ধতি) has no concept carrying its own id prefix
+* note: CH12-T03 (আড়গুণন পদ্ধতি) has no concept carrying its own id prefix
+* note: CH12-T04 (লেখিক পদ্ধতি) has no concept carrying its own id prefix
+
+### Chapter 13 — সসীম ধারা / Finite Series
+
+* Textbook pages: 249–265 (17 pages), pages actually read: 6 (35%)
+
+* Items: 12 concepts, 9 formulas, 0 theorems, 4 worked examples, 5 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH13-T02 (সমান্তর ধারা) has no concept carrying its own id prefix
+* note: CH13-T03 (স্বাভাবিক সংখ্যার সমষ্টি, বর্গ ও ঘন) has no concept carrying its own id prefix
+* note: CH13-T04 (গুণোত্তর ধারা) has no concept carrying its own id prefix
+
+### Chapter 17 — পরিসংখ্যান / Statistics
+
+* Textbook pages: 326–344 (19 pages), pages actually read: 4 (21%)
+
+* Items: 10 concepts, 4 formulas, 0 theorems, 3 worked examples, 3 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH17-T02 (চলক ও প্রকৃত সীমা) has no concept carrying its own id prefix
+* note: CH17-T03 (গণসংখ্যা বহুভুজ ও অজিভ রেখা) has no concept carrying its own id prefix
+* note: CH17-T04 (কেন্দ্রীয় প্রবণতা ও গাণিতিক গড়) has no concept carrying its own id prefix

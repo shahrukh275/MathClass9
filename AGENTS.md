@@ -56,3 +56,26 @@ draw superscripts, so do not "fix" a deck based on it alone).
 ## Known environment limits
 No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available;
 `unzip` is not (use `python -m zipfile` or `zipfile`).
+
+
+## Notes added after chapters 11–13 and 17
+
+* **Formula slides paginate by four.** A chapter with eight formulas used to
+  squash every card; `chapter_builder.py` now splits them into groups of four and
+  titles the later slides "(চলবে) / (continued)".
+* **Traceability covers every item type.** `build_all.py` writes rows for
+  concepts, formulas, theorems, examples and questions, and *merges* with the
+  existing CSV so `--chapters N` never wipes the other chapters.
+* **`Scripts/validation/audit_concepts.py`** is the gate that matters: it fails a
+  chapter when an item has no page in the chapter extent, one language missing, no
+  slide in either deck, or under 120 characters of text on that slide. Run it after
+  every build. It reports `completeness` separately from `traceability` so a
+  half-read chapter can never be called finished.
+* **`Tests/test_math.py`** checks the deck mathematics symbolically with SymPy
+  (identities, solutions, series sums). SymPy symbols are declared `positive=True`
+  by default there — use fresh unconstrained symbols when a solution can be
+  negative, or `solve` silently returns an empty list.
+* **Still unbuilt:** chapters 6–10 (geometry, needs a diagram engine) and 14–16
+  (ratio/similarity/symmetry, area theorems and constructions). The builder draws
+  no figures yet; adding labelled shapes (`MSO_SHAPE`, connectors, or inline SVG →
+  PNG) is the prerequisite for those chapters.

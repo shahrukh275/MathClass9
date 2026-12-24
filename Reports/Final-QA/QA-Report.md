@@ -142,3 +142,37 @@ python Scripts/validation/audit_duplicates.py
 ```
 
 All six exit 0 on the current tree.
+
+
+## Second build wave — chapters 11, 12, 13, 17
+
+Measured after rebuilding every deck and re-running all audits.
+
+| Check | Result |
+|---|---|
+| Decks | 18 (9 chapters × 2 languages) |
+| Text-bearing slides | 924 |
+| Bangla/English parity | PASS in all 9 chapters (63/56/50/47/48/54/49/54/41 each side) |
+| Overflowing text frames (`check_layout.py`) | 0 |
+| Structural problems (`validate_decks.py`) | 0 |
+| Hyperlinks: internal / external / broken | 2,952 / 924 / 0 |
+| Duplicate decks | 0 (18 checked, 0 naming problems) |
+| Traceability rows | 486 (concepts, formulas, theorems, examples, questions — both decks) |
+| Concept audit, traceability | PASS in all 9 chapters |
+| Concept audit, completeness | FAIL in all 9 chapters — 58 of 190 chapter pages read (31%) |
+| Symbolic checks (`Tests/test_math.py`) | 14/14 PASS |
+| Rendering in real PowerPoint | NOT TESTED (no office suite in this environment) |
+| Animations | NOT TESTED (none added) |
+
+Two defects found by these new checks and fixed in the generator:
+
+* **Traceability omitted formulas, theorems and worked examples.** The audit
+  reported them as "slide reference missing" for every chapter. Fixed by
+  recording their slide indices and emitting rows for them.
+* **A partial build erased the traceability CSV.** `build_all.py --chapters 13`
+  rewrote `Data/traceability.csv` with only chapter 13's rows. Fixed by merging
+  rows for chapters that were not rebuilt.
+
+Also fixed: formula slides overflowed their cards when a chapter had more than
+five formulas (chapter 11 has eight); formulas now paginate four to a slide, and
+the long Bengali cover title of chapter 11 now sizes itself to fit.

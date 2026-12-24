@@ -1,0 +1,877 @@
+{
+ "chapter": 12,
+ "title": {
+  "bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণ",
+  "en": "Simple Simultaneous Equations in Two Variables"
+ },
+ "book_pages": [
+  224,
+  248
+ ],
+ "pages_inspected": [
+  224,
+  225,
+  227,
+  230,
+  233,
+  236
+ ],
+ "coverage": {
+  "pages_total": 25,
+  "inspected": 6,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH12-T01",
+   "bn": "সহসমীকরণের ধারণা ও সমাধানের যোগ্যতা",
+   "en": "Simultaneous Equations and Solvability",
+   "pages": [
+    224,
+    227
+   ]
+  },
+  {
+   "id": "CH12-T02",
+   "bn": "প্রতিস্থাপন ও অপনয়ন পদ্ধতি",
+   "en": "Substitution and Elimination Methods",
+   "pages": [
+    230,
+    230
+   ]
+  },
+  {
+   "id": "CH12-T03",
+   "bn": "আড়গুণন পদ্ধতি",
+   "en": "Cross-multiplication Method",
+   "pages": [
+    233,
+    233
+   ]
+  },
+  {
+   "id": "CH12-T04",
+   "bn": "লেখিক পদ্ধতি",
+   "en": "Graphical Method",
+   "pages": [
+    236,
+    236
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "দুই চলকবিশিষ্ট সরল সহসমীকরণের সঙ্গতি যাচাই করতে পারবে।",
+   "দুই চলকবিশিষ্ট দুইটি সমীকরণের পরস্পর নির্ভরশীলতা যাচাই করতে পারবে।",
+   "সমাধানের আড়গুণন পদ্ধতি ব্যাখ্যা করতে পারবে।",
+   "বাস্তবিক গাণিতিক সমস্যার সহসমীকরণ গঠন করে সমাধান করতে পারবে।",
+   "লেখচিত্রের সাহায্যে দুই চলকবিশিষ্ট সরল সহসমীকরণ সমাধান করতে পারবে।"
+  ],
+  "en": [
+   "Test whether simultaneous equations in two variables are consistent.",
+   "Test whether two equations are mutually dependent.",
+   "Explain the cross-multiplication method of solution.",
+   "Form and solve simultaneous equations for real problems.",
+   "Solve simultaneous equations with the help of a graph."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "এক চলকবিশিষ্ট সরল সমীকরণের সমাধান।",
+   "সরল সমীকরণ প্রতিস্থাপন ও অপনয়ন পদ্ধতি (অষ্টম শ্রেণি)।",
+   "স্থানাঙ্ক জ্যামিতির প্রাথমিক ধারণা ও সরলরেখা আঁকা।"
+  ],
+  "en": [
+   "Solving linear equations in one variable.",
+   "Substitution and elimination (Class 8).",
+   "Basic coordinate geometry and drawing a straight line."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH12-CON001",
+   "kind": "definition",
+   "page": 224,
+   "title": {
+    "bn": "সরল সহসমীকরণ",
+    "en": "Simple simultaneous equations"
+   },
+   "body": {
+    "bn": "সরল সহসমীকরণ বলতে দুই চলকবিশিষ্ট দুইটি সরল সমীকরণকে বোঝায় যখন এদের একত্রে উপস্থাপন করা হয় এবং চলক দুইটি একই বৈশিষ্ট্যের হয়। আবার এরূপ দুইটি সমীকরণকে একত্রে সরল সমীকরণজোটও বলা হয়। যেমন 2x + y = 12 একটি দুই চলকবিশিষ্ট সরল সমীকরণ; এর সাথে x − y = 3 একত্রে নিলে একটি সমীকরণজোট পাওয়া যায়।",
+    "en": "Simple simultaneous equations means two linear equations in two variables presented together, with both variables having the same meaning in each. Such a pair is also called a system. For example 2x + y = 12 is a linear equation in two variables; taken together with x − y = 3 it forms a system."
+   }
+  },
+  {
+   "id": "CH12-CON002",
+   "kind": "property",
+   "page": 225,
+   "title": {
+    "bn": "একটি সমীকরণের অসংখ্য সমাধান",
+    "en": "One equation has infinitely many solutions"
+   },
+   "body": {
+    "bn": "একটি দুই চলকবিশিষ্ট সরল সমীকরণের অসংখ্য সমাধান আছে। যেমন 2x + y = 12 এর কয়েকটি সমাধান (−2, 16), (0, 12), (3, 6), (5, 2); প্রতিটিতে বসালে বামপক্ষ ও ডানপক্ষ 12 এর সমান হয়। তেমনি x − y = 3 এর সমাধান (−2, −5), (0, −3), (3, 0), (5, 2)।",
+    "en": "A linear equation in two variables has infinitely many solutions. For 2x + y = 12 some solutions are (−2, 16), (0, 12), (3, 6), (5, 2), and each makes both sides equal 12. Likewise x − y = 3 has (−2, −5), (0, −3), (3, 0), (5, 2)."
+   }
+  },
+  {
+   "id": "CH12-CON003",
+   "kind": "definition",
+   "page": 225,
+   "title": {
+    "bn": "সহসমীকরণের সমাধান",
+    "en": "Solution of a system"
+   },
+   "body": {
+    "bn": "আলোচ্য সমীকরণ দুইটিকে একত্রে জোট হিসেবে ধরলে যে মান দুইটি দ্বারা উভয় সমীকরণ একসাথে সিদ্ধ হয়, তাই সমীকরণজোটের সমাধান। উপরের উদাহরণে কেবল (5, 2) দ্বারাই উভয় সমীকরণ যুগপৎ সিদ্ধ হয়; অন্য কোনো মান দ্বারা উভয় সমীকরণ একসাথে সিদ্ধ হবে না। ∴ সমাধান (x, y) = (5, 2)।",
+    "en": "Taking the two equations as one system, the pair of values that satisfies both equations together is the solution of the system. In the example only (5, 2) satisfies both at once; no other pair satisfies both. ∴ the solution is (x, y) = (5, 2)."
+   }
+  },
+  {
+   "id": "CH12-CON004",
+   "kind": "rule",
+   "page": 225,
+   "title": {
+    "bn": "সঙ্গত ও পরস্পর অনির্ভরশীল সমীকরণজোট",
+    "en": "Consistent and independent system"
+   },
+   "body": {
+    "bn": "x ও y এর সহগের তুলনা করে (সহগের অনুপাত নিয়ে) পাওয়া যায় 2/2 ≠ 1/(−1); তাই একটি সমীকরণকে অন্যটির মাধ্যমে প্রকাশ করা যায় না। এ জন্য এরূপ সমীকরণজোটকে পরস্পর অনির্ভরশীল (independent) বলা হয়, এবং এর একটি মাত্র (অন্য) সমাধান পাওয়া যায়। এরূপ সমীকরণজোটকে সমঞ্জস্য (consistent) বলা হয়।",
+    "en": "Comparing the coefficients of x and y gives 2/2 ≠ 1/(−1), so one equation cannot be obtained from the other. Such a system is called independent, it has exactly one (distinct) solution, and the system is called consistent."
+   }
+  },
+  {
+   "id": "CH12-CON005",
+   "kind": "rule",
+   "page": 227,
+   "title": {
+    "bn": "তিনটি ক্ষেত্রের সারণি",
+    "en": "The three cases"
+   },
+   "body": {
+    "bn": "a₁x + b₁y = c₁ ও a₂x + b₂y = c₂ সমীকরণজোটে: (i) a₁/a₂ ≠ b₁/b₂ হলে সমঞ্জস্য ও পরস্পর অনির্ভরশীল, সমাধান একটি; (ii) a₁/a₂ = b₁/b₂ = c₁/c₂ হলে সমঞ্জস্য ও পরস্পর নির্ভরশীল, সমাধান অসংখ্য; (iii) a₁/a₂ = b₁/b₂ ≠ c₁/c₂ হলে অসমঞ্জস্য ও পরস্পর অনির্ভরশীল, সমাধান নেই।",
+    "en": "For the system a₁x + b₁y = c₁ and a₂x + b₂y = c₂: (i) if a₁/a₂ ≠ b₁/b₂ it is consistent and independent with one solution; (ii) if a₁/a₂ = b₁/b₂ = c₁/c₂ it is consistent and dependent with infinitely many solutions; (iii) if a₁/a₂ = b₁/b₂ ≠ c₁/c₂ it is inconsistent and independent with no solution."
+   }
+  },
+  {
+   "id": "CH12-CON006",
+   "kind": "rule",
+   "page": 227,
+   "title": {
+    "bn": "ধ্রুবক পদ না থাকার বিশেষ ক্ষেত্র",
+    "en": "The special case c₁ = c₂ = 0"
+   },
+   "body": {
+    "bn": "যদি কোনো সমীকরণজোটে উভয় সমীকরণে ধ্রুবক পদ না থাকে, অর্থাৎ c₁ = c₂ = 0 হয়, তবে ছকের (i) অনুযায়ী a₁/a₂ ≠ b₁/b₂ হলে জোটটি সর্বদা সমঞ্জস্য ও পরস্পর অনির্ভরশীল — একটিমাত্র (অন্য) সমাধান থাকে; (ii) অনুযায়ী a₁/a₂ = b₁/b₂ হলে জোটটি সমঞ্জস্য ও পরস্পর নির্ভরশীল — অসংখ্য সমাধান থাকে।",
+    "en": "If neither equation has a constant term, that is c₁ = c₂ = 0, then by row (i) of the table a₁/a₂ ≠ b₁/b₂ gives a consistent, independent system with one distinct solution; by row (ii) a₁/a₂ = b₁/b₂ gives a consistent, dependent system with infinitely many solutions."
+   }
+  },
+  {
+   "id": "CH12-CON007",
+   "kind": "method",
+   "page": 230,
+   "title": {
+    "bn": "প্রতিস্থাপন পদ্ধতি (Substitution method)",
+    "en": "Substitution method"
+   },
+   "body": {
+    "bn": "সুবিধামত একটি সমীকরণ থেকে একটি চলকের মান অপর চলকের মাধ্যমে প্রকাশ করে প্রাপ্ত মান অপর সমীকরণে বসালে এক চলকবিশিষ্ট সমীকরণ পাওয়া যায়। অতঃপর সমীকরণটি সমাধান করে চলকটির মান পাওয়া যায়। এই মান প্রদত্ত সমীকরণের যে কোনোোটিতে বসানো যেতে পারে। তবে যেখানে একটি চলককে অপর চলকের মাধ্যমে প্রকাশ করা হয়েছে সেখানেই বসালে সমাধান সহজ হয়।",
+    "en": "Express one variable from the more convenient equation in terms of the other, substitute it into the remaining equation to get an equation in one variable, solve it, then use that value in either original equation — preferably the one where the variable was already expressed."
+   }
+  },
+  {
+   "id": "CH12-CON008",
+   "kind": "method",
+   "page": 230,
+   "title": {
+    "bn": "অপনয়ন পদ্ধতি (Elimination method)",
+    "en": "Elimination method"
+   },
+   "body": {
+    "bn": "সুবিধামত একটি সমীকরণকে বা উভয় সমীকরণকে এরূপ সংখ্যা দিয়ে গুণ করতে হবে যেন গুণনের পর উভয় সমীকরণের যেকোনো একটি চলকের সহগ পরস্পর সমান (কিন্তু বিপরীত চিহ্নবিশিষ্ট হয়, যাতে যোগ করলে চলকটি বাদ পড়ে) — তখন যোগ বা বিয়োগ করে একটি চলক অপনয়ন করা যায়।",
+    "en": "Multiply one or both equations by suitable numbers so that the coefficients of one variable become equal in magnitude, then add or subtract to eliminate that variable."
+   }
+  },
+  {
+   "id": "CH12-CON009",
+   "kind": "method",
+   "page": 233,
+   "title": {
+    "bn": "আড়গুণন পদ্ধতি (Cross-multiplication method)",
+    "en": "Cross-multiplication method"
+   },
+   "body": {
+    "bn": "a₁x + b₁y + c₁ = 0 এবং a₂x + b₂y + c₂ = 0 সমীকরণদ্বয়ে আড়গুণন পদ্ধতিতে সরাসরি x ও y এর মান পাওয়া যায়। সহগগুলোকে নির্দিষ্ট ক্রমে সাজিয়ে x, y ও 1 এর নিচে ক্রম অনুযায়ী গুণফলের পার্থক্য বসানো হয়; এতে ভাগ করে সরাসরি মান পাওয়া যায় — কোনো চলক আলাদা করে প্রকাশ করতে হয় না।",
+    "en": "For a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0, the cross-multiplication method gives x and y directly: arrange the coefficients in order and place the differences of cross products under x, y and 1, then divide. Neither variable has to be expressed separately."
+   }
+  },
+  {
+   "id": "CH12-CON010",
+   "kind": "method",
+   "page": 236,
+   "title": {
+    "bn": "লেখিক পদ্ধতি (Graphical method)",
+    "en": "Graphical method"
+   },
+   "body": {
+    "bn": "দুই চলকবিশিষ্ট একটি সরল সমীকরণে বিদ্যমান চলক x ও y এর সম্পর্ককে চিত্রের সাহায্যে প্রকাশ করা যায়। এই চিত্রকে ঐ সম্পর্কের লেখচিত্র বলা হয়। এ জাতীয় সমীকরণের লেখচিত্রে অসংখ্য বিন্দু থাকে; এরূপ কয়েকটি বিন্দু স্থাপন করে এদের পরস্পর সংযুক্ত করলেই লেখচিত্র পাওয়া যায়। সরল সহসমীকরণের প্রত্যেকটির অসংখ্য সমাধান রয়েছে; প্রত্যেকটি সমীকরণের লেখ একটি সরলরেখা; সরলরেখার প্রত্যেকটি বিন্দুর স্থানাঙ্ক সমীকরণটিকে সিদ্ধ করে। কোনো লেখ নির্দিষ্ট করতে দুই বা ততোধিক বিন্দু আবশ্যক।",
+    "en": "The relation between the variables x and y of a linear equation in two variables can be shown by a figure called its graph. Such a graph has infinitely many points; plotting a few of them and joining them gives the graph. Each equation of a simultaneous system has infinitely many solutions, each equation's graph is a straight line, and every point on the line satisfies the equation. Two or more points are needed to fix a line."
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH12-F001",
+   "page": 233,
+   "label": {
+    "bn": "আড়গুণন সূত্র",
+    "en": "Cross-multiplication formula"
+   },
+   "expr": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+   "note": {
+    "bn": "শর্ত: a₁b₂ − a₂b₁ ≠ 0, নাহলে একটি মাত্র সমাধান পাওয়া যাবে না।",
+    "en": "Requires a₁b₂ − a₂b₁ ≠ 0, otherwise there is no single solution."
+   }
+  },
+  {
+   "id": "CH12-F002",
+   "page": 227,
+   "label": {
+    "bn": "সঙ্গতি যাচাই (এক সমাধান)",
+    "en": "Test for one solution"
+   },
+   "expr": "a₁/a₂ ≠ b₁/b₂  ⟹  সমঞ্জস্য, অনির্ভরশীল, একটিমাত্র সমাধান",
+   "note": {
+    "bn": "সহগের অনুপাত অসমান হলে রেখা দুইটি ছেদ করে।",
+    "en": "Unequal ratios: the lines intersect once."
+   }
+  },
+  {
+   "id": "CH12-F003",
+   "page": 227,
+   "label": {
+    "bn": "সঙ্গতি যাচাই (অসংখ্য সমাধান)",
+    "en": "Test for infinitely many solutions"
+   },
+   "expr": "a₁/a₂ = b₁/b₂ = c₁/c₂  ⟹  সমঞ্জস্য, নির্ভরশীল, অসংখ্য সমাধান",
+   "note": {
+    "bn": "রেখা দুইটি একই — একটি অন্যটির উপর পড়ে।",
+    "en": "The two lines coincide."
+   }
+  },
+  {
+   "id": "CH12-F004",
+   "page": 227,
+   "label": {
+    "bn": "সঙ্গতি যাচাই (সমাধান নেই)",
+    "en": "Test for no solution"
+   },
+   "expr": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂  ⟹  অসমঞ্জস্য, সমাধান নেই",
+   "note": {
+    "bn": "রেখা দুইটি সমান্তরাল, কখনো মেলে না।",
+    "en": "The lines are parallel and never meet."
+   }
+  }
+ ],
+ "theorems": [],
+ "examples": [
+  {
+   "id": "CH12-EX001",
+   "page": 227,
+   "source": {
+    "bn": "উদাহরণ ১ (ক)",
+    "en": "Example 1(ka)"
+   },
+   "problem": {
+    "bn": "সমীকরণজোট x + 3y = 1, 2x + 6y = 2 সমঞ্জস্য/অসমঞ্জস্য, নির্ভরশীল/অনির্ভরশীল কিনা ব্যাখ্যা করে সমাধানের সংখ্যা নির্ণয় কর।",
+    "en": "For the system x + 3y = 1, 2x + 6y = 2, say whether it is consistent, dependent, and how many solutions it has."
+   },
+   "steps": {
+    "bn": [
+     "x এর সহগের অনুপাত = 1/2",
+     "y এর সহগের অনুপাত = 3/6 = 1/2",
+     "ধ্রুবক পদের অনুপাত = 1/2",
+     "∴ 1/2 = 3/6 = 1/2",
+     "অতএব, সমীকরণজোটটি সমঞ্জস্য ও পরস্পর নির্ভরশীল; সমীকরণজোটের অসংখ্য সমাধান আছে"
+    ],
+    "en": [
+     "Ratio of the x-coefficients = 1/2",
+     "Ratio of the y-coefficients = 3/6 = 1/2",
+     "Ratio of the constants = 1/2",
+     "∴ 1/2 = 3/6 = 1/2",
+     "So the system is consistent and dependent, with infinitely many solutions"
+    ]
+   },
+   "answer": {
+    "bn": "সমঞ্জস্য, নির্ভরশীল, অসংখ্য সমাধান",
+    "en": "Consistent, dependent, infinitely many solutions"
+   }
+  },
+  {
+   "id": "CH12-EX002",
+   "page": 230,
+   "source": {
+    "bn": "উদাহরণ ৩",
+    "en": "Example 3"
+   },
+   "problem": {
+    "bn": "অপনয়ন পদ্ধতিতে সমাধান করো: 2x + y = 8, 3x − 2y = 5",
+    "en": "Solve by elimination: 2x + y = 8, 3x − 2y = 5"
+   },
+   "steps": {
+    "bn": [
+     "2x + y = 8 … (1) এবং 3x − 2y = 5 … (2)",
+     "(1) এর উভয়পক্ষকে 2 দ্বারা গুণ করে, 4x + 2y = 16 … (3)",
+     "(2) ও (3) যোগ করে পাই, 7x = 21 ⟹ x = 3",
+     "x এর মান (1) এ বসিয়ে, 2 × 3 + y = 8 ⟹ y = 2",
+     "∴ সমাধান (x, y) = (3, 2)"
+    ],
+    "en": [
+     "2x + y = 8 … (1) and 3x − 2y = 5 … (2)",
+     "Multiply (1) by 2: 4x + 2y = 16 … (3)",
+     "Add (2) and (3): 7x = 21 ⟹ x = 3",
+     "Put x in (1): 2 × 3 + y = 8 ⟹ y = 2",
+     "∴ (x, y) = (3, 2)"
+    ]
+   },
+   "answer": {
+    "bn": "(3, 2)",
+    "en": "(3, 2)"
+   }
+  },
+  {
+   "id": "CH12-EX003",
+   "page": 233,
+   "source": {
+    "bn": "উদাহরণ ৫",
+    "en": "Example 5"
+   },
+   "problem": {
+    "bn": "আড়গুণন পদ্ধতিতে সমাধান করো: 3x − 4y = 0, 2x − 3y = −1",
+    "en": "Solve by cross multiplication: 3x − 4y = 0, 2x − 3y = −1"
+   },
+   "steps": {
+    "bn": [
+     "সমীকরণদ্বয়কে 3x − 4y + 0 = 0 এবং 2x − 3y + 1 = 0 আকারে লেখা হয়",
+     "∴ a₁ = 3, b₁ = −4, c₁ = 0; a₂ = 2, b₂ = −3, c₂ = 1",
+     "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+     "x/((−4)(1) − (−3)(0)) = y/((0)(2) − (1)(3)) = 1/(3(−3) − 2(−4))",
+     "∴ x/(−4) = y/(−3) = 1/(−1)",
+     "∴ x = 4, y = 3"
+    ],
+    "en": [
+     "Write the equations as 3x − 4y + 0 = 0 and 2x − 3y + 1 = 0",
+     "∴ a₁ = 3, b₁ = −4, c₁ = 0; a₂ = 2, b₂ = −3, c₂ = 1",
+     "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+     "x/((−4)(1) − (−3)(0)) = y/((0)(2) − (1)(3)) = 1/(3(−3) − 2(−4))",
+     "∴ x/(−4) = y/(−3) = 1/(−1)",
+     "∴ x = 4, y = 3"
+    ]
+   },
+   "answer": {
+    "bn": "(4, 3)",
+    "en": "(4, 3)"
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "সমীকরণ দুটিকে ax + by + c = 0 আকারে না এনে আড়গুণন সূত্রে সহগ বসানো — c এর চিহ্ন ভুল হয়।",
+   "অপনয়নে গুণ করার পর যোগ/বিয়োগের নিয়ম না মিলিয়ে চলক বাদ না দেওয়া।",
+   "একটি সমীকরণের সমাধানকে সহসমীকরণের সমাধান ভেবে ফেলা — উভয় সমীকরণে বসিয়ে যাচাই করতে হবে।",
+   "a₁/a₂ = b₁/b₂ = c₁/c₂ ক্ষেত্রে 'সমাধান নেই' লেখা — আসলে অসংখ্য সমাধান।",
+   "লেখচিত্র আঁকতে একটিমাত্র বিন্দু ব্যবহার করা — সরলরেখার জন্য দুইটি বিন্দু দরকার।"
+  ],
+  "en": [
+   "Putting coefficients into the cross-multiplication formula before writing both equations as ax + by + c = 0, which spoils the sign of c.",
+   "Not arranging signs so that a variable actually cancels in elimination.",
+   "Treating a solution of one equation as the solution of the system — it must satisfy both.",
+   "Writing 'no solution' in the a₁/a₂ = b₁/b₂ = c₁/c₂ case, which in fact has infinitely many.",
+   "Using a single point to draw a line — two points are needed."
+  ]
+ },
+ "concept_check": [
+  {
+   "q": {
+    "bn": "2x + y = 12 ও x − y = 3 এর সমাধান কত?",
+    "en": "Solve 2x + y = 12 and x − y = 3."
+   },
+   "a": {
+    "bn": "(5, 2)",
+    "en": "(5, 2)"
+   }
+  },
+  {
+   "q": {
+    "bn": "a₁/a₂ = b₁/b₂ = c₁/c₂ হলে সমাধান কয়টি?",
+    "en": "How many solutions when a₁/a₂ = b₁/b₂ = c₁/c₂?"
+   },
+   "a": {
+    "bn": "অসংখ্য",
+    "en": "infinitely many"
+   }
+  },
+  {
+   "q": {
+    "bn": "লেখচিত্র আঁকতে ন্যূনতম কয়টি বিন্দু লাগে?",
+    "en": "How many points are needed to draw the graph?"
+   },
+   "a": {
+    "bn": "দুইটি",
+    "en": "two"
+   }
+  }
+ ],
+ "exercises": {
+  "bn": "অনুশীলনী ১২.১ (সঙ্গতি যাচাই) ও ১২.২ (প্রতিস্থাপন ১–৩, অপনয়ন ৪–৬, আড়গুণন ৭–১৫), পাঠ্যপুস্তক পৃষ্ঠা ২২৪–২৪৮। এই ডেকে পৃষ্ঠা ২২৪–২৩৬ ব্যবহৃত; শব্দ সমস্যা ও অনুশীলনীর বাকি অংশ এখনো যুক্ত হয়নি।",
+  "en": "Exercises 12.1 (consistency) and 12.2 (substitution 1–3, elimination 4–6, cross multiplication 7–15), textbook pages 224–248. This deck uses pages 224–236; the word problems and the rest of the exercises are not yet included."
+ },
+ "questions": [
+  {
+   "id": "CH12-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১২.২, প্রশ্ন ১ (পৃষ্ঠা ২৩৬)",
+     "en": "Exercise 12.2, question 1 (page 236)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH12-CON007"
+   ],
+   "text": {
+    "bn": "প্রতিস্থাপন পদ্ধতিতে সমাধান করো: 7x − 3y = 31, 9x − 5y = 41",
+    "en": "Solve by substitution: 7x − 3y = 31, 9x − 5y = 41"
+   },
+   "solution": {
+    "given": {
+     "bn": "7x − 3y = 31 … (1), 9x − 5y = 41 … (2)",
+     "en": "7x − 3y = 31 … (1), 9x − 5y = 41 … (2)"
+    },
+    "required": {
+     "bn": "x ও y এর মান",
+     "en": "the values of x and y"
+    },
+    "concept": {
+     "bn": "এক সমীকরণ থেকে এক চলক অপরটির মাধ্যমে প্রকাশ করে বসানো।",
+     "en": "Express one variable through the other and substitute."
+    },
+    "formula": {
+     "bn": "y = (7x − 31)/3",
+     "en": "y = (7x − 31)/3"
+    },
+    "steps": {
+     "bn": [
+      "(1) থেকে, 3y = 7x − 31 ⟹ y = (7x − 31)/3",
+      "(2) এ বসিয়ে, 9x − 5(7x − 31)/3 = 41",
+      "উভয়পক্ষকে 3 দ্বারা গুণ করে, 27x − 35x + 155 = 123",
+      "⟹ −8x = −32 ⟹ x = 4",
+      "y = (7 × 4 − 31)/3 = (28 − 31)/3 = −1",
+      "∴ (x, y) = (4, −1)"
+     ],
+     "en": [
+      "From (1): 3y = 7x − 31 ⟹ y = (7x − 31)/3",
+      "Substitute in (2): 9x − 5(7x − 31)/3 = 41",
+      "Multiply by 3: 27x − 35x + 155 = 123",
+      "⟹ −8x = −32 ⟹ x = 4",
+      "y = (7 × 4 − 31)/3 = −1",
+      "∴ (x, y) = (4, −1)"
+     ]
+    },
+    "answer": {
+     "bn": "(4, −1)",
+     "en": "(4, −1)"
+    },
+    "check": {
+     "bn": "9(4) − 5(−1) = 36 + 5 = 41 ✓",
+     "en": "9(4) − 5(−1) = 36 + 5 = 41 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অপনয়ন পদ্ধতি",
+      "en": "Alternative: elimination"
+     },
+     "steps": {
+      "bn": [
+       "(1) কে 5 দিয়ে ও (2) কে 3 দিয়ে গুণ করে, 35x − 15y = 155 এবং 27x − 15y = 123",
+       "বিয়োগ করে, 8x = 32 ⟹ x = 4",
+       "(1) এ বসিয়ে, 28 − 3y = 31 ⟹ y = −1"
+      ],
+      "en": [
+       "(1) × 5 and (2) × 3: 35x − 15y = 155 and 27x − 15y = 123",
+       "Subtracting: 8x = 32 ⟹ x = 4",
+       "In (1): 28 − 3y = 31 ⟹ y = −1"
+      ]
+     },
+     "answer": {
+      "bn": "(4, −1)",
+      "en": "(4, −1)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0002",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৩ (পৃষ্ঠা ২৩০)",
+     "en": "Example 3 (page 230)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH12-CON008"
+   ],
+   "text": {
+    "bn": "অপনয়ন পদ্ধতিতে সমাধান করো: 2x + y = 8, 3x − 2y = 5",
+    "en": "Solve by elimination: 2x + y = 8, 3x − 2y = 5"
+   },
+   "solution": {
+    "given": {
+     "bn": "2x + y = 8 … (1), 3x − 2y = 5 … (2)",
+     "en": "2x + y = 8 … (1), 3x − 2y = 5 … (2)"
+    },
+    "required": {
+     "bn": "সমাধান (x, y)",
+     "en": "the solution (x, y)"
+    },
+    "concept": {
+     "bn": "y এর সহগ সমান (বিপরীত চিহ্ন) করে যোগ করে y অপনয়ন।",
+     "en": "Make the y-coefficients opposite in sign, then add to eliminate y."
+    },
+    "formula": {
+     "bn": "(1) × 2 ⟹ 4x + 2y = 16",
+     "en": "(1) × 2 ⟹ 4x + 2y = 16"
+    },
+    "steps": {
+     "bn": [
+      "(1) × 2: 4x + 2y = 16 … (3)",
+      "(2) + (3): 7x = 21 ⟹ x = 3",
+      "(1) এ বসিয়ে: 6 + y = 8 ⟹ y = 2",
+      "∴ (x, y) = (3, 2)"
+     ],
+     "en": [
+      "(1) × 2: 4x + 2y = 16 … (3)",
+      "(2) + (3): 7x = 21 ⟹ x = 3",
+      "In (1): 6 + y = 8 ⟹ y = 2",
+      "∴ (x, y) = (3, 2)"
+     ]
+    },
+    "answer": {
+     "bn": "(3, 2)",
+     "en": "(3, 2)"
+    },
+    "check": {
+     "bn": "3(3) − 2(2) = 9 − 4 = 5 ✓",
+     "en": "3(3) − 2(2) = 9 − 4 = 5 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x অপনয়ন করে y আগে",
+      "en": "Alternative: eliminate x first"
+     },
+     "steps": {
+      "bn": [
+       "(1) × 3: 6x + 3y = 24; (2) × 2: 6x − 4y = 10",
+       "বিয়োগ করে, 7y = 14 ⟹ y = 2",
+       "y = 2 বসিয়ে, 2x + 2 = 8 ⟹ x = 3"
+      ],
+      "en": [
+       "(1) × 3: 6x + 3y = 24; (2) × 2: 6x − 4y = 10",
+       "Subtracting: 7y = 14 ⟹ y = 2",
+       "Then 2x + 2 = 8 ⟹ x = 3"
+      ]
+     },
+     "answer": {
+      "bn": "(3, 2)",
+      "en": "(3, 2)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৫ (পৃষ্ঠা ২৩৩)",
+     "en": "Example 5 (page 233)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH12-CON009",
+    "CH12-F001"
+   ],
+   "text": {
+    "bn": "আড়গুণন পদ্ধতিতে সমাধান করো: 3x − 4y = 0, 2x − 3y = −1",
+    "en": "Solve by cross multiplication: 3x − 4y = 0, 2x − 3y = −1"
+   },
+   "solution": {
+    "given": {
+     "bn": "3x − 4y = 0, 2x − 3y = −1",
+     "en": "3x − 4y = 0, 2x − 3y = −1"
+    },
+    "required": {
+     "bn": "সমাধান (x, y)",
+     "en": "the solution (x, y)"
+    },
+    "concept": {
+     "bn": "উভয় সমীকরণকে = 0 আকারে এনে সূত্র প্রয়োগ।",
+     "en": "Write both as ... = 0, then apply the formula."
+    },
+    "formula": {
+     "bn": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+     "en": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)"
+    },
+    "steps": {
+     "bn": [
+      "3x − 4y + 0 = 0 ⟹ a₁ = 3, b₁ = −4, c₁ = 0",
+      "2x − 3y + 1 = 0 ⟹ a₂ = 2, b₂ = −3, c₂ = 1",
+      "b₁c₂ − b₂c₁ = (−4)(1) − (−3)(0) = −4",
+      "c₁a₂ − c₂a₁ = (0)(2) − (1)(3) = −3",
+      "a₁b₂ − a₂b₁ = (3)(−3) − (2)(−4) = −9 + 8 = −1",
+      "∴ x/(−4) = y/(−3) = 1/(−1) ⟹ x = 4, y = 3"
+     ],
+     "en": [
+      "3x − 4y + 0 = 0 ⟹ a₁ = 3, b₁ = −4, c₁ = 0",
+      "2x − 3y + 1 = 0 ⟹ a₂ = 2, b₂ = −3, c₂ = 1",
+      "b₁c₂ − b₂c₁ = (−4)(1) − (−3)(0) = −4",
+      "c₁a₂ − c₂a₁ = (0)(2) − (1)(3) = −3",
+      "a₁b₂ − a₂b₁ = (3)(−3) − (2)(−4) = −1",
+      "∴ x/(−4) = y/(−3) = 1/(−1) ⟹ x = 4, y = 3"
+     ]
+    },
+    "answer": {
+     "bn": "(4, 3)",
+     "en": "(4, 3)"
+    },
+    "check": {
+     "bn": "3(4) − 4(3) = 0 ✓ ; 2(4) − 3(3) = −1 ✓",
+     "en": "3(4) − 4(3) = 0 ✓; 2(4) − 3(3) = −1 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিস্থাপন",
+      "en": "Alternative: substitution"
+     },
+     "steps": {
+      "bn": [
+       "প্রথম থেকে, y = 3x/4",
+       "দ্বিতীতে বসিয়ে, 2x − 9x/4 = −1 ⟹ (8x − 9x)/4 = −1 ⟹ x = 4",
+       "∴ y = 3"
+      ],
+      "en": [
+       "From the first, y = 3x/4",
+       "Substituting: 2x − 9x/4 = −1 ⟹ x = 4",
+       "∴ y = 3"
+      ]
+     },
+     "answer": {
+      "bn": "(4, 3)",
+      "en": "(4, 3)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0004",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ১ (ক) (পৃষ্ঠা ২২৭)",
+     "en": "Example 1(ka) (page 227)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH12-CON005",
+    "CH12-CON004"
+   ],
+   "text": {
+    "bn": "x + 3y = 1 এবং 2x + 6y = 2 সমীকরণজোট সমঞ্জস্য/অসমঞ্জস্য, নির্ভরশীল/অনির্ভরশীল কিনা ব্যাখ্যা করে সমাধানের সংখ্যা নির্ণয় কর।",
+    "en": "Explain whether x + 3y = 1 and 2x + 6y = 2 are consistent, dependent, and find the number of solutions."
+   },
+   "solution": {
+    "given": {
+     "bn": "x + 3y = 1, 2x + 6y = 2",
+     "en": "x + 3y = 1, 2x + 6y = 2"
+    },
+    "required": {
+     "bn": "সঙ্গতি ও সমাধানের সংখ্যা",
+     "en": "consistency and number of solutions"
+    },
+    "concept": {
+     "bn": "সহগ ও ধ্রুবকের অনুপাত তুলনা।",
+     "en": "Compare the ratios of coefficients and constants."
+    },
+    "formula": {
+     "bn": "a₁/a₂ : b₁/b₂ : c₁/c₂",
+     "en": "a₁/a₂ : b₁/b₂ : c₁/c₂"
+    },
+    "steps": {
+     "bn": [
+      "x এর সহগের অনুপাত = 1/2",
+      "y এর সহগের অনুপাত = 3/6 = 1/2",
+      "ধ্রুবক পদের অনুপাত = 1/2",
+      "∴ 1/2 = 3/6 = 1/2, অর্থাৎ a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "∴ জোটটি সমঞ্জস্য ও পরস্পর নির্ভরশীল; সমাধান অসংখ্য"
+     ],
+     "en": [
+      "Ratio of x-coefficients = 1/2",
+      "Ratio of y-coefficients = 3/6 = 1/2",
+      "Ratio of constants = 1/2",
+      "∴ 1/2 = 3/6 = 1/2, that is a₁/a₂ = b₁/b₂ = c₁/c₂",
+      "∴ consistent and dependent, with infinitely many solutions"
+     ]
+    },
+    "answer": {
+     "bn": "সমঞ্জস্য, নির্ভরশীল, অসংখ্য সমাধান",
+     "en": "Consistent, dependent, infinitely many solutions"
+    },
+    "check": {
+     "bn": "দ্বিতীয় সমীকরণ = প্রথম সমীকরণ × 2, তাই রেখা একই ✓",
+     "en": "The second equation is twice the first, so the lines coincide ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একটি সমীকরণ অন্যটি থেকে পাওয়া যায় কি না দেখা",
+      "en": "Alternative: see if one equation comes from the other"
+     },
+     "steps": {
+      "bn": [
+       "2x + 6y = 2 এর উভয়পক্ষকে 2 দিয়ে ভাগ করলে x + 3y = 1 পাওয়া যায়",
+       "∴ দুইটি একই সমীকরণ; যেকোনো (x, y) যা একটি সিদ্ধ করে অন্যটিও সিদ্ধ করে",
+       "∴ অসংখ্য সমাধান"
+      ],
+      "en": [
+       "Dividing 2x + 6y = 2 by 2 gives x + 3y = 1",
+       "∴ the two equations are the same; any pair satisfying one satisfies the other",
+       "∴ infinitely many solutions"
+      ]
+     },
+     "answer": {
+      "bn": "অসংখ্য সমাধান",
+      "en": "infinitely many"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0005",
+   "marks": 4,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "সহসমীকরণ গঠনের অনুশীলন (পৃষ্ঠা ২২৪ এর শিখনফল অনুযায়ী)",
+     "en": "Forming simultaneous equations (per the learning outcome on page 224)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON003",
+    "CH12-CON007"
+   ],
+   "text": {
+    "bn": "দুইটি সংখ্যার যোগফল 15 এবং বিয়োগফল 3। সংখ্যা দুইটি নির্ণয় করো।",
+    "en": "The sum of two numbers is 15 and their difference is 3. Find the numbers."
+   },
+   "solution": {
+    "given": {
+     "bn": "যোগফল 15, বিয়োগফল 3",
+     "en": "sum 15, difference 3"
+    },
+    "required": {
+     "bn": "সংখ্যা দুইটি",
+     "en": "the two numbers"
+    },
+    "concept": {
+     "bn": "শর্ত দুইটি থেকে দুইটি সমীকরণ গঠন করে একত্রে সমাধান।",
+     "en": "Turn the two conditions into two equations and solve them together."
+    },
+    "formula": {
+     "bn": "x + y = 15, x − y = 3",
+     "en": "x + y = 15, x − y = 3"
+    },
+    "steps": {
+     "bn": [
+      "মনে করি সংখ্যা দুইটি x ও y (x > y)",
+      "x + y = 15 … (1), x − y = 3 … (2)",
+      "(1) + (2): 2x = 18 ⟹ x = 9",
+      "(1) এ বসিয়ে: 9 + y = 15 ⟹ y = 6",
+      "∴ সংখ্যা দুইটি 9 ও 6"
+     ],
+     "en": [
+      "Let the numbers be x and y with x > y",
+      "x + y = 15 … (1), x − y = 3 … (2)",
+      "(1) + (2): 2x = 18 ⟹ x = 9",
+      "In (1): 9 + y = 15 ⟹ y = 6",
+      "∴ the numbers are 9 and 6"
+     ]
+    },
+    "answer": {
+     "bn": "9 ও 6",
+     "en": "9 and 6"
+    },
+    "check": {
+     "bn": "9 + 6 = 15 ✓, 9 − 6 = 3 ✓",
+     "en": "9 + 6 = 15 ✓, 9 − 6 = 3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একটি চলকে লেখা",
+      "en": "Alternative: one variable"
+     },
+     "steps": {
+      "bn": [
+       "সংখ্যা দুইটি x ও 15 − x ধরলে, x − (15 − x) = 3",
+       "⟹ 2x = 18 ⟹ x = 9, অপরটি 6"
+      ],
+      "en": [
+       "With numbers x and 15 − x: x − (15 − x) = 3",
+       "⟹ 2x = 18 ⟹ x = 9 and the other is 6"
+      ]
+     },
+     "answer": {
+      "bn": "9 ও 6",
+      "en": "9 and 6"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "সহসমীকরণ = দুই চলকবিশিষ্ট দুইটি সরল সমীকরণ একত্রে।",
+   "একটি সমীকরণের অসংখ্য সমাধান; জোটের সমাধান কেবল সেই মান যা উভয়কে সিদ্ধ করে।",
+   "a₁/a₂ ≠ b₁/b₂ হলে এক সমাধান; a₁/a₂ = b₁/b₂ = c₁/c₂ হলে অসংখ্য; a₁/a₂ = b₁/b₂ ≠ c₁/c₂ হলে সমাধান নেই।",
+   "প্রতিস্থাপন, অপনয়ন, আড়গুণন ও লেখিক — চারটি পদ্ধতি।",
+   "আড়গুণন সূত্র: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)।",
+   "লেখচিত্রে প্রতিটি সমীকরণ একটি সরলরেখা; ছেদবিন্দুই সমাধান।"
+  ],
+  "en": [
+   "A system is two linear equations in two variables taken together.",
+   "One equation has infinitely many solutions; the system's solution satisfies both.",
+   "a₁/a₂ ≠ b₁/b₂ gives one solution; a₁/a₂ = b₁/b₂ = c₁/c₂ gives infinitely many; a₁/a₂ = b₁/b₂ ≠ c₁/c₂ gives none.",
+   "Four methods: substitution, elimination, cross multiplication, graphical.",
+   "Cross multiplication: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁).",
+   "Each equation is a straight line; the intersection point is the solution."
+  ]
+ }
+}

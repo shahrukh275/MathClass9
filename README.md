@@ -4,8 +4,9 @@ Classroom-ready PowerPoint decks for the NCTB **Class 9–10 General Mathematics
 textbook, one deck per chapter per language (Bangla and English), generated from a
 bilingual content database and checked by scripts that measure the real glyphs.
 
-**Status: 5 of 17 chapters built.** Chapters 1–5 are complete in both languages
-(10 decks, 526 text-bearing slides). Chapters 6–17 are not built yet — see
+**Status: 9 of 17 chapters built.** Chapters 1–5, 11, 12, 13 and 17 exist in both
+languages (18 decks, 924 text-bearing slides). Chapters 6–10 and 14–16 are not
+built, and the built chapters are partial — see
 [What is and is not done](#what-is-and-is-not-done) before using this in class.
 
 ---
@@ -155,23 +156,34 @@ Honest status, as of the last commit.
 
 * Official textbook acquired, identified, hashed and page-mapped (362 pp).
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* Chapters 1–5: 20 topics, 73 concepts, 21 formulas, 5 theorems, 18 worked
-  examples, 21 questions with 21 alternative solutions — each concept carrying
-  its textbook page number.
-* 10 decks, 526 slides, all passing `check_layout.py` (0 overflowing frames) and
-  `validate_decks.py` (0 structural problems, 0 missing link targets).
+* Chapters 1–5, 11, 12, 13, 17: 36 topics, 118 concepts, 46 formulas, 7 theorems,
+  30 worked examples, 39 questions each with a full default solution and an
+  alternative solution (39 alternatives in total) — every concept carrying its textbook page number.
+* 18 decks, 924 slides, all passing `check_layout.py` (0 overflowing frames) and
+  `validate_decks.py` (0 structural problems, 0 missing link targets, parity
+  Bangla = English in every chapter).
 * Corpus, lexical index, symbolic index, per-deck hashes.
-* Per-concept traceability: 188 rows in `Data/traceability.csv`.
+* Per-item traceability: 486 rows in `Data/traceability.csv` — concepts,
+  formulas, theorems, examples and questions, each mapped to a slide in both decks.
+* Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
+  a chapter when an item lacks a page, a bilingual text, a slide in either deck,
+  or real explanation text on that slide.
+* Symbolic verification of the worked mathematics: `python Tests/test_math.py`
+  (14 checks, all passing).
 
 ### Not done yet
 
-* **Chapters 6–17 are not built.** No decks, no content JSON.
+* **Chapters 6–10 and 14–16 are not built.** No decks, no content JSON. Those are
+  the five geometry chapters plus the constructions and area theorems; they need
+  diagrams, and the builder has no figure engine yet.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
-  pages listed in `pages_inspected` (36 pages were read closely enough to teach, out of the
-  110 pages chapters 1–5 span (the whole book has 344 body pages)). Known gaps are named inside each deck — for example Chapter 3
+  pages listed in `pages_inspected`: 58 pages read closely enough to teach, out of
+  the 190 pages those nine chapters span (the whole book has 344 body pages). Known gaps are named inside each deck — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
-  (pp. 54–74), and Chapter 5 stops before the quadratic formula and the nature of
-  roots (pp. 106–110). Those decks say so on their exercise slide rather than
+  (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
+  roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the
+  word problems (pp. 237–248), and Chapter 17 stops before the short-method
+  median and mode (pp. 334–344). Those decks say so on their exercise slide rather than
   pretending otherwise.
 * **No board question is labelled as verified unless it is genuinely from the
   textbook.** Questions whose source is a textbook example or exercise carry

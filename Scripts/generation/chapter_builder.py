@@ -70,7 +70,8 @@ LBL = {
            "prereq": "পূর্বজ্ঞান", "contents": "এই অধ্যায়ে যা যা থাকছে",
            "start": "শুরু করি", "page": "পৃষ্ঠা", "verified": "যাচাইকৃত",
            "pattern": "বোর্ড-ধাঁচ", "method": "পদ্ধতি", "statement": "বিবৃতি",
-           "proof": "প্রমাণ", "formulas": "সূত্রসমূহ", "chapter": "অধ্যায়"},
+           "proof": "প্রমাণ", "formulas": "সূত্রসমূহ", "chapter": "অধ্যায়",
+           "contd": "(চলবে)"},
     "en": {"given": "Given", "required": "To find", "concept": "Concept used",
            "formula": "Formula / rule used", "steps": "Step-by-step solution", "answer": "Answer",
            "check": "Check", "mistakes": "Common mistakes and cautions", "check_q": "Concept check",
@@ -83,7 +84,8 @@ LBL = {
            "prereq": "Prerequisite knowledge", "contents": "What this chapter covers",
            "start": "Start", "page": "Page", "verified": "verified",
            "pattern": "board pattern", "method": "Method", "statement": "Statement",
-           "proof": "Proof", "formulas": "Formulas", "chapter": "Chapter"},
+           "proof": "Proof", "formulas": "Formulas", "chapter": "Chapter",
+           "contd": "(continued)"},
 }
 
 
@@ -148,7 +150,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     write(tf, f"{ch['chapter']:02d}", size=76, color=T.TEAL, bold=True, font=f, first=True,
           space_after=0)
     tf = textbox(s, 0.9, 3.05, 7.4, 1.2)
-    write(tf, title, size=40, color=T.WHITE, bold=True, font=f, first=True, space_after=0)
+    write(tf, title, size=fit_size(title, 7.2, 1.12, base=40, minimum=26),
+          color=T.WHITE, bold=True, font=f, first=True, space_after=0)
     tf = textbox(s, 0.9, 4.25, 7.4, 0.4)
     write(tf, f"{t['chapter']} {ch['chapter']} · {T.DECK_LABEL[lang]}", size=15,
           color=T.LIGHT, font=f, first=True)
@@ -310,35 +313,41 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
 
     # ---------------------------------------------------------------- formulas
     if ch["formulas"]:
-        s = d.blank()
-        slide_map["sections"]["formulas"] = d.n
-        d.header(s, t["formulas"], t["formulas"], accent=T.AMBER)
-        y = 1.3
-        nf = len(ch["formulas"])
-        gap = 0.16
-        h = min(1.55, (5.6 - (nf - 1) * gap) / nf)
-        for fm in ch["formulas"]:
-            d.card(s, 0.6, y, 12.15, h, fill=T.TEAL_LIGHT, line=T.TEAL, bar=T.TEAL)
-            tf = textbox(s, 0.85, y + 0.07, 8.2, 0.26)
-            write(tf, f"{fm['id']} · {L(fm['label'], lang)}", size=9.5, color=T.TEAL,
-                  bold=True, font=f, first=True, space_after=0)
-            expr_h = 0.4 if h < 1.4 else 0.5
-            tf = textbox(s, 0.85, y + 0.3, 10.75, expr_h)
-            esize = fit_size(fm["expr"], 10.7, expr_h, base=15, minimum=10)
-            write(tf, fm["expr"], size=esize, color=T.NAVY, bold=True, font=f, first=True,
-                  space_after=0, line_spacing=1.05)
-            note_y = y + 0.3 + expr_h + 0.02
-            tf = textbox(s, 0.85, note_y, 10.75, max(0.3, h - (note_y - y) - 0.05))
-            write(tf, L(fm["note"], lang), size=10, color=T.GRAY, font=f, first=True,
-                  space_after=0)
-            d.page_badge(s, fm["page"], x=11.55, y=y + 0.07, w=1.0, h=0.26)
-            y += h + gap
-        d.footer(s)
+        groups = [ch["formulas"][i:i + 4] for i in range(0, len(ch["formulas"]), 4)]
+        for gi, group in enumerate(groups):
+            s = d.blank()
+            if gi == 0:
+                slide_map["sections"]["formulas"] = d.n
+            head = t["formulas"] if gi == 0 else t["formulas"] + " " + t["contd"]
+            d.header(s, head, head, accent=T.AMBER)
+            y = 1.3
+            nf = len(group)
+            gap = 0.16
+            h = min(1.55, (5.6 - (nf - 1) * gap) / nf)
+            for fm in group:
+                d.card(s, 0.6, y, 12.15, h, fill=T.TEAL_LIGHT, line=T.TEAL, bar=T.TEAL)
+                tf = textbox(s, 0.85, y + 0.07, 8.2, 0.26)
+                write(tf, f"{fm['id']} · {L(fm['label'], lang)}", size=9.5, color=T.TEAL,
+                      bold=True, font=f, first=True, space_after=0)
+                expr_h = 0.4 if h < 1.4 else 0.5
+                tf = textbox(s, 0.85, y + 0.3, 10.75, expr_h)
+                esize = fit_size(fm["expr"], 10.7, expr_h, base=15, minimum=10)
+                write(tf, fm["expr"], size=esize, color=T.NAVY, bold=True, font=f, first=True,
+                      space_after=0, line_spacing=1.05)
+                note_y = y + 0.3 + expr_h + 0.02
+                tf = textbox(s, 0.85, note_y, 10.75, max(0.3, h - (note_y - y) - 0.05))
+                write(tf, L(fm["note"], lang), size=10, color=T.GRAY, font=f, first=True,
+                      space_after=0)
+                d.page_badge(s, fm["page"], x=11.55, y=y + 0.07, w=1.0, h=0.26)
+                slide_map.setdefault("formulas", {}).setdefault(fm["id"], []).append(d.n)
+                y += h + gap
+            d.footer(s)
 
     # ---------------------------------------------------------------- theorems
     for th in ch.get("theorems", []):
         s = d.blank()
         slide_map["sections"].setdefault("theorems", []).append(d.n)
+        slide_map.setdefault("theorems", {})[th["id"]] = d.n
         d.header(s, t["proof"], L(th["title"], lang), accent=T.AMBER)
         d.page_badge(s, th["page"])
         d.card(s, 0.6, 1.52, 12.15, 1.15, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
@@ -369,6 +378,7 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         for gi, grp in enumerate(groups):
             s = d.blank()
             slide_map["sections"].setdefault("examples", []).append(d.n)
+            slide_map.setdefault("examples", {}).setdefault(ex["id"], []).append(d.n)
             d.header(s, ("উদাহরণ" if lang == "bn" else "Worked example")
                      + f" · {t['page']} {ex['page']}",
                      L(ex["source"], lang) + (f"  ({gi + 1}/{len(groups)})" if len(groups) > 1 else ""))

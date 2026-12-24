@@ -79,6 +79,16 @@ def main():
                     rows.append([f"CH{n:02d}", f"CH{n:02d}-CON{c['id'][-3:]}",
                                  c["kind"], c["page"],
                                  os.path.basename(out), idx, lang, "OK"])
+            for kind, key, items in (("formula", "formulas", ch.get("formulas", [])),
+                                     ("theorem", "theorems", ch.get("theorems", [])),
+                                     ("example", "examples", ch.get("examples", []))):
+                for it in items:
+                    idxs = smap.get(key, {}).get(it["id"], [])
+                    if isinstance(idxs, int):
+                        idxs = [idxs]
+                    for idx in idxs:
+                        rows.append([f"CH{n:02d}", it["id"], kind, it.get("page", ""),
+                                     os.path.basename(out), idx, lang, "OK"])
             for q in ch["questions"]:
                 for idx in [smap["questions"][q["id"]].get("question")]:
                     if idx:
@@ -87,12 +97,25 @@ def main():
             print(f"built ch{n:02d} {lang}: {len(prs.slides._sldIdLst)} slides -> {os.path.relpath(out, ROOT)}")
 
     os.makedirs(os.path.join(ROOT, "Data"), exist_ok=True)
-    with open(os.path.join(ROOT, "Data", "traceability.csv"), "w", newline="", encoding="utf-8") as fh:
+    path = os.path.join(ROOT, "Data", "traceability.csv")
+    header = ["chapter", "item_id", "type", "textbook_page", "pptx_file", "slide_number",
+              "language", "status"]
+    # Keep rows for chapters that were not rebuilt in this run: a partial build
+    # must not erase the traceability of the other chapters.
+    rebuilt = {f"CH{n:02d}" for n, _, _, _ in built}
+    kept = []
+    if os.path.exists(path):
+        with open(path, newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                if row["chapter"] not in rebuilt:
+                    kept.append([row[k] for k in header])
+    merged = kept + rows
+    merged.sort(key=lambda r: (r[0], r[1], r[6], str(r[5]).zfill(4)))
+    with open(path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
-        w.writerow(["chapter", "item_id", "type", "textbook_page", "pptx_file", "slide_number",
-                    "language", "status"])
-        w.writerows(rows)
-    print(f"traceability rows: {len(rows)}")
+        w.writerow(header)
+        w.writerows(merged)
+    print(f"traceability rows: {len(merged)} ({len(kept)} kept, {len(rows)} new)")
 
 
 if __name__ == "__main__":
