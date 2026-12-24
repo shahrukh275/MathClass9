@@ -170,12 +170,29 @@ Honest status, as of the last commit.
   or real explanation text on that slide.
 * Symbolic verification of the worked mathematics: `python Tests/test_math.py`
   (14 checks, all passing).
+* Render verification: `python Scripts/validation/render_check.py` converts all 18
+  decks with LibreOffice Impress and inspects the PDFs — 0 pages with text outside
+  the page, 0 colliding text blocks, page count equal to slide count in every deck.
+  This is a PowerPoint-compatible renderer, not Microsoft PowerPoint itself.
+* Geometric figure engine (`Scripts/lib/figures.py`): native PowerPoint shapes for
+  triangles, circles, chords, labelled points, right-angle markers and angle arcs,
+  specified in normalised coordinates inside the content JSON.
+
+### Rendering
+
+The decks were rendered for the first time on this revision (LibreOffice Impress →
+PDF → inspected page images). That caught four defects the file-level validators
+could not see: the language-switch button's label was painted in the theme's link
+colour and was unreadable on teal; solution-step panels were fixed-height and left
+half empty; the "view alternative solution" button floated away from the answer it
+belongs to; and the formula slide repeated its section name in both the kicker and
+the title. All four are fixed.
 
 ### Not done yet
 
-* **Chapters 6–10 and 14–16 are not built.** No decks, no content JSON. Those are
-  the five geometry chapters plus the constructions and area theorems; they need
-  diagrams, and the builder has no figure engine yet.
+* **Chapters 6–10 and 14–16 are not built.** No decks, no content JSON. The figure
+  engine now exists and is verified on test slides, so these are no longer blocked
+  on tooling — they are blocked on reading their pages.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
   pages listed in `pages_inspected`: 58 pages read closely enough to teach, out of
   the 190 pages those nine chapters span (the whole book has 344 body pages). Known gaps are named inside each deck — for example Chapter 3

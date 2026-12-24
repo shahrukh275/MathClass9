@@ -5,6 +5,7 @@ import re
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Inches
 
+from lib import figures
 from lib import theme as T
 from lib.deck import Deck, add_run, fit_size, rect, textbox, write
 
@@ -303,6 +304,14 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                                if lang == "bn" else
                                "Figure: classification of real numbers (textbook, page 3)"),
                           size=9.5, color=T.GRAY, italic=True, font=f, first=True)
+                elif c.get("figure"):
+                    size = 13.5 if len(chunk) < 420 else 12.5
+                    d.card(s, 0.6, 1.6, 6.55, 4.95, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+                    tf = textbox(s, 0.85, 1.72, 6.1, 4.7, anchor=MSO_ANCHOR.MIDDLE)
+                    write(tf, chunk, size=size, color=T.DARK, font=f, first=True,
+                          line_spacing=1.16)
+                    figures.draw(s, c["figure"], (7.3, 1.7, 4.55, 4.4),
+                                 caption=L(c["figure"].get("caption", {}), lang), lang=lang)
                 else:
                     size = 15 if len(chunk) < 260 else (14 if len(chunk) < 420 else 13)
                     d.card(s, 0.6, 1.6, 12.15, 4.95, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
@@ -319,7 +328,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
             if gi == 0:
                 slide_map["sections"]["formulas"] = d.n
             head = t["formulas"] if gi == 0 else t["formulas"] + " " + t["contd"]
-            d.header(s, head, head, accent=T.AMBER)
+            d.header(s, f"CH{ch['chapter']:02d} · {t['chapter']} {ch['chapter']}", head,
+                     accent=T.AMBER)
             y = 1.3
             nf = len(group)
             gap = 0.16
@@ -535,20 +545,26 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         slide_map["questions"][q["id"]]["solution_steps"] = d.n
         d.header(s2, f"{t['solution']} · {q['id']}", t["steps"], accent=T.GREEN)
         steps = sol["steps"][lang]
-        d.card(s2, 0.6, 1.3, 12.15, 3.6, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
-        tf = textbox(s2, 0.85, 1.42, 11.6, 3.4)
+        # size the card to the number of written lines so short solutions are not
+        # stranded at the top of a mostly empty panel
+        nlines = sum(max(1, -(-len(st) // 88)) for st in steps)
+        h_steps = min(3.6, max(1.15, nlines * 0.42 + 0.34))
+        d.card(s2, 0.6, 1.3, 12.15, h_steps, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+        tf = textbox(s2, 0.85, 1.38, 11.6, h_steps - 0.16, anchor=MSO_ANCHOR.MIDDLE)
         size = 13.5 if len(" ".join(steps)) < 520 else 12
         for i, st in enumerate(steps, 1):
             write(tf, st, size=size, color=T.DARK, font=f, first=(i == 1), space_after=6,
                   bullet=f"{i}.")
-        d.card(s2, 0.6, 5.0, 12.15, 0.7, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
-        tf = textbox(s2, 0.85, 5.08, 11.6, 0.55)
+        y_ans = 1.3 + h_steps + 0.14
+        d.card(s2, 0.6, y_ans, 12.15, 0.7, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
+        tf = textbox(s2, 0.85, y_ans + 0.08, 11.6, 0.55)
         p = write(tf, "", size=13, font=f, first=True, space_after=0)
         add_run(p, f"{t['answer']}: ", size=13, color=T.GREEN, bold=True, font=f)
         add_run(p, L(sol["answer"], lang), size=13, color=T.DARK, bold=True, font=f)
         if sol.get("check"):
-            d.card(s2, 0.6, 5.8, 12.15, 0.75, fill=T.LIGHT, line=T.LINE, bar=T.NAVY)
-            tf = textbox(s2, 0.85, 5.88, 11.6, 0.6)
+            y_chk = y_ans + 0.82
+            d.card(s2, 0.6, y_chk, 12.15, 0.75, fill=T.LIGHT, line=T.LINE, bar=T.NAVY)
+            tf = textbox(s2, 0.85, y_chk + 0.08, 11.6, 0.6)
             p = write(tf, "", size=11.5, font=f, first=True, space_after=0)
             add_run(p, f"{t['check']}: ", size=11.5, color=T.NAVY, bold=True, font=f)
             add_run(p, L(sol["check"], lang), size=11.5, color=T.GRAY, font=f)
@@ -564,22 +580,27 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                     first_alt = d.n - 1
                 d.header(sa, f"{t['alt']} {ai}/{len(q['alt'])} · {q['id']}",
                          L(alt["title"], lang), accent=T.AMBER)
-                d.card(sa, 0.6, 1.3, 12.15, 3.9, fill=T.WHITE, line=T.LINE, bar=T.AMBER)
-                tf = textbox(sa, 0.85, 1.42, 11.6, 3.7)
                 steps_a = alt["steps"][lang]
+                nl_a = sum(max(1, -(-len(st) // 88)) for st in steps_a)
+                h_a = min(3.9, max(1.15, nl_a * 0.42 + 0.34))
+                d.card(sa, 0.6, 1.3, 12.15, h_a, fill=T.WHITE, line=T.LINE, bar=T.AMBER)
+                tf = textbox(sa, 0.85, 1.38, 11.6, h_a - 0.16, anchor=MSO_ANCHOR.MIDDLE)
                 size = 13.5 if len(" ".join(steps_a)) < 520 else 12
                 for i, st in enumerate(steps_a, 1):
                     write(tf, st, size=size, color=T.DARK, font=f, first=(i == 1),
                           space_after=6, bullet=f"{i}.")
-                d.card(sa, 0.6, 5.3, 12.15, 0.65, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
-                tf = textbox(sa, 0.85, 5.38, 11.6, 0.5)
+                ya = 1.3 + h_a + 0.14
+                d.card(sa, 0.6, ya, 12.15, 0.65, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
+                tf = textbox(sa, 0.85, ya + 0.08, 11.6, 0.5)
                 p = write(tf, "", size=12.5, font=f, first=True, space_after=0)
                 add_run(p, f"{t['answer']}: ", size=12.5, color=T.GREEN, bold=True, font=f)
                 add_run(p, L(alt["answer"], lang), size=12.5, color=T.DARK, bold=True, font=f)
-                back = d.button(sa, 0.6, 6.1, 3.4, 0.45, t["alt_hide"], fill=T.NAVY, size=11)
+                back = d.button(sa, 0.6, ya + 0.8, 3.4, 0.45, t["alt_hide"], fill=T.NAVY,
+                                size=11)
                 d.link_to(back, slide_map["questions"][q["id"]]["solution_steps"])
                 d.footer(sa)
-            show = d.button(s2, 9.2, 5.08, 3.45, 0.5, t["alt_show"], fill=T.AMBER, size=11)
+            show = d.button(s2, 8.75, y_ans + 0.05, 3.9, 0.52, t["alt_show"], fill=T.AMBER,
+                            size=11)
             d.link_to(show, first_alt)
 
     # ---------------------------------------------------------------- summary

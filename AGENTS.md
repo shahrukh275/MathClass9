@@ -79,3 +79,24 @@ No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available
   (ratio/similarity/symmetry, area theorems and constructions). The builder draws
   no figures yet; adding labelled shapes (`MSO_SHAPE`, connectors, or inline SVG →
   PNG) is the prerequisite for those chapters.
+
+
+## Rendering and figures
+
+* LibreOffice Impress is installed in this image (`sudo apt-get install
+  libreoffice-common libreoffice-impress-nogui`); `soffice` needs
+  `LD_LIBRARY_PATH=/usr/lib/libreoffice/program` or it fails with
+  `libreglo.so: cannot open shared object file`.
+* `python Scripts/validation/render_check.py` renders every deck, compares page
+  count to slide count, and flags text outside the page or colliding blocks. Run it
+  after any layout change — it catches what `check_layout.py` cannot.
+* Bengali must be installed for the renderer: `fc-cache` after copying
+  `Assets/Fonts/NotoSansBengali.ttf` into `~/.fonts`, or the PDF shows boxes.
+* Hyperlinks on a *run* get repainted in the theme's link colour by the renderer,
+  which turned the white "English" button label navy. Attach external links to the
+  **shape** (`shape.click_action.hyperlink.address`) instead.
+* Figure specs live in the content JSON as `concept["figure"] = {"prims": [...],
+  "caption": {"bn": ..., "en": ...}}` and are drawn by `Scripts/lib/figures.py`.
+  Coordinates are normalised to the figure box. `circle.r` is a fraction of the
+  *shorter* side, so put circle geometry in a square box. `build_freeform` needs
+  `scale=1.0` when the coordinates are already EMU.

@@ -247,8 +247,7 @@ class Deck:
         tf.vertical_anchor = MSO_ANCHOR.MIDDLE
         p = write(tf, target, size=12.5, color=T.WHITE, bold=True, font=self.font,
                   align=PP_ALIGN.CENTER, first=True, space_after=0)
-        for run in p.runs:
-            self._ext_links.append((run, self.other_deck))
+        self._ext_links.append((b, self.other_deck))
         return b
 
     def footer(self, slide, nav=True):
@@ -416,10 +415,10 @@ class Deck:
                     el.getparent().remove(el)
                 except Exception:
                     pass
-        for run, address in self._ext_links:
+        for shape, address in self._ext_links:
             if not address:
                 continue
             try:
-                run.hyperlink.address = address
+                shape.click_action.hyperlink.address = address
             except Exception:
                 pass
