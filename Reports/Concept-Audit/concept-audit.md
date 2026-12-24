@@ -1,6 +1,6 @@
 # Concept completeness audit
 
-Chapters audited: 12. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
+Chapters audited: 13. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
 
 `Concept completeness` is only PASS when every page of the chapter has been read. A chapter can pass traceability while failing completeness, and that distinction is the point of this report.
 
@@ -115,6 +115,22 @@ Chapters audited: 12. Rules checked: page reference inside the chapter extent; b
 * note: CH07-T01 (ত্রিভুজ অঙ্কন) has no concept carrying its own id prefix
 * note: CH07-T02 (চতুর্ভুজ ও বর্গক্ষেত্র অঙ্কন) has no concept carrying its own id prefix
 * note: CH07-T03 (অনুশীলনী ৭.১) has no concept carrying its own id prefix
+
+### Chapter 08 — বৃত্ত / Circle
+
+* Textbook pages: 152–173 (22 pages), pages actually read: 4 (18%)
+
+* Items: 7 concepts, 4 formulas, 3 theorems, 2 worked examples, 3 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH08-T01 (বৃত্ত, জ্যা, ব্যাস, চাপ) has no concept carrying its own id prefix
+* note: CH08-T02 (বৃত্তের কোণ) has no concept carrying its own id prefix
+* note: CH08-T03 (বৃত্ত সংক্রান্ত উপপাদ্য) has no concept carrying its own id prefix
 
 ### Chapter 11 — বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion
 

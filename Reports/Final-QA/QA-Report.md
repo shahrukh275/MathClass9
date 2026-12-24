@@ -265,3 +265,25 @@ the parallel through A. Both are now placed from the construction's own conditio
 
 Coverage caveat in the deck: Theorems 38–40 (including Pythagoras, pp. 287–289),
 Constructions 12 and 14, and Exercise 15 are not included yet.
+
+
+## Sixth build wave — chapter 8 (circle)
+
+Chapter 8, *বৃত্ত / Circle*, built in both editions: 39 slides each, parity PASS.
+Pages read: 152, 153, 154, 158 (4 of 22). Content: 7 concepts (circle, concyclic
+points, interior and exterior, chord and diameter, arc, central angle, inscribed
+angle), Theorem 17 with both corollaries, Theorem 18, Theorem 20, four formulas,
+two supplementary worked examples and three questions with alternatives.
+
+Both proofs on the slides are the book's own, step for step, including the reason
+"[perpendicular from the centre bisects a chord]" and the RHS congruence in
+Theorem 18. The figures were checked against the textbook: Theorem 17 shows the
+right-angle marker at M, Theorem 20 shows the dashed A–D through O with D on the
+circle.
+
+Two things are labelled as mine, not NCTB: the worked examples in this chapter are
+supplementary applications (marked so in their source line), and Question 2 is marked
+`verified: false` because it is an application I wrote, not a textbook item.
+
+Coverage caveat in the deck: cyclic quadrilaterals, the tangent theorems,
+Constructions 12–16 and Exercise 8 (pp. 155–173) are not included yet.
