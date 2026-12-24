@@ -10,50 +10,65 @@
  ],
  "pages_inspected": [
   326,
+  327,
   328,
+  329,
   330,
-  333
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344
  ],
  "coverage": {
   "pages_total": 19,
-  "inspected": 4,
-  "status": "PARTIAL"
+  "inspected": 19,
+  "status": "COMPLETE"
  },
  "topics": [
   {
    "id": "CH17-T01",
    "bn": "উপাত্তের উপস্থাপন ও গণসংখ্যা নিবেশন",
-   "en": "Presentation of Data and Frequency Distribution",
+   "en": "Presentation of data and frequency distribution",
    "pages": [
     326,
-    328
+    329
    ]
   },
   {
    "id": "CH17-T02",
-   "bn": "চলক ও প্রকৃত সীমা",
-   "en": "Variables and True Limits",
+   "bn": "চলক, প্রকৃত সীমা ও শ্রেণি মধ্যমান",
+   "en": "Variables, true limits and class midpoints",
    "pages": [
     328,
-    328
+    329
    ]
   },
   {
    "id": "CH17-T03",
    "bn": "গণসংখ্যা বহুভুজ ও অজিভ রেখা",
-   "en": "Frequency Polygon and Ogive",
+   "en": "Frequency polygon and ogive",
    "pages": [
-    330,
+    329,
     333
    ]
   },
   {
    "id": "CH17-T04",
-   "bn": "কেন্দ্রীয় প্রবণতা ও গাণিতিক গড়",
-   "en": "Central Tendency and Arithmetic Mean",
+   "bn": "কেন্দ্রীয় প্রবণতা: গড়, মধ্যমা ও প্রচুরক",
+   "en": "Central tendency: mean, median and mode",
    "pages": [
     333,
-    333
+    344
    ]
   }
  ],
@@ -63,28 +78,28 @@
    "গণসংখ্যা বহুভুজ ও অজিভ রেখার সাহায্যে উপাত্ত ব্যাখ্যা করতে পারবে।",
    "কেন্দ্রীয় প্রবণতার পরিমাপ পদ্ধতি ব্যাখ্যা করতে পারবে।",
    "কেন্দ্রীয় প্রবণতার পরিমাপে সংক্ষিপ্ত পদ্ধতির প্রয়োজনীয়তা ব্যাখ্যা করতে পারবে।",
-   "সংক্ষিপ্ত পদ্ধতির সাহায্যে গড়, মধ্যক ও প্রচুরক নির্ণয় করতে পারবে।",
-   "গণসংখ্যা বহুভুজ ও অজিভ রেখা লেখচিত্রের ব্যাখ্যা করতে পারবে।"
+   "সংক্ষিপ্ত পদ্ধতির সাহায্যে গড়, মধ্যমা ও প্রচুরক নির্ণয় করতে পারবে।",
+   "গণসংখ্যা বহুভুজ ও অজিভ রেখাচিত্র ব্যাখ্যা করতে পারবে।"
   ],
   "en": [
-   "Explain cumulative frequency, frequency polygon and ogive.",
-   "Interpret data using a frequency polygon and an ogive.",
-   "Explain the measures of central tendency.",
-   "Explain why a short method is needed for central tendency.",
-   "Find the mean, median and mode using the short method.",
-   "Explain the graphs of frequency polygons and ogives."
+   "Explain cumulative frequency, the frequency polygon and the ogive.",
+   "Interpret data with the help of a frequency polygon and an ogive.",
+   "Explain the methods of measuring central tendency.",
+   "Explain why the shortcut method is needed for grouped data.",
+   "Find the mean, median and mode by the shortcut method.",
+   "Interpret frequency polygons and ogives."
   ]
  },
  "prerequisites": {
   "bn": [
-   "গড়, মধ্যক ও প্রচুরকের প্রাথমিক ধারণা (সপ্তম–অষ্টম শ্রেণি)।",
-   "শ্রেণি, গণসংখ্যা ও টালি চিহ্ন দিয়ে সারণি তৈরি।",
-   "স্থানাঙ্কে বিন্দু স্থাপন ও লেখচিত্র আঁকা।"
+   "সংখ্যা রেখা ও স্থানাঙ্কে বিন্দু বসানো (অধ্যায় ৬ ও পূর্বের শ্রেণি)।",
+   "ভগ্নাংশ, দশমিক ও শতকরা হিসাব।",
+   "সারণি তৈরি ও তথ্য সাজানো।"
   ],
   "en": [
-   "Basic idea of mean, median and mode (Classes 7–8).",
-   "Building a table with classes, frequencies and tally marks.",
-   "Plotting points and drawing graphs."
+   "Plotting points on the number line and in coordinate axes (Chapter 6 and earlier classes).",
+   "Fractions, decimals and percentages.",
+   "Making tables and organising information."
   ]
  },
  "concepts": [
@@ -92,632 +107,534 @@
    "id": "CH17-CON001",
    "kind": "definition",
    "page": 326,
+   "topic": "CH17-T01",
    "title": {
-    "bn": "উপাত্তের উপস্থাপন ও গণসংখ্যা নিবেশন সারণি",
-    "en": "Presentation of data and the frequency table"
+    "bn": "পরিসংখ্যান ও উপাত্ত",
+    "en": "Statistics and data"
    },
    "body": {
-    "bn": "আমরা জানি, গুণবাচক নয় এমন সংখ্যাসূচক তথ্যাবলি পরিসংখ্যানের উপাত্ত। অনুসন্ধানাধীন উপাত্ত পরিসংখ্যানের কাঁচামাল। এগুলো অবিন্যস্তভাবে থাকলে এবং অবিন্যস্ত উপাত্ত থেকে সরাসরি প্রয়োজনীয় সিদ্ধান্তে উপনীত হওয়া যায় না। প্রয়োজন হয় উপাত্তগুলোকে বিন্যস্ত ও সারিণভুক্ত করা। কোন উপাত্ত সারিণভুক্ত করতে হলে প্রথমে তার পরিসর নির্ধারণ করতে হয়। এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে টালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
-    "en": "Numerical information that is not qualitative is the data of statistics; the data under study are its raw material. Unsorted data make conclusions impossible, so the data must be arranged and tabulated: first find the range, then the class interval and number of classes, then build the frequency table using tally marks."
+    "bn": "গুণবাচক নয় এমন সংখ্যাসূচক তথ্যাবলি পরিসংখ্যানের উপাত্ত। অনুসন্ধানাধীন উপাত্ত পরিসংখ্যানের কাঁচামাল; এগুলো অবিন্যস্তভাবে থাকে এবং অবিন্যস্ত উপাত্ত থেকে সরাসরি প্রয়োজনীয় সিদ্ধান্তে উপনীত হওয়া যায় না। প্রয়োজন হয় উপাত্তগুলোকে বিন্যস্ত ও সারণিভুক্ত করার। কোনো উপাত্ত সারণিভুক্ত করতে হলে প্রথমে তার পরিসর নির্ধারণ করতে হয়; এরপর শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা নির্ধারণ করে ট্যালি চিহ্ন ব্যবহার করে গণসংখ্যা নিবেশন সারণি তৈরি করা হয়।",
+    "en": "Numerical, non-qualitative information is the data of statistics — the raw material of an enquiry. Raw data are unordered and carry no ready conclusion, so they must be arranged and tabulated. Tabulation first needs the range, then the class interval and the number of classes, and tally marks give the frequency distribution table."
    }
   },
   {
    "id": "CH17-CON002",
-   "kind": "formula",
-   "page": 328,
+   "kind": "definition",
+   "page": 326,
+   "topic": "CH17-T01",
    "title": {
-    "bn": "পরিসর (Range)",
+    "bn": "পরিসর",
     "en": "Range"
    },
    "body": {
-    "bn": "উপাত্তের পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + 1। পাঠ্যপুস্তকের উদাহরণে সর্বোচ্চ 90 ও সর্বনিম্ন 35 হওয়ায় পরিসর = (90 − 35) + 1 = 55 + 1 = 56।",
-    "en": "The range of data = (largest value − smallest value) + 1. In the textbook's example the largest is 90 and the smallest 35, so the range is (90 − 35) + 1 = 56."
+    "bn": "উপাত্তের সর্বোচ্চ মান ও সর্বনিম্ন মানের ব্যবধানই পরিসর। মূল উপাত্তে সংখ্যাগুলো কতগুলো মৌলিক মানের সমষ্টি হিসেবে থাকে, তাই পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + ১। যেমন ১৪ থেকে ৬ পর্যন্ত প্রত্যেকটি পূর্ণসংখ্যা উপাত্তে থাকলে পরিসর = (১৪ − ৬) + ১ = ৯। শ্রেণি ব্যবধান = ৩ হলে শ্রেণি সংখ্যা = ৯ ⁄ ৩ = ৩।",
+    "en": "The range is the spread between the largest and the smallest value. Since the raw values are whole numbers, range = (largest − smallest) + 1. For example if every integer from 6 to 14 occurs, the range is (14 − 6) + 1 = 9, and with a class interval of 3 the number of classes is 9 ⁄ 3 = 3."
    }
   },
   {
    "id": "CH17-CON003",
-   "kind": "formula",
+   "kind": "rule",
    "page": 328,
+   "topic": "CH17-T01",
    "title": {
-    "bn": "শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা",
-    "en": "Class interval and number of classes"
+    "bn": "শ্রেণি সংখ্যা নির্ণয়",
+    "en": "Finding the number of classes"
    },
    "body": {
-    "bn": "শ্রেণি ব্যবধান যদি 5 ধরা হয়, তবে শ্রেণি সংখ্যা = পরিসর ÷ শ্রেণি ব্যবধান। উদাহরণে 56/5 = 11.2 বা 12 — যদি দশমিক চলে আসে তবে পরবর্তী পূর্ণসংখ্যা নিতে হয়।",
-    "en": "If the class interval is 5, the number of classes = range ÷ class interval. In the example 56/5 = 11.2, so 12: a decimal is rounded up to the next whole number."
+    "bn": "পরিসরকে কাঙ্ক্ষিত শ্রেণি ব্যবধান দিয়ে ভাগ করে শ্রেণি সংখ্যা পাওয়া যায়। ভাগফল দশমিক চলে আসলে তার পরবর্তী পূর্ণসংখ্যা নিতে হয়। ইংরেজিতে প্রাপ্ত নম্বরের উদাহরণে পরিসর ৫৬ ও শ্রেণি ব্যবধান ৫ হলে শ্রেণি সংখ্যা = ৫৬ ⁄ ৫ = ১১.২, ∴ ১২। শ্রেণি ব্যবধান এমনভাবে নিতে হয় যাতে সব উপাত্ত কোনো না কোনো শ্রেণিতে পড়ে এবং শ্রেণিগুলো পরস্পর ছেদ না করে।",
+    "en": "Divide the range by the intended class interval; if the quotient is not a whole number take the next whole number. In the English-marks example the range is 56 and with interval 5 the number of classes is 56 ⁄ 5 = 11.2, so 12. The interval must be chosen so that every value falls in some class and the classes do not overlap."
    }
   },
   {
    "id": "CH17-CON004",
-   "kind": "definition",
-   "page": 328,
+   "kind": "rule",
+   "page": 327,
+   "topic": "CH17-T01",
    "title": {
-    "bn": "টালি চিহ্ন ও ক্রমযোজিত গণসংখ্যা",
-    "en": "Tally marks and cumulative frequency"
+    "bn": "ট্যালি চিহ্ন ও গণসংখ্যা",
+    "en": "Tally marks and frequency"
    },
    "body": {
-    "bn": "প্রতিটি শ্রেণিতে উপাত্ত কতবার আছে তা টালি চিহ্ন দিয়ে গণনা করা হয় এবং গণসংখ্যা লেখা হয়। এরপর প্রতিটি শ্রেণির গণসংখ্যার সাথে তার পূর্ববর্তী শ্রেণিগুলোর গণসংখ্যার যোগফল যোগ করে ক্রমযোজিত গণসংখ্যা পাওয়া যায়। যেমন 40–44 শ্রেণিতে গণসংখ্যা 2 ও পূর্বের 2 মিলে ক্রমযোজিত গণসংখ্যা 4; এভাবে শেষ শ্রেণিতে ক্রমযোজিত গণসংখ্যা মোট গণসংখ্যার সমান হয় (উদাহরণে 40)।",
-    "en": "Each class's frequency is counted with tally marks, then the cumulative frequency is found by adding the previous classes' frequencies: the 40–44 class with frequency 2 has cumulative frequency 4, and the last class's cumulative frequency equals the total (40 in the example)."
+    "bn": "প্রতিটি শ্রেণিতে যতগুলো উপাত্ত অন্তর্ভুক্ত হয় তার নির্দেশককে ওই শ্রেণির গণসংখ্যা বলে। গণনা সহজ করতে ট্যালি চিহ্ন ব্যবহার করা হয়: প্রথম চারটি দাগ | | | | এবং পঞ্চমটি তাদের উপর তির্যক দাগ দিয়ে একটি গোছা তৈরি করা হয়। ট্যালি চিহ্ন গুনে প্রত্যেক শ্রেণির গণসংখ্যা লেখা হয়; সব গণসংখ্যার যোগফল উপাত্তের মোট সংখ্যার সমান হতে হবে।",
+    "en": "The number of values falling in a class is its frequency. Tally marks make counting easy: four strokes | | | | and a fifth stroke across them as a bundle. Counting the tallies gives each class frequency, and the frequencies must add up to the total number of observations."
    }
   },
   {
    "id": "CH17-CON005",
    "kind": "definition",
-   "page": 328,
+   "page": 327,
+   "topic": "CH17-T01",
    "title": {
-    "bn": "চলক, বিচ্ছিন্ন ও অবিচ্ছিন্ন চলক",
-    "en": "Variable, discrete and continuous"
+    "bn": "ক্রমযোজিত গণসংখ্যা",
+    "en": "Cumulative frequency"
    },
    "body": {
-    "bn": "উপাত্তে ব্যবহৃত সংখ্যাসমূহ চলকের মান নির্দেশ করে। পরিসংখ্যানে ব্যবহৃত চলক দুই প্রকারের হয়: বিচ্ছিন্ন চলক ও অবিচ্ছিন্ন চলক। যে চলকের মান শুধুমাত্র পূর্ণসংখ্যা হয় তা বিচ্ছিন্ন চলক, যেমন জনসংখ্যা নির্দেশক উপাত্তের চলক। আর যে সকল চলকের মান যেকোনো বাস্তব সংখ্যা হতে পারে, সে সকল চলক অবিচ্ছিন্ন চলক, যেমন তাপমাত্রা, উচ্চতা, ওজন ইত্যাদি নির্দেশক উপাত্তের চলক।",
-    "en": "Numbers in the data are values of the variable, which is of two kinds: discrete, taking only whole numbers (e.g. population counts), and continuous, taking any real value (e.g. temperature, height, weight)."
+    "bn": "কোনো শ্রেণির ক্রমযোজিত গণসংখ্যা হলো সেই শ্রেণি পর্যন্ত সব শ্রেণির গণসংখ্যার যোগফল। যেমন শ্রেণি ৬–৮ এর গণসংখ্যা ১১ হলে ক্রমযোজিত গণসংখ্যা ১১; দ্বিতীয় শ্রেণি ৯–১১ এর গণসংখ্যা ১৩, তাই এর ক্রমযোজিত গণসংখ্যা ১১ + ১৩ = ২৪; তৃতীয় শ্রেণির ক্ষেত্রে ২৪ + ৭ = ৩১, যা মোট উপাত্তসংখ্যার সমান। ক্রমযোজিত গণসংখ্যার সর্বশেষ মান সর্বদা n-এর সমান হয়।",
+    "en": "The cumulative frequency of a class is the sum of the frequencies up to and including that class. If the class 6–8 has frequency 11 its cumulative frequency is 11; the next class 9–11 has frequency 13, so its cumulative frequency is 24; the last is 24 + 7 = 31, the total number of observations. The last cumulative frequency always equals n."
    }
   },
   {
    "id": "CH17-CON006",
    "kind": "definition",
    "page": 328,
+   "topic": "CH17-T02",
    "title": {
-    "bn": "প্রকৃত উচ্চসীমা ও নিম্নসীমা",
-    "en": "True upper and lower class limits"
+    "bn": "চলক: বিচ্ছিন্ন ও অবিচ্ছিন্ন",
+    "en": "Discrete and continuous variables"
    },
    "body": {
-    "bn": "অবিচ্ছিন্ন চলকের দুইটি মানের মধ্যবর্তী যেকোনো সংখ্যা ঐ চলকের মান হতে পারে। অনেক সময় শ্রেণি ব্যবধান অবিচ্ছিন্ন করার প্রয়োজন হয়, তখন শ্রেণির প্রদত্ত উচ্চসীমা এবং পরবর্তী শ্রেণির নিম্নসীমার মধ্যবিন্দু নিয়ে সেই শ্রেণির প্রকৃত উচ্চসীমা এবং পরবর্তী শ্রেণির প্রকৃত নিম্নসীমা নির্ধারণ করা হয়। যেমন প্রথম শ্রেণির প্রকৃত উচ্চসীমা ও পরবর্তী নিম্নসীমা যথাক্রমে 8.5° ও 5.5°।",
-    "en": "For a continuous variable any value between two readings is possible, so class limits are often made continuous: the midpoint between a class's stated upper limit and the next class's lower limit gives the true upper and true lower limits (in the example 8.5° and 5.5°)."
+    "bn": "উপাত্তে ব্যবহৃত সংখ্যাসমূহ চলকের মান নির্দেশ করে। চলক দুই প্রকার: বিচ্ছিন্ন ও অবিচ্ছিন্ন। যে চলকের মান শুধুমাত্র পূর্ণসংখ্যা হয় তা বিচ্ছিন্ন চলক, যেমন জনসংখ্যা নির্দেশক উপাত্তে প্রাপ্ত নম্বর। আর যে সব চলকের মান যেকোনো বাস্তব সংখ্যা হতে পারে, সে সব চলক অবিচ্ছিন্ন চলক, যেমন তাপমাত্রা, বয়স, উচ্চতা, ওজন ইত্যাদি। অবিচ্ছিন্ন চলকের ক্ষেত্রে কোনো একটি মান দুই শ্রেণিতে পড়তে না পারে বলে প্রকৃত ঊর্ধ্ব ও নিম্ন সীমা নির্ণয় করা প্রয়োজন হয়।",
+    "en": "The numbers used in data are values of a variable. A variable is discrete when only whole numbers occur, such as marks obtained; it is continuous when any real value is possible, such as temperature, age, height or weight. For a continuous variable the true upper and lower class limits are needed so that no value falls in two classes."
    }
   },
   {
    "id": "CH17-CON007",
-   "kind": "definition",
-   "page": 330,
+   "kind": "rule",
+   "page": 328,
+   "topic": "CH17-T02",
    "title": {
-    "bn": "গণসংখ্যা বহুভুজ",
-    "en": "Frequency polygon"
+    "bn": "প্রকৃত ঊর্ধ্ব ও নিম্ন সীমা এবং শ্রেণি মধ্যমান",
+    "en": "True class limits and class midpoint"
    },
    "body": {
-    "bn": "আয়তলেখ হতে গণসংখ্যা বহুভুজ আঁকা হয়: আয়তলেখের আয়তসমূহের ভূমি সমান্তরাল বিপরীত বাহুর মধ্যবিন্দু নির্ধারণ করে চিহ্নিত বিন্দুগুলো রেখাংশ দ্বারা সংযুক্ত করা হয়। গণসংখ্যা বহুভুজ সুন্দর দেখানোর জন্য প্রথম ও শেষ আয়তের মধ্যবিন্দুর সংযোগ রেখাংশের প্রাপ্ত বিন্দুর্দ্বয় শ্রেণি ব্যবধান নির্দেশক x-অক্ষের সাথে সংযুক্ত করা হয়। সংজ্ঞা: কোনো অবিচ্ছিন্ন উপাত্তের শ্রেণি ব্যবধানের বিপরীতে গণসংখ্যা নির্দেশক বিন্দুমূহকে পর্যালক্রমে রেখাংশ দ্বারা যুক্ত করে যে লেখচিত্র পাওয়া যায়, তাই হলে গণসংখ্যা বহুভুজ।",
-    "en": "A frequency polygon is drawn from a histogram: mark the midpoints of the opposite parallel sides of each bar and join them with segments. To finish the figure the two outer midpoints are joined to the x-axis at a distance of one class interval. Definition: joining, in order, the points that plot frequency against class interval of continuous data gives the frequency polygon."
-   },
-   "figure": {
-    "caption": {
-     "bn": "চিত্র: গণসংখ্যা বহুভুজ (উদাহরণ ৪-এর সারণি থেকে, পৃষ্ঠা ৩৩০)",
-     "en": "Figure: frequency polygon from the Example 4 table (page 330)"
-    },
-    "prims": [
-     {
-      "t": "seg",
-      "p": [
-       0.06999999999999999,
-       0.8,
-       0.985,
-       0.8
-      ],
-      "w": 1.5
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.06999999999999999,
-       0.8,
-       0.06999999999999999,
-       0.08
-      ],
-      "w": 1.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.09,
-        0.8
-       ],
-       [
-        0.2,
-        0.8
-       ],
-       [
-        0.2,
-        0.6900000000000001
-       ],
-       [
-        0.09,
-        0.6900000000000001
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.145,
-       0.9
-      ],
-      "text": "15",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.2,
-        0.8
-       ],
-       [
-        0.31,
-        0.8
-       ],
-       [
-        0.31,
-        0.6625000000000001
-       ],
-       [
-        0.2,
-        0.6625000000000001
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.255,
-       0.9
-      ],
-      "text": "25",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.31,
-        0.8
-       ],
-       [
-        0.42,
-        0.8
-       ],
-       [
-        0.42,
-        0.59375
-       ],
-       [
-        0.31,
-        0.59375
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.365,
-       0.9
-      ],
-      "text": "35",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.42000000000000004,
-        0.8
-       ],
-       [
-        0.53,
-        0.8
-       ],
-       [
-        0.53,
-        0.3875
-       ],
-       [
-        0.42000000000000004,
-        0.3875
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.47500000000000003,
-       0.9
-      ],
-      "text": "45",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.53,
-        0.8
-       ],
-       [
-        0.64,
-        0.8
-       ],
-       [
-        0.64,
-        0.18125000000000002
-       ],
-       [
-        0.53,
-        0.18125000000000002
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5850000000000001,
-       0.9
-      ],
-      "text": "55",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.64,
-        0.8
-       ],
-       [
-        0.75,
-        0.8
-       ],
-       [
-        0.75,
-        0.23625000000000007
-       ],
-       [
-        0.64,
-        0.23625000000000007
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.6950000000000001,
-       0.9
-      ],
-      "text": "65",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.75,
-        0.8
-       ],
-       [
-        0.86,
-        0.8
-       ],
-       [
-        0.86,
-        0.59375
-       ],
-       [
-        0.75,
-        0.59375
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.805,
-       0.9
-      ],
-      "text": "75",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.86,
-        0.8
-       ],
-       [
-        0.97,
-        0.8
-       ],
-       [
-        0.97,
-        0.70375
-       ],
-       [
-        0.86,
-        0.70375
-       ]
-      ],
-      "fill": "E6F2F1"
-     },
-     {
-      "t": "label",
-      "at": [
-       0.915,
-       0.9
-      ],
-      "text": "85",
-      "size": 7.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.034999999999999996,
-        0.8
-       ],
-       [
-        0.145,
-        0.6900000000000001
-       ],
-       [
-        0.255,
-        0.6625000000000001
-       ],
-       [
-        0.365,
-        0.59375
-       ],
-       [
-        0.47500000000000003,
-        0.3875
-       ],
-       [
-        0.5850000000000001,
-        0.18125000000000002
-       ],
-       [
-        0.6950000000000001,
-        0.23625000000000007
-       ],
-       [
-        0.805,
-        0.59375
-       ],
-       [
-        0.915,
-        0.70375
-       ],
-       [
-        0.9149999999999999,
-        0.8
-       ]
-      ],
-      "close": false,
-      "w": 2.25
-     },
-     {
-      "t": "label",
-      "at": [
-       0.039999999999999994,
-       0.1
-      ],
-      "text": "Y",
-      "size": 10
-     },
-     {
-      "t": "label",
-      "at": [
-       0.975,
-       0.72
-      ],
-      "text": "X",
-      "size": 10
-     }
-    ]
+    "bn": "শ্রেণি ব্যবধান অবিচ্ছিন্ন করার জন্য কোনো শ্রেণির ঊর্ধ্বসীমা এবং পরবর্তী শ্রেণির নিম্নসীমার মধ্যবিন্দু নিয়ে সেই শ্রেণির প্রকৃত ঊর্ধ্বসীমা এবং পরবর্তী শ্রেণির প্রকৃত নিম্নসীমা নির্ধারণ করা হয়। যেমন ৪৬–৫০ শ্রেণির প্রকৃত সীমা ৪৫.৫–৫০.৫, পরবর্তী ৫১–৫৫ শ্রেণির ৫০.৫–৫৫.৫ ইত্যাদি। শ্রেণি মধ্যমান = (শ্রেণির ঊর্ধ্বসীমা + শ্রেণির নিম্নসীমা) ÷ ২; যেমন ৪৬–৫০ এর মধ্যমান ৪৮, ৩১–৪০ এর মধ্যমান ৩৫.৫।",
+    "en": "To make the classes continuous the midpoint between a class upper limit and the next class lower limit is taken as the true upper limit of the one and the true lower limit of the next, e.g. 46–50 becomes 45.5–50.5. The class midpoint = (upper limit + lower limit) ÷ 2, so 46–50 has midpoint 48 and 31–40 has midpoint 35.5."
    }
   },
   {
    "id": "CH17-CON008",
    "kind": "definition",
-   "page": 333,
+   "page": 329,
+   "topic": "CH17-T03",
    "title": {
-    "bn": "অজিভ রেখা",
-    "en": "Ogive"
+    "bn": "গণসংখ্যা নিবেশনের আয়তলেখ ও গণসংখ্যা বহুভুজ",
+    "en": "Histogram and frequency polygon"
    },
    "body": {
-    "bn": "ক্রমযোজিত গণসংখ্যার লেখচিত্রকে অজিভ রেখা (ogive) বলা হয়। উপাত্তসমূহ মানের ক্রমানুসারে সাজালে, উপাত্তসমূহ মাঝামাঝি কোনো মানের কাছাকাছি পুঞ্জীভূত হয় — অজিভ রেখা সেই ক্রমযোজিত রাশির বৃদ্ধি দেখায়। পাঠ্যপুস্তকের কাজে ৫০ বা তার চেয়ে বেশি নম্বরপ্রাপ্ত শিক্ষার্থীদের নম্বরের ক্রমযোজিত গণসংখ্যা সারণি তৈরি করে অজিভ রেখা আঁকতে বলা হয়েছে।",
-    "en": "The graph of cumulative frequency is called an ogive. When data are arranged in order they cluster around a middle value, and the ogive shows the growth of that cumulative total. The textbook's activity asks for a cumulative frequency table of marks of students scoring 50 or more, and an ogive drawn from it."
-   },
-   "figure": {
-    "caption": {
-     "bn": "চিত্র: অজিভ রেখা — ক্রমযোজিত গণসংখ্যা (মোট ১৭১)",
-     "en": "Figure: ogive — cumulative frequency (total 171)"
-    },
-    "prims": [
-     {
-      "t": "seg",
-      "p": [
-       0.06999999999999999,
-       0.8,
-       0.985,
-       0.8
-      ],
-      "w": 1.5
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.06999999999999999,
-       0.8,
-       0.06999999999999999,
-       0.08
-      ],
-      "w": 1.5
-     },
-     {
-      "t": "poly",
-      "p": [
-       [
-        0.09,
-        0.7698285714285715
-       ],
-       [
-        0.2,
-        0.7698285714285715
-       ],
-       [
-        0.31,
-        0.7321142857142857
-       ],
-       [
-        0.42000000000000004,
-        0.6755428571428572
-       ],
-       [
-        0.53,
-        0.5624
-       ],
-       [
-        0.64,
-        0.39268571428571436
-       ],
-       [
-        0.75,
-        0.23805714285714286
-       ],
-       [
-        0.86,
-        0.18148571428571425
-       ],
-       [
-        0.97,
-        0.15508571428571438
-       ]
-      ],
-      "close": false,
-      "w": 2.25
-     },
-     {
-      "t": "label",
-      "at": [
-       0.2,
-       0.9
-      ],
-      "text": "20",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.31,
-       0.9
-      ],
-      "text": "30",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.42000000000000004,
-       0.9
-      ],
-      "text": "40",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.53,
-       0.9
-      ],
-      "text": "50",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.64,
-       0.9
-      ],
-      "text": "60",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.75,
-       0.9
-      ],
-      "text": "70",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.86,
-       0.9
-      ],
-      "text": "80",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.97,
-       0.9
-      ],
-      "text": "90",
-      "size": 7.5
-     },
-     {
-      "t": "label",
-      "at": [
-       0.039999999999999994,
-       0.1
-      ],
-      "text": "Y",
-      "size": 10
-     },
-     {
-      "t": "label",
-      "at": [
-       0.975,
-       0.72
-      ],
-      "text": "X",
-      "size": 10
-     }
-    ]
+    "bn": "শ্রেণিবিন্যস্ত উপাত্তের প্রত্যেক শ্রেণির উপর আয়তক্ষেত্র এঁকে যে লেখচিত্র পাওয়া যায় তা আয়তলেখ; প্রতিটি আয়তক্ষেত্রের ভূমি শ্রেণি ব্যবধান এবং উচ্চতা গণসংখ্যার সমানুপাতিক। আয়তলেখের প্রতিটি আয়তক্ষেত্রের ভূমির মধ্যবিন্দু নির্ণয় করে চিহ্নিত মধ্যবিন্দুসমূহকে সরলরেখাংশ দ্বারা সংযুক্ত করলে গণসংখ্যা বহুভুজ পাওয়া যায়। সুন্দর দেখানোর জন্য প্রথম ও শেষ শ্রেণির মধ্যমানের সঙ্গে শূন্য গণসংখ্যার দুটি অতিরিক্ত বিন্দু যুক্ত করা হয়।",
+    "en": "A histogram is drawn by erecting a rectangle on each class, its base being the class interval and its height proportional to the frequency. Joining the midpoints of the tops of those rectangles by straight segments gives the frequency polygon; for a neat figure points of zero frequency are added at the midpoints of a class before the first and after the last."
    }
   },
   {
    "id": "CH17-CON009",
    "kind": "definition",
-   "page": 333,
+   "page": 332,
+   "topic": "CH17-T03",
    "title": {
-    "bn": "কেন্দ্রীয় প্রবণতা",
-    "en": "Central tendency"
+    "bn": "ক্রমযোজিত গণসংখ্যার লেখচিত্র বা অজিভ রেখা",
+    "en": "Cumulative frequency graph or ogive"
    },
    "body": {
-    "bn": "অনুসন্ধানাধীন অবিন্যস্ত উপাত্তসমূহ মানের ক্রমানুসারে সাজালে, উপাত্তসমূহ মাঝামাঝি কোনো মানের কাছাকাছি পুঞ্জীভূত হয়। আবার অবিন্যস্ত উপাত্তসমূহ গণসংখ্যা নিবেশন সারণিতে উপস্থাপন করা হলে একটি শ্রেণিতে গণসংখ্যার প্রাচুর্য দেখা যায়। বস্তুত উপাত্তসমূহের কেন্দ্রীয় মানের দিকে পুঞ্জীভূত হওয়ার এই প্রবণতাই হলো কেন্দ্রীয় প্রবণতা। কেন্দ্রীয় মান একটি সংখ্যা এবং এই সংখ্যা উপাত্তসমূহের প্রতিনিধিত্ব করে। এই সংখ্যা দ্বারা কেন্দ্রীয় প্রবণতা পরিমাপ করা হয়। সাধারণত কেন্দ্রীয় প্রবণতার পরিমাপ হলো: (১) গাণিতিক গড় (২) মধ্যক (৩) প্রচুরক।",
-    "en": "Data arranged in order cluster around a middle value, and in a frequency table one class holds most of the frequency. That tendency to concentrate near a central value is central tendency; the central value is a single number representing the data and measuring that tendency. The usual measures are (1) arithmetic mean, (2) median, (3) mode."
+    "bn": "কোনো উপাত্তের শ্রেণি বিন্যাসের পরে শ্রেণি ব্যবধানের ঊর্ধ্বসীমা x-অক্ষ বরাবর এবং শ্রেণির ক্রমযোজিত গণসংখ্যা y-অক্ষ বরাবর স্থাপন করে ক্রমযোজিত গণসংখ্যার লেখচিত্র বা অজিভ রেখা পাওয়া যায়। অজিভ রেখার সাহায্যে মধ্যমা নির্ণয় করা যায়: মোট গণসংখ্যার অর্ধেক (n ⁄ ২) বরাবর অনুভূমিক রেখা টেনে বক্ররেখার উপর লম্ব ফেললে x-অক্ষে যে বিন্দু পাওয়া যায় তা-ই মধ্যমা।",
+    "en": "Plotting the cumulative frequency against the upper class limit on the x-axis gives the cumulative frequency curve or ogive. The median can be read from it: draw a horizontal line at n ⁄ 2 to meet the curve and drop a perpendicular to the x-axis; the foot is the median."
    }
   },
   {
    "id": "CH17-CON010",
    "kind": "definition",
    "page": 333,
+   "topic": "CH17-T04",
    "title": {
-    "bn": "গাণিতিক গড়",
-    "en": "Arithmetic mean"
+    "bn": "কেন্দ্রীয় প্রবণতা",
+    "en": "Central tendency"
    },
    "body": {
-    "bn": "উপাত্তসমূহের মানের সমষ্টিকে যদি তার সংখ্যা দ্বারা ভাগ করা হয়, তবে উপাত্তসমূহের গড় মান পাওয়া যায়। তবে উপাত্তসমূহের সংখ্যা যদি খুব বেশি হয় তাহলে এ পদ্ধতিতে গড় নির্ণয় করা সময়সাপেক্ষ, বেশি কঠিন ও ভুল হওয়ার আশঙ্কা থাকে। এ সকল ক্ষেত্রে উপাত্তসমূহ শ্রেণি বিন্যাসের মাধ্যমে সারিণবদ্ধ করে সংক্ষিপ্ত পদ্ধতিতে গড় নির্ণয় করা হয় — অর্থাৎ শ্রেণির মধ্যমান নিয়ে Σfx/Σf।",
-    "en": "Dividing the sum of the values by their number gives the mean; but with many values this is slow, hard and error-prone. Then the data are grouped into classes and the mean is found by the short method: take each class midpoint and compute Σfx/Σf."
+    "bn": "অনুসন্ধানাধীন অবিন্যস্ত উপাত্তসমূহ মানের ক্রমানুসারে সাজালে উপাত্তসমূহ মাঝামাঝি কোনো মানের কাছাকাছি পুঞ্জীভূত হয়। আবার অবিন্যস্ত উপাত্তসমূহ গণসংখ্যা নিবেশন সারণিতে উপস্থাপন করা হলে কোনো একটি শ্রেণিতে গণসংখ্যার প্রাচুর্য দেখা যায়। উপাত্তসমূহের কেন্দ্রীয় মানের দিকে পুঞ্জীভূত হওয়ার এই প্রবণতাকে কেন্দ্রীয় প্রবণতা বলে; কেন্দ্রীয় মান একটি সংখ্যা এবং এই সংখ্যা উপাত্তসমূহের প্রতিনিধিত্ব করে। কেন্দ্রীয় প্রবণতার পরিমাপ সাধারণত তিনটি: (১) গাণিতিক গড় (২) মধ্যমা (৩) প্রচুরক।",
+    "en": "When raw data are arranged in order they cluster near some middle value; when they are tabulated, one class carries most of the frequency. This clustering towards a central value is central tendency, and the central value represents the data. Its usual measures are (1) arithmetic mean, (2) median and (3) mode."
+   }
+  },
+  {
+   "id": "CH17-CON011",
+   "kind": "formula",
+   "page": 334,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "গাণিতিক গড় (সরাসরি পদ্ধতি)",
+    "en": "Arithmetic mean (direct method)"
+   },
+   "body": {
+    "bn": "উপাত্তসমূহের মানের সমষ্টিকে যদি তার সংখ্যা দ্বারা ভাগ করা হয়, তবে উপাত্তসমূহের গড় মান পাওয়া যায়। শ্রেণিবিন্যস্ত উপাত্তের ক্ষেত্রে প্রত্যেক শ্রেণির মধ্যমান x এবং গণসংখ্যা f হলে গড় = (Σfx) ⁄ n, যেখানে n = Σf। যেখানে বিশিষ্ট শিক্ষার্থীদের ব্যক্তিগত নম্বর জানা যায় না সেখানে শ্রেণি মধ্যমান নিয়ে এই সূত্রে গড় নির্ণয় করা হয়।",
+    "en": "The mean is the sum of the values divided by their number. For grouped data with class midpoints x and frequencies f, mean = (Σfx) ⁄ n where n = Σf; class midpoints stand in for the individual values, which are not known."
+   }
+  },
+  {
+   "id": "CH17-CON012",
+   "kind": "rule",
+   "page": 335,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "সংক্ষিপ্ত পদ্ধতিতে গড়",
+    "en": "Mean by the shortcut method"
+   },
+   "body": {
+    "bn": "শ্রেণিবিন্যাসকৃত উপাত্তের গড় নির্ণয়ের সংক্ষিপ্ত পদ্ধতিতে ধাপগুলো: ১. শ্রেণিসমূহের মধ্যমান নির্ণয় করা; ২. মধ্যমানসমূহ থেকে সুবিধাজনক কোনো মানকে আনুমানিক গড় a ধরা; ৩. প্রত্যেক শ্রেণির মধ্যমান থেকে আনুমানিক গড় বিয়োগ করে শ্রেণি ব্যবধান দিয়ে ভাগ করে ধাপ বিচ্যুতি u = (মধ্যমান − a) ⁄ h নির্ণয় করা; ৪. ধাপ বিচ্যুতিকে সংশ্লিষ্ট গণসংখ্যা দিয়ে গুণ করা; ৫. বিচ্যুতির গড় নির্ণয় করে আনুমানিক গড়ের সঙ্গে যোগ করে কাঙ্ক্ষিত গড় = a + (Σfu ⁄ n) × h পাওয়া।",
+    "en": "The shortcut method for grouped data: (1) find the class midpoints; (2) choose a convenient midpoint as assumed mean a; (3) compute the step deviation u = (midpoint − a) ⁄ h; (4) multiply each by its frequency; (5) average the deviations and add them to a: mean = a + (Σfu ⁄ n) × h."
+   }
+  },
+  {
+   "id": "CH17-CON013",
+   "kind": "definition",
+   "page": 335,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "ওজনকৃত গড়",
+    "en": "Weighted average"
+   },
+   "body": {
+    "bn": "অনেক ক্ষেত্রে উপাত্তের চলকের মান অন্য কোনো কারণ বা ওজন দ্বারা প্রভাবিত হতে পারে। সে সব ক্ষেত্রে উপাত্তের মান x₁, x₂, …, xₙ-এর সঙ্গে তাদের ওজন w₁, w₂, …, wₙ বিবেচনা করে গড় নির্ণয় করতে হয়: ওজনকৃত গড় = (Σxw) ⁄ Σw। যেমন বিভিন্ন বিভাগের পাশের হার ও শিক্ষার্থীসংখ্যা দেওয়া থাকলে শিক্ষার্থীসংখ্যাকেই ওজন ধরতে হয়, কারণ বেশি শিক্ষার্থীর বিভাগের হারের প্রভাব বেশি।",
+    "en": "Sometimes the values are influenced by another factor, the weight. With values x₁, …, xₙ and weights w₁, …, wₙ the weighted mean is ওজনকৃত গড় = (Σxw) ⁄ Σw. For instance with pass rates of departments, the number of students is the weight, since a larger department influences the overall rate more."
+   }
+  },
+  {
+   "id": "CH17-CON014",
+   "kind": "formula",
+   "page": 336,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "মধ্যমা (অবিন্যস্ত উপাত্ত)",
+    "en": "Median (ungrouped data)"
+   },
+   "body": {
+    "bn": "উপাত্তগুলোকে মানের ক্রমানুসারে সাজালে যে মানটি মধ্যখানে থাকে সেটিই মধ্যমা। উপাত্তের সংখ্যা n যদি বিজোড় হয় তবে মধ্যমা হবে (n + ১) ⁄ ২ তম পদ। আর n যদি জোড় সংখ্যা হয় তবে মধ্যমা হবে n ⁄ ২ তম ও (n ⁄ ২ + ১) তম পদ দুইটির গড়। মধ্যমা নির্ণয়ে কোনো সূত্র ব্যবহার না করে ক্রমযোজিত গণসংখ্যা দিয়ে অবস্থান নির্ণয় করাই সহজ।",
+    "en": "Arranged in order, the middle value is the median. For odd n it is the ((n + 1) ⁄ 2)-th term; for even n it is the mean of the (n ⁄ 2)-th and (n ⁄ 2 + 1)-th terms. With cumulative frequency it is easier to locate the position than to apply a formula."
+   }
+  },
+  {
+   "id": "CH17-CON015",
+   "kind": "formula",
+   "page": 337,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "মধ্যমা (শ্রেণিবিন্যস্ত উপাত্ত)",
+    "en": "Median (grouped data)"
+   },
+   "body": {
+    "bn": "শ্রেণিবিন্যস্ত উপাত্তে সংখ্যা n হলে n ⁄ ২ তম পদের মানই মধ্যমা; মধ্যমা যে শ্রেণিতে পড়ে তার নিম্নসীমা L, মধ্যমা শ্রেণির পূর্ববর্তী শ্রেণির যোজিত গণসংখ্যা F_c, মধ্যমা শ্রেণির গণসংখ্যা f_m এবং শ্রেণি ব্যবধান h হলে মধ্যমা = L + (n ⁄ ২ − F_c) ⁄ f_m × h। এখানে মধ্যমা শ্রেণি নির্ণয়ের জন্য ক্রমযোজিত গণসংখ্যার সারণি তৈরি করতে হয়।",
+    "en": "For grouped data the median lies in the class containing the (n ⁄ 2)-th value. With lower limit L, cumulative frequency F_c of the preceding class, frequency f_m of the median class and interval h, median = L + (n ⁄ 2 − F_c) ⁄ f_m × h, the median class being found from the cumulative frequencies."
+   }
+  },
+  {
+   "id": "CH17-CON016",
+   "kind": "definition",
+   "page": 339,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "প্রচুরক",
+    "en": "Mode"
+   },
+   "body": {
+    "bn": "কোনো উপাত্তে যে সংখ্যা সর্বাধিক বার উপস্থাপিত হয়, সেই সংখ্যাই উপাত্তের প্রচুরক। একটি উপাত্তের এক বা একাধিক প্রচুরক থাকতে পারে। কোনো উপাত্তে যদি কোনো সংখ্যাই একাধিকবার না থাকে তবে সেই উপাত্তে কোনো প্রচুরক নেই। শ্রেণিবিন্যস্ত উপাত্তে সবচেয়ে বেশি গণসংখ্যাবিশিষ্ট শ্রেণিই প্রচুরক শ্রেণি।",
+    "en": "The value that occurs most often in a data set is its mode. A data set may have one or several modes, and if no value repeats there is no mode. For grouped data the class with the highest frequency is the modal class."
+   }
+  },
+  {
+   "id": "CH17-CON017",
+   "kind": "formula",
+   "page": 339,
+   "topic": "CH17-T04",
+   "title": {
+    "bn": "প্রচুরক (শ্রেণিবিন্যস্ত উপাত্ত)",
+    "en": "Mode (grouped data)"
+   },
+   "body": {
+    "bn": "শ্রেণিবিন্যস্ত উপাত্তের প্রচুরক নির্ণয়ের সূত্র: প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h, যেখানে L = প্রচুরক শ্রেণির নিম্নসীমা, f₁ = প্রচুরক শ্রেণির গণসংখ্যা − পূর্ববর্তী শ্রেণির গণসংখ্যা, f₂ = প্রচুরক শ্রেণির গণসংখ্যা − পরবর্তী শ্রেণির গণসংখ্যা এবং h = শ্রেণি ব্যবধান। প্রথম শ্রেণি প্রচুরক শ্রেণি হলে তার আগের শ্রেণির গণসংখ্যা শূন্য ধরতে হয়; শেষ শ্রেণি প্রচুরক শ্রেণি হলে পরের শ্রেণির গণসংখ্যা শূন্য ধরতে হয়।",
+    "en": "For grouped data, mode = L + f₁ ⁄ (f₁ + f₂) × h, where L is the lower limit of the modal class, f₁ is the modal frequency minus the preceding frequency, f₂ is the modal frequency minus the following frequency and h is the class interval. If the first class is modal the preceding frequency is taken as zero; if the last class is modal the following frequency is zero."
+   }
+  }
+ ],
+ "theorems": [],
+ "examples": [
+  {
+   "id": "CH17-EX001",
+   "page": 327,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩২৬–৩২৭, উদাহরণ ১",
+    "en": "Worked example · pages 326-327, example 1"
+   },
+   "problem": {
+    "bn": "কোনো এক শীত মৌসুমে শ্রীমঙ্গলে জানুয়ারি মাসের ৩১ দিনের তাপমাত্রা ডিগ্রি সেলসিয়াসে নিচে দেওয়া হলো। সর্বনিম্ন তাপমাত্রার গণসংখ্যা নিবেশন সারণি তৈরি করো।",
+    "en": "The January temperatures (in °C) of 31 days at Srimangal are given. Make a frequency distribution of the temperatures."
+   },
+   "steps": {
+    "bn": [
+     "এখানে তাপমাত্রা নির্দেশক উপাত্তের সর্বোচ্চ ছোট সংখ্যা ৬ এবং বড় সংখ্যা ১৪।",
+     "সুতরাং উপাত্তের পরিসর = (১৪ − ৬) + ১ = ৯।",
+     "শ্রেণি ব্যবধান ৩ নিলে শ্রেণি সংখ্যা = ৯ ⁄ ৩ = ৩।",
+     "শ্রেণি ব্যবধান ৩ নিয়ে তিন শ্রেণিতে উপাত্তসমূহ বিন্যাস করলে গণসংখ্যা নিবেশন সারণি: ৬–৮ → ১১, ৯–১১ → ১৩, ১২–১৪ → ৭; মোট ৩১।"
+    ],
+    "en": [
+     "The smallest temperature is 6 and the largest 14, so the range is (14 − 6) + 1 = 9.",
+     "With a class interval of 3 the number of classes is 9 ⁄ 3 = 3.",
+     "Tabulating the 31 values in three classes gives 6–8: 11, 9–11: 13, 12–14: 7, total 31."
+    ]
+   },
+   "answer": {
+    "bn": "পরিসর ৯, শ্রেণি সংখ্যা ৩; গণসংখ্যা ১১, ১৩, ৭",
+    "en": "range 9, 3 classes, frequencies 11, 13, 7"
+   }
+  },
+  {
+   "id": "CH17-EX002",
+   "page": 328,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩২৭–৩২৮, উদাহরণ ২",
+    "en": "Worked example · pages 327-328, example 2"
+   },
+   "problem": {
+    "bn": "নিচে ৪০ জন শিক্ষার্থীর বার্ষিক পরীক্ষার ইংরেজিতে প্রাপ্ত নম্বর দেওয়া হলো (পূর্ণ নম্বর ১০০)। প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি তৈরি করো।",
+    "en": "The English marks of 40 students out of 100 are given. Make a frequency distribution."
+   },
+   "steps": {
+    "bn": [
+     "উপাত্তের পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + ১ = (৯০ − ৩৫) + ১ = ৫৬।",
+     "শ্রেণি ব্যবধান ৫ ধরা হলে শ্রেণি সংখ্যা = ৫৬ ⁄ ৫ = ১১.২ ≈ ১২ [দশমিক চলে আসলে পরবর্তী পূর্ণসংখ্যা]।",
+     "শ্রেণি ব্যবধান ৫ ধরে ক্রমযোজিত গণসংখ্যা সারণি: ৩৫–৩৯: ২ (২), ৪০–৪৪: ২ (৪), ৪৫–৪৯: ৫ (৯), ৫০–৫৪: ৩ (১২), ৫৫–৫৯: ৫ (১৭), ৬০–৬৪: ৭ (২৪), ৬৫–৬৯: ৬ (৩০), ৭০–৭৪: ৫ (৩৫), ৭৫–৭৯: ১ (৩৬), ৮০–৮৪: ১ (৩৭), ৮৫–৮৯: ২ (৩৯), ৯০–৯৪: ১ (৪০)।"
+    ],
+    "en": [
+     "Range = (90 − 35) + 1 = 56.",
+     "With a class interval of 5 the number of classes is 56 ⁄ 5 = 11.2 ≈ 12.",
+     "The cumulative table runs 35–39: 2, 40–44: 2, 45–49: 5, 50–54: 3, 55–59: 5, 60–64: 7, 65–69: 6, 70–74: 5, 75–79: 1, 80–84: 1, 85–89: 2, 90–94: 1, totalling 40."
+    ]
+   },
+   "answer": {
+    "bn": "পরিসর ৫৬, ১২টি শ্রেণি; মোট গণসংখ্যা ৪০",
+    "en": "range 56, 12 classes, total frequency 40"
+   }
+  },
+  {
+   "id": "CH17-EX003",
+   "page": 329,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩২৯, উদাহরণ ৩",
+    "en": "Worked example · page 329, example 3"
+   },
+   "problem": {
+    "bn": "কোনো স্কুলের ১০ম শ্রেণির ৬০ জন শিক্ষার্থীর ওজনের গণসংখ্যা নিবেশন সারণি দেওয়া হলো (৪৬–৫০: ৫, ৫১–৫৫: ১০, ৫৬–৬০: ২০, ৬১–৬৫: ১৫, ৬৬–৭০: ১০)। প্রকৃত শ্রেণিসীমা ও শ্রেণি মধ্যমান নির্ণয় করো।",
+    "en": "A frequency table of the weights of 60 students is 46–50: 5, 51–55: 10, 56–60: 20, 61–65: 15, 66–70: 10. Find the true class limits and midpoints."
+   },
+   "steps": {
+    "bn": [
+     "প্রদত্ত সারণিতে উপাত্তের শ্রেণি ব্যবধান বিচ্ছিন্ন; শ্রেণি ব্যবধান অবিচ্ছিন্ন করলে সারণি হবে:",
+     "৪৬–৫০ → ৪৫.৫–৫০.৫, মধ্যমান ৪৮, গণসংখ্যা ৫;",
+     "৫১–৫৫ → ৫০.৫–৫৫.৫, মধ্যমান ৫৩, গণসংখ্যা ১০;",
+     "৫৬–৬০ → ৫৫.৫–৬০.৫, মধ্যমান ৫৮, গণসংখ্যা ২০;",
+     "৬১–৬৫ → ৬০.৫–৬৫.৫, মধ্যমান ৬৩, গণসংখ্যা ১৫;",
+     "৬৬–৭০ → ৬৫.৫–৭০.৫, মধ্যমান ৬৮, গণসংখ্যা ১০।"
+    ],
+    "en": [
+     "The class intervals are discrete; making them continuous:",
+     "46–50 → 45.5–50.5, midpoint 48, frequency 5;",
+     "51–55 → 50.5–55.5, midpoint 53, frequency 10;",
+     "56–60 → 55.5–60.5, midpoint 58, frequency 20;",
+     "61–65 → 60.5–65.5, midpoint 63, frequency 15;",
+     "66–70 → 65.5–70.5, midpoint 68, frequency 10."
+    ]
+   },
+   "answer": {
+    "bn": "প্রকৃত সীমা ৪৫.৫–৭০.৫; মধ্যমান ৪৮, ৫৩, ৫৮, ৬৩, ৬৮",
+    "en": "true limits 45.5–70.5; midpoints 48, 53, 58, 63, 68"
+   }
+  },
+  {
+   "id": "CH17-EX004",
+   "page": 334,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৩–৩৩৪, উদাহরণ ৭",
+    "en": "Worked example · pages 333-334, example 7"
+   },
+   "problem": {
+    "bn": "নিচে কোনো একটি শ্রেণির শিক্ষার্থীদের গণিতে প্রাপ্ত নম্বরের গণসংখ্যা নিবেশন সারণি দেওয়া হলো (২৫–৩৪: ৫, ৩৫–৪৪: ১০, ৪৫–৫৪: ১৫, ৫৫–৬৪: ২০, ৬৫–৭৪: ৩০, ৭৫–৮৪: ১৬, ৮৫–৯৪: ৪)। প্রাপ্ত নম্বরের গাণিতিক গড় নির্ণয় করো।",
+    "en": "A frequency table of mathematics marks is 25–34: 5, 35–44: 10, 45–54: 15, 55–64: 20, 65–74: 30, 75–84: 16, 85–94: 4. Find the arithmetic mean."
+   },
+   "steps": {
+    "bn": [
+     "শ্রেণি ব্যাপ্তি দেওয়া আছে, ∴ প্রত্যেক শ্রেণির শ্রেণি মধ্যমান নির্ণয় করি: ২৯.৫, ৩৯.৫, ৪৯.৫, ৫৯.৫, ৬৯.৫, ৭৯.৫, ৮৯.৫।",
+     "মধ্যমান ও গণসংখ্যার গুণফল: ১৪৭.৫, ৩৯৫, ৭৪২.৫, ১১৯০, ২০৮৫, ১২৭৫, ৩৫৮; যোগফল ৬১৯০.০ এবং n = ১০০।",
+     "∴ গাণিতিক গড় = (১ ⁄ n)Σfx = (১ ⁄ ১০০) × ৬১৯০ = ৬১.৯।"
+    ],
+    "en": [
+     "The class midpoints are 29.5, 39.5, 49.5, 59.5, 69.5, 79.5, 89.5.",
+     "The products with frequency are 147.5, 395, 742.5, 1190, 2085, 1275, 358; their sum is 6190.0 with n = 100.",
+     "∴ mean = 6190 ⁄ 100 = 61.9."
+    ]
+   },
+   "answer": {
+    "bn": "গড় ৬১.৯",
+    "en": "mean 61.9"
+   }
+  },
+  {
+   "id": "CH17-EX005",
+   "page": 335,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৫, উদাহরণ ৮",
+    "en": "Worked example · page 335, example 8"
+   },
+   "problem": {
+    "bn": "কোনো দ্রব্যের উপাদানে বিভিন্ন পর্যায়ে যে খরচসমূহ (শত টাকায়) হয় তা নিচের সারণিতে দেখানো হয়েছে (২–৬: ১, ৬–১০: ৯, ১০–১৪: ২১, ১৪–১৮: ৪৭, ১৮–২২: ৫২, ২২–২৬: ৩৬, ২৬–৩০: ১৯, ৩০–৩৪: ৩)। সংক্ষিপ্ত পদ্ধতিতে গড় নির্ণয় করো।",
+    "en": "Stage-wise costs (in hundreds of taka) are 2–6: 1, 6–10: 9, 10–14: 21, 14–18: 47, 18–22: 52, 22–26: 36, 26–30: 19, 30–34: 3. Find the mean by the shortcut method."
+   },
+   "steps": {
+    "bn": [
+     "শ্রেণি ব্যবধান h = ৪; আনুমানিক গড় a = ২০ (সবচেয়ে বেশি গণসংখ্যার শ্রেণি ১৮–২২ এর মধ্যমান)।",
+     "মধ্যমান ৪, ৮, ১২, ১৬, ২০, ২৪, ২৮, ৩২; ধাপ বিচ্যুতি u = (মধ্যমান − ২০) ⁄ ৪ = −৪, −৩, −২, −১, ০, ১, ২, ৩।",
+     "fu এর মান: −৪, −২৭, −৪২, −৪৭, ০, ৩৬, ৩৮, ৯; যোগফল Σfu = −৩৭ এবং n = ১৮৮।",
+     "∴ গড় = a + (Σfu ⁄ n) × h = ২০ + (−৩৭ ⁄ ১৮৮) × ৪ = ২০ − ০.৭৯ = ১৯.২১।"
+    ],
+    "en": [
+     "The class interval is h = 4 and the assumed mean a = 20 (midpoint of the class 18–22 with the highest frequency).",
+     "Midpoints 4, 8, 12, 16, 20, 24, 28, 32; step deviations u = (midpoint − 20) ⁄ 4 = −4, −3, −2, −1, 0, 1, 2, 3.",
+     "The products fu are −4, −27, −42, −47, 0, 36, 38, 9; Σfu = −37 with n = 188.",
+     "∴ mean = 20 + (−37 ⁄ 188) × 4 = 19.21."
+    ]
+   },
+   "answer": {
+    "bn": "গড় ১৯.২১ (প্রায়); আনুমানিক গড় ২০ ধরা হয়েছে",
+    "en": "mean 19.21 approximately, with assumed mean 20"
+   }
+  },
+  {
+   "id": "CH17-EX006",
+   "page": 336,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৫–৩৩৬, উদাহরণ ৯",
+    "en": "Worked example · pages 335-336, example 9"
+   },
+   "problem": {
+    "bn": "একটি বিশ্ববিদ্যালয়ের কয়েকটি বিভাগের স্নাতক সমমান শ্রেণিতে পাশের হার ও শিক্ষার্থীর সংখ্যা দেওয়া হলো (গণিত ৭০%, ৮০ জন; পরিসংখ্যান ৮০%, ১২০; ইংরেজি ৫০%, ১০০; বাংলা ৯০%, ২২৫; প্রাণিবিদ্যা ৬০%, ১৩৫; রাষ্ট্রবিজ্ঞান ৮৫%, ৩০০)। পাশের গড় হার নির্ণয় করো।",
+    "en": "Pass rates and student numbers of several departments are given (Mathematics 70%, 80; Statistics 80%, 120; English 50%, 100; Bangla 90%, 225; Zoology 60%, 135; Political Science 85%, 300). Find the average pass rate."
+   },
+   "steps": {
+    "bn": [
+     "এখানে পাশের হারের ওজন হলো শিক্ষার্থীর সংখ্যা; ∴ ওজনকৃত গড় লাগবে।",
+     "xw এর মান: ৫৬০০, ৯৬০০, ৫০০০, ২০২৫০, ৮১০০, ২৫৫০০; যোগফল ৭৪০৫০ এবং Σw = ৯৬০।",
+     "∴ পাশের গড় হার = (Σxw) ⁄ Σw = ৭৪০৫০ ⁄ ৯৬০ = ৭৭.১৪।"
+    ],
+    "en": [
+     "The pass rate is weighted by the number of students, so a weighted mean is needed.",
+     "The products xw are 5600, 9600, 5000, 20250, 8100, 25500; their sum is 74050 with Σw = 960.",
+     "∴ average pass rate = 74050 ⁄ 960 = 77.14."
+    ]
+   },
+   "answer": {
+    "bn": "পাশের গড় হার ৭৭.১৪",
+    "en": "average pass rate 77.14"
+   }
+  },
+  {
+   "id": "CH17-EX007",
+   "page": 336,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৬–৩৩৭, উদাহরণ ১০",
+    "en": "Worked example · pages 336-337, example 10"
+   },
+   "problem": {
+    "bn": "নিচে ৫১ জন শিক্ষার্থীর উচ্চতার গণসংখ্যা নিবেশন সারণি দেওয়া হলো (১৫০: ৪, ১৫৫: ৬, ১৬০: ১২, ১৬৫: ১৬, ১৭০: ৮, ১৭৫: ৫)। মধ্যমা নির্ণয় করো।",
+    "en": "The heights of 51 students are tabulated as 150: 4, 155: 6, 160: 12, 165: 16, 170: 8, 175: 5. Find the median."
+   },
+   "steps": {
+    "bn": [
+     "ক্রমযোজিত গণসংখ্যা: ৪, ১০, ২২, ৩৮, ৪৬, ৫১।",
+     "এখানে n = ৫১, যা বিজোড় সংখ্যা, ∴ মধ্যমা = (৫১ + ১) ⁄ ২ = ২৬ তম পদ।",
+     "২৬ তম পদটি ১৬৫ মানের শ্রেণিতে পড়ে (ক্রমযোজিত ২২ থেকে ৩৮ পর্যন্ত)।",
+     "∴ মধ্যমা ১৬৫ সে.মি.।"
+    ],
+    "en": [
+     "Cumulative frequencies: 4, 10, 22, 38, 46, 51.",
+     "n = 51 is odd, so the median is the ((51 + 1) ⁄ 2) = 26th value.",
+     "The 26th value falls in the group with value 165 (cumulative 22 to 38).",
+     "∴ median = 165 cm."
+    ]
+   },
+   "answer": {
+    "bn": "মধ্যমা ১৬৫ সে.মি.",
+    "en": "median 165 cm"
+   }
+  },
+  {
+   "id": "CH17-EX008",
+   "page": 338,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৮, উদাহরণ ১২",
+    "en": "Worked example · page 338, example 12"
+   },
+   "problem": {
+    "bn": "নিচে একটি গণসংখ্যা নিবেশন সারণি দেওয়া আছে (৩০–৩৫: ৩, ৩৬–৪১: ১০, ৪২–৪৭: ১৮, ৪৮–৫৩: ২৫, ৫৪–৫৯: ৮, ৬০–৬৫: ৬)। মধ্যমা নির্ণয় করো।",
+    "en": "A frequency table reads 30–35: 3, 36–41: 10, 42–47: 18, 48–53: 25, 54–59: 8, 60–65: 6. Find the median."
+   },
+   "steps": {
+    "bn": [
+     "ক্রমযোজিত গণসংখ্যা: ৩, ১৩, ৩১, ৫৬, ৬৪, ৭০; n = ৭০।",
+     "n ⁄ ২ = ৩৫, ∴ মধ্যমা ৩৫ তম পদের অবস্থান ৪৮–৫৩ শ্রেণিতে।",
+     "এখানে L = ৪৮, F_c = ৩১, f_m = ২৫, h = ৬।",
+     "মধ্যমা = L + (n ⁄ ২ − F_c) ⁄ f_m × h = ৪৮ + (৩৫ − ৩১) × ৬ ⁄ ২৫ = ৪৮ + ০.৯৬ = ৪৮.৯৬।"
+    ],
+    "en": [
+     "Cumulative frequencies: 3, 13, 31, 56, 64, 70 with n = 70.",
+     "n ⁄ 2 = 35, so the 35th value lies in the class 48–53.",
+     "Here L = 48, F_c = 31, f_m = 25 and h = 6.",
+     "Median = 48 + (35 − 31) × 6 ⁄ 25 = 48 + 0.96 = 48.96."
+    ]
+   },
+   "answer": {
+    "bn": "মধ্যমা ৪৮.৯৬",
+    "en": "median 48.96"
+   }
+  },
+  {
+   "id": "CH17-EX009",
+   "page": 340,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৩৯–৩৪০, উদাহরণ ১৩",
+    "en": "Worked example · pages 339-340, example 13"
+   },
+   "problem": {
+    "bn": "নিচের সারণিটি লক্ষ করো (৩১–৪০: ৪, ৪১–৫০: ৬, ৫১–৬০: ৮, ৬১–৭০: ১২, ৭১–৮০: ৯, ৮১–৯০: ৭, ৯১–১০০: ৪)। প্রচুরক নির্ণয় করো।",
+    "en": "From the table 31–40: 4, 41–50: 6, 51–60: 8, 61–70: 12, 71–80: 9, 81–90: 7, 91–100: 4, find the mode."
+   },
+   "steps": {
+    "bn": [
+     "গণসংখ্যা সর্বাধিক ১২ আছে ৬১–৭০ শ্রেণিতে, ∴ এটিই প্রচুরক শ্রেণি।",
+     "এখানে L = ৬১, f₁ = ১২ − ৮ = ৪, f₂ = ১২ − ৯ = ৩, h = ১০।",
+     "∴ প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h = ৬১ + ৪ ⁄ ৭ × ১০ = ৬১ + ৫.৭ = ৬৬.৭।"
+    ],
+    "en": [
+     "The highest frequency is 12, in the class 61–70, which is the modal class.",
+     "Here L = 61, f₁ = 12 − 8 = 4, f₂ = 12 − 9 = 3 and h = 10.",
+     "∴ mode = 61 + 4 ⁄ 7 × 10 = 61 + 5.7 = 66.7."
+    ]
+   },
+   "answer": {
+    "bn": "প্রচুরক ৬৬.৭",
+    "en": "mode 66.7"
+   }
+  },
+  {
+   "id": "CH17-EX010",
+   "page": 341,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা ৩৪১, উদাহরণ ১৫",
+    "en": "Worked example · page 341, example 15"
+   },
+   "problem": {
+    "bn": "নিচের গণসংখ্যা নিবেশন সারণি থেকে প্রচুরক নির্ণয় করো (১১–২০: ৪, ২১–৩০: ১৬, ৩১–৪০: ২০, ৪১–৫০: ২৫)।",
+    "en": "From the table 11–20: 4, 21–30: 16, 31–40: 20, 41–50: 25, find the mode."
+   },
+   "steps": {
+    "bn": [
+     "গণসংখ্যা সর্বাধিক ২৫ আছে ৪১–৫০ শ্রেণিতে; এই শ্রেণিতে প্রচুরক বিদ্যমান, যা শেষ শ্রেণি।",
+     "এখানে L = ৪১, f₁ = ২৫ − ২০ = ৫, f₂ = ২৫ − ০ = ২৫ (শেষ শ্রেণি বলে পরবর্তী গণসংখ্যা শূন্য), h = ১০।",
+     "∴ প্রচুরক = ৪১ + ৫ ⁄ (৫ + ২৫) × ১০ = ৪১ + ৫ ⁄ ৩০ × ১০ = ৪১ + ১.৬৭ = ৪২.৬৭।"
+    ],
+    "en": [
+     "The highest frequency 25 is in the class 41–50, which is the last class.",
+     "Here L = 41, f₁ = 25 − 20 = 5, f₂ = 25 − 0 = 25 (the following frequency is taken as zero) and h = 10.",
+     "∴ mode = 41 + 5 ⁄ 30 × 10 = 41 + 1.67 = 42.67."
+    ]
+   },
+   "answer": {
+    "bn": "প্রচুরক ৪২.৬৭ (প্রায়)",
+    "en": "mode 42.67 approximately"
    }
   }
  ],
@@ -729,462 +646,722 @@
     "bn": "পরিসর",
     "en": "Range"
    },
-   "expr": "পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + 1",
+   "expr": "পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + ১",
    "note": {
-    "bn": "শ্রেণি সংখ্যা নির্ধারণের প্রথম ধাপ।",
-    "en": "The first step in fixing the number of classes."
+    "bn": "উপাত্তের মান পূর্ণসংখ্যা হলে ১ যোগ করা হয়।",
+    "en": "The 1 is added when the values are whole numbers."
    }
   },
   {
    "id": "CH17-F002",
    "page": 328,
    "label": {
-    "bn": "শ্রেণি সংখ্যা",
-    "en": "Number of classes"
+    "bn": "শ্রেণি মধ্যমান",
+    "en": "Class midpoint"
    },
-   "expr": "শ্রেণি সংখ্যা = পরিসর ÷ শ্রেণি ব্যবধান",
+   "expr": "শ্রেণি মধ্যমান = (ঊর্ধ্বসীমা + নিম্নসীমা) ⁄ ২",
    "note": {
-    "bn": "দশমিক এলে পরবর্তী পূর্ণসংখ্যা।",
-    "en": "Round a decimal up to the next whole number."
+    "bn": "প্রকৃত সীমা ব্যবহার করলে মধ্যমান একই থাকে।",
+    "en": "The midpoint is the same when true limits are used."
    }
   },
   {
    "id": "CH17-F003",
-   "page": 328,
+   "page": 334,
    "label": {
-    "bn": "প্রকৃত সীমা",
-    "en": "True class limits"
+    "bn": "গড় (সরাসরি)",
+    "en": "Mean (direct)"
    },
-   "expr": "প্রকৃত সীমা = প্রদত্ত সীমা ± 0.5",
+   "expr": "গড় = (Σfx) ⁄ n, n = Σf",
    "note": {
-    "bn": "পরপর শ্রেণির সীমার মধ্যবিন্দু নিয়ে নির্ধারিত।",
-    "en": "Fixed as the midpoint between adjacent class limits."
+    "bn": "x = শ্রেণি মধ্যমান, f = গণসংখ্যা।",
+    "en": "x = class midpoint, f = frequency."
    }
   },
   {
    "id": "CH17-F004",
-   "page": 333,
+   "page": 335,
    "label": {
-    "bn": "গাণিতিক গড়",
-    "en": "Arithmetic mean"
+    "bn": "গড় (সংক্ষিপ্ত)",
+    "en": "Mean (shortcut)"
    },
-   "expr": "x̄ = Σfx / Σf",
+   "expr": "গড় = a + (Σfu ⁄ n) × h, u = (x − a) ⁄ h",
    "note": {
-    "bn": "সংক্ষিপ্ত পদ্ধতিতে x = শ্রেণির মধ্যমান, f = গণসংখ্যা।",
-    "en": "Short method: x = class midpoint, f = frequency."
+    "bn": "a = আনুমানিক গড়, h = শ্রেণি ব্যবধান।",
+    "en": "a = assumed mean, h = class interval."
+   }
+  },
+  {
+   "id": "CH17-F005",
+   "page": 335,
+   "label": {
+    "bn": "ওজনকৃত গড়",
+    "en": "Weighted mean"
+   },
+   "expr": "ওজনকৃত গড় = (Σxw) ⁄ (Σw)",
+   "note": {
+    "bn": "w = ওজন, যেমন শিক্ষার্থীর সংখ্যা।",
+    "en": "w = the weight, such as the number of students."
+   }
+  },
+  {
+   "id": "CH17-F006",
+   "page": 336,
+   "label": {
+    "bn": "মধ্যমা (অবিন্যস্ত)",
+    "en": "Median (ungrouped)"
+   },
+   "expr": "n বিজোড়: (n + ১) ⁄ ২ তম পদ; n জোড়: ½(n ⁄ ২ তম + (n ⁄ ২ + ১) তম)",
+   "note": {
+    "bn": "প্রথমে মানের ক্রমানুসারে সাজাতে হয়।",
+    "en": "Arrange the values in order first."
+   }
+  },
+  {
+   "id": "CH17-F007",
+   "page": 337,
+   "label": {
+    "bn": "মধ্যমা (নিবেশন)",
+    "en": "Median (grouped)"
+   },
+   "expr": "মধ্যমা = L + (n ⁄ ২ − F_c) ⁄ f_m × h",
+   "note": {
+    "bn": "L = মধ্যমা শ্রেণির নিম্নসীমা, F_c = পূর্ববর্তী যোজিত গণসংখ্যা, f_m = মধ্যমা শ্রেণির গণসংখ্যা।",
+    "en": "L = lower limit of the median class, F_c = cumulative frequency before it, f_m = its frequency."
+   }
+  },
+  {
+   "id": "CH17-F008",
+   "page": 339,
+   "label": {
+    "bn": "প্রচুরক (নিবেশন)",
+    "en": "Mode (grouped)"
+   },
+   "expr": "প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h",
+   "note": {
+    "bn": "f₁, f₂ = প্রচুরক শ্রেণির গণসংখ্যা থেকে পূর্ববর্তী ও পরবর্তী গণসংখ্যার বিয়োগফল।",
+    "en": "f₁, f₂ = modal frequency minus the preceding and following frequencies."
    }
   }
  ],
- "theorems": [],
- "examples": [
-  {
-   "id": "CH17-EX001",
-   "page": 326,
-   "source": {
-    "bn": "উদাহরণ ১",
-    "en": "Example 1"
-   },
-   "problem": {
-    "bn": "কোনো এক শীত মৌসুমে শ্রীমঙ্গলে জানুয়ারি মাসের 31 দিনের তাপমাত্রা ডিগ্রি সেলসিয়াসে নিচে দেওয়া হলো। সর্বনিম্ন তাপমাত্রার গণসংখ্যা নিবেশন সারণি তৈরি করো।",
-    "en": "The temperatures in degrees Celsius for the 31 days of January at Srimangal are given. Build a frequency distribution table of the temperatures."
-   },
-   "steps": {
-    "bn": [
-     "উপাত্তের পরিসর = (সর্বোচ্চ − সর্বনিম্ন) + 1 = (90 − 35) + 1 = 56 — পাঠ্যপুস্তকের সংখ্যাগুলো ব্যবহার করে",
-     "শ্রেণি ব্যবধান 5 ধরে শ্রেণি সংখ্যা = 56/5 = 11.2 ⟹ 12",
-     "টালি চিহ্ন দিয়ে প্রতিটি শ্রেণির গণসংখ্যা গণনা",
-     "ক্রমযোজিত গণসংখ্যা যোগ করে সারণি সম্পূর্ণ"
-    ],
-    "en": [
-     "Range = (largest − smallest) + 1 = 56 using the textbook's numbers",
-     "With class interval 5 the number of classes is 56/5 = 11.2 ⟹ 12",
-     "Count each class with tally marks",
-     "Add cumulative frequency to complete the table"
-    ]
-   },
-   "answer": {
-    "bn": "শ্রেণি ব্যবধান 5 সহ 12টি শ্রেণির সারণি, শেষ ক্রমযোজিত গণসংখ্যা = মোট গণসংখ্যা",
-    "en": "A table of 12 classes with interval 5; the last cumulative frequency equals the total"
-   }
-  },
-  {
-   "id": "CH17-EX002",
-   "page": 330,
-   "source": {
-    "bn": "উদাহরণ ৪",
-    "en": "Example 4"
-   },
-   "problem": {
-    "bn": "গণসংখ্যা নিবেশন সারণির বহুভুজ অঙ্কন করো: শ্রেণি 10–20, 20–30, …, 80–90; গণসংখ্যা 8, 10, 15, 30, 45, 41, 15, 7।",
-    "en": "Draw the frequency polygon for classes 10–20, 20–30, …, 80–90 with frequencies 8, 10, 15, 30, 45, 41, 15, 7."
-   },
-   "steps": {
-    "bn": [
-     "প্রতিটি শ্রেণির মধ্যমান: 15, 25, 35, 45, 55, 65, 75, 85",
-     "x-অক্ষে প্রতি ঘরে 10 একক, y-অক্ষে প্রতি ঘরে 5 একক ধরে আয়তলেখ আঁকা হয়",
-     "আয়তসমূহের ভূমি সমান্তরাল বিপরীত বাহুর মধ্যবিন্দু চিহ্নিত করে রেখাংশ দ্বারা যুক্ত করা হয়",
-     "প্রথম ও শেষ আয়তের মধ্যবিন্দুর সংযোগ রেখাংশের প্রাপ্ত বিন্দুর্দ্বয় শ্রেণি ব্যবধান নির্দেশক x-অক্ষের সাথে সংযুক্ত"
-    ],
-    "en": [
-     "Class midpoints: 15, 25, 35, 45, 55, 65, 75, 85",
-     "Draw the histogram with 10 units per square on x and 5 on y",
-     "Mark the midpoints of each bar's top side and join them",
-     "Join the two outer points to the x-axis one class interval away"
-    ]
-   },
-   "answer": {
-    "bn": "মধ্যমানগুলো (15, 8), (25, 10), …, (85, 7) বিন্দু দিয়ে গঠিত বহুভুজ",
-    "en": "A polygon through the points (15, 8), (25, 10), …, (85, 7)"
-   }
-  },
-  {
-   "id": "CH17-EX003",
-   "page": 333,
-   "source": {
-    "bn": "উদাহরণ ৭",
-    "en": "Example 7"
-   },
-   "problem": {
-    "bn": "শ্রেণি ব্যাপ্তি 25–34, 35–44, 45–54, 55–64, 65–74, 75–84, 85–94 এবং গণসংখ্যা যথাক্রমে 5, 10, 15, 20, 30, 16, 4 হলে গাণিতিক গড় নির্ণয় করো।",
-    "en": "For classes 25–34, 35–44, 45–54, 55–64, 65–74, 75–84, 85–94 with frequencies 5, 10, 15, 20, 30, 16, 4, find the arithmetic mean."
-   },
-   "steps": {
-    "bn": [
-     "শ্রেণির মধ্যমান: 29.5, 39.5, 49.5, 59.5, 69.5, 79.5, 89.5",
-     "Σf = 5 + 10 + 15 + 20 + 30 + 16 + 4 = 100",
-     "Σfx = 147.5 + 395 + 742.5 + 1190 + 2085 + 1272 + 358 = 6190",
-     "x̄ = Σfx/Σf = 6190/100 = 61.9"
-    ],
-    "en": [
-     "Midpoints: 29.5, 39.5, 49.5, 59.5, 69.5, 79.5, 89.5",
-     "Σf = 100",
-     "Σfx = 6190",
-     "x̄ = 6190/100 = 61.9"
-    ]
-   },
-   "answer": {
-    "bn": "গড় = 61.9",
-    "en": "mean = 61.9"
-   }
-  }
- ],
- "mistakes": {
-  "bn": [
-   "পরিসরের সূত্রে +1 যোগ করতে ভুলে যাওয়া।",
-   "শ্রেণি সংখ্যায় দশমিক পেলে নিচের পূর্ণসংখ্যা নিয়ে ফেলা (11.2 → 11 ভুল, 12 সঠিক)।",
-   "মধ্যমান না নিয়ে শ্রেণির নিম্নসীমা দিয়ে গড় নির্ণয় করা।",
-   "ক্রমযোজিত গণসংখ্যায় শুধু নিজের গণসংখ্যা লেখা — পূর্ববর্তী সব যোগ করতে হবে।",
-   "অবিচ্ছিন্ন উপাত্তে প্রকৃত সীমা (±0.5) নির্ণয় না করে সারণি আঁকা।"
-  ],
-  "en": [
-   "Forgetting the +1 in the range formula.",
-   "Rounding a class count down (11.2 → 11 is wrong, 12 is right).",
-   "Using the lower class limit instead of the midpoint when finding the mean.",
-   "Writing only the class's own frequency in the cumulative column instead of the running total.",
-   "Ignoring the true class limits (±0.5) for continuous data."
-  ]
- },
- "concept_check": [
-  {
-   "q": {
-    "bn": "উপাত্তের সর্বোচ্চ 90 ও সর্বনিম্ন 35 হলে পরিসর কত?",
-    "en": "If the largest value is 90 and the smallest 35, what is the range?"
-   },
-   "a": {
-    "bn": "(90 − 35) + 1 = 56",
-    "en": "(90 − 35) + 1 = 56"
-   }
-  },
-  {
-   "q": {
-    "bn": "কেন্দ্রীয় প্রবণতার পরিমাপ কয়টি ও কী কী?",
-    "en": "What are the measures of central tendency?"
-   },
-   "a": {
-    "bn": "তিনটি — গাণিতিক গড়, মধ্যক, প্রচুরক",
-    "en": "Three: mean, median, mode"
-   }
-  },
-  {
-   "q": {
-    "bn": "জনসংখ্যা কোন ধরনের চলক?",
-    "en": "Population is which kind of variable?"
-   },
-   "a": {
-    "bn": "বিচ্ছিন্ন চলক",
-    "en": "a discrete variable"
-   }
-  }
- ],
- "exercises": {
-  "bn": "অনুশীলনী ১৭, পাঠ্যপুস্তক পৃষ্ঠা ৩২৬–৩৪৪। এই ডেকে পৃষ্ঠা ৩২৬–৩৩৩ ব্যবহৃত; সংক্ষিপ্ত পদ্ধতিতে মধ্যক ও প্রচুরক এবং অনুশীলনীর বাকি অংশ এখনো যুক্ত হয়নি।",
-  "en": "Exercise 17, textbook pages 326–344. This deck uses pages 326–333; the short-method median and mode, and the rest of the exercises, are not yet included."
- },
  "questions": [
   {
    "id": "CH17-Q0001",
-   "marks": 3,
+   "marks": "—",
    "source": {
-    "type": "textbook_example",
+    "type": "textbook",
     "ref": {
-     "bn": "উদাহরণ ৭ (পৃষ্ঠা ৩৩৩)",
-     "en": "Example 7 (page 333)"
+     "bn": "অনুশীলনী ১৭, প্রশ্ন ৬ (পৃষ্ঠা 343)",
+     "en": "Exercise 17, question 6 (page 343)"
     },
     "verified": true
    },
    "concept_ids": [
-    "CH17-CON010",
-    "CH17-F004"
+    "CH17-CON014",
+    "CH17-F006"
    ],
    "text": {
-    "bn": "শ্রেণি ব্যাপ্তি 25–34, 35–44, 45–54, 55–64, 65–74, 75–84, 85–94 এবং গণসংখ্যা 5, 10, 15, 20, 30, 16, 4 হলে গাণিতিক গড় নির্ণয় করো।",
-    "en": "Classes 25–34, 35–44, 45–54, 55–64, 65–74, 75–84, 85–94 with frequencies 5, 10, 15, 20, 30, 16, 4: find the arithmetic mean."
+    "bn": "নিচে ৫০ জন শিক্ষার্থীর ওজনের গণসংখ্যা নিবেশন সারণি দেওয়া হলো (৪৫: ২, ৫০: ৬, ৫৫: ৮, ৬০: ১৬, ৬৫: ১২, ৭০: ৬)। মধ্যমা নির্ণয় করো।",
+    "en": "The weights of 50 students are tabulated as 45: 2, 50: 6, 55: 8, 60: 16, 65: 12, 70: 6. Find the median."
    },
    "solution": {
     "given": {
-     "bn": "৭টি শ্রেণি ও তাদের গণসংখ্যা",
-     "en": "seven classes and their frequencies"
+     "bn": "n = ৫০, গণসংখ্যা ২, ৬, ৮, ১৬, ১২, ৬।",
+     "en": "n = 50 with frequencies 2, 6, 8, 16, 12, 6."
     },
     "required": {
-     "bn": "গাণিতিক গড়",
-     "en": "the arithmetic mean"
+     "bn": "মধ্যমা",
+     "en": "the median"
     },
     "concept": {
-     "bn": "সংক্ষিপ্ত পদ্ধতিতে শ্রেণির মধ্যমান নিয়ে Σfx/Σf।",
-     "en": "Short method: class midpoints in Σfx/Σf."
+     "bn": "উপাত্ত জোড়সংখ্যক হলে মধ্যমা = ½ × (n ⁄ ২ তম পদ + (n ⁄ ২ + ১) তম পদ)।",
+     "en": "For an even number of observations the median is the mean of the (n ⁄ 2)-th and (n ⁄ 2 + 1)-th values."
     },
     "formula": {
-     "bn": "x̄ = Σfx/Σf",
-     "en": "x̄ = Σfx/Σf"
+     "bn": "মধ্যমা = ½(২৫ তম + ২৬ তম পদ)",
+     "en": "median = ½(25th + 26th value)"
     },
     "steps": {
      "bn": [
-      "মধ্যমান: 29.5, 39.5, 49.5, 59.5, 69.5, 79.5, 89.5",
-      "Σf = 100",
-      "fx: 147.5, 395, 742.5, 1190, 2085, 1272, 358 ⟹ Σfx = 6190",
-      "x̄ = 6190/100 = 61.9"
+      "ক্রমযোজিত গণসংখ্যা: ২, ৮, ১৬, ৩২, ৪৪, ৫০।",
+      "n = ৫০, ∴ ২৫ তম ও ২৬ তম পদ দুইটিই ৬০ মানের শ্রেণিতে পড়ে (ক্রমযোজিত ১৬ থেকে ৩২)।",
+      "∴ মধ্যমা = (৬০ + ৬০) ⁄ ২ = ৬০।"
      ],
      "en": [
-      "Midpoints: 29.5, 39.5, 49.5, 59.5, 69.5, 79.5, 89.5",
-      "Σf = 100",
-      "fx: 147.5, 395, 742.5, 1190, 2085, 1272, 358 ⟹ Σfx = 6190",
-      "x̄ = 6190/100 = 61.9"
+      "Cumulative frequencies: 2, 8, 16, 32, 44, 50.",
+      "n = 50, so the 25th and 26th values both lie in the group with value 60 (cumulative 16 to 32).",
+      "∴ median = (60 + 60) ⁄ 2 = 60."
      ]
     },
     "answer": {
-     "bn": "61.9",
-     "en": "61.9"
+     "bn": "মধ্যমা ৬০ কেজি",
+     "en": "median 60 kg"
     },
     "check": {
-     "bn": "গড় 61.9 সর্বোচ্চ গণসংখ্যার শ্রেণি 65–74 এর কাছাকাছি, যা প্রত্যাশিত ✓",
-     "en": "61.9 lies near the modal class 65–74, as expected ✓"
+     "bn": "২৫ ও ২৬ তম পদ ৬০, ∴ মধ্যমা ৬০ ✓",
+     "en": "25th and 26th values are 60, so the median is 60 ✓"
     }
    },
-   "alt": [
-    {
-     "title": {
-      "bn": "বিকল্প: কল্পিত গড় (assumed mean) পদ্ধতি",
-      "en": "Alternative: assumed mean"
-     },
-     "steps": {
-      "bn": [
-       "কল্পিত গড় A = 59.5 ধরি এবং d = x − A",
-       "d: −30, −20, −10, 0, 10, 20, 30; fd: −150, −200, −150, 0, 300, 320, 120 ⟹ Σfd = 240",
-       "x̄ = A + Σfd/Σf = 59.5 + 240/100 = 61.9"
-      ],
-      "en": [
-       "Take A = 59.5 and d = x − A",
-       "d: −30, −20, −10, 0, 10, 20, 30; fd: −150, −200, −150, 0, 300, 320, 120 ⟹ Σfd = 240",
-       "x̄ = 59.5 + 240/100 = 61.9"
-      ]
-     },
-     "answer": {
-      "bn": "61.9",
-      "en": "61.9"
-     }
-    }
-   ]
+   "alt": []
   },
   {
    "id": "CH17-Q0002",
-   "marks": 3,
+   "marks": "—",
    "source": {
-    "type": "textbook_example",
+    "type": "textbook",
     "ref": {
-     "bn": "পরিসর ও শ্রেণি সংখ্যা (পৃষ্ঠা ৩২৮)",
-     "en": "Range and class number (page 328)"
+     "bn": "নমুনা প্রশ্ন ৩ (পৃষ্ঠা 344)",
+     "en": "Sample question 3 (page 344)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON011",
+    "CH17-F003"
+   ],
+   "text": {
+    "bn": "শীতকালে বাংলাদেশের কোনো একটি অঞ্চলের ১০ দিনের তাপমাত্রা (সে.) পরিসংখ্যান হলো ১০°, ৯°, ৮°, ৬°, ১১°, ১২°, ৭°, ১৩°, ১৪°, ৫°। উপাত্তের গড় তাপমাত্রা কত?",
+    "en": "The temperatures (°C) of 10 days are 10, 9, 8, 6, 11, 12, 7, 13, 14, 5. Find the mean temperature."
+   },
+   "solution": {
+    "given": {
+     "bn": "১০টি উপাত্ত: ১০, ৯, ৮, ৬, ১১, ১২, ৭, ১৩, ১৪, ৫।",
+     "en": "Ten observations: 10, 9, 8, 6, 11, 12, 7, 13, 14, 5."
+    },
+    "required": {
+     "bn": "গড় তাপমাত্রা",
+     "en": "the mean temperature"
+    },
+    "concept": {
+     "bn": "গড় = উপাত্তসমূহের সমষ্টি ⁄ উপাত্তসংখ্যা।",
+     "en": "Mean = sum of the values ⁄ number of values."
+    },
+    "formula": {
+     "bn": "গড় = Σx ⁄ n",
+     "en": "mean = Σx ⁄ n"
+    },
+    "steps": {
+     "bn": [
+      "উপাত্তসমূহের সমষ্টি = ১০ + ৯ + ৮ + ৬ + ১১ + ১২ + ৭ + ১৩ + ১৪ + ৫ = ৯৫।",
+      "∴ গড় = ৯৫ ⁄ ১০ = ৯.৫।"
+     ],
+     "en": [
+      "Sum = 10 + 9 + 8 + 6 + 11 + 12 + 7 + 13 + 14 + 5 = 95.",
+      "∴ mean = 95 ⁄ 10 = 9.5."
+     ]
+    },
+    "answer": {
+     "bn": "গড় ৯.৫° সে.",
+     "en": "mean 9.5 °C"
+    },
+    "check": {
+     "bn": "৯.৫ × ১০ = ৯৫ ✓",
+     "en": "9.5 × 10 = 95 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0003",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৪ (পৃষ্ঠা 344)",
+     "en": "Sample question 4 (page 344)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON014",
+    "CH17-F006"
+   ],
+   "text": {
+    "bn": "উপরের উপাত্তসমূহের (১০°, ৯°, ৮°, ৬°, ১১°, ১২°, ৭°, ১৩°, ১৪°, ৫°) মধ্যমা কত?",
+    "en": "For the data 10, 9, 8, 6, 11, 12, 7, 13, 14, 5, find the median."
+   },
+   "solution": {
+    "given": {
+     "bn": "১০টি উপাত্ত, n = ১০ (জোড়)।",
+     "en": "Ten observations, n = 10 (even)."
+    },
+    "required": {
+     "bn": "মধ্যমা",
+     "en": "the median"
+    },
+    "concept": {
+     "bn": "প্রথমে উপাত্তগুলোকে মানের ক্রমানুসারে সাজাতে হয়, তারপর মধ্যমা নির্ণয় করতে হয়।",
+     "en": "The data must first be arranged in order of magnitude, then the median found."
+    },
+    "formula": {
+     "bn": "মধ্যমা = ½(৫ তম + ৬ তম পদ)",
+     "en": "median = ½(5th + 6th value)"
+    },
+    "steps": {
+     "bn": [
+      "মানের ক্রমানুসারে: ৫, ৬, ৭, ৮, ৯, ১০, ১১, ১২, ১৩, ১৪।",
+      "n = ১০, ∴ মধ্যমা = (৫ তম + ৬ তম) ⁄ ২ = (৯ + ১০) ⁄ ২ = ৯.৫।"
+     ],
+     "en": [
+      "In order: 5, 6, 7, 8, 9, 10, 11, 12, 13, 14.",
+      "n = 10, so median = (9 + 10) ⁄ 2 = 9.5."
+     ]
+    },
+    "answer": {
+     "bn": "মধ্যমা ৯.৫° সে.",
+     "en": "median 9.5 °C"
+    },
+    "check": {
+     "bn": "মধ্যমা = ৯.৫ গড়ের সমান হয়েছে, কিন্তু সর্বদা সমান হয় না ✓",
+     "en": "median equals the mean here, but that is not always so ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0004",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৫(ক) (পৃষ্ঠা 344)",
+     "en": "Sample question 5(a) (page 344)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON015",
+    "CH17-F007"
+   ],
+   "text": {
+    "bn": "৬০ জন শিক্ষার্থীর ওজনের গণসংখ্যা নিবেশন সারণি: ৪৫–৪৯: ৪, ৫০–৫৪: ৮, ৫৫–৫৯: ১০, ৬০–৬৪: ২০, ৬৫–৬৯: ১২, ৭০–৭৪: ৬। উপাত্তের মধ্যমা শ্রেণি নির্ণয় করো।",
+    "en": "Weights of 60 students: 45–49: 4, 50–54: 8, 55–59: 10, 60–64: 20, 65–69: 12, 70–74: 6. Find the median class."
+   },
+   "solution": {
+    "given": {
+     "bn": "n = ৬০, গণসংখ্যা ৪, ৮, ১০, ২০, ১২, ৬।",
+     "en": "n = 60 with frequencies 4, 8, 10, 20, 12, 6."
+    },
+    "required": {
+     "bn": "মধ্যমা শ্রেণি",
+     "en": "the median class"
+    },
+    "concept": {
+     "bn": "মধ্যমা যে শ্রেণিতে পড়ে সেটিই মধ্যমা শ্রেণি; অবস্থান n ⁄ ২ তম পদ।",
+     "en": "The median class contains the (n ⁄ 2)-th value."
+    },
+    "formula": {
+     "bn": "n ⁄ ২ = ৩০ তম পদের শ্রেণি",
+     "en": "the class of the (n ⁄ 2) = 30th value"
+    },
+    "steps": {
+     "bn": [
+      "ক্রমযোজিত গণসংখ্যা: ৪, ১২, ২২, ৪২, ৫৪, ৬০।",
+      "n ⁄ ২ = ৬০ ⁄ ২ = ৩০, যা ২২ এর বেশি কিন্তু ৪২ এর মধ্যে, ∴ মধ্যমা শ্রেণি ৬০–৬৪।"
+     ],
+     "en": [
+      "Cumulative frequencies: 4, 12, 22, 42, 54, 60.",
+      "n ⁄ 2 = 30, which lies between 22 and 42, so the median class is 60–64."
+     ]
+    },
+    "answer": {
+     "bn": "মধ্যমা শ্রেণি ৬০–৬৪",
+     "en": "the median class is 60–64"
+    },
+    "check": {
+     "bn": "২২ < ৩০ < ৪২ ✓",
+     "en": "22 < 30 < 42 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0005",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৫(খ) (পৃষ্ঠা 344)",
+     "en": "Sample question 5(b) (page 344)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON017",
+    "CH17-F008"
+   ],
+   "text": {
+    "bn": "উপরের সারণি থেকেই (৪৫–৪৯: ৪, ৫০–৫৪: ৮, ৫৫–৫৯: ১০, ৬০–৬৪: ২০, ৬৫–৬৯: ১২, ৭০–৭৪: ৬) প্রচুরক নির্ণয় করো।",
+    "en": "From the same table (45–49: 4, 50–54: 8, 55–59: 10, 60–64: 20, 65–69: 12, 70–74: 6) find the mode."
+   },
+   "solution": {
+    "given": {
+     "bn": "সর্বাধিক গণসংখ্যা ২০, শ্রেণি ৬০–৬৪; L = ৬০, f₁ = ১০, f₂ = ৮, h = ৫।",
+     "en": "The highest frequency is 20 in 60–64; L = 60, f₁ = 10, f₂ = 8, h = 5."
+    },
+    "required": {
+     "bn": "প্রচুরক",
+     "en": "the mode"
+    },
+    "concept": {
+     "bn": "প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h, যেখানে f₁ ও f₂ হলো প্রচুরক শ্রেণির গণসংখ্যা থেকে যথাক্রমে পূর্ববর্তী ও পরবর্তী গণসংখ্যার বিয়োগফল।",
+     "en": "Mode = L + f₁ ⁄ (f₁ + f₂) × h, where f₁ and f₂ are the modal frequency minus the preceding and following frequencies."
+    },
+    "formula": {
+     "bn": "প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h",
+     "en": "mode = L + f₁ ⁄ (f₁ + f₂) × h"
+    },
+    "steps": {
+     "bn": [
+      "প্রচুরক শ্রেণি ৬০–৬৪, ∴ L = ৬০, f₁ = ২০ − ১০ = ১০, f₂ = ২০ − ১২ = ৮, h = ৫।",
+      "∴ প্রচুরক = ৬০ + ১০ ⁄ ১৮ × ৫ = ৬০ + ২.৭৮ = ৬২.৭৮।"
+     ],
+     "en": [
+      "The modal class is 60–64, so L = 60, f₁ = 20 − 10 = 10, f₂ = 20 − 12 = 8 and h = 5.",
+      "∴ mode = 60 + 10 ⁄ 18 × 5 = 60 + 2.78 = 62.78."
+     ]
+    },
+    "answer": {
+     "bn": "প্রচুরক ৬২.৭৮ (প্রায়)",
+     "en": "mode 62.78 approximately"
+    },
+    "check": {
+     "bn": "৬২.৭৮ মধ্যমা শ্রেণি ৬০–৬৪ এর মধ্যেই ✓",
+     "en": "62.78 lies inside the modal class 60–64 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0006",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৬(ক) (পৃষ্ঠা 344)",
+     "en": "Sample question 6(a) (page 344)"
     },
     "verified": true
    },
    "concept_ids": [
     "CH17-CON002",
-    "CH17-CON003"
+    "CH17-F001"
    ],
    "text": {
-    "bn": "উপাত্তের সর্বোচ্চ মান 90 ও সর্বনিম্ন মান 35 হলে পরিসর নির্ণয় করো এবং শ্রেণি ব্যবধান 5 ধরলে শ্রেণি সংখ্যা কত হবে?",
-    "en": "If the largest value is 90 and the smallest is 35, find the range and, with a class interval of 5, the number of classes."
+    "bn": "উপাত্তের পরিসর ৪২ এবং সর্বোচ্চ মান ৭৯ হলে সর্বনিম্ন মান নির্ণয় করো।",
+    "en": "A data set has range 42 and largest value 79. Find the smallest value."
    },
    "solution": {
     "given": {
-     "bn": "সর্বোচ্চ 90, সর্বনিম্ন 35, শ্রেণি ব্যবধান 5",
-     "en": "largest 90, smallest 35, interval 5"
+     "bn": "পরিসর ৪২, সর্বোচ্চ মান ৭৯।",
+     "en": "Range 42, largest value 79."
     },
     "required": {
-     "bn": "পরিসর ও শ্রেণি সংখ্যা",
-     "en": "range and number of classes"
+     "bn": "সর্বনিম্ন মান",
+     "en": "the smallest value"
     },
     "concept": {
-     "bn": "পরিসর = (সর্বোচ্চ − সর্বনিম্ন) + 1; শ্রেণি সংখ্যা = পরিসর ÷ ব্যবধান।",
-     "en": "Range = (largest − smallest) + 1; classes = range ÷ interval."
+     "bn": "পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + ১, কারণ উপাত্তের মানগুলো পূর্ণসংখ্যা।",
+     "en": "Range = (largest − smallest) + 1, because the values are whole numbers."
     },
     "formula": {
-     "bn": "পরিসর = (90 − 35) + 1 = 56",
-     "en": "range = (90 − 35) + 1 = 56"
+     "bn": "পরিসর = সর্বোচ্চ − সর্বনিম্ন + ১",
+     "en": "range = largest − smallest + 1"
     },
     "steps": {
      "bn": [
-      "পরিসর = (90 − 35) + 1 = 55 + 1 = 56",
-      "শ্রেণি সংখ্যা = 56/5 = 11.2",
-      "দশমিক থাকায় পরবর্তী পূর্ণসংখ্যা নিতে হয় ⟹ 12"
+      "পরিসর = (সর্বোচ্চ মান − সর্বনিম্ন মান) + ১",
+      "∴ ৪২ = (৭৯ − সর্বনিম্ন মান) + ১",
+      "বা, ৭৯ − সর্বনিম্ন মান = ৪১, ∴ সর্বনিম্ন মান = ৩৮।"
      ],
      "en": [
-      "range = (90 − 35) + 1 = 56",
-      "classes = 56/5 = 11.2",
-      "A decimal is rounded up ⟹ 12"
+      "Range = (largest − smallest) + 1",
+      "∴ 42 = (79 − smallest) + 1",
+      "so 79 − smallest = 41 and the smallest value is 38."
      ]
     },
     "answer": {
-     "bn": "পরিসর 56, শ্রেণি সংখ্যা 12",
-     "en": "range 56, 12 classes"
+     "bn": "সর্বনিম্ন মান ৩৮",
+     "en": "the smallest value is 38"
     },
     "check": {
-     "bn": "12 শ্রেণি × 5 ব্যবধান = 60 ≥ 56, তাই সব উপাত্ত ঢুকে পড়ে ✓",
-     "en": "12 × 5 = 60 ≥ 56, so every value fits ✓"
+     "bn": "(৭৯ − ৩৮) + ১ = ৪২ ✓",
+     "en": "(79 − 38) + 1 = 42 ✓"
     }
    },
-   "alt": [
-    {
-     "title": {
-      "bn": "বিকল্প: সরাসরি শ্রেণি সীমা গুনে",
-      "en": "Alternative: count the class limits"
-     },
-     "steps": {
-      "bn": [
-       "35 থেকে 5 করে বাড়ালে: 35–39, 40–44, …, 90–94",
-       "শ্রেণি গণনা করলে 12টি"
-      ],
-      "en": [
-       "Advancing 5 from 35: 35–39, 40–44, …, 90–94",
-       "Counting them gives 12 classes"
-      ]
-     },
-     "answer": {
-      "bn": "12",
-      "en": "12"
-     }
-    }
-   ]
+   "alt": []
   },
   {
-   "id": "CH17-Q0003",
-   "marks": 4,
+   "id": "CH17-Q0007",
+   "marks": "—",
    "source": {
-    "type": "board_pattern",
+    "type": "textbook",
     "ref": {
-     "bn": "ক্রমযোজিত গণসংখ্যা (পৃষ্ঠা ৩২৮-এর সারণি পদ্ধতি)",
-     "en": "Cumulative frequency (method of the table on page 328)"
+     "bn": "নমুনা প্রশ্ন ৬(খ) (পৃষ্ঠা 344)",
+     "en": "Sample question 6(b) (page 344)"
     },
-    "verified": false
+    "verified": true
    },
    "concept_ids": [
-    "CH17-CON004"
+    "CH17-CON007",
+    "CH17-F002"
    ],
    "text": {
-    "bn": "গণসংখ্যা 2, 2, 5, 3, 5, 7, 6, 5, 1, 1, 2, 1 হলে ক্রমযোজিত গণসংখ্যা সারণি তৈরি করো এবং মোট গণসংখ্যা নির্ণয় করো।",
-    "en": "Given frequencies 2, 2, 5, 3, 5, 7, 6, 5, 1, 1, 2, 1, build the cumulative frequency column and find the total."
+    "bn": "কোনো শ্রেণিব্যাপ্তির নিম্নসীমা a এবং শ্রেণি মধ্যমান c হলে ঊর্ধ্বসীমা নির্ণয় করো।",
+    "en": "A class has lower limit a and midpoint c. Find its upper limit."
    },
    "solution": {
     "given": {
-     "bn": "12টি শ্রেণির গণসংখ্যা",
-     "en": "frequencies of 12 classes"
+     "bn": "নিম্নসীমা = a, মধ্যমান = c।",
+     "en": "Lower limit a, midpoint c."
     },
     "required": {
-     "bn": "ক্রমযোজিত গণসংখ্যা ও মোট",
-     "en": "cumulative frequencies and the total"
+     "bn": "ঊর্ধ্বসীমা",
+     "en": "the upper limit"
     },
     "concept": {
-     "bn": "প্রতিটি ধাপে পূর্ববর্তী ক্রমযোজিত গণসংখ্যার সাথে বর্তমান গণসংখ্যা যোগ।",
-     "en": "Add the current frequency to the previous cumulative total."
+     "bn": "শ্রেণি মধ্যমান = (নিম্নসীমা + ঊর্ধ্বসীমা) ⁄ ২।",
+     "en": "Midpoint = (lower limit + upper limit) ⁄ 2."
     },
     "formula": {
-     "bn": "ক্রমযোজিত = পূর্ববর্তী ক্রমযোজিত + বর্তমান গণসংখ্যা",
-     "en": "cumulative = previous cumulative + current frequency"
+     "bn": "c = (a + ঊর্ধ্বসীমা) ⁄ ২",
+     "en": "c = (a + upper limit) ⁄ 2"
     },
     "steps": {
      "bn": [
-      "2, 2 ⟹ 2, 4",
-      "+5 ⟹ 9; +3 ⟹ 12; +5 ⟹ 17; +7 ⟹ 24",
-      "+6 ⟹ 30; +5 ⟹ 35; +1 ⟹ 36; +1 ⟹ 37",
-      "+2 ⟹ 39; +1 ⟹ 40",
-      "∴ মোট গণসংখ্যা 40"
+      "শ্রেণি মধ্যমান c = (a + ঊর্ধ্বসীমা) ⁄ ২",
+      "∴ a + ঊর্ধ্বসীমা = ২c, ∴ ঊর্ধ্বসীমা = ২c − a।"
      ],
      "en": [
-      "2, 2 ⟹ 2, 4",
-      "+5 ⟹ 9; +3 ⟹ 12; +5 ⟹ 17; +7 ⟹ 24",
-      "+6 ⟹ 30; +5 ⟹ 35; +1 ⟹ 36; +1 ⟹ 37",
-      "+2 ⟹ 39; +1 ⟹ 40",
-      "∴ total frequency 40"
+      "Midpoint c = (a + upper limit) ⁄ 2",
+      "∴ a + upper limit = 2c, so the upper limit is 2c − a."
      ]
     },
     "answer": {
-     "bn": "ক্রমযোজিত: 2, 4, 9, 12, 17, 24, 30, 35, 36, 37, 39, 40; মোট 40",
-     "en": "cumulative: 2, 4, 9, 12, 17, 24, 30, 35, 36, 37, 39, 40; total 40"
+     "bn": "ঊর্ধ্বসীমা = ২c − a",
+     "en": "upper limit = 2c − a"
     },
     "check": {
-     "bn": "সব গণসংখ্যার সরাসরি যোগফল 2+2+5+3+5+7+6+5+1+1+2+1 = 40 ✓",
-     "en": "Direct sum of the frequencies is 40 ✓"
+     "bn": "(a + ২c − a) ⁄ ২ = c ✓",
+     "en": "(a + 2c − a) ⁄ 2 = c ✓"
     }
    },
-   "alt": [
-    {
-     "title": {
-      "bn": "বিকল্প: শেষ থেকে বিয়োগ করে যাচাই",
-      "en": "Alternative: check backwards"
-     },
-     "steps": {
-      "bn": [
-       "শেষ ক্রমযোজিত 40 থেকে শেষ গণসংখ্যা 1 বিয়োগ ⟹ 39",
-       "এভাবে পিছনে গেলে 37, 36, 35, 30, … পাওয়া যায় — সারণির সাথে মিলে"
-      ],
-      "en": [
-       "40 − 1 = 39",
-       "Continuing backwards gives 37, 36, 35, 30, … matching the table"
-      ]
-     },
-     "answer": {
-      "bn": "যাচাই সম্পন্ন",
-      "en": "check complete"
-     }
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0008",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৬(গ) (পৃষ্ঠা 344)",
+     "en": "Sample question 6(c) (page 344)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON017",
+    "CH17-F008"
+   ],
+   "text": {
+    "bn": "প্রচুরক নির্ণয়ের ক্ষেত্রে L = ৪০, f₁ = ৩, f₂ = ৫ এবং h = ৮ হলে প্রচুরক নির্ণয় করো।",
+    "en": "In the mode formula L = 40, f₁ = 3, f₂ = 5 and h = 8. Find the mode."
+   },
+   "solution": {
+    "given": {
+     "bn": "L = ৪০, f₁ = ৩, f₂ = ৫, h = ৮।",
+     "en": "L = 40, f₁ = 3, f₂ = 5, h = 8."
+    },
+    "required": {
+     "bn": "প্রচুরক",
+     "en": "the mode"
+    },
+    "concept": {
+     "bn": "শ্রেণিবিন্যস্ত উপাত্তের প্রচুরকের সূত্রে সরাসরি মান বসানো হয়।",
+     "en": "Substitute directly in the grouped mode formula."
+    },
+    "formula": {
+     "bn": "প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h",
+     "en": "mode = L + f₁ ⁄ (f₁ + f₂) × h"
+    },
+    "steps": {
+     "bn": [
+      "প্রচুরক = ৪০ + ৩ ⁄ (৩ + ৫) × ৮",
+      "= ৪০ + ৩ ⁄ ৮ × ৮ = ৪০ + ৩ = ৪৩।"
+     ],
+     "en": [
+      "mode = 40 + 3 ⁄ (3 + 5) × 8",
+      "= 40 + 3 = 43."
+     ]
+    },
+    "answer": {
+     "bn": "প্রচুরক ৪৩",
+     "en": "mode 43"
+    },
+    "check": {
+     "bn": "৩ ⁄ ৮ × ৮ = ৩ ✓",
+     "en": "3 ⁄ 8 × 8 = 3 ✓"
     }
-   ]
+   },
+   "alt": []
+  },
+  {
+   "id": "CH17-Q0009",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ১৭, প্রশ্ন ২ (পৃষ্ঠা 342)",
+     "en": "Exercise 17, question 2 (page 342)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH17-CON003",
+    "CH17-CON006",
+    "CH17-CON015"
+   ],
+   "text": {
+    "bn": "তাপমাত্রার সারণি: ৬–৮° : ৫, ৮–১০° : ৯, ১০–১২° : ৪। নিচের কোনটি সঠিক? (i) শ্রেণিব্যাপ্তি ৩ (ii) মধ্যমা শ্রেণি ৮°–১০° (iii) তাপমাত্রা অবিচ্ছিন্ন চলক",
+    "en": "For the temperature table 6–8: 5, 8–10: 9, 10–12: 4, which statements hold? (i) class interval 3 (ii) median class 8–10 (iii) temperature is a continuous variable."
+   },
+   "solution": {
+    "given": {
+     "bn": "শ্রেণি ৬–৮, ৮–১০, ১০–১২; গণসংখ্যা ৫, ৯, ৪; n = ১৮।",
+     "en": "Classes 6–8, 8–10, 10–12 with frequencies 5, 9, 4 and n = 18."
+    },
+    "required": {
+     "bn": "তিনটি বিবৃতির সত্যতা যাচাই",
+     "en": "check the three statements"
+    },
+    "concept": {
+     "bn": "শ্রেণিব্যাপ্তি = ঊর্ধ্বসীমা − নিম্নসীমা; মধ্যমা শ্রেণি n ⁄ ২ তম পদের শ্রেণি; তাপমাত্রা যেকোনো বাস্তব মান হতে পারে।",
+     "en": "Class interval = upper − lower limit; the median class holds the (n ⁄ 2)-th value; temperature can take any real value."
+    },
+    "formula": {
+     "bn": "শ্রেণিব্যাপ্তি = ৮ − ৬ = ২",
+     "en": "class interval = 8 − 6 = 2"
+    },
+    "steps": {
+     "bn": [
+      "শ্রেণিব্যাপ্তি = ৮ − ৬ = ২, ∴ (i) ভুল।",
+      "n ⁄ ২ = ৯; ক্রমযোজিত গণসংখ্যা ৫, ১৪, ১৮, ∴ ৯ তম পদ ৮–১০ শ্রেণিতে, ∴ (ii) সঠিক।",
+      "তাপমাত্রা অবিচ্ছিন্ন চলক, ∴ (iii) সঠিক। উত্তর: (ii) ও (iii)।"
+     ],
+     "en": [
+      "The class interval is 8 − 6 = 2, so (i) is false.",
+      "n ⁄ 2 = 9; the cumulative frequencies are 5, 14, 18, so the 9th value is in 8–10 and (ii) is true.",
+      "Temperature is a continuous variable, so (iii) is true. Answer: (ii) and (iii)."
+     ]
+    },
+    "answer": {
+     "bn": "(ii) ও (iii) সঠিক",
+     "en": "(ii) and (iii) are correct"
+    },
+    "check": {
+     "bn": "শ্রেণিব্যাপ্তি ২ (৩ নয়) — তাই (i) বাদ ✓",
+     "en": "the interval is 2, not 3, so (i) fails ✓"
+    }
+   },
+   "alt": []
   }
  ],
- "summary": {
+ "concept_check": [
+  {
+   "q": {
+    "bn": "পরিসরে ১ যোগ করা হয় কেন?",
+    "en": "Why is 1 added in the range?"
+   },
+   "a": {
+    "bn": "উপাত্তের মানগুলো পূর্ণসংখ্যা হলে সর্বোচ্চ ও সর্বনিম্ন মানসহ সব পূর্ণসংখ্যা গুনতে ১ যোগ করতে হয়।",
+    "en": "When the values are whole numbers, counting every integer from the smallest to the largest inclusive needs the 1."
+   }
+  },
+  {
+   "q": {
+    "bn": "প্রকৃত ঊর্ধ্ব ও নিম্ন সীমা কী কাজে লাগে?",
+    "en": "What are the true class limits used for?"
+   },
+   "a": {
+    "bn": "অবিচ্ছিন্ন চলকের ক্ষেত্রে কোনো মান যেন দুই শ্রেণিতে না পড়ে, সেজন্য শ্রেণিগুলো অবিচ্ছিন্ন করা হয় এবং আয়তলেখ আঁকতে সুবিধা হয়।",
+    "en": "They make the classes continuous so that no value of a continuous variable falls in two classes, and they make the histogram easy to draw."
+   }
+  },
+  {
+   "q": {
+    "bn": "অজিভ রেখা থেকে মধ্যমা কীভাবে পাওয়া যায়?",
+    "en": "How is the median read from an ogive?"
+   },
+   "a": {
+    "bn": "y-অক্ষে n ⁄ ২ চিহ্নিত করে অনুভূমিক রেখা টেনে বক্ররেখার উপর লম্ব ফেললে x-অক্ষে যে বিন্দু পড়ে তা-ই মধ্যমা।",
+    "en": "Mark n ⁄ 2 on the y-axis, draw a horizontal line to the curve and drop a perpendicular to the x-axis; that point is the median."
+   }
+  },
+  {
+   "q": {
+    "bn": "সংক্ষিপ্ত পদ্ধতিতে গড় নির্ণয় কেন সুবিধাজনক?",
+    "en": "Why is the shortcut method convenient?"
+   },
+   "a": {
+    "bn": "বড় মধ্যমান ও বড় গণসংখ্যায় সরাসরি গুণ করলে হিসাব জটিল হয়; আনুমানিক গড় ও ধাপ বিচ্যুতি ব্যবহার করে ছোট সংখ্যায় হিসাব করা যায়।",
+    "en": "Multiplying large midpoints by large frequencies is heavy; the assumed mean and step deviations keep the numbers small."
+   }
+  },
+  {
+   "q": {
+    "bn": "প্রচুরক নির্ণয়ে প্রথম বা শেষ শ্রেণি প্রচুরক শ্রেণি হলে কী করবে?",
+    "en": "What if the first or last class is the modal class?"
+   },
+   "a": {
+    "bn": "প্রথম শ্রেণি হলে পূর্ববর্তী গণসংখ্যা এবং শেষ শ্রেণি হলে পরবর্তী গণসংখ্যা শূন্য ধরতে হয়।",
+    "en": "Take the preceding frequency as zero for the first class and the following frequency as zero for the last class."
+   }
+  }
+ ],
+ "mistakes": {
   "bn": [
-   "পরিসর = (সর্বোচ্চ − সর্বনিম্ন) + 1; শ্রেণি সংখ্যা = পরিসর ÷ শ্রেণি ব্যবধান (দশমিকে পরবর্তী পূর্ণসংখ্যা)।",
-   "টালি চিহ্ন দিয়ে গণসংখ্যা, যোগ করে ক্রমযোজিত গণসংখ্যা।",
-   "চলক দুই প্রকার: বিচ্ছিন্ন (পূর্ণসংখ্যা) ও অবিচ্ছিন্ন (যেকোনো বাস্তব মান); প্রকৃত সীমা ±0.5।",
-   "আয়তলেখের মধ্যবিন্দু যোগ করে গণসংখ্যা বহুভুজ; ক্রমযোজিত গণসংখ্যার লেখ অজিভ রেখা।",
-   "কেন্দ্রীয় প্রবণতার পরিমাপ: গাণিতিক গড়, মধ্যক, প্রচুরক।",
-   "সংক্ষিপ্ত পদ্ধতিতে x̄ = Σfx/Σf, যেখানে x শ্রেণির মধ্যমান।"
+   "পরিসরে ১ যোগ করতে ভুলে যাওয়া, ফলে শ্রেণি সংখ্যাও ভুল হওয়া।",
+   "শ্রেণি সংখ্যায় দশমিক ভাগফলকে অপরিবর্তিত রাখা — পরবর্তী পূর্ণসংখ্যা নিতে হয়।",
+   "শ্রেণি মধ্যমানে ঊর্ধ্বসীমা ও নিম্নসীমা যোগ করার পর ২ দিয়ে ভাগ না করা।",
+   "মধ্যমা নির্ণয়ে উপাত্তগুলোকে আগে মানের ক্রমানুসারে সাজানো না।",
+   "জোড় সংখ্যক উপাত্তে একটিমাত্র মধ্যম মান ধরে নেওয়া — দুই মধ্যপদের গড় নিতে হয়।",
+   "প্রচুরকের সূত্রে f₁, f₂-কে সরাসরি গণসংখ্যা ধরে ফেলা — বিয়োগফল নিতে হয়।",
+   "মধ্যমা ও প্রচুরককে গড়ের সমান ধরে নেওয়া।"
   ],
   "en": [
-   "Range = (largest − smallest) + 1; classes = range ÷ interval, rounded up.",
-   "Tally the frequencies, then add to get cumulative frequency.",
-   "Variables are discrete (whole numbers) or continuous (any real value); true limits are ±0.5.",
-   "Joining bar midpoints gives the frequency polygon; cumulative frequency gives the ogive.",
-   "Central tendency: mean, median, mode.",
-   "Short method: x̄ = Σfx/Σf with x the class midpoint."
+   "Forgetting the 1 in the range, which then makes the number of classes wrong.",
+   "Keeping a decimal quotient as the number of classes instead of the next whole number.",
+   "Using the class limits without dividing their sum by 2 when finding a midpoint.",
+   "Finding the median without first arranging the data in order.",
+   "Taking a single middle value for an even number of observations instead of the mean of the two.",
+   "Putting the modal frequency itself into f₁ and f₂ instead of the differences.",
+   "Assuming the median and the mode always equal the mean."
   ]
+ },
+ "summary": {
+  "bn": [
+   "উপাত্ত → পরিসর → শ্রেণি ব্যবধান ও শ্রেণি সংখ্যা → ট্যালি → গণসংখ্যা নিবেশন সারণি।",
+   "পরিসর = (সর্বোচ্চ − সর্বনিম্ন) + ১; শ্রেণি সংখ্যা = পরিসর ⁄ শ্রেণি ব্যবধান (দশমিক হলে পরবর্তী পূর্ণসংখ্যা)।",
+   "চলক বিচ্ছিন্ন বা অবিচ্ছিন্ন; অবিচ্ছিন্ন চলকে প্রকৃত সীমা ও শ্রেণি মধ্যমান দরকার হয়।",
+   "ক্রমযোজিত গণসংখ্যা = নির্দিষ্ট শ্রেণি পর্যন্ত গণসংখ্যার যোগফল; অজিভ রেখা এ থেকে আঁকা হয়।",
+   "গড় = (Σfx) ⁄ n; সংক্ষিপ্ত পদ্ধতিতে গড় = a + (Σfu ⁄ n) × h।",
+   "ওজনকৃত গড় = (Σxw) ⁄ Σw।",
+   "মধ্যমা অবস্থানভিত্তিক: বিজোড়ে (n + ১) ⁄ ২ তম পদ, জোড়ে দুই মধ্যপদের গড়; নিবেশনে মধ্যমা = L + (n ⁄ ২ − F_c) ⁄ f_m × h।",
+   "প্রচুরক = সর্বাধিক বার উপস্থিত মান; নিবেশনে প্রচুরক = L + f₁ ⁄ (f₁ + f₂) × h।"
+  ],
+  "en": [
+   "Data → range → class interval and number of classes → tallies → frequency distribution table.",
+   "Range = (largest − smallest) + 1; number of classes = range ⁄ class interval (next whole number if fractional).",
+   "A variable is discrete or continuous; a continuous variable needs true limits and class midpoints.",
+   "Cumulative frequency is the running total of frequencies; the ogive is drawn from it.",
+   "Mean = (Σfx) ⁄ n; by the shortcut method mean = a + (Σfu ⁄ n) × h.",
+   "Weighted mean = (Σxw) ⁄ Σw.",
+   "The median is positional: the ((n + 1) ⁄ 2)-th value for odd n and the mean of the two middle values for even n; grouped median = L + (n ⁄ 2 − F_c) ⁄ f_m × h.",
+   "The mode is the most frequent value; grouped mode = L + f₁ ⁄ (f₁ + f₂) × h."
+  ]
+ },
+ "exercises": {
+  "bn": "এই ডেক অধ্যায় ১৭-এর ১৯টি পৃষ্ঠা (৩২৬–৩৪৪) সম্পূর্ণ কভার করে: উপাত্তের উপস্থাপন, পরিসর ও শ্রেণি সংখ্যা, ট্যালি ও ক্রমযোজিত গণসংখ্যা, চলক ও প্রকৃত সীমা, আয়তলেখ-গণসংখ্যা বহুভুজ, অজিভ রেখা, এবং গড়, সংক্ষিপ্ত পদ্ধতি, ওজনকৃত গড়, মধ্যমা ও প্রচুরক। অধ্যায়ের ১৫টি উদাহরণের মধ্যে ১০টি সম্পূর্ণ সমাধানসহ দেওয়া হয়েছে। অনুশীলনী ১৭ (পৃষ্ঠা ৩৪২–৩৪৩, ৮টি প্রশ্ন) ও নমুনা প্রশ্ন (পৃষ্ঠা ৩৪৪) থেকে নির্বাচিত ৯টি প্রশ্ন সমাধান করা হয়েছে; বাকি প্রশ্ন ও লেখচিত্র অঙ্কন পাঠ্যবইয়ের সংশ্লিষ্ট পৃষ্ঠা দেখে অনুশীলন করতে হবে।",
+  "en": "This deck covers all 19 pages of chapter 17 (326-344): presentation of data, range and number of classes, tallies and cumulative frequency, variables and true limits, histogram and frequency polygon, the ogive, and the mean, the shortcut method, weighted mean, median and mode. Ten of the chapter's 15 worked examples are given in full. Nine selected questions from Exercise 17 (pages 342-343, 8 questions) and the sample questions (page 344) are solved; the remaining questions and the graph work are to be practised from those textbook pages."
  }
 }

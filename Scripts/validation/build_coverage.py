@@ -1,0 +1,44 @@
+"""Regenerate Reports/Textbook-Coverage/coverage.csv from Data/chapters/*.json.
+
+The CSV used to be edited by hand, so its counts drifted away from the chapter
+data. Every value here is derived from the JSON records.
+"""
+import csv
+import glob
+import json
+import os
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(ROOT, "Reports", "Textbook-Coverage", "coverage.csv")
+HEADER = ["chapter", "title_bn", "title_en", "book_pages", "pages_total",
+          "pages_inspected", "inspected_list", "topics", "concepts", "formulas",
+          "theorems", "examples", "questions", "alternative_solutions", "status"]
+
+
+def main():
+    rows = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "Data", "chapters", "ch*.json"))):
+        ch = json.load(open(path, encoding="utf-8"))
+        lo, hi = ch["book_pages"]
+        inspected = sorted(set(ch["pages_inspected"]))
+        total = hi - lo + 1
+        missing = [p for p in range(lo, hi + 1) if p not in inspected]
+        rows.append([
+            ch["chapter"], ch["title"]["bn"], ch["title"]["en"], f"{lo}-{hi}", total,
+            len(inspected), " ".join(str(p) for p in inspected), len(ch["topics"]),
+            len(ch["concepts"]), len(ch.get("formulas", [])), len(ch.get("theorems", [])),
+            len(ch.get("examples", [])), len(ch["questions"]),
+            sum(len(q.get("alt", [])) for q in ch["questions"]),
+            "COMPLETE" if not missing else "PARTIAL",
+        ])
+    with open(OUT, "w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        w.writerow(HEADER)
+        w.writerows(rows)
+    done = sum(1 for r in rows if r[-1] == "COMPLETE")
+    print(f"coverage.csv: {len(rows)} chapters, {done} complete")
+    print(f"pages read: {sum(r[5] for r in rows)} / {sum(r[4] for r in rows)}")
+
+
+if __name__ == "__main__":
+    main()

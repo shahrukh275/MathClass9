@@ -8,7 +8,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 1–20 (20 pages), pages actually read: 8 (40%)
 
-* Items: 20 concepts, 3 formulas, 1 theorems, 4 worked examples, 5 questions
+* Items: 20         Concepts, 3 formulas, 1 theorems, 4 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -26,7 +26,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 21–42 (22 pages), pages actually read: 9 (41%)
 
-* Items: 19 concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 19         Concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -44,7 +44,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 43–74 (32 pages), pages actually read: 7 (22%)
 
-* Items: 12 concepts, 6 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 12         Concepts, 6 formulas, 1 theorems, 4 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -62,7 +62,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 75–92 (18 pages), pages actually read: 5 (28%)
 
-* Items: 13 concepts, 4 formulas, 1 theorems, 2 worked examples, 4 questions
+* Items: 13         Concepts, 4 formulas, 1 theorems, 2 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -79,7 +79,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 93–110 (18 pages), pages actually read: 7 (39%)
 
-* Items: 9 concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 9         Concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -98,7 +98,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 111–135 (25 pages), pages actually read: 8 (32%)
 
-* Items: 13 concepts, 5 formulas, 2 theorems, 2 worked examples, 3 questions
+* Items: 13         Concepts, 5 formulas, 2 theorems, 2 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -116,7 +116,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 136–151 (16 pages), pages actually read: 6 (38%)
 
-* Items: 7 concepts, 3 formulas, 3 theorems, 2 worked examples, 3 questions
+* Items: 7         Concepts, 3 formulas, 3 theorems, 2 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -132,27 +132,26 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 08 — বৃত্ত / Circle
 
-* Textbook pages: 152–173 (22 pages), pages actually read: 4 (18%)
+* Textbook pages: 152–173 (22 pages), pages actually read: 22 (100%)
 
-* Items: 7 concepts, 4 formulas, 3 theorems, 2 worked examples, 3 questions
+* Items: 18         Concepts, 6 formulas, 10 theorems, 0 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 155, 156, 157, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH08-T01 (বৃত্ত, জ্যা, ব্যাস, চাপ) has no concept carrying its own id prefix
 * note: CH08-T02 (বৃত্তের কোণ) has no concept carrying its own id prefix
-* note: CH08-T03 (বৃত্ত সংক্রান্ত উপপাদ্য) has no concept carrying its own id prefix
+* note: CH08-T03 (বৃত্তস্থ চতুর্ভুজ) has no concept carrying its own id prefix
+* note: CH08-T04 (ছেদক ও স্পর্শক) has no concept carrying its own id prefix
+* note: CH08-T05 (বৃত্ত সম্পর্কীয় সম্পাদ্য) has no concept carrying its own id prefix
 
 ### Chapter 09 — ত্রিকোণমিতিক অনুপাত / Trigonometric Ratios
 
 * Textbook pages: 174–196 (23 pages), pages actually read: 5 (22%)
 
-* Items: 7 concepts, 6 formulas, 1 theorems, 3 worked examples, 3 questions
+* Items: 7         Concepts, 6 formulas, 1 theorems, 3 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -171,7 +170,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 197–204 (8 pages), pages actually read: 8 (100%)
 
-* Items: 7 concepts, 5 formulas, 0 theorems, 7 worked examples, 10 questions
+* Items: 7         Concepts, 5 formulas, 0 theorems, 7 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
@@ -189,7 +188,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 205–223 (19 pages), pages actually read: 6 (32%)
 
-* Items: 13 concepts, 8 formulas, 2 theorems, 2 worked examples, 5 questions
+* Items: 13         Concepts, 8 formulas, 2 theorems, 2 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -207,7 +206,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 224–248 (25 pages), pages actually read: 6 (24%)
 
-* Items: 10 concepts, 4 formulas, 0 theorems, 3 worked examples, 5 questions
+* Items: 10         Concepts, 4 formulas, 0 theorems, 3 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -225,7 +224,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 249–265 (17 pages), pages actually read: 6 (35%)
 
-* Items: 12 concepts, 9 formulas, 0 theorems, 4 worked examples, 5 questions
+* Items: 12         Concepts, 9 formulas, 0 theorems, 4 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -243,7 +242,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 266–284 (19 pages), pages actually read: 4 (21%)
 
-* Items: 5 concepts, 5 formulas, 2 theorems, 3 worked examples, 3 questions
+* Items: 5         Concepts, 5 formulas, 2 theorems, 3 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -261,7 +260,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 285–293 (9 pages), pages actually read: 9 (100%)
 
-* Items: 9 concepts, 8 formulas, 4 theorems, 3 worked examples, 11 questions
+* Items: 9         Concepts, 8 formulas, 4 theorems, 3 worked examples, 11 questions
 
 * Textbook traceability: **PASS**
 
@@ -277,35 +276,33 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 16 — পরিমিতি / Mensuration
 
-* Textbook pages: 294–325 (32 pages), pages actually read: 2 (6%)
+* Textbook pages: 294–325 (32 pages), pages actually read: 32 (100%)
 
-* Items: 4 concepts, 5 formulas, 1 theorems, 2 worked examples, 2 questions
+* Items: 23         Concepts, 15 formulas, 4 theorems, 20 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 295, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH16-T01 (পরিমাপের ধারণা) has no concept carrying its own id prefix
-* note: CH16-T02 (ত্রিভুজক্ষেত্রের ক্ষেত্রফল) has no concept carrying its own id prefix
+* note: CH16-T03 (চতুর্ভুজক্ষেত্রের ক্ষেত্রফল) has no concept carrying its own id prefix
+* note: CH16-T04 (সুষম বহুভুজের ক্ষেত্রফল) has no concept carrying its own id prefix
+* note: CH16-T05 (বৃত্ত সংক্রান্ত পরিমাপ) has no concept carrying its own id prefix
+* note: CH16-T06 (ঘনবস্তু) has no concept carrying its own id prefix
 
 ### Chapter 17 — পরিসংখ্যান / Statistics
 
-* Textbook pages: 326–344 (19 pages), pages actually read: 4 (21%)
+* Textbook pages: 326–344 (19 pages), pages actually read: 19 (100%)
 
-* Items: 10 concepts, 4 formulas, 0 theorems, 3 worked examples, 3 questions
+* Items: 17         Concepts, 8 formulas, 0 theorems, 10 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 327, 329, 331, 332, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH17-T02 (চলক ও প্রকৃত সীমা) has no concept carrying its own id prefix
+* note: CH17-T02 (চলক, প্রকৃত সীমা ও শ্রেণি মধ্যমান) has no concept carrying its own id prefix
 * note: CH17-T03 (গণসংখ্যা বহুভুজ ও অজিভ রেখা) has no concept carrying its own id prefix
-* note: CH17-T04 (কেন্দ্রীয় প্রবণতা ও গাণিতিক গড়) has no concept carrying its own id prefix
+* note: CH17-T04 (কেন্দ্রীয় প্রবণতা: গড়, মধ্যমা ও প্রচুরক) has no concept carrying its own id prefix

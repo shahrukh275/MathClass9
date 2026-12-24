@@ -111,3 +111,34 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
    list), `corollaries`, `figure`. Concept and theorem figures both use
    `{"prims": [...], "caption": {...}}`.
 4. Rebuild only what changed: `python Scripts/generation/build_all.py --chapters 6`.
+
+
+## Notes added after the chapter 8, 16 and 17 wave
+
+* **The PDFs do download here.** `drive.egovcloud.gov.bd` resolves in this
+  sandbox (Bangla 106 MB / 362 pp, English 75 MB / 390 pp, both scans). Earlier
+  notes that called the download blocked were wrong for this environment.
+* **Two reports are now generated, not hand-edited.**
+  `Scripts/validation/build_coverage.py` rewrites `coverage.csv` from the chapter
+  JSON (topic/concept/formula/theorem/example/question/alt counts, COMPLETE only
+  when every page of the extent is recorded), and
+  `Scripts/validation/check_sources.py` range-requests every URL in
+  `Resources/Source-Register.csv` and rewrites its status columns. Run both
+  before committing a data change; a hand-edited count drifts within one session.
+* **Chapter 17 page offset.** Chapter 17 starts at book page 326, i.e. PDF index
+  330 in the Bangla file: `index = book_page + 4` in `pymupdf`, while
+  `book page = pdf page − 5` as printed. Rendering two pages per image with
+  `python /tmp/render.py bn.pdf out.png 326,327` keeps the read count honest
+  without twenty separate views.
+* **`chapter_builder` needs `answer` on every `alt` entry.** An alternative
+  solution without an `answer` key raises `KeyError` at build time; the assembler
+  now backfills `alt["answer"] = solution["answer"]`.
+* **Slide parity follows example step counts.** `build_chapter` paginates example
+  steps six to a slide, so a Bangla example with 7 steps and an English one with
+  6 produce 72 vs 71 slides and `validate_decks.py` fails parity. Keep the two
+  step lists the same length.
+* **Avoid `x̄` and `ᵢ` (combining macron, subscript i).** They are not in the
+  Latin font's coverage; write "mean = (Σfx) ⁄ n" in words instead. `Σ`, `²`,
+  `₁`, `₂` are already used across the data and render.
+* **Complete chapters today:** 8, 10, 15, 16, 17. Twelve still partial, so the
+  overall concept gate still fails; say so.

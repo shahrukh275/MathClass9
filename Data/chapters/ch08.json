@@ -12,21 +12,39 @@
   152,
   153,
   154,
-  158
+  155,
+  156,
+  157,
+  158,
+  159,
+  160,
+  161,
+  162,
+  163,
+  164,
+  165,
+  166,
+  167,
+  168,
+  169,
+  170,
+  171,
+  172,
+  173
  ],
  "coverage": {
   "pages_total": 22,
-  "inspected": 4,
-  "status": "PARTIAL"
+  "inspected": 22,
+  "status": "COMPLETE"
  },
  "topics": [
   {
    "id": "CH08-T01",
-   "bn": "বৃত্ত, জ্যা, ব্যাস, চাপ",
-   "en": "Circle, chord, diameter, arc",
+   "bn": "বৃত্ত, জ্যা, ব্যাস ও চাপ",
+   "en": "Circle, chord, diameter and arc",
    "pages": [
     152,
-    153
+    157
    ]
   },
   {
@@ -35,43 +53,65 @@
    "en": "Angles in a circle",
    "pages": [
     158,
-    158
+    160
    ]
   },
   {
    "id": "CH08-T03",
-   "bn": "বৃত্ত সংক্রান্ত উপপাদ্য",
-   "en": "Circle theorems",
+   "bn": "বৃত্তস্থ চতুর্ভুজ",
+   "en": "Inscribed quadrilateral",
    "pages": [
-    153,
-    158
+    160,
+    163
+   ]
+  },
+  {
+   "id": "CH08-T04",
+   "bn": "ছেদক ও স্পর্শক",
+   "en": "Secant and tangent",
+   "pages": [
+    163,
+    167
+   ]
+  },
+  {
+   "id": "CH08-T05",
+   "bn": "বৃত্ত সম্পর্কীয় সম্পাদ্য",
+   "en": "Constructions related to circles",
+   "pages": [
+    167,
+    171
    ]
   }
  ],
  "outcomes": {
   "bn": [
-   "বৃত্তচাপ, কেন্দ্রস্থ কোণ, বৃত্তস্থ কোণ, বৃত্তে অন্তর্লিখিত চতুর্ভুজ ব্যাখ্যা করতে পারবে।",
-   "বৃত্ত সংক্রান্ত উপপাদ্য প্রমাণ করতে পারবে।",
-   "বৃত্ত সংক্রান্ত বিভিন্ন সমস্যা সমাধানে উপপাদ্যগুলো প্রয়োগ করতে পারবে।",
-   "বৃত্ত সম্পর্কিত সম্পাদ্য বর্ণনা করতে পারবে।"
+   "বৃত্ত, জ্যা, চাপ, বৃত্তকলা, বৃত্তাংশ, কেন্দ্রস্থ কোণ ও বৃত্তস্থ কোণ ব্যাখ্যা করতে পারবে।",
+   "জ্যা ও কেন্দ্র থেকে জ্যায় অঙ্কিত লম্ব, সমান জ্যা ও তাদের দূরত্ব সম্পর্কিত উপপাদ্য প্রমাণ করতে পারবে।",
+   "কেন্দ্রস্থ কোণ ও বৃত্তস্থ কোণের সম্পর্ক এবং বৃত্তস্থ কোণ সম্পর্কিত উপপাদ্য প্রমাণ করতে পারবে।",
+   "বৃত্তে অন্তর্লিখিত চতুর্ভুজের বিপরীত কোণসম্পর্কিত উপপাদ্য প্রমাণ করে সমস্যা সমাধান করতে পারবে।",
+   "বৃত্তের স্পর্শক ও সাধারণ স্পর্শক সম্পর্কিত ধারণা ব্যাখ্যা করে উপপাদ্য প্রমাণ করতে পারবে।",
+   "বৃত্ত ও বৃত্তচাপের কেন্দ্র নির্ণয় এবং স্পর্শক, ত্রিভুজের পরিবৃত্ত, অন্তর্বৃত্ত ও বহির্বৃত্ত আঁকতে পারবে।"
   ],
   "en": [
-   "Explain arcs, central angles, inscribed angles and cyclic quadrilaterals.",
-   "Prove circle theorems.",
-   "Apply the theorems to solve circle problems.",
-   "Describe circle constructions."
+   "Explain circle, chord, arc, sector, segment, central angle and inscribed angle.",
+   "Prove the theorems relating a chord to the perpendicular from the centre and to equal chords with equal distances.",
+   "Prove the relation between central and inscribed angles and the inscribed-angle theorems.",
+   "Prove the theorem on opposite angles of a cyclic quadrilateral and use it in problems.",
+   "Explain secants and tangents, including common tangents, and prove the related theorems.",
+   "Find the centre of a circle or an arc and construct tangents, circumcircle, incircle and excircle of a triangle."
   ]
  },
  "prerequisites": {
   "bn": [
-   "ত্রিভুজের সর্বসমতা (বাহু-বাহু-বাহু, সমকোণী ত্রিভুজের অতিভুজ-বাহু)।",
-   "সমান ভূমির উপর অবস্থিত ত্রিভুজের ধর্ম ও সমদ্বিবাহু ত্রিভুজের কোণ।",
-   "বহিঃস্থ কোণ = অন্তঃস্থ বিপরীত দুই কোণের সমষ্টি (উপপাদ্য ৮)।"
+   "বিন্দু, রেখা, রেখাংশ, কোণ ও ত্রিভুজের সর্বসমতা (অধ্যায় ৬)।",
+   "লম্ব ও লম্বসমদ্বিখণ্ডক আঁকা (ব্যবহারিক জ্যামিতি, অধ্যায় ৭)।",
+   "সমকোণী ত্রিভুজের অতিভুজ-বাহু সর্বসমতা ও পিথাগোরাসের উপপাদ্য।"
   ],
   "en": [
-   "Congruence of triangles (SSS, RHS).",
-   "Isosceles triangle angles and exterior angle properties.",
-   "Exterior angle = sum of the two interior opposite angles (Theorem 8)."
+   "Points, lines, segments, angles and congruence of triangles (Chapter 6).",
+   "Drawing perpendiculars and perpendicular bisectors (Practical Geometry, Chapter 7).",
+   "The hypotenuse-leg congruence rule and Pythagoras' theorem."
   ]
  },
  "concepts": [
@@ -79,663 +119,663 @@
    "id": "CH08-CON001",
    "kind": "definition",
    "page": 152,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "বৃত্তের সংজ্ঞা",
-    "en": "Definition of a circle"
+    "bn": "বৃত্ত ও তার অংশগুলি",
+    "en": "A circle and its parts"
    },
    "body": {
-    "bn": "বৃত্ত একটি সমতলীয় জ্যামিতিক চিত্র যার বিন্দুগুলো কোনো নির্দিষ্ট বিন্দু থেকে সমদূরত্বে অবস্থিত। নির্দিষ্ট বিন্দুটিই বৃত্তের কেন্দ্র। নির্দিষ্ট বিন্দু থেকে সমদূরত্ব বজায় রেখে কোনো বিন্দু যে আবদ্ধ পথ চিত্রিত করে তাই বৃত্ত। কেন্দ্র হতে বৃত্তস্থ কোনো বিন্দুর দূরত্বকে ব্যাসার্ধ বলে। মনে করি, O সমতলের কোনো নির্দিষ্ট বিন্দু এবং r নির্দিষ্ট পরিমাপ। সমতলস্থ যে সকল বিন্দু O থেকে r দূরত্বে অবস্থিত, এদের সেট বৃত্ত, যার কেন্দ্র O ও ব্যাসার্ধ r; চিত্রে OA, OB ও OC প্রত্যেকটি বৃত্তটির ব্যাসার্ধ।",
-    "en": "A circle is a plane figure whose points are all at the same distance from a fixed point, the centre. The fixed distance from the centre to any point of the circle is the radius. If O is a fixed point and r a fixed measure, the set of all points of the plane at distance r from O is the circle with centre O and radius r; in the figure OA, OB and OC are each a radius."
+    "bn": "কোনো নির্দিষ্ট বিন্দু থেকে সমতলে সমদূরবর্তী বিন্দুসমূহের সেটকে বৃত্ত বলা হয়। নির্দিষ্ট বিন্দুটিকে বৃত্তের কেন্দ্র এবং কেন্দ্র থেকে বৃত্তের উপরিস্থ যেকোনো বিন্দুর দূরত্বকে ব্যাসার্ধ বলা হয়। কেন্দ্র দিয়ে অঙ্কিত কোনো সরলরেখা বৃত্তের যে অংশে অবস্থিত তার নাম জ্যা; জ্যার দুই প্রান্তবিন্দু বৃত্তের উপর থাকে। বৃত্তের কেন্দ্র দিয়ে অঙ্কিত জ্যাকে ব্যাস বলা হয়। বৃত্ত ও তার অভ্যন্তরীণ এলাকা একত্রে বৃত্তক্ষেত্র নামে পরিচিত।",
+    "en": "The set of all points in a plane at the same distance from a fixed point is a circle. The fixed point is the centre and the constant distance the radius. A chord is a straight line segment whose two endpoints lie on the circle, and a chord through the centre is a diameter. The circle together with its interior is the circle region."
    }
   },
   {
    "id": "CH08-CON002",
    "kind": "definition",
    "page": 152,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "সমবৃত্তীয় বিন্দু",
+    "bn": "সমবৃত্তস্থ বিন্দু",
     "en": "Concyclic points"
    },
    "body": {
-    "bn": "সমতলস্থ কতিপয় বিন্দুকে সমবৃত্ত বিন্দু বলা হয় যদি বিন্দুগুলো দিয়ে একটি বৃত্ত যায়, অর্থাৎ এমন একটি বৃত্ত থাকে যাতে বিন্দুগুলো অবস্থিত হয়। চিত্রে A, B ও C সমবৃত্ত বিন্দু।",
-    "en": "A set of points in a plane is called concyclic if a circle passes through them all, that is, there is a circle on which they all lie. In the figure A, B and C are concyclic."
+    "bn": "একই বৃত্তের উপরিস্থ বিন্দুসমূহকে সমবৃত্তস্থ বিন্দু বলা হয়। একই সরলরেখায় অবস্থিত নয় এমন তিনটি বিন্দুর মধ্য দিয়ে একটি এবং কেবলমাত্র একটি বৃত্ত আঁকা যায়; চার বা তার বেশি বিন্দু একই বৃত্তে থাকলে তারা সমবৃত্তস্থ।",
+    "en": "Points lying on the same circle are concyclic. Through three non-collinear points exactly one circle can be drawn; four or more points lying on one circle are concyclic."
    }
   },
   {
    "id": "CH08-CON003",
    "kind": "definition",
    "page": 153,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "বৃত্তের অভ্যন্তর ও বহির্ভাগ",
-    "en": "Interior and exterior of a circle"
+    "bn": "অন্তঃস্থ, বহিঃস্থ ও সীমারেখা",
+    "en": "Interior, exterior and boundary"
    },
    "body": {
-    "bn": "যদি কেন্দ্র থেকে ব্যাসার্ধ r হয় তবে O থেকে কম দূরত্বে অবস্থিত সকল বিন্দুর সেটকে বৃত্তটির অভ্যন্তর এবং O থেকে বেশি দূরত্বে অবস্থিত সকল বিন্দুর সেটকে বৃত্তটির বহির্ভাগ বলা হয়। বৃত্তের অভ্যন্তরস্থ দুইটি বিন্দুর সংযোজক রেখাংশ সম্পূর্ণভাবে বৃত্তের অভ্যন্তরেই থাকে। কোনো বৃত্তের অভ্যন্তরস্থ একটি বিন্দু ও বহিঃস্থ একটি বিন্দুর সংযোজক রেখাংশ বৃত্তটিকে একটি এবং কেবল একটি বিন্দুতে ছেদ করে।",
-    "en": "Points closer to the centre than r form the interior; points farther than r form the exterior. The segment joining two interior points lies wholly inside the circle, and the segment joining an interior point to an exterior point cuts the circle in exactly one point."
+    "bn": "বৃত্তের ব্যাসার্ধের সমান দূরত্বে অবস্থিত বিন্দুগুলো বৃত্তের উপরিস্থ বা সীমারেখার বিন্দু; ব্যাসার্ধ অপেক্ষা কম দূরত্বে বৃত্তের অভ্যন্তরে এবং বেশি দূরত্বে বহিঃস্থ অবস্থিত। বৃত্তের প্রত্যেক জ্যার প্রান্তবিন্দুদ্বয়ের মধ্যবর্তী অংশ বৃত্তের অভ্যন্তরে থাকে এবং জ্যাটি বৃত্তটিকে দুই ভাগে ভাগ করে।",
+    "en": "Points at a distance equal to the radius lie on the circle, closer points inside it and farther points outside. The part of every chord between its endpoints lies inside the circle, and a chord divides the circle into two parts."
    }
   },
   {
    "id": "CH08-CON004",
-   "kind": "definition",
-   "page": 153,
+   "kind": "rule",
+   "page": 154,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "জ্যা ও ব্যাস",
-    "en": "Chord and diameter"
+    "bn": "জ্যা ও কেন্দ্র থেকে অঙ্কিত লম্ব",
+    "en": "A chord and the perpendicular from the centre"
    },
    "body": {
-    "bn": "বৃত্তের দুইটি ভিন্ন বিন্দুর সংযোজক রেখাংশ বৃত্তটির একটি জ্যা। বৃত্তের কোনো জ্যা যদি কেন্দ্র দিয়ে যায় তবে জ্যাটিকে বৃত্তের ব্যাস বলা হয়। অর্থাৎ বৃত্তের কেন্দ্রগামী যেকোনো জ্যা হলো ব্যাস। চিত্রে AB ও AC বৃত্তের দুইটি জ্যা এবং বৃত্তের কেন্দ্র O; এদের মধ্যে AC জ্যাটি ব্যাস, কারণ জ্যাটি বৃত্তটির কেন্দ্রগামী। OA ও OC বৃত্তের দুইটি ব্যাসার্ধ। সুতরাং বৃত্তের কেন্দ্র প্রত্যেক ব্যাসের মধ্যবিন্দু। অতএব প্রত্যেক ব্যাসের দৈর্ঘ্য 2r, যেখানে r বৃত্তটির ব্যাসার্ধ।",
-    "en": "The segment joining two distinct points of a circle is a chord. A chord that passes through the centre is a diameter. In the figure AB and AC are chords and AC is a diameter because it passes through the centre O; OA and OC are radii. Hence the centre is the midpoint of every diameter, so every diameter has length 2r."
+    "bn": "বৃত্তের কেন্দ্র থেকে ব্যাস ভিন্ন যেকোনো জ্যার উপর অঙ্কিত লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে (অনুসিদ্ধান্ত ১)। এর বিপরীতটিও সত্য: জ্যার লম্বসমদ্বিখণ্ডক কেন্দ্রগামী, অর্থাৎ জ্যার মধ্যদিয়ে কেন্দ্রগামী সরলরেখা জ্যাটির উপর লম্ব (কাজ ও সম্পাদ্য ৬-এর ভিত্তি)। এছাড়া একটি সরলরেখা বৃত্তকে দুইয়ের অধিক বিন্দুতে ছেদ করতে পারে না (অনুসিদ্ধান্ত ২)।",
+    "en": "The perpendicular drawn from the centre to any chord other than a diameter bisects the chord (Corollary 1). The converse also holds: the perpendicular bisector of a chord passes through the centre, so the line from the centre to the midpoint of a chord is perpendicular to it. A straight line cannot meet a circle in more than two points (Corollary 2)."
    }
   },
   {
    "id": "CH08-CON005",
    "kind": "definition",
-   "page": 158,
+   "page": 157,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "চাপ",
-    "en": "Arc"
+    "bn": "চাপ, উপচাপ ও অধিচাপ",
+    "en": "Arc, minor arc and major arc"
    },
    "body": {
-    "bn": "বৃত্তের উপর দুইটি বিন্দুর মধ্যবর্তী বৃত্তাংশকে চাপ বলা হয়। বৃত্তের দুইটি বিন্দু বৃত্তকে দুইটি চাপে বিভক্ত করে। একটি চাপের প্রান্তবিন্দু দুইটি এবং অন্তঃস্থ বিন্দু এর অন্য পাশে অবস্থিত। যে চাপ বৃত্তের কেন্দ্র দিয়ে যায় না তাকে উপচাপ বা ক্ষুদ্র চাপ এবং অপরটিকে অধিচাপ বা বৃহৎ চাপ বলা হয়। অর্ধবৃত্ত হলো এমন চাপ যার প্রান্তবিন্দুদ্বয় বৃত্তের একটি ব্যাসের প্রান্তবিন্দু।",
-    "en": "The part of a circle between two of its points is an arc; two points divide the circle into two arcs. The minor arc does not pass through the centre, the major arc does; a semicircle is an arc whose endpoints are the ends of a diameter."
+    "bn": "বৃত্তের যেকোনো দুইটি বিন্দুর মধ্যের পরিধির অংশকে চাপ বলা হয়। দুইটি বিন্দু বৃত্তকে দুইটি চাপে ভাগ করে: ছোটটি উপচাপ এবং বড়টি অধিচাপ। চাপের প্রান্তবিন্দু দুইটি এবং চাপের অন্য কোনো বিন্দু দিয়ে চাপটিকে নামকরণ করা হয়, যেমন ARB। চাপের প্রান্তবিন্দুদ্বয় ছাড়া চাপ দুইটির আর কোনো সাধারণ বিন্দু নেই।",
+    "en": "The part of the circumference between two points of a circle is an arc. The two points divide the circle into two arcs, the smaller a minor arc and the larger a major arc. An arc is named by its endpoints and any other point on it, such as ARB. Apart from the endpoints the two arcs have no common point."
    }
   },
   {
    "id": "CH08-CON006",
    "kind": "definition",
-   "page": 158,
+   "page": 157,
+   "topic": "CH08-T01",
    "title": {
-    "bn": "কেন্দ্রস্থ কোণ",
-    "en": "Central angle"
+    "bn": "কোণ কর্তৃক খণ্ডিত চাপ",
+    "en": "Arc cut off by an angle"
    },
    "body": {
-    "bn": "একটি কোণের শীর্ষবিন্দু বৃত্তের কেন্দ্রে অবস্থিত হলে, কোণটিকে ঐ বৃত্তের একটি কেন্দ্রস্থ কোণ বলা হয় এবং কোণটি বৃত্তে যে চাপ খণ্ডিত করে সেই চাপের উপর তা দণ্ডায়মান বলা হয়; কোণটির বাহু বৃত্তের উপর দুইটি বিন্দু নির্দিষ্ট করে। প্রত্যেক কেন্দ্রস্থ কোণ বৃত্তে একটি উপচাপ খণ্ডিত করে; বৃত্তের কোনো উপচাপের উপর দণ্ডায়মান কেন্দ্রস্থ কোণ বলতে বোঝায় যার শীর্ষবিন্দু বৃত্তের কেন্দ্রে অবস্থিত এবং যার বাহুদ্বয় ঐ চাপের প্রান্তবিন্দু দুইটি দিয়ে যায়।",
-    "en": "An angle with its vertex at the centre is a central angle, and it is said to stand on the arc it cuts off; its arms determine two points on the circle. Every central angle cuts off a minor arc, and a central angle standing on a minor arc has its vertex at the centre and its arms through the arc's endpoints."
+    "bn": "একটি কোণ কোনো বৃত্তের একটি চাপ খণ্ডিত করে বলা হয় যদি: ১. চাপের প্রত্যেক প্রান্তবিন্দু কোণটির বাহুতে অবস্থিত হয়, ২. কোণটির প্রত্যেক বাহুতে চাপটির অন্তত একটি প্রান্তবিন্দু অবস্থিত হয় এবং ৩. চাপটির অন্তঃস্থ প্রত্যেকটি বিন্দু কোণটির অভ্যন্তরে থাকে। চিত্রে O কেন্দ্রিক বৃত্তে APB চাপ খণ্ডিত করে এমন একটি কোণ দেখানো হয়।",
+    "en": "An angle is said to cut off an arc of a circle when: (1) each endpoint of the arc lies on a side of the angle, (2) each side of the angle contains at least one endpoint of the arc, and (3) every interior point of the arc lies inside the angle."
    }
   },
   {
    "id": "CH08-CON007",
    "kind": "definition",
    "page": 158,
+   "topic": "CH08-T02",
    "title": {
     "bn": "বৃত্তস্থ কোণ",
     "en": "Inscribed angle"
    },
    "body": {
-    "bn": "বৃত্তের কোনো চাপে দণ্ডায়মান একটি বৃত্তস্থ কোণ হচ্ছে ঐ চাপের অনুবন্ধী চাপে অন্তর্লিখিত একটি কোণ; অর্থাৎ শীর্ষবিন্দু চাপের উপর এবং বাহুদ্বয় চাপের প্রান্তবিন্দু দিয়ে যায় এমন কোণ। অর্ধবৃত্তের ক্ষেত্রে কেন্দ্রস্থ কোণ সরলকোণ এবং বৃত্তস্থ কোণ ∠BAC সমকোণ।",
-    "en": "An inscribed angle standing on an arc is an angle inscribed in the arc complementary to it: the vertex lies on that arc and the arms pass through the arc's endpoints. On a semicircle the central angle is a straight angle while the inscribed angle ∠BAC is a right angle."
+    "bn": "বৃত্তের দুইটি জ্যা পরস্পরকে বৃত্তের উপর কোনো বিন্দুতে ছেদ করলে এদের মধ্যবর্তী কোণকে বৃত্তস্থ কোণ বা বৃত্তে অন্তর্লিখিত কোণ বলা হয়। প্রত্যেক বৃত্তস্থ কোণ বৃত্তে একটি চাপ খণ্ডিত করে; চ্যাপটি উপচাপ, অর্ধবৃত্ত বা অধিচাপ হতে পারে। কোণটির শীর্ষবিন্দু বৃত্তের উপর এবং দুই বাহু জ্যা বরাবর অবস্থান করে।",
+    "en": "When two chords of a circle meet at a point on the circle, the angle between them is an inscribed angle. Every inscribed angle cuts off an arc, which may be a minor arc, a semicircle or a major arc; its vertex lies on the circle and both arms are chords."
+   }
+  },
+  {
+   "id": "CH08-CON008",
+   "kind": "definition",
+   "page": 158,
+   "topic": "CH08-T02",
+   "title": {
+    "bn": "কেন্দ্রস্থ কোণ",
+    "en": "Central angle"
+   },
+   "body": {
+    "bn": "একটি কোণের শীর্ষবিন্দু কোনো বৃত্তের কেন্দ্রে অবস্থিত হলে কোণটিকে ওই বৃত্তের একটি কেন্দ্রস্থ কোণ বলা হয় এবং এটি বৃত্তের যে চাপ খণ্ডিত করে সেই চাপের উপর তা দণ্ডায়মান বলা হয়। প্রত্যেক কেন্দ্রস্থ কোণ বৃত্তের একটি উপচাপ খণ্ডিত করে। বৃত্তের কোনো উপচাপের উপর দণ্ডায়মান কেন্দ্রস্থ কোণের ক্ষেত্রে কোণটির শীর্ষবিন্দু কেন্দ্রে এবং বাহুদ্বয় চাপের প্রান্তবিন্দু দুইটি দিয়ে যায়। অধিচাপের ক্ষেত্রে কেন্দ্রস্থ কোণ সরলকোণ ও বৃত্তস্থ কোণ সমকোণ।",
+    "en": "An angle whose vertex is the centre of a circle is a central angle, and it stands on the arc it cuts off; every central angle cuts off a minor arc. For the major arc the central angle is a straight angle and the inscribed angle a right angle."
+   }
+  },
+  {
+   "id": "CH08-CON009",
+   "kind": "property",
+   "page": 155,
+   "topic": "CH08-T01",
+   "title": {
+    "bn": "ব্যাসই বৃহত্তম জ্যা",
+    "en": "The diameter is the greatest chord"
+   },
+   "body": {
+    "bn": "বৃত্তের ব্যাসই বৃহত্তম জ্যা। কারণ কেন্দ্র থেকে কোনো জ্যার উপর অঙ্কিত লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে এবং কেন্দ্র, লম্বের পাদবিন্দু ও জ্যার প্রান্তবিন্দু দিয়ে গঠিত সমকোণী ত্রিভুজে জ্যার অর্ধেক অতিভুজের একটি বাহু; ব্যাসের ক্ষেত্রে লম্বের পাদবিন্দুই কেন্দ্র, তাই দূরত্ব শূন্য এবং জ্যাটি বৃহত্তম হয় (অনুসিদ্ধান্ত ৩)। কেন্দ্র থেকে সমদূরবর্তী জ্যাগুলো পরস্পর সমান (উপপাদ্য ১৯)।",
+    "en": "The diameter is the greatest chord of a circle. The perpendicular from the centre bisects a chord, and in the right triangle formed by the centre, the foot of the perpendicular and an endpoint of the chord the half-chord is a leg; for the diameter the foot is the centre itself, the distance is zero and the chord is largest (Corollary 3). Chords equidistant from the centre are equal (Theorem 19)."
+   }
+  },
+  {
+   "id": "CH08-CON010",
+   "kind": "definition",
+   "page": 160,
+   "topic": "CH08-T03",
+   "title": {
+    "bn": "বৃত্তস্থ চতুর্ভুজ",
+    "en": "Inscribed quadrilateral"
+   },
+   "body": {
+    "bn": "ঐ চতুর্ভুজ বা বৃত্তে অন্তর্লিখিত চতুর্ভুজ বলা হয় এমন চতুর্ভুজকে যার চারটি শীর্ষবিন্দু বৃত্তের উপর অবস্থিত। বৃত্তস্থ চতুর্ভুজের প্রতিটি বাহু বৃত্তের জ্যা, এবং চার কোণের প্রত্যেকটি বৃত্তস্থ কোণ। রম্বস ও সামান্তরিক বৃত্তে অন্তর্লিখিত হতে পারে না; বৃত্তস্থ সামান্তরিক অবশ্যই আয়তক্ষেত্র (অনুসিদ্ধান্ত ৭)।",
+    "en": "An inscribed (cyclic) quadrilateral is one whose four vertices lie on a circle. Each side is a chord and every angle is an inscribed angle. A rhombus or a general parallelogram cannot be cyclic; a cyclic parallelogram must be a rectangle (Corollary 7)."
+   }
+  },
+  {
+   "id": "CH08-CON011",
+   "kind": "definition",
+   "page": 163,
+   "topic": "CH08-T04",
+   "title": {
+    "bn": "ছেদক ও স্পর্শক",
+    "en": "Secant and tangent"
+   },
+   "body": {
+    "bn": "সমতলে একটি বৃত্ত ও একটি সরলরেখার তিনটি সম্ভাব্য অবস্থান আছে: (ক) কোনো সাধারণ বিন্দু নেই, (খ) সরলরেখাটি বৃত্তকে দুইটি বিন্দুতে ছেদ করে, (গ) সরলরেখাটি বৃত্তকে একটিমাত্র বিন্দুতে স্পর্শ করে। (খ) ক্ষেত্রে সরলরেখাটিকে বৃত্তের ছেদক বলা হয় এবং (গ) ক্ষেত্রে স্পর্শক; সাধারণ বিন্দুটিকে স্পর্শবিন্দু বলা হয়। বৃত্তের প্রত্যেক ছেদকের ছেদবিন্দুদ্বয়ের মধ্যবর্তী সব বিন্দু বৃত্তের অভ্যন্তরে থাকে।",
+    "en": "A line and a circle in a plane have three possible positions: no common point, two common points (the line is a secant), or exactly one common point (the line is a tangent, and the point is the point of contact). Every point of a secant between its two intersections lies inside the circle."
+   }
+  },
+  {
+   "id": "CH08-CON012",
+   "kind": "definition",
+   "page": 164,
+   "topic": "CH08-T04",
+   "title": {
+    "bn": "সাধারণ স্পর্শক; অন্তঃস্পর্শ ও বহিঃস্পর্শ",
+    "en": "Common tangents; internal and external contact"
+   },
+   "body": {
+    "bn": "একটি সরলরেখা যদি দুইটি বৃত্তের স্পর্শক হয়, তবে তাকে বৃত্ত দুইটির একটি সাধারণ স্পর্শক বলা হয়। দুইটি বৃত্তের সাধারণ স্পর্শকের স্পর্শবিন্দু দুইটি ভিন্ন হলে: বৃত্ত দুইটির কেন্দ্র স্পর্শকের একই পাশে থাকলে তাকে সরল সাধারণ স্পর্শক এবং কেন্দ্র স্পর্শকের বিপরীত পাশে থাকলে তাকে তির্যক সাধারণ স্পর্শক বলা হয়। দুইটি বৃত্তের সাধারণ স্পর্শক যদি বৃত্ত দুইটিকে একই বিন্দুতে স্পর্শ করে তবে বৃত্ত দুইটি পরস্পরকে স্পর্শ করে; স্পর্শবিন্দুর একই পাশে কেন্দ্র থাকলে অন্তঃস্পর্শ এবং বিপরীত পাশে থাকলে বহিঃস্পর্শ।",
+    "en": "A line tangent to two circles is a common tangent. When the two points of contact differ, the common tangent is direct if the centres lie on the same side of it and transverse if they lie on opposite sides. When a common tangent touches both circles at one point the circles touch each other: internally if the centres are on the same side of the point of contact, externally otherwise."
+   }
+  },
+  {
+   "id": "CH08-CON013",
+   "kind": "property",
+   "page": 165,
+   "topic": "CH08-T04",
+   "title": {
+    "bn": "স্পর্শকের উপর ব্যাসার্ধ লম্ব এবং স্পর্শকের সংখ্যা",
+    "en": "The radius is perpendicular to the tangent"
+   },
+   "body": {
+    "bn": "বৃত্তের স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব (উপপাদ্য ২৫)। এর অনুসিদ্ধান্ত: বৃত্তের কোনো বিন্দুতে একটিমাত্র স্পর্শক আঁকা যায়; স্পর্শবিন্দুতে স্পর্শকের উপর অঙ্কিত লম্ব কেন্দ্রগামী; এবং বৃত্তের কোনো বিন্দু দিয়ে ওই বিন্দুগামী ব্যাসার্ধের উপর অঙ্কিত লম্বই উক্ত বিন্দুতে বৃত্তের স্পর্শক। বৃত্তের বহিঃস্থ কোনো বিন্দু থেকে অঙ্কিত দুইটি স্পর্শাংশ পরস্পর সমান (উপপাদ্য ২৬)।",
+    "en": "The radius through the point of contact is perpendicular to the tangent (Theorem 25). Hence exactly one tangent can be drawn at a point of a circle; the perpendicular to the tangent at the point of contact passes through the centre; and the line perpendicular to the radius at a point of the circle is the tangent there. The two tangent segments from an external point are equal (Theorem 26)."
+   }
+  },
+  {
+   "id": "CH08-CON014",
+   "kind": "construction",
+   "page": 167,
+   "topic": "CH08-T05",
+   "title": {
+    "bn": "সম্পাদ্য ৬: বৃত্ত বা বৃত্তচাপের কেন্দ্র নির্ণয়",
+    "en": "Construction 6: centre of a circle or an arc"
+   },
+   "body": {
+    "bn": "প্রদত্ত বৃত্তে (বা বৃত্তচাপে) তিনটি বিন্দু A, B, C নিই। A, B ও B, C যোগ করি এবং AB ও BC জ্যা দুইটির লম্বসমদ্বিখণ্ডক EF ও GH আঁকি; তারা O বিন্দুতে ছেদ করে। O-ই বৃত্তের বা বৃত্তচাপের কেন্দ্র, কারণ জ্যার লম্বসমদ্বিখণ্ডক কেন্দ্রগামী এবং EF ও GH উভয়েই কেন্দ্রগামী হওয়ায় তাদের সাধারণ ছেদবিন্দুই কেন্দ্র।",
+    "en": "Take three points A, B, C on the given circle or arc, join A, B and B, C, and draw the perpendicular bisectors EF and GH of the chords AB and BC; they meet at O. Since the perpendicular bisector of every chord passes through the centre, their common point O is the required centre."
+   }
+  },
+  {
+   "id": "CH08-CON015",
+   "kind": "construction",
+   "page": 168,
+   "topic": "CH08-T05",
+   "title": {
+    "bn": "সম্পাদ্য ৭ ও ৮: স্পর্শক অঙ্কন",
+    "en": "Constructions 7 and 8: drawing tangents"
+   },
+   "body": {
+    "bn": "সম্পাদ্য ৭: বৃত্তের উপরিস্থ A বিন্দুতে স্পর্শক আঁকতে O, A যোগ করে A বিন্দুতে OA-এর উপর AP লম্ব আঁকি; AP-ই নির্ণেয় স্পর্শক, কারণ স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব। সম্পাদ্য ৮: বহিঃস্থ P বিন্দু থেকে স্পর্শক আঁকতে P, O যোগ করি, PO-এর মধ্যবিন্দু M-কে কেন্দ্র করে MO ব্যাসার্ধে একটি বৃত্ত আঁকি যা প্রদত্ত বৃত্তকে A ও B-তে ছেদ করে; PA ও PB যোগ করলে ওই দুইটিই স্পর্শক, কারণ APB বৃত্তে PO ব্যাস বলে ∠PAO ও ∠PBO সমকোণ।",
+    "en": "Construction 7: at a point A on the circle draw AP perpendicular to OA; AP is the tangent, because the radius at the point of contact is perpendicular to the tangent. Construction 8: from an external point P join P, O, draw the circle with centre the midpoint M of PO and radius MO meeting the given circle at A and B; then PA and PB are tangents, since PO is a diameter of that circle and ∠PAO, ∠PBO are right angles."
+   }
+  },
+  {
+   "id": "CH08-CON016",
+   "kind": "construction",
+   "page": 168,
+   "topic": "CH08-T05",
+   "title": {
+    "bn": "সম্পাদ্য ৯: ত্রিভুজের পরিবৃত্ত",
+    "en": "Construction 9: the circumcircle of a triangle"
+   },
+   "body": {
+    "bn": "ABC ত্রিভুজের পরিবৃত্ত আঁকতে AB ও AC-এর লম্বসমদ্বিখণ্ডক EM ও FN আঁকি; তারা O বিন্দুতে ছেদ করে। O-কে কেন্দ্র করে OA-এর সমান ব্যাসার্ধ নিয়ে বৃত্ত আঁকলে তা A, B ও C বিন্দু দিয়ে যায়। প্রমাণ: O, AB-এর লম্বসমদ্বিখণ্ডকের উপর বলে OA = OB এবং O, AC-এর লম্বসমদ্বিখণ্ডকের উপর বলে OA = OC, ∴ OA = OB = OC। তীক্ষ্ণকোণী ত্রিভুজে পরিবৃত্তের কেন্দ্র ত্রিভুজের অভ্যন্তরে, সমকোণী ত্রিভুজে অতিভুজের মধ্যবিন্দুতে এবং স্থূলকোণী ত্রিভুজে ত্রিভুজের বাইরে অবস্থিত।",
+    "en": "Draw the perpendicular bisectors EM and FN of AB and AC, meeting at O. The circle with centre O and radius OA passes through A, B and C, because O lies on both perpendicular bisectors, so OA = OB = OC. The circumcentre lies inside an acute triangle, at the midpoint of the hypotenuse of a right triangle, and outside an obtuse triangle."
+   }
+  },
+  {
+   "id": "CH08-CON017",
+   "kind": "construction",
+   "page": 169,
+   "topic": "CH08-T05",
+   "title": {
+    "bn": "সম্পাদ্য ১০: ত্রিভুজের অন্তর্বৃত্ত",
+    "en": "Construction 10: the incircle of a triangle"
+   },
+   "body": {
+    "bn": "ABC ত্রিভুজের অন্তর্বৃত্ত আঁকতে ∠ABC ও ∠ACB-এর সমদ্বিখণ্ডক BL ও CM আঁকি; তারা O বিন্দুতে ছেদ করে। O থেকে BC-এর উপর OD লম্ব আঁকি; O-কে কেন্দ্র করে OD-এর সমান ব্যাসার্ধে বৃত্ত আঁকলে সেটিই অন্তর্বৃত্ত। প্রমাণ: O সমদ্বিখণ্ডকদ্বয়ের ছেদবিন্দু বলে O থেকে তিন বাহুর লম্বদূরত্ব সমান, ∴ OD = OE = OF; OD, OE ও OF প্রান্তবিন্দুতে বৃত্তটি তিন বাহুকে স্পর্শ করে।",
+    "en": "Draw the bisectors BL of ∠ABC and CM of ∠ACB, meeting at O. Drop OD perpendicular to BC; the circle with centre O and radius OD is the incircle. Since O lies on both bisectors, its distances from the three sides are equal, so OD = OE = OF and the circle touches all three sides."
+   }
+  },
+  {
+   "id": "CH08-CON018",
+   "kind": "construction",
+   "page": 170,
+   "topic": "CH08-T05",
+   "title": {
+    "bn": "সম্পাদ্য ১১: ত্রিভুজের বহির্বৃত্ত",
+    "en": "Construction 11: an excircle of a triangle"
+   },
+   "body": {
+    "bn": "ABC ত্রিভুজের বহির্বৃত্ত আঁকতে AB ও AC বাহুকে যথাক্রমে D ও F পর্যন্ত বর্ধিত করি এবং ∠DBC ও ∠FCB-এর সমদ্বিখণ্ডক BM ও CN আঁকি; তারা E বিন্দুতে ছেদ করে। E থেকে BC-এর উপর EH লম্ব আঁকি এবং E-কে কেন্দ্র করে EH-এর সমান ব্যাসার্ধে বৃত্ত আঁকলে সেটিই একটি বহির্বৃত্ত। প্রমাণ: E দুই বহিঃকোণের সমদ্বিখণ্ডকের ছেদবিন্দু বলে EH = EG = EL; ফলে বৃত্তটি BC, BD ও CF রেখাংশ তিনটিকে স্পর্শ করে। কোনো ত্রিভুজের তিনিটি বহির্বৃত্ত আঁকা যায়।",
+    "en": "Produce AB and AC to D and F, draw the bisectors BM of ∠DBC and CN of ∠FCB meeting at E, drop EH perpendicular to BC, and draw the circle with centre E and radius EH. Since E lies on both exterior bisectors, EH = EG = EL, so the circle touches BC, BD and CF. A triangle has three excircles."
    }
   }
  ],
  "theorems": [
   {
    "id": "CH08-TH001",
-   "page": 153,
-   "number": {
-    "bn": "উপপাদ্য ১৭",
-    "en": "Theorem 17"
-   },
-   "statement": {
-    "bn": "বৃত্তের কেন্দ্র ও ব্যাস ভিন্ন কোনো জ্যা এর মধ্যবিন্দুর সংযোজক রেখাংশ ঐ জ্যা এর উপর লম্ব।",
-    "en": "The segment joining the centre of a circle to the midpoint of any chord that is not a diameter is perpendicular to that chord."
-   },
-   "given": {
-    "bn": "O কেন্দ্রবিশিষ্ট ABC বৃত্তে ব্যাস নয় এমন একটি জ্যা AB এবং এই জ্যা এর মধ্যবিন্দু M; O, M যোগ করা হয়েছে। প্রমাণ করতে হবে যে, OM রেখাংশ AB জ্যা এর উপর লম্ব।",
-    "en": "In circle ABC with centre O, AB is a chord that is not a diameter and M is its midpoint. To prove: OM ⊥ AB."
-   },
-   "proof": {
-    "bn": [
-     "অঙ্কন: O, A এবং O, B যোগ করি।",
-     "ধাপ ১: △OAM এবং △OBM এ AM = BM [∵ M, AB এর মধ্যবিন্দু], OA = OB [∵ উভয়ে একই বৃত্তের ব্যাসার্ধ] এবং OM = OM [সাধারণ বাহু]; সুতরাং △OAM ≅ △OBM [বাহু-বাহু-বাহু]।",
-     "∴ ∠OMA = ∠OMB।",
-     "ধাপ ২: যেহেতু কোণদ্বয় রৈখিক যুগল কোণ এবং এদের পরিমাপ সমান, সুতরাং ∠OMA = ∠OMB = এক সমকোণ। অতএব OM ⊥ AB। (প্রমাণিত)"
-    ],
-    "en": [
-     "Construction: join O, A and O, B.",
-     "Step 1: in △OAM and △OBM, AM = BM [M is the midpoint], OA = OB [radii of the same circle] and OM = OM [common]; so △OAM ≅ △OBM [SSS].",
-     "∴ ∠OMA = ∠OMB.",
-     "Step 2: the two angles form a linear pair and are equal, so each is one right angle: OM ⊥ AB. (Proved)"
-    ]
-   },
-   "corollaries": {
-    "bn": [
-     "অনুসিদ্ধান্ত ১: বৃত্তের যেকোনো জ্যা এর লম্বদ্বিখণ্ডক কেন্দ্রগামী।",
-     "অনুসিদ্ধান্ত ২: যেকোনো সরলরেখা একটি বৃত্তকে দুইয়ের অধিক বিন্দুতে ছেদ করতে পারে না।"
-    ],
-    "en": [
-     "Corollary 1: the perpendicular bisector of any chord of a circle passes through the centre.",
-     "Corollary 2: a straight line cannot meet a circle in more than two points."
-    ]
-   },
-   "figure": {
-    "caption": {
-     "bn": "চিত্র: কেন্দ্র O থেকে জ্যা AB-এর মধ্যবিন্দু M-এ OM লম্ব (পৃষ্ঠা ১৫৩)",
-     "en": "Figure: OM from centre O is perpendicular to chord AB at its midpoint M (page 153)"
-    },
-    "prims": [
-     {
-      "t": "circle",
-      "c": [
-       0.5,
-       0.46
-      ],
-      "r": 0.32
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.24,
-       0.66,
-       0.76,
-       0.66
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.46,
-       0.5,
-       0.66
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.46,
-       0.24,
-       0.66
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.46,
-       0.76,
-       0.66
-      ]
-     },
-     {
-      "t": "right",
-      "at": [
-       0.5,
-       0.66
-      ],
-      "s": 0.06
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.46
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.24,
-       0.66
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.76,
-       0.66
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.66
-      ]
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.46
-      ],
-      "text": "O",
-      "dx": -0.07,
-      "dy": -0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.24,
-       0.66
-      ],
-      "text": "A",
-      "dx": -0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.76,
-       0.66
-      ],
-      "text": "B",
-      "dx": 0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.66
-      ],
-      "text": "M",
-      "dy": 0.13
-     }
-    ]
-   }
-  },
-  {
-   "id": "CH08-TH002",
    "page": 154,
+   "kicker": {
+    "bn": "উপপাদ্য ১৮",
+    "en": "Theorem 18"
+   },
+   "title": {
+    "bn": "সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী",
+    "en": "Equal chords are equidistant from the centre"
+   },
    "number": {
     "bn": "উপপাদ্য ১৮",
     "en": "Theorem 18"
    },
    "statement": {
     "bn": "বৃত্তের সকল সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী।",
-    "en": "Equal chords of a circle are equidistant from the centre."
+    "en": "All equal chords of a circle are equidistant from the centre."
    },
    "given": {
-    "bn": "O বৃত্তের কেন্দ্র এবং AB ও CD বৃত্তের দুইটি সমান জ্যা। প্রমাণ করতে হবে যে, O থেকে AB এবং CD জ্যাদ্বয় সমদূরবর্তী।",
-    "en": "O is the centre and AB, CD are two equal chords. To prove: O is equidistant from AB and CD."
+    "bn": "O বৃত্তের কেন্দ্র, AB ও CD দুইটি সমান জ্যা, OE ⊥ AB, OF ⊥ CD।",
+    "en": "O is the centre, AB = CD are chords and OE ⊥ AB, OF ⊥ CD."
    },
    "proof": {
     "bn": [
-     "অঙ্কন: O থেকে AB এবং CD জ্যা এর উপর যথাক্রমে OE এবং OF লম্ব রেখাংশ আঁকি। O, A এবং O, C যোগ করি।",
-     "ধাপ ১: OE ⊥ AB এবং OF ⊥ CD; সুতরাং AE = BE এবং CF = DF [কেন্দ্র থেকে ব্যাস ভিন্ন যেকোনো জ্যা এর উপর অঙ্কিত লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে]। ∴ AE = ½ AB এবং CF = ½ CD।",
-     "ধাপ ২: কিন্তু AB = CD [ধরে নেয়া]; ∴ AE = CF।",
-     "ধাপ ৩: △OAE ও △OCF সমকোণী ত্রিভুজদ্বয়ের মধ্যে অতিভুজ OA = অতিভুজ OC [উভয়ে একই বৃত্তের ব্যাসার্ধ] এবং AE = CF; ∴ △OAE ≅ △OCF [সমকোণী ত্রিভুজের অতিভুজ-বাহু সর্বসমতা]; ∴ OE = OF।",
-     "ধাপ ৪: OE ও OF কেন্দ্র O থেকে AB ও CD জ্যা এর দূরত্ব; সুতরাং AB ও CD জ্যাদ্বয় বৃত্তের কেন্দ্র থেকে সমদূরবর্তী। (প্রমাণিত)"
+     "কেন্দ্র থেকে ব্যাস ভিন্ন জ্যায় অঙ্কিত লম্ব জ্যাকে সমদ্বিখণ্ডিত করে, ∴ AE = ½AB ও CF = ½CD।",
+     "AB = CD বলে AE = CF।",
+     "△OAE ও △OCF সমকোণী; অতিভুজ OA = অতিভুজ OC (একই বৃত্তের ব্যাসার্ধ) এবং AE = CF।",
+     "∴ △OAE ≅ △OCF [অতিভুজ-বাহু], ∴ OE = OF। (প্রমাণিত)"
     ],
     "en": [
-     "Construction: draw OE ⊥ AB and OF ⊥ CD from O. Join O, A and O, C.",
-     "Step 1: since OE ⊥ AB and OF ⊥ CD, AE = BE and CF = DF [the perpendicular from the centre bisects a chord that is not a diameter], so AE = ½AB and CF = ½CD.",
-     "Step 2: but AB = CD [given], ∴ AE = CF.",
-     "Step 3: in right triangles OAE and OCF, hypotenuse OA = hypotenuse OC [radii] and AE = CF; ∴ △OAE ≅ △OCF [RHS]; ∴ OE = OF.",
-     "Step 4: OE and OF are the distances of the chords from the centre, so the equal chords are equidistant from the centre. (Proved)"
+     "The perpendicular from the centre bisects a chord, so AE = ½AB and CF = ½CD.",
+     "Since AB = CD, AE = CF.",
+     "△OAE and △OCF are right-angled with OA = OC (radii) and AE = CF.",
+     "∴ △OAE ≅ △OCF (hypotenuse-leg), so OE = OF. (proved)"
     ]
+   }
+  },
+  {
+   "id": "CH08-TH002",
+   "page": 155,
+   "kicker": {
+    "bn": "উপপাদ্য ১৯",
+    "en": "Theorem 19"
    },
-   "figure": {
-    "caption": {
-     "bn": "চিত্র: সমান জ্যা AB ও CD এবং কেন্দ্র থেকে লম্ব OE, OF (পৃষ্ঠা ১৫৪)",
-     "en": "Figure: equal chords AB and CD with perpendiculars OE and OF from the centre (page 154)"
-    },
-    "prims": [
-     {
-      "t": "circle",
-      "c": [
-       0.5,
-       0.5
-      ],
-      "r": 0.32
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.2,
-       0.61,
-       0.8,
-       0.61
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.2,
-       0.39,
-       0.8,
-       0.39
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.5,
-       0.5,
-       0.61
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.5,
-       0.5,
-       0.39
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.5,
-       0.2,
-       0.61
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.5,
-       0.2,
-       0.39
-      ]
-     },
-     {
-      "t": "right",
-      "at": [
-       0.5,
-       0.61
-      ],
-      "s": 0.055
-     },
-     {
-      "t": "right",
-      "at": [
-       0.5,
-       0.39
-      ],
-      "s": 0.055,
-      "fy": 1
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.5
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.2,
-       0.61
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.8,
-       0.61
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.2,
-       0.39
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.8,
-       0.39
-      ]
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.5
-      ],
-      "text": "O",
-      "dx": 0.07,
-      "dy": -0.03
-     },
-     {
-      "t": "label",
-      "at": [
-       0.2,
-       0.61
-      ],
-      "text": "A",
-      "dx": -0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.8,
-       0.61
-      ],
-      "text": "B",
-      "dx": 0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.2,
-       0.39
-      ],
-      "text": "C",
-      "dx": -0.07,
-      "dy": -0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.8,
-       0.39
-      ],
-      "text": "D",
-      "dx": 0.07,
-      "dy": -0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.61
-      ],
-      "text": "E",
-      "dx": -0.04,
-      "dy": 0.13
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.39
-      ],
-      "text": "F",
-      "dx": -0.04,
-      "dy": -0.11
-     }
+   "title": {
+    "bn": "কেন্দ্র থেকে সমদূরবর্তী জ্যা পরস্পর সমান",
+    "en": "Chords equidistant from the centre are equal"
+   },
+   "number": {
+    "bn": "উপপাদ্য ১৯",
+    "en": "Theorem 19"
+   },
+   "statement": {
+    "bn": "বৃত্তের কেন্দ্র থেকে সমদূরবর্তী সকল জ্যা পরস্পর সমান।",
+    "en": "All chords of a circle that are equidistant from the centre are equal."
+   },
+   "given": {
+    "bn": "O কেন্দ্র, AB ও CD জ্যা, OE ⊥ AB, OF ⊥ CD এবং OE = OF।",
+    "en": "O is the centre, AB and CD are chords, OE ⊥ AB, OF ⊥ CD and OE = OF."
+   },
+   "proof": {
+    "bn": [
+     "OE ⊥ AB ও OF ⊥ CD বলে ∠OEA = ∠OFC = এক সমকোণ।",
+     "△OAE ও △OCF সমকোণী; অতিভুজ OA = অতিভুজ OC (একই বৃত্তের ব্যাসার্ধ) এবং OE = OF।",
+     "∴ △OAE ≅ △OCF [অতিভুজ-বাহু], ∴ AE = CF।",
+     "AE = ½AB ও CF = ½CD, ∴ ½AB = ½CD, অর্থাৎ AB = CD। (প্রমাণিত)"
+    ],
+    "en": [
+     "OE ⊥ AB and OF ⊥ CD give ∠OEA = ∠OFC = one right angle.",
+     "△OAE and △OCF are right-angled with OA = OC and OE = OF.",
+     "∴ △OAE ≅ △OCF (hypotenuse-leg), so AE = CF.",
+     "Since AE = ½AB and CF = ½CD, AB = CD. (proved)"
     ]
    }
   },
   {
    "id": "CH08-TH003",
    "page": 158,
+   "kicker": {
+    "bn": "উপপাদ্য ২০",
+    "en": "Theorem 20"
+   },
+   "title": {
+    "bn": "কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ",
+    "en": "The central angle is twice the inscribed angle"
+   },
    "number": {
     "bn": "উপপাদ্য ২০",
     "en": "Theorem 20"
    },
    "statement": {
     "bn": "বৃত্তের একই চাপের উপর দণ্ডায়মান কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ।",
-    "en": "The central angle standing on an arc of a circle is twice the inscribed angle on the same arc."
+    "en": "The central angle standing on an arc is twice the inscribed angle on the same arc."
    },
    "given": {
-    "bn": "O কেন্দ্রবিশিষ্ট ABC একটি বৃত্ত এবং তার একই উপচাপ BC এর উপর দণ্ডায়মান ∠BAC বৃত্তস্থ এবং ∠BOC কেন্দ্রস্থ কোণ। প্রমাণ করতে হবে যে, ∠BOC = 2∠BAC।",
-    "en": "In circle ABC with centre O, ∠BAC is an inscribed angle and ∠BOC a central angle on the same minor arc BC. To prove: ∠BOC = 2∠BAC."
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে BC উপচাপের উপর ∠BAC বৃত্তস্থ ও ∠BOC কেন্দ্রস্থ কোণ।",
+    "en": "In a circle with centre O, ∠BAC is inscribed on the minor arc BC and ∠BOC is the central angle."
    },
    "proof": {
     "bn": [
-     "অঙ্কন: মনে করি, AC রেখাংশ কেন্দ্রগামী নয়। এ ক্ষেত্রে A বিন্দু দিয়ে কেন্দ্রগামী রেখাংশ AD আঁকি।",
-     "ধাপ ১: △AOB এর বহিঃস্থ কোণ ∠BOD = ∠BAO + ∠ABO [বহিঃস্থ কোণ অন্তঃস্থ বিপরীত কোণদ্বয়ের সমষ্টির সমান]।",
-     "ধাপ ২: △AOB এ OA = OB [একই বৃত্তের ব্যাসার্ধ], অতএব ∠BAO = ∠ABO [সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণ দুইটি সমান]।",
-     "ধাপ ৩: ধাপ (১) ও (২) থেকে ∠BOD = 2∠BAO।",
-     "ধাপ ৪: একইভাবে △AOC থেকে ∠COD = 2∠CAO।",
-     "ধাপ ৫: ধাপ (৩) ও (৪) থেকে ∠BOD + ∠COD = 2∠BAO + 2∠CAO [যোগ করে], অর্থাৎ ∠BOC = 2∠BAC। (প্রমাণিত)"
+     "AC রেখাংশ কেন্দ্রগামী না হলে কেন্দ্রগামী AD আঁকি।",
+     "△AOB-এর বহিঃস্থ ∠BOD = ∠BAO + ∠ABO; △AOB-এ OA = OB বলে ∠BAO = ∠ABO, ∴ ∠BOD = 2∠BAO।",
+     "একইভাবে △AOC থেকে ∠COD = 2∠CAO।",
+     "যোগ করে, ∠BOD + ∠COD = 2∠BAO + 2∠CAO, অর্থাৎ ∠BOC = 2∠BAC। (প্রমাণিত)"
     ],
     "en": [
-     "Construction: assume AC does not pass through the centre; draw the segment AD through the centre from A.",
-     "Step 1: the exterior angle ∠BOD of △AOB equals ∠BAO + ∠ABO [an exterior angle equals the sum of the two interior opposite angles].",
-     "Step 2: in △AOB, OA = OB [radii], so ∠BAO = ∠ABO [base angles of an isosceles triangle].",
-     "Step 3: from (1) and (2), ∠BOD = 2∠BAO.",
-     "Step 4: similarly from △AOC, ∠COD = 2∠CAO.",
-     "Step 5: adding (3) and (4), ∠BOD + ∠COD = 2∠BAO + 2∠CAO, that is ∠BOC = 2∠BAC. (Proved)"
+     "If AC does not pass through the centre, draw AD through the centre.",
+     "In △AOB the exterior angle ∠BOD = ∠BAO + ∠ABO, and OA = OB gives ∠BAO = ∠ABO, so ∠BOD = 2∠BAO.",
+     "Similarly from △AOC, ∠COD = 2∠CAO.",
+     "Adding, ∠BOC = 2∠BAO + 2∠CAO = 2∠BAC. (proved)"
     ]
    },
-   "figure": {
-    "caption": {
-     "bn": "চিত্র: একই চাপ BC-এর উপর কেন্দ্রস্থ ∠BOC ও বৃত্তস্থ ∠BAC (পৃষ্ঠা ১৫৮)",
-     "en": "Figure: central ∠BOC and inscribed ∠BAC on the same arc BC (page 158)"
-    },
-    "prims": [
-     {
-      "t": "circle",
-      "c": [
-       0.5,
-       0.52
-      ],
-      "r": 0.32
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.2,
-       0.2,
-       0.63
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.2,
-       0.8,
-       0.63
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.52,
-       0.2,
-       0.63
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.52,
-       0.8,
-       0.63
-      ]
-     },
-     {
-      "t": "seg",
-      "p": [
-       0.5,
-       0.2,
-       0.5,
-       0.84
-      ],
-      "dash": true
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.2
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.2,
-       0.63
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.8,
-       0.63
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.52
-      ]
-     },
-     {
-      "t": "dot",
-      "at": [
-       0.5,
-       0.84
-      ]
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.2
-      ],
-      "text": "A",
-      "dx": -0.02,
-      "dy": -0.11
-     },
-     {
-      "t": "label",
-      "at": [
-       0.2,
-       0.63
-      ],
-      "text": "B",
-      "dx": -0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.8,
-       0.63
-      ],
-      "text": "C",
-      "dx": 0.07,
-      "dy": 0.06
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.52
-      ],
-      "text": "O",
-      "dx": 0.07,
-      "dy": -0.02
-     },
-     {
-      "t": "label",
-      "at": [
-       0.5,
-       0.84
-      ],
-      "text": "D",
-      "dy": 0.13
-     }
+   "corollaries": {
+    "bn": [
+     "কোনো বৃত্তের একই চাপের উপর দণ্ডায়মান বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক।"
+    ],
+    "en": [
+     "An inscribed angle on an arc is half the central angle on that arc."
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH004",
+   "page": 159,
+   "kicker": {
+    "bn": "উপপাদ্য ২১",
+    "en": "Theorem 21"
+   },
+   "title": {
+    "bn": "একই চাপে দণ্ডায়মান বৃত্তস্থ কোণ সমান",
+    "en": "Inscribed angles on the same arc are equal"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২১",
+    "en": "Theorem 21"
+   },
+   "statement": {
+    "bn": "বৃত্তের একই চাপের উপর দণ্ডায়মান বৃত্তস্থ কোণগুলো পরস্পর সমান।",
+    "en": "The inscribed angles standing on the same arc of a circle are equal."
+   },
+   "given": {
+    "bn": "O কেন্দ্র, BCD চাপের উপর দণ্ডায়মান ∠BAD ও ∠BED দুইটি বৃত্তস্থ কোণ।",
+    "en": "O is the centre; ∠BAD and ∠BED are inscribed angles standing on the arc BCD."
+   },
+   "proof": {
+    "bn": [
+     "BCD চাপের উপর দণ্ডায়মান কেন্দ্রস্থ কোণ ∠BOD।",
+     "∴ ∠BOD = 2∠BAD এবং ∠BOD = 2∠BED [কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ]।",
+     "∴ 2∠BAD = 2∠BED, বা ∠BAD = ∠BED। (প্রমাণিত)"
+    ],
+    "en": [
+     "The central angle on arc BCD is ∠BOD.",
+     "∴ ∠BOD = 2∠BAD and ∠BOD = 2∠BED (the central angle is twice the inscribed angle).",
+     "∴ ∠BAD = ∠BED. (proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH005",
+   "page": 159,
+   "kicker": {
+    "bn": "উপপাদ্য ২২",
+    "en": "Theorem 22"
+   },
+   "title": {
+    "bn": "অর্ধবৃত্তস্থ কোণ এক সমকোণ",
+    "en": "The angle in a semicircle is a right angle"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২২",
+    "en": "Theorem 22"
+   },
+   "statement": {
+    "bn": "অর্ধবৃত্তস্থ কোণ এক সমকোণ।",
+    "en": "The angle in a semicircle is one right angle."
+   },
+   "given": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে AB ব্যাস, ∠ACB একটি অর্ধবৃত্তস্থ কোণ।",
+    "en": "AB is a diameter of the circle with centre O and ∠ACB is an angle in the semicircle."
+   },
+   "proof": {
+    "bn": [
+     "ADB চাপের উপর দণ্ডায়মান বৃত্তস্থ ∠ACB = ½ × (কেন্দ্রস্থ সরলকোণ ∠AOB)।",
+     "কিন্তু সরলকোণ ∠AOB = দুই সমকোণ।",
+     "∴ ∠ACB = ½ × (দুই সমকোণ) = এক সমকোণ। (প্রমাণিত)"
+    ],
+    "en": [
+     "The inscribed ∠ACB on arc ADB equals ½ of the central straight angle ∠AOB.",
+     "A straight angle ∠AOB is two right angles.",
+     "∴ ∠ACB = ½ × (two right angles) = one right angle. (proved)"
+    ]
+   },
+   "corollaries": {
+    "bn": [
+     "সমকোণী ত্রিভুজের অতিভুজকে ব্যাস ধরে বৃত্ত আঁকলে তা সমকোণী শীর্ষবিন্দু দিয়ে যায় (অনুসিদ্ধান্ত ৪)। কোনো বৃত্তের অধিচাপে অন্তর্লিখিত কোণ সূক্ষ্মকোণ (অনুসিদ্ধান্ত ৫)।"
+    ],
+    "en": [
+     "The circle on the hypotenuse of a right triangle as diameter passes through the right-angled vertex (Corollary 4). An angle inscribed on a minor arc is obtuse (Corollary 5)."
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH006",
+   "page": 161,
+   "kicker": {
+    "bn": "উপপাদ্য ২৩",
+    "en": "Theorem 23"
+   },
+   "title": {
+    "bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ সম্পূরক",
+    "en": "Opposite angles of a cyclic quadrilateral"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২৩",
+    "en": "Theorem 23"
+   },
+   "statement": {
+    "bn": "বৃত্তে অন্তর্লিখিত চতুর্ভুজের যেকোনো দুইটি বিপরীত কোণের সমষ্টি দুই সমকোণ।",
+    "en": "The sum of any two opposite angles of a cyclic quadrilateral is two right angles."
+   },
+   "given": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে ABCD চতুর্ভুজ অন্তর্লিখিত।",
+    "en": "ABCD is a quadrilateral inscribed in a circle with centre O."
+   },
+   "proof": {
+    "bn": [
+     "একই চাপ ADC-এর উপর দণ্ডায়মান কেন্দ্রস্থ ∠AOC = 2 × বৃত্তস্থ ∠ABC।",
+     "আবার একই চাপ ABC-এর উপর দণ্ডায়মান কেন্দ্রস্থ ∠AOC = 2 × বৃত্তস্থ ∠ADC।",
+     "∴ ∠AOC + ∠AOC = 2(∠ABC + ∠ADC), কিন্তু ∠AOC + ∠AOC = চার সমকোণ।",
+     "∴ 2(∠ABC + ∠ADC) = চার সমকোণ, ∴ ∠ABC + ∠ADC = দুই সমকোণ।",
+     "একইভাবে ∠BAD + ∠BCD = দুই সমকোণ। (প্রমাণিত)"
+    ],
+    "en": [
+     "The central ∠AOC on arc ADC is twice the inscribed ∠ABC.",
+     "The reflex ∠AOC on arc ABC is twice the inscribed ∠ADC.",
+     "Adding, 2(∠ABC + ∠ADC) = four right angles.",
+     "∴ ∠ABC + ∠ADC = two right angles.",
+     "Similarly ∠BAD + ∠BCD = two right angles. (proved)"
+    ]
+   },
+   "corollaries": {
+    "bn": [
+     "বৃত্তস্থ চতুর্ভুজের একটি বাহু বর্ধিত করলে যে বহিঃস্থ কোণ উৎপন্ন হয় তা বিপরীত অন্তঃস্থ কোণের সমান (অনুসিদ্ধান্ত ৬)। বৃত্তস্থ সামান্তরিক একটি আয়তক্ষেত্র (অনুসিদ্ধান্ত ৭)।"
+    ],
+    "en": [
+     "An exterior angle formed by producing a side of a cyclic quadrilateral equals the interior opposite angle (Corollary 6). A cyclic parallelogram is a rectangle (Corollary 7)."
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH007",
+   "page": 162,
+   "kicker": {
+    "bn": "উপপাদ্য ২৪",
+    "en": "Theorem 24"
+   },
+   "title": {
+    "bn": "বিপরীত কোণ সম্পূরক হলে বিন্দু চারটি সমবৃত্তস্থ",
+    "en": "If opposite angles are supplementary the four points are concyclic"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২৪",
+    "en": "Theorem 24"
+   },
+   "statement": {
+    "bn": "কোনো চতুর্ভুজের দুইটি বিপরীত কোণ সম্পূরক হলে তার শীর্ষবিন্দু চারটি সমবৃত্তস্থ হয়।",
+    "en": "If two opposite angles of a quadrilateral are supplementary, its four vertices are concyclic."
+   },
+   "given": {
+    "bn": "ABCD চতুর্ভুজে ∠ABC + ∠ADC = দুই সমকোণ।",
+    "en": "In quadrilateral ABCD, ∠ABC + ∠ADC = two right angles."
+   },
+   "proof": {
+    "bn": [
+     "A, B, C বিন্দু তিনটি দিয়ে একটি এবং কেবল একটি বৃত্ত আঁকা যায়; ধরি AD রেখাংশ বৃত্তটিকে E বিন্দুতে ছেদ করে।",
+     "তাহলে ABCE বৃত্তস্থ চতুর্ভুজ, ∴ ∠ABC + ∠AEC = দুই সমকোণ।",
+     "কিন্তু ∠ABC + ∠ADC = দুই সমকোণ [দেওয়া আছে], ∴ ∠AEC = ∠ADC।",
+     "ত্রিভুজের বহিঃস্থ কোণ বিপরীত অন্তঃস্থ কোণ অপেক্ষা বৃহত্তর, তাই এটি অসম্ভব যদি না E ও D একই বিন্দু হয়।",
+     "∴ D বৃত্তের উপরই অবস্থিত, অর্থাৎ A, B, C, D সমবৃত্তস্থ। (প্রমাণিত)"
+    ],
+    "en": [
+     "Exactly one circle passes through A, B, C; suppose AD meets it again at E.",
+     "Then ABCE is cyclic, so ∠ABC + ∠AEC = two right angles.",
+     "But ∠ABC + ∠ADC = two right angles is given, so ∠AEC = ∠ADC.",
+     "An exterior angle of a triangle is greater than the interior opposite angle, which is impossible unless D and E coincide.",
+     "∴ D lies on the circle, so A, B, C, D are concyclic. (proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH008",
+   "page": 164,
+   "kicker": {
+    "bn": "উপপাদ্য ২৫",
+    "en": "Theorem 25"
+   },
+   "title": {
+    "bn": "স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব",
+    "en": "The radius at the point of contact is perpendicular to the tangent"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২৫",
+    "en": "Theorem 25"
+   },
+   "statement": {
+    "bn": "বৃত্তের যেকোনো বিন্দুতে অঙ্কিত স্পর্শবিন্দুগামী ব্যাসার্ধের উপর লম্ব।",
+    "en": "The radius through the point of contact of a tangent is perpendicular to the tangent."
+   },
+   "given": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তের P বিন্দুতে PT স্পর্শক এবং OP স্পর্শবিন্দুগামী ব্যাসার্ধ।",
+    "en": "PT is tangent at P to the circle with centre O and OP is the radius to the point of contact."
+   },
+   "proof": {
+    "bn": [
+     "PT স্পর্শকের উপর P ব্যতীত যেকোনো বিন্দু Q নিই; Q বৃত্তের বাইরে অবস্থিত।",
+     "∴ OQ > OP, কারণ OP ব্যাসার্ধ।",
+     "P ব্যতীত PT-এর উপর অবস্থিত সকল Q বিন্দুর জন্য এই অসমতা সত্য, ∴ O থেকে PT-এর উপর OP-ই ক্ষুদ্রতম দূরত্ব।",
+     "কোনো বিন্দু থেকে সরলরেখার উপর অঙ্কিত লম্বই ক্ষুদ্রতম দূরত্ব, ∴ PT ⊥ OP। (প্রমাণিত)"
+    ],
+    "en": [
+     "Take any point Q other than P on the tangent PT; Q lies outside the circle.",
+     "∴ OQ > OP, since OP is a radius.",
+     "This holds for every such Q, so OP is the shortest distance from O to PT.",
+     "The perpendicular is the shortest distance, ∴ PT ⊥ OP. (proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH009",
+   "page": 165,
+   "kicker": {
+    "bn": "উপপাদ্য ২৬",
+    "en": "Theorem 26"
+   },
+   "title": {
+    "bn": "বহিঃস্থ বিন্দু থেকে স্পর্শাংশদ্বয় সমান",
+    "en": "Tangents from an external point are equal"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২৬",
+    "en": "Theorem 26"
+   },
+   "statement": {
+    "bn": "বৃত্তের বহিঃস্থ কোনো বিন্দু থেকে বৃত্তে দুইটি স্পর্শক টানলে ঐ বিন্দু থেকে স্পর্শবিন্দুদের দূরত্ব সমান।",
+    "en": "The two tangent segments drawn from an external point to a circle are equal."
+   },
+   "given": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তের বহিঃস্থ বিন্দু P থেকে PA ও PB স্পর্শক, স্পর্শবিন্দু A ও B।",
+    "en": "PA and PB are tangents from an external point P to a circle with centre O, touching at A and B."
+   },
+   "proof": {
+    "bn": [
+     "PA স্পর্শক ও OA স্পর্শবিন্দুগামী ব্যাসার্ধ, ∴ PA ⊥ OA, অর্থাৎ ∠PAO এক সমকোণ; অনুরূপে ∠PBO এক সমকোণ।",
+     "△PAO ও △PBO সমকোণী এবং এদের অতিভুজ PO সাধারণ ও OA = OB (একই বৃত্তের ব্যাসার্ধ)।",
+     "∴ △PAO ≅ △PBO [অতিভুজ-বাহু], ∴ PA = PB। (প্রমাণিত)"
+    ],
+    "en": [
+     "PA is tangent and OA the radius at the point of contact, so ∠PAO is a right angle; likewise ∠PBO.",
+     "△PAO and △PBO are right-angled with common hypotenuse PO and OA = OB.",
+     "∴ △PAO ≅ △PBO (hypotenuse-leg), so PA = PB. (proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH08-TH010",
+   "page": 165,
+   "kicker": {
+    "bn": "উপপাদ্য ২৭",
+    "en": "Theorem 27"
+   },
+   "title": {
+    "bn": "বহিঃস্পর্শ বৃত্তের কেন্দ্র ও স্পর্শবিন্দু সমরেখ",
+    "en": "For externally tangent circles the centres and the point of contact are collinear"
+   },
+   "number": {
+    "bn": "উপপাদ্য ২৭",
+    "en": "Theorem 27"
+   },
+   "statement": {
+    "bn": "দুইটি বৃত্ত পরস্পরকে বহিঃস্পর্শ করলে এদের কেন্দ্রদ্বয় ও স্পর্শবিন্দু সমরেখ।",
+    "en": "When two circles touch externally, their centres and the point of contact are collinear."
+   },
+   "given": {
+    "bn": "A ও B কেন্দ্রবিশিষ্ট দুইটি বৃত্ত পরস্পরকে O বিন্দুতে বহিঃস্পর্শ করে।",
+    "en": "Two circles with centres A and B touch externally at O."
+   },
+   "proof": {
+    "bn": [
+     "O বিন্দুতে বৃত্ত দুইটির একটি সাধারণ স্পর্শক আছে; PQ সাধারণ স্পর্শক আঁকি এবং A, O; B, O যোগ করি।",
+     "OA স্পর্শবিন্দুগামী ব্যাসার্ধ ও PQ স্পর্শক, ∴ ∠POA এক সমকোণ; তেমনি ∠POB এক সমকোণ।",
+     "∴ ∠POA + ∠POB = দুই সমকোণ, অর্থাৎ ∠AOB সরলকোণ।",
+     "∴ A, O, B বিন্দুদ্বয় সমরেখ। (প্রমাণিত)"
+    ],
+    "en": [
+     "Draw a common tangent PQ at O and join A, O and B, O.",
+     "OA is the radius at the point of contact and PQ the tangent, so ∠POA is a right angle; likewise ∠POB.",
+     "∴ ∠AOB is a straight angle.",
+     "∴ A, O, B are collinear. (proved)"
+    ]
+   },
+   "corollaries": {
+    "bn": [
+     "বহিঃস্পর্শ বৃত্তের কেন্দ্রদ্বয়ের দূরত্ব ব্যাসার্ধদ্বয়ের সমষ্টির সমান (অনুসিদ্ধান্ত ১১)। অন্তঃস্পর্শ বৃত্তের কেন্দ্রদ্বয়ের দূরত্ব ব্যাসার্ধদ্বয়ের অন্তরের সমান (অনুসিদ্ধান্ত ১২)।"
+    ],
+    "en": [
+     "For externally tangent circles the distance between the centres equals the sum of the radii (Corollary 11). For internally tangent circles it equals the difference of the radii (Corollary 12)."
     ]
    }
   }
@@ -743,32 +783,6 @@
  "formulas": [
   {
    "id": "CH08-F001",
-   "page": 153,
-   "label": {
-    "bn": "ব্যাস ও ব্যাসার্ধ",
-    "en": "Diameter and radius"
-   },
-   "expr": "ব্যাস = 2 × ব্যাসার্ধ",
-   "note": {
-    "bn": "কেন্দ্র প্রত্যেক ব্যাসের মধ্যবিন্দু (পৃষ্ঠা ১৫৩)।",
-    "en": "The centre is the midpoint of every diameter (page 153)."
-   }
-  },
-  {
-   "id": "CH08-F002",
-   "page": 154,
-   "label": {
-    "bn": "সমান জ্যা",
-    "en": "Equal chords"
-   },
-   "expr": "AB = CD ⇒ OE = OF",
-   "note": {
-    "bn": "উপপাদ্য ১৮ (পৃষ্ঠা ১৫৪)।",
-    "en": "Theorem 18 (page 154)."
-   }
-  },
-  {
-   "id": "CH08-F003",
    "page": 158,
    "label": {
     "bn": "কেন্দ্রস্থ ও বৃত্তস্থ কোণ",
@@ -776,392 +790,661 @@
    },
    "expr": "∠BOC = 2∠BAC",
    "note": {
-    "bn": "একই চাপের উপর (উপপাদ্য ২০, পৃষ্ঠা ১৫৮)।",
-    "en": "On the same arc (Theorem 20, page 158)."
+    "bn": "একই চাপ BC-এর উপর দণ্ডায়মান; বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক।",
+    "en": "Both stand on arc BC: the inscribed angle is half the central angle."
+   }
+  },
+  {
+   "id": "CH08-F002",
+   "page": 159,
+   "label": {
+    "bn": "অর্ধবৃত্তস্থ কোণ",
+    "en": "Angle in a semicircle"
+   },
+   "expr": "∠ACB = 90°",
+   "note": {
+    "bn": "AB ব্যাস হলে অর্ধবৃত্তস্থ কোণ এক সমকোণ।",
+    "en": "If AB is a diameter, the angle in the semicircle is a right angle."
+   }
+  },
+  {
+   "id": "CH08-F003",
+   "page": 161,
+   "label": {
+    "bn": "বৃত্তস্থ চতুর্ভুজ",
+    "en": "Cyclic quadrilateral"
+   },
+   "expr": "∠ABC + ∠ADC = 180°, ∠BAD + ∠BCD = 180°",
+   "note": {
+    "bn": "বিপরীত কোণ দুইটি সম্পূরক।",
+    "en": "Two opposite angles are supplementary."
    }
   },
   {
    "id": "CH08-F004",
-   "page": 158,
+   "page": 162,
    "label": {
-    "bn": "অর্ধবৃত্তে বৃত্তস্থ কোণ",
-    "en": "Angle in a semicircle"
+    "bn": "বহিঃস্থ কোণ",
+    "en": "Exterior angle"
    },
-   "expr": "∠BAC = ৯০°",
+   "expr": "বহিঃকোণ = বিপরীত অন্তঃস্থ কোণ",
    "note": {
-    "bn": "কেন্দ্রস্থ কোণ সরলকোণ হলে বৃত্তস্থ কোণ সমকোণ (পৃষ্ঠা ১৫৮)।",
-    "en": "When the central angle is straight, the inscribed angle is a right angle (page 158)."
-   }
-  }
- ],
- "examples": [
-  {
-   "id": "CH08-EX001",
-   "page": 153,
-   "source": {
-    "bn": "সংযোজিত প্রয়োগ — উপপাদ্য ১৭ থেকে (পাঠ্যবইয়ের সংখ্যা নয়)",
-    "en": "Supplementary application from Theorem 17 (not a textbook worked example)"
-   },
-   "problem": {
-    "bn": "একটি বৃত্তের ব্যাসার্ধ ১৩ সেমি এবং একটি জ্যা এর দৈর্ঘ্য ২৪ সেমি। কেন্দ্র থেকে জ্যাটির দূরত্ব নির্ণয় কর।",
-    "en": "A circle has radius 13 cm and a chord of length 24 cm. Find the distance of the chord from the centre."
-   },
-   "steps": {
-    "bn": [
-     "উপপাদ্য ১৭ অনুসারে কেন্দ্র থেকে জ্যা এর উপর লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে; তাই অর্ধজ্যা = ২৪ ÷ ২ = ১২ সেমি।",
-     "লম্ব, অর্ধজ্যা ও ব্যাসার্ধ মিলে সমকোণী ত্রিভুজ হয়: অতিভুজ ১৩, একটি বাহু ১২।",
-     "দূরত্ব = √(১৩² − ১২²) = √(১৬৯ − ১৪৪) = √২৫ = ৫ সেমি।"
-    ],
-    "en": [
-     "By Theorem 17 the perpendicular from the centre bisects the chord, so half the chord is 24 ÷ 2 = 12 cm.",
-     "The perpendicular, half-chord and radius form a right triangle: hypotenuse 13, one leg 12.",
-     "Distance = √(13² − 12²) = √(169 − 144) = √25 = 5 cm."
-    ]
-   },
-   "answer": {
-    "bn": "৫ সেমি",
-    "en": "5 cm"
+    "bn": "বৃত্তস্থ চতুর্ভুজের বাহু বর্ধিত করলে।",
+    "en": "When a side of a cyclic quadrilateral is produced."
    }
   },
   {
-   "id": "CH08-EX002",
-   "page": 158,
-   "source": {
-    "bn": "সংযোজিত প্রয়োগ — উপপাদ্য ২০ থেকে (পাঠ্যবইয়ের সংখ্যা নয়)",
-    "en": "Supplementary application from Theorem 20 (not a textbook worked example)"
+   "id": "CH08-F005",
+   "page": 165,
+   "label": {
+    "bn": "স্পর্শাংশ",
+    "en": "Tangent segments"
    },
-   "problem": {
-    "bn": "একই চাপের উপর কেন্দ্রস্থ কোণ ১২০° হলে বৃত্তস্থ কোণের মান কত?",
-    "en": "If the central angle on an arc is 120°, what is the inscribed angle on the same arc?"
-   },
-   "steps": {
-    "bn": [
-     "উপপাদ্য ২০: কেন্দ্রস্থ কোণ = ২ × বৃত্তস্থ কোণ।",
-     "∴ বৃত্তস্থ কোণ = ১২০° ÷ ২ = ৬০°।"
-    ],
-    "en": [
-     "Theorem 20: central angle = 2 × inscribed angle.",
-     "∴ inscribed angle = 120° ÷ 2 = 60°."
-    ]
-   },
-   "answer": {
-    "bn": "৬০°",
-    "en": "60°"
-   }
-  }
- ],
- "concept_check": [
-  {
-   "q": {
-    "bn": "বৃত্তের কেন্দ্র প্রত্যেক ব্যাসের কী?",
-    "en": "What is the centre to every diameter?"
-   },
-   "a": {
-    "bn": "মধ্যবিন্দু; তাই ব্যাস = 2 × ব্যাসার্ধ।",
-    "en": "Its midpoint, so diameter = 2 × radius."
+   "expr": "PA = PB",
+   "note": {
+    "bn": "বহিঃস্থ বিন্দু P থেকে দুই স্পর্শক; OP স্পর্শ-জ্যার লম্বসমদ্বিখণ্ডকও।",
+    "en": "Two tangents from an external point P; OP also bisects the angle between them."
    }
   },
   {
-   "q": {
-    "bn": "একটি সরলরেখা একটি বৃত্তকে সর্বোচ্চ কত বিন্দুতে ছেদ করতে পারে?",
-    "en": "In how many points at most can a line meet a circle?"
+   "id": "CH08-F006",
+   "page": 164,
+   "label": {
+    "bn": "স্পর্শক ও ব্যাসার্ধ",
+    "en": "Tangent and radius"
    },
-   "a": {
-    "bn": "দুই বিন্দুতে (উপপাদ্য ১৭-এর অনুসিদ্ধান্ত ২)।",
-    "en": "Two (Corollary 2 of Theorem 17)."
-   }
-  },
-  {
-   "q": {
-    "bn": "অর্ধবৃত্তে বৃত্তস্থ কোণের মান কত?",
-    "en": "What is the angle in a semicircle?"
-   },
-   "a": {
-    "bn": "৯০°, কারণ কেন্দ্রস্থ কোণ সরলকোণ।",
-    "en": "90°, because the central angle is straight."
+   "expr": "OP ⊥ PT",
+   "note": {
+    "bn": "স্পর্শবিন্দুতে ব্যাসার্ধ স্পর্শকের উপর লম্ব।",
+    "en": "At the point of contact the radius is perpendicular to the tangent."
    }
   }
  ],
- "mistakes": {
-  "bn": [
-   "কেন্দ্র থেকে জ্যা এর দূরত্ব বলতে জ্যা এর এক প্রান্ত থেকে দূরত্ব বোঝানো — দূরত্ব সর্বদা লম্ব দূরত্ব।",
-   "‘সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী’ থেকে উল্টো সিদ্ধান্তে (সমদূরবর্তী হলে সমান) যাচাই ছাড়া ব্যবহার করা; উভয় দিকই সত্য, কিন্তু প্রমাণে কোনটি দেওয়া আছে তা লিখতে হবে।",
-   "কেন্দ্রস্থ ও বৃত্তস্থ কোণ একই চাপের নয় এমন ক্ষেত্রে ∠BOC = 2∠BAC প্রয়োগ করা।",
-   "ব্যাসকে জ্যা নয় বলে ধরে নেওয়া — প্রত্যেক ব্যাস একটি জ্যা, তবে প্রত্যেক জ্যা ব্যাস নয়।"
-  ],
-  "en": [
-   "Taking the distance of a chord from the centre as the distance to an endpoint — it is always the perpendicular distance.",
-   "Using the converse of Theorem 18 without saying so; both directions are true, but the proof must state which is given.",
-   "Applying ∠BOC = 2∠BAC when the two angles do not stand on the same arc.",
-   "Thinking a diameter is not a chord — every diameter is a chord, but not every chord is a diameter."
-  ]
- },
+ "examples": [],
  "questions": [
   {
    "id": "CH08-Q0001",
-   "marks": 4,
+   "marks": "—",
    "source": {
-    "type": "textbook_theorem",
+    "type": "textbook",
     "ref": {
-     "bn": "উপপাদ্য ১৭ (পৃষ্ঠা ১৫৩)",
-     "en": "Theorem 17 (page 153)"
+     "bn": "অনুশীলনী ৮.২, প্রশ্ন ৪(ক) (পৃষ্ঠা 160)",
+     "en": "Exercise 8.2, question 4(a) (page 160)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON001"
+   ],
+   "text": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে OB = ২.৫ সে.মি. হলে ABCD বৃত্তের পরিধি নির্ণয় করো।",
+    "en": "In a circle with centre O, OB = 2.5 cm. Find the circumference of the circle."
+   },
+   "solution": {
+    "given": {
+     "bn": "ব্যাসার্ধ OB = ২.৫ সে.মি.।",
+     "en": "Radius OB = 2.5 cm."
+    },
+    "required": {
+     "bn": "বৃত্তের পরিধি",
+     "en": "the circumference"
+    },
+    "concept": {
+     "bn": "পরিধি = ২πr, যেখানে r ব্যাসার্ধ।",
+     "en": "Circumference = 2πr, where r is the radius."
+    },
+    "formula": {
+     "bn": "২πr",
+     "en": "2πr"
+    },
+    "steps": {
+     "bn": [
+      "বৃত্তের ব্যাসার্ধ r = ২.৫ সে.মি.।",
+      "∴ পরিধি = ২πr = ২ × ৩.১৪১৬ × ২.৫ = ১৫.৭১ সে.মি. (প্রায়)।"
+     ],
+     "en": [
+      "The radius r = 2.5 cm.",
+      "∴ circumference = 2 × 3.1416 × 2.5 = 15.71 cm (approximately)."
+     ]
+    },
+    "answer": {
+     "bn": "পরিধি ১৫.৭১ সে.মি. (প্রায়)",
+     "en": "15.71 cm (approximately)"
+    },
+    "check": {
+     "bn": "ব্যাস ৫ সে.মি., π × ৫ = ১৫.৭১ ✓",
+     "en": "diameter 5 cm, π × 5 = 15.71 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0002",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৬(ক) (পৃষ্ঠা 173)",
+     "en": "Sample question 6(a) (page 173)"
     },
     "verified": true
    },
    "concept_ids": [
     "CH08-CON004",
-    "CH08-TH001"
+    "CH08-CON001"
    ],
    "text": {
-    "bn": "প্রমাণ কর যে, বৃত্তের কেন্দ্র ও ব্যাস ভিন্ন কোনো জ্যা এর মধ্যবিন্দুর সংযোজক রেখাংশ ঐ জ্যা এর উপর লম্ব।",
-    "en": "Prove that the segment joining the centre of a circle to the midpoint of a chord that is not a diameter is perpendicular to the chord."
+    "bn": "O কেন্দ্রবিশিষ্ট BCD বৃত্তের জ্যা BC = ৮ সে.মি. এবং কেন্দ্র থেকে BC জ্যার উপর অঙ্কিত লম্ব OP = ৩ সে.মি. হলে বৃত্তের ব্যাসার্ধ নির্ণয় করো।",
+    "en": "In a circle with centre O, chord BC = 8 cm and the perpendicular OP from the centre to BC is 3 cm. Find the radius."
    },
    "solution": {
     "given": {
-     "bn": "O কেন্দ্র, AB জ্যা (ব্যাস নয়), M মধ্যবিন্দু",
-     "en": "centre O, chord AB (not a diameter), midpoint M"
+     "bn": "জ্যা BC = ৮ সে.মি., OP ⊥ BC, OP = ৩ সে.মি.।",
+     "en": "Chord BC = 8 cm, OP ⊥ BC, OP = 3 cm."
     },
     "required": {
-     "bn": "OM ⊥ AB প্রমাণ",
-     "en": "prove OM ⊥ AB"
+     "bn": "বৃত্তের ব্যাসার্ধ",
+     "en": "the radius"
     },
     "concept": {
-     "bn": "দুই ত্রিভুজের তিন বাহু সমান হলে তারা সর্বসম; সর্বসম ত্রিভুজের অনুরূপ কোণ সমান।",
-     "en": "SSS congruence, and corresponding angles of congruent triangles are equal."
+     "bn": "কেন্দ্র থেকে জ্যায় অঙ্কিত লম্ব জ্যাকে সমদ্বিখণ্ডিত করে; OB ব্যাসার্ধ হলে △OPB সমকোণী।",
+     "en": "The perpendicular from the centre bisects the chord; with OB the radius, △OPB is right-angled."
     },
     "formula": {
-     "bn": "△OAM ≅ △OBM ⇒ ∠OMA = ∠OMB",
-     "en": "△OAM ≅ △OBM ⇒ ∠OMA = ∠OMB"
+     "bn": "OB² = OP² + PB²",
+     "en": "OB² = OP² + PB²"
     },
     "steps": {
      "bn": [
-      "O, A ও O, B যোগ করি।",
-      "△OAM ও △OBM-এ: AM = BM (M মধ্যবিন্দু), OA = OB (ব্যাসার্ধ), OM = OM (সাধারণ)।",
-      "∴ △OAM ≅ △OBM [বাহু-বাহু-বাহু], ফলে ∠OMA = ∠OMB।",
-      "কোণদ্বয় রৈখিক যুগল ও সমান, ∴ প্রত্যেকটি এক সমকোণ; অর্থাৎ OM ⊥ AB।"
+      "OP ⊥ BC বলে P, BC-এর মধ্যবিন্দু, ∴ PB = ৮ ⁄ ২ = ৪ সে.মি.।",
+      "সমকোণী △OPB-এ OB² = OP² + PB² = ৩² + ৪² = ২৫।",
+      "∴ OB = ৫ সে.মি.।"
      ],
      "en": [
-      "Join O, A and O, B.",
-      "In △OAM and △OBM: AM = BM (M is the midpoint), OA = OB (radii), OM = OM (common).",
-      "∴ △OAM ≅ △OBM [SSS], so ∠OMA = ∠OMB.",
-      "The angles are a linear pair and equal, so each is one right angle; OM ⊥ AB."
+      "Since OP ⊥ BC, P is the midpoint of BC, so PB = 4 cm.",
+      "In right △OPB, OB² = 3² + 4² = 25.",
+      "∴ the radius OB = 5 cm."
      ]
     },
     "answer": {
-     "bn": "OM ⊥ AB (প্রমাণিত)",
-     "en": "OM ⊥ AB (proved)"
+     "bn": "ব্যাসার্ধ ৫ সে.মি.",
+     "en": "the radius is 5 cm"
     },
     "check": {
-     "bn": "AB ব্যাস হলে M ও O একই বিন্দু হয়, তখন রেখাংশটির অস্তিত্ব থাকে না — তাই শর্তটি প্রয়োজন।",
-     "en": "If AB were a diameter, M and O would coincide and the segment would not exist — hence the condition."
+     "bn": "৫² = ৩² + ৪² ✓",
+     "en": "5² = 3² + 4² ✓"
     }
    },
    "alt": [
     {
      "title": {
-      "bn": "বিকল্প: লম্ব সমদ্বিখণ্ডকের ধর্ম ব্যবহার",
-      "en": "Alternative: use the perpendicular bisector property"
+      "bn": "বিকল্প: পিথাগোরীয় ত্রিক স্মরণে",
+      "en": "Alternative: a Pythagorean triple"
      },
      "steps": {
       "bn": [
-       "OA = OB, তাই O জ্যা AB-এর লম্ব সমদ্বিখণ্ডকের উপর অবস্থিত",
-       "লম্ব সমদ্বিখণ্ডক AB-কে M-এ সমদ্বিখণ্ডিত করে, ∴ OM লম্ব"
+       "অর্ধ-জ্যা ৪ ও লম্ব ৩ হওয়ায় △OPB একটি ৩-৪-৫ ত্রিভুজ।",
+       "∴ অতিভুজ OB = ৫ সে.মি., অর্থাৎ ব্যাসার্ধ ৫ সে.মি.।"
       ],
       "en": [
-       "OA = OB, so O lies on the perpendicular bisector of AB.",
-       "That bisector meets AB at its midpoint M, so OM is the perpendicular."
+       "With half-chord 4 and perpendicular 3, △OPB is a 3-4-5 triangle.",
+       "∴ the hypotenuse OB = 5 cm, the radius."
       ]
      },
      "answer": {
-      "bn": "একই ফল, লম্ব সমদ্বিখণ্ডকের ধর্ম থেকে",
-      "en": "the same result, from the perpendicular bisector property"
-     }
-    }
-   ]
-  },
-  {
-   "id": "CH08-Q0002",
-   "marks": 4,
-   "source": {
-    "type": "supplementary",
-    "ref": {
-     "bn": "সংযোজিত — উপপাদ্য ১৭-এর প্রয়োগ",
-     "en": "Supplementary — application of Theorem 17"
-    },
-    "verified": false
-   },
-   "concept_ids": [
-    "CH08-TH001"
-   ],
-   "text": {
-    "bn": "একটি বৃত্তের ব্যাসার্ধ ১০ সেমি। কেন্দ্র থেকে ৬ সেমি দূরত্বে অবস্থিত জ্যা এর দৈর্ঘ্য নির্ণয় কর।",
-    "en": "A circle has radius 10 cm. Find the length of the chord that is 6 cm from the centre."
-   },
-   "solution": {
-    "given": {
-     "bn": "ব্যাসার্ধ r = ১০ সেমি, দূরত্ব d = ৬ সেমি",
-     "en": "radius r = 10 cm, distance d = 6 cm"
-    },
-    "required": {
-     "bn": "জ্যা এর দৈর্ঘ্য",
-     "en": "the chord length"
-    },
-    "concept": {
-     "bn": "কেন্দ্র থেকে লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে; ফলে সমকোণী ত্রিভুজ পাওয়া যায়।",
-     "en": "The perpendicular from the centre bisects the chord, giving a right triangle."
-    },
-    "formula": {
-     "bn": "অর্ধজ্যা = √(r² − d²)",
-     "en": "half-chord = √(r² − d²)"
-    },
-    "steps": {
-     "bn": [
-      "অর্ধজ্যা = √(১০² − ৬²) = √(১০০ − ৩৬) = √৬৪ = ৮ সেমি।",
-      "∴ জ্যা এর দৈর্ঘ্য = ২ × ৮ = ১৬ সেমি।"
-     ],
-     "en": [
-      "half-chord = √(10² − 6²) = √(100 − 36) = √64 = 8 cm.",
-      "∴ chord length = 2 × 8 = 16 cm."
-     ]
-    },
-    "answer": {
-     "bn": "১৬ সেমি",
-     "en": "16 cm"
-    },
-    "check": {
-     "bn": "৮² + ৬² = ৬৪ + ৩৬ = ১০০ = ১০² ✓",
-     "en": "8² + 6² = 64 + 36 = 100 = 10² ✓"
-    }
-   },
-   "alt": [
-    {
-     "title": {
-      "bn": "বিকল্প: পিথাগোরাস সরাসরি",
-      "en": "Alternative: Pythagoras directly"
-     },
-     "steps": {
-      "bn": [
-       "কেন্দ্র, জ্যা এর মধ্যবিন্দু ও জ্যা এর এক প্রান্ত দিয়ে সমকোণী ত্রিভুজ আঁকি",
-       "x² + ৬² = ১০² ⇒ x = ৮ ⇒ জ্যা = ১৬ সেমি"
-      ],
-      "en": [
-       "Draw the right triangle from the centre, the chord's midpoint and one endpoint.",
-       "x² + 6² = 10² ⇒ x = 8 ⇒ chord = 16 cm."
-      ]
-     },
-     "answer": {
-      "bn": "১৬ সেমি",
-      "en": "16 cm"
+      "bn": "ব্যাসার্ধ ৫ সে.মি.",
+      "en": "the radius is 5 cm"
      }
     }
    ]
   },
   {
    "id": "CH08-Q0003",
-   "marks": 4,
+   "marks": "—",
    "source": {
-    "type": "textbook_theorem",
+    "type": "textbook",
     "ref": {
-     "bn": "উপপাদ্য ২০ (পৃষ্ঠা ১৫৮)",
-     "en": "Theorem 20 (page 158)"
+     "bn": "অনুশীলনী ৮.৫, প্রশ্ন ৩ (পৃষ্ঠা 171)",
+     "en": "Exercise 8.5, question 3 (page 171)"
     },
     "verified": true
    },
    "concept_ids": [
-    "CH08-CON006",
-    "CH08-CON007",
-    "CH08-TH003"
+    "CH08-CON008",
+    "CH08-F001"
    ],
    "text": {
-    "bn": "প্রমাণ কর যে, বৃত্তের একই চাপের উপর দণ্ডায়মান কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ।",
-    "en": "Prove that the central angle standing on an arc is twice the inscribed angle on the same arc."
+    "bn": "ABC সমবাহু ত্রিভুজের পরিকেন্দ্র O হলে ∠BOC = কত ডিগ্রি?",
+    "en": "If O is the circumcentre of an equilateral triangle ABC, what is ∠BOC?"
    },
    "solution": {
     "given": {
-     "bn": "O কেন্দ্র, একই উপচাপ BC-এর উপর ∠BAC বৃত্তস্থ ও ∠BOC কেন্দ্রস্থ",
-     "en": "centre O; ∠BAC inscribed and ∠BOC central on the same minor arc BC"
+     "bn": "ABC সমবাহু, পরিকেন্দ্র O; প্রত্যেক কোণ ৬০°।",
+     "en": "ABC is equilateral with circumcentre O; each angle is 60°."
     },
     "required": {
-     "bn": "∠BOC = 2∠BAC প্রমাণ",
-     "en": "prove ∠BOC = 2∠BAC"
+     "bn": "∠BOC",
+     "en": "∠BOC"
     },
     "concept": {
-     "bn": "বহিঃস্থ কোণ = অন্তঃস্থ বিপরীত দুই কোণের সমষ্টি; সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণ সমান।",
-     "en": "An exterior angle equals the sum of the two interior opposite angles; base angles of an isosceles triangle are equal."
+     "bn": "কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ: ∠BOC = ২∠BAC।",
+     "en": "The central angle is twice the inscribed angle: ∠BOC = 2∠BAC."
     },
     "formula": {
-     "bn": "∠BOD = 2∠BAO, ∠COD = 2∠CAO ⇒ ∠BOC = 2∠BAC",
-     "en": "∠BOD = 2∠BAO, ∠COD = 2∠CAO ⇒ ∠BOC = 2∠BAC"
+     "bn": "∠BOC = ২∠BAC",
+     "en": "∠BOC = 2∠BAC"
     },
     "steps": {
      "bn": [
-      "A দিয়ে কেন্দ্রগামী রেখাংশ AD আঁকি।",
-      "△AOB-এ বহিঃস্থ ∠BOD = ∠BAO + ∠ABO, এবং OA = OB বলে ∠BAO = ∠ABO; ∴ ∠BOD = 2∠BAO।",
-      "একইভাবে △AOC থেকে ∠COD = 2∠CAO।",
-      "যোগ করে: ∠BOD + ∠COD = 2(∠BAO + ∠CAO), অর্থাৎ ∠BOC = 2∠BAC।"
+      "সমবাহু ত্রিভুজের প্রত্যেক কোণ ৬০°, ∴ ∠BAC = ৬০°।",
+      "পরিবৃত্তে ∠BAC বৃত্তস্থ কোণ ও ∠BOC কেন্দ্রস্থ কোণ একই চাপ BC-এর উপর দণ্ডায়মান।",
+      "∴ ∠BOC = ২∠BAC = ২ × ৬০° = ১২০°।"
      ],
      "en": [
-      "Draw AD through the centre from A.",
-      "In △AOB the exterior ∠BOD = ∠BAO + ∠ABO, and OA = OB gives ∠BAO = ∠ABO; ∴ ∠BOD = 2∠BAO.",
-      "Similarly from △AOC, ∠COD = 2∠CAO.",
-      "Adding: ∠BOD + ∠COD = 2(∠BAO + ∠CAO), that is ∠BOC = 2∠BAC."
+      "Every angle of the equilateral triangle is 60°, so ∠BAC = 60°.",
+      "In the circumcircle ∠BAC is inscribed and ∠BOC central, both on arc BC.",
+      "∴ ∠BOC = 2 × 60° = 120°."
      ]
     },
     "answer": {
-     "bn": "∠BOC = 2∠BAC (প্রমাণিত)",
-     "en": "∠BOC = 2∠BAC (proved)"
+     "bn": "∠BOC = ১২০°",
+     "en": "∠BOC = 120°"
     },
     "check": {
-     "bn": "BC ব্যাস হলে ∠BOC = ১৮০° এবং ∠BAC = ৯০° — অর্ধবৃত্তের কোণ ✓",
-     "en": "If BC is a diameter, ∠BOC = 180° and ∠BAC = 90° — the angle in a semicircle ✓"
+     "bn": "২∠BAC = ২ × ৬০° = ১২০° ✓",
+     "en": "2∠BAC = 2 × 60° = 120° ✓"
     }
    },
-   "alt": [
-    {
-     "title": {
-      "bn": "বিকল্প: সমদ্বিবাহু ত্রিভুজের কোণ যোগ করে",
-      "en": "Alternative: add the isosceles triangle angles"
-     },
-     "steps": {
-      "bn": [
-       "∠OAB = ∠OBA = p এবং ∠OAC = ∠OCA = q ধরি; তাহলে ∠A = p + q।",
-       "△ABC-এর কোণ সমষ্টি: 180° = (p + q) + (p + ∠OBC) + (q + ∠OCB)।",
-       "△OBC থেকে ∠OBC + ∠OCB = 180° − ∠BOC; বসিয়ে পাই 180° = 2(p + q) + 180° − ∠BOC, ∴ ∠BOC = 2(p + q) = 2∠A।"
-      ],
-      "en": [
-       "Let ∠OAB = ∠OBA = p and ∠OAC = ∠OCA = q, so ∠A = p + q.",
-       "Angle sum of △ABC: 180° = (p + q) + (p + ∠OBC) + (q + ∠OCB).",
-       "From △OBC, ∠OBC + ∠OCB = 180° − ∠BOC; substituting gives 180° = 2(p + q) + 180° − ∠BOC, so ∠BOC = 2∠A."
-      ]
-     },
-     "answer": {
-      "bn": "একই ফল",
-      "en": "the same result"
-     }
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0004",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৩ (পৃষ্ঠা 172)",
+     "en": "Sample question 3 (page 172)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON013",
+    "CH08-F006"
+   ],
+   "text": {
+    "bn": "AB ও AC রেখাদ্বয় BCD বৃত্তের স্পর্শক, বৃত্তের কেন্দ্র O এবং ∠BAC = ৬০° হলে ∠BOC এর মান নির্ণয় করো।",
+    "en": "AB and AC are tangents to a circle with centre O at B and C, and ∠BAC = 60°. Find ∠BOC."
+   },
+   "solution": {
+    "given": {
+     "bn": "AB ও AC স্পর্শক, ∠BAC = ৬০°, O কেন্দ্র।",
+     "en": "AB and AC are tangents, ∠BAC = 60°, O the centre."
+    },
+    "required": {
+     "bn": "∠BOC",
+     "en": "∠BOC"
+    },
+    "concept": {
+     "bn": "স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব, ∴ ∠OBA = ∠OCA = ৯০°; চতুর্ভুজ ABOC-এর কোণগুলোর সমষ্টি ৩৬০°।",
+     "en": "The radius at the point of contact is perpendicular to the tangent, so ∠OBA = ∠OCA = 90°; the angles of ABOC total 360°."
+    },
+    "formula": {
+     "bn": "∠BOC = ৩৬০° − (৯০° + ৯০° + ∠BAC)",
+     "en": "∠BOC = 360° − (90° + 90° + ∠BAC)"
+    },
+    "steps": {
+     "bn": [
+      "∠OBA = ∠OCA = ৯০° [স্পর্শক ⊥ ব্যাসার্ধ]।",
+      "চতুর্ভুজ ABOC-এর কোণগুলোর সমষ্টি ৩৬০°।",
+      "∴ ∠BOC = ৩৬০° − (৯০° + ৯০° + ৬০°) = ১২০°।"
+     ],
+     "en": [
+      "∠OBA = ∠OCA = 90° (tangent ⊥ radius).",
+      "The angles of quadrilateral ABOC total 360°.",
+      "∴ ∠BOC = 360° − (90° + 90° + 60°) = 120°."
+     ]
+    },
+    "answer": {
+     "bn": "∠BOC = ১২০°",
+     "en": "∠BOC = 120°"
+    },
+    "check": {
+     "bn": "৯০ + ৯০ + ৬০ + ১২০ = ৩৬০ ✓",
+     "en": "90 + 90 + 60 + 120 = 360 ✓"
     }
-   ]
+   },
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0005",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "সৃজনশীল প্রশ্ন ৫(ক) (পৃষ্ঠা 173)",
+     "en": "Creative question 5(a) (page 173)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON010",
+    "CH08-F003"
+   ],
+   "text": {
+    "bn": "O কেন্দ্রবিশিষ্ট ABC বৃত্তে অন্তর্লিখিত চতুর্ভুজ PQRS-এর ∠PQR = ১১০° হলে ∠PSR নির্ণয় করো।",
+    "en": "PQRS is a quadrilateral inscribed in a circle and ∠PQR = 110°. Find ∠PSR."
+   },
+   "solution": {
+    "given": {
+     "bn": "PQRS বৃত্তস্থ চতুর্ভুজ, ∠PQR = ১১০°।",
+     "en": "PQRS is cyclic and ∠PQR = 110°."
+    },
+    "required": {
+     "bn": "∠PSR",
+     "en": "∠PSR"
+    },
+    "concept": {
+     "bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ দুইটি সম্পূরক।",
+     "en": "Opposite angles of a cyclic quadrilateral are supplementary."
+    },
+    "formula": {
+     "bn": "∠PQR + ∠PSR = ১৮০°",
+     "en": "∠PQR + ∠PSR = 180°"
+    },
+    "steps": {
+     "bn": [
+      "PQRS বৃত্তে অন্তর্লিখিত, ∴ ∠PQR + ∠PSR = ১৮০°।",
+      "∴ ∠PSR = ১৮০° − ১১০° = ৭০°।"
+     ],
+     "en": [
+      "PQRS is cyclic, so ∠PQR + ∠PSR = 180°.",
+      "∴ ∠PSR = 180° − 110° = 70°."
+     ]
+    },
+    "answer": {
+     "bn": "∠PSR = ৭০°",
+     "en": "∠PSR = 70°"
+    },
+    "check": {
+     "bn": "১১০° + ৭০° = ১৮০° ✓",
+     "en": "110° + 70° = 180° ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0006",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ২ (পৃষ্ঠা 172)",
+     "en": "Sample question 2 (page 172)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON012",
+    "CH08-TH010"
+   ],
+   "text": {
+    "bn": "দুইটি বৃত্ত পরস্পরকে বহিঃস্পর্শ করে। এদের একটির ব্যাস ৮ সে.মি. এবং অপরটির ব্যাসার্ধ ৪ সে.মি. হলে কেন্দ্রদ্বয়ের মধ্যবর্তী দূরত্ব কত?",
+    "en": "Two circles touch externally. One has diameter 8 cm and the other radius 4 cm. Find the distance between the centres."
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম বৃত্তের ব্যাস ৮ সে.মি., ∴ ব্যাসার্ধ ৪ সে.মি.; দ্বিতীয়টির ব্যাসার্ধ ৪ সে.মি.; বহিঃস্পর্শ।",
+     "en": "First circle: diameter 8 cm so radius 4 cm; second radius 4 cm; external contact."
+    },
+    "required": {
+     "bn": "কেন্দ্রদ্বয়ের দূরত্ব",
+     "en": "the distance between the centres"
+    },
+    "concept": {
+     "bn": "বহিঃস্পর্শ বৃত্তের কেন্দ্রদ্বয়ের দূরত্ব ব্যাসার্ধদ্বয়ের সমষ্টির সমান (অনুসিদ্ধান্ত ১১)।",
+     "en": "For externally tangent circles the centre distance is the sum of the radii (Corollary 11)."
+    },
+    "formula": {
+     "bn": "d = r₁ + r₂",
+     "en": "d = r₁ + r₂"
+    },
+    "steps": {
+     "bn": [
+      "প্রথম বৃত্তের ব্যাসার্ধ r₁ = ৮ ⁄ ২ = ৪ সে.মি. এবং দ্বিতীয়টির r₂ = ৪ সে.মি.।",
+      "∴ কেন্দ্রদ্বয়ের দূরত্ব = r₁ + r₂ = ৪ + ৪ = ৮ সে.মি.।"
+     ],
+     "en": [
+      "r₁ = 8 ⁄ 2 = 4 cm and r₂ = 4 cm.",
+      "∴ centre distance = 4 + 4 = 8 cm."
+     ]
+    },
+    "answer": {
+     "bn": "কেন্দ্রদ্বয়ের দূরত্ব ৮ সে.মি.",
+     "en": "the centre distance is 8 cm"
+    },
+    "check": {
+     "bn": "উত্তর (গ) ৮ ✓",
+     "en": "answer 8 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0007",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুসিদ্ধান্ত ৪-এর প্রয়োগ (অনুশীলনী ৮.১, প্রশ্ন ৩) (পৃষ্ঠা 156)",
+     "en": "Application of Corollary 4 (Exercise 8.1, question 3) (page 156)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON007",
+    "CH08-TH005"
+   ],
+   "text": {
+    "bn": "কোনো বৃত্ত একটি সমকোণী ত্রিভুজের শীর্ষবিন্দুগুলো দিয়ে যায়। প্রমাণ করো যে, বৃত্তটির কেন্দ্র অতিভুজের মধ্যবিন্দু।",
+    "en": "A circle passes through the vertices of a right triangle. Prove that its centre is the midpoint of the hypotenuse."
+   },
+   "solution": {
+    "given": {
+     "bn": "ABC সমকোণী ত্রিভুজ, ∠ABC = এক সমকোণ; বৃত্তটি A, B, C দিয়ে যায়, কেন্দ্র O।",
+     "en": "ABC is right-angled at B; the circle through A, B, C has centre O."
+    },
+    "required": {
+     "bn": "O, AC-এর মধ্যবিন্দু — প্রমাণ করতে হবে",
+     "en": "to prove O is the midpoint of AC"
+    },
+    "concept": {
+     "bn": "অর্ধবৃত্তস্থ কোণ এক সমকোণ এবং এক সমকোণ কোণই অর্ধবৃত্তস্থ কোণ হতে পারে।",
+     "en": "An angle in a semicircle is a right angle, and a right angle must be an angle in a semicircle."
+    },
+    "formula": {
+     "bn": "∠ABC = ৯০° ⇒ AC ব্যাস",
+     "en": "∠ABC = 90° ⇒ AC is a diameter"
+    },
+    "steps": {
+     "bn": [
+      "বৃত্তে ∠ABC = ৯০° একটি বৃত্তস্থ কোণ।",
+      "অর্ধবৃত্তস্থ কোণই এক সমকোণ; ∴ ∠ABC যে চাপে দণ্ডায়মান সে চাপ অর্ধবৃত্ত।",
+      "∴ AC বৃত্তের ব্যাস এবং ব্যাসের মধ্যবিন্দুই কেন্দ্র।",
+      "∴ O, AC-এর মধ্যবিন্দু। (প্রমাণিত)"
+     ],
+     "en": [
+      "∠ABC = 90° is an inscribed angle.",
+      "Only an angle in a semicircle is a right angle, so the arc it stands on is a semicircle.",
+      "∴ AC is a diameter, and the centre is the midpoint of a diameter.",
+      "∴ O is the midpoint of AC. (proved)"
+     ]
+    },
+    "answer": {
+     "bn": "O, অতিভুজ AC-এর মধ্যবিন্দু",
+     "en": "O is the midpoint of the hypotenuse AC"
+    },
+    "check": {
+     "bn": "OA = OB = OC, অর্থাৎ তিনটি দূরত্বই ব্যাসার্ধ ✓",
+     "en": "OA = OB = OC, all equal to the radius ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH08-Q0008",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.৪, প্রশ্ন ৫(খ) ও ৫(গ) (পৃষ্ঠা 167)",
+     "en": "Exercise 8.4, questions 5(b) and 5(g) (page 167)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH08-CON013",
+    "CH08-TH009"
+   ],
+   "text": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তের বহিঃস্থ বিন্দু P থেকে PA ও PB দুইটি স্পর্শক। প্রমাণ করো যে, PA = PB এবং OP রেখাংশ স্পর্শ-জ্যা ∠APB-কে সমদ্বিখণ্ডিত করে।",
+    "en": "PA and PB are tangents from an external point P to a circle with centre O. Prove that PA = PB and that OP bisects ∠APB."
+   },
+   "solution": {
+    "given": {
+     "bn": "O কেন্দ্র, P বহিঃস্থ, PA ও PB স্পর্শক, A ও B স্পর্শবিন্দু।",
+     "en": "O is the centre, P external, PA and PB tangents touching at A and B."
+    },
+    "required": {
+     "bn": "PA = PB এবং ∠APO = ∠BPO",
+     "en": "PA = PB and ∠APO = ∠BPO"
+    },
+    "concept": {
+     "bn": "স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব; অতিভুজ-বাহু সর্বসমতায় দুই সমকোণী ত্রিভুজ সর্বসম।",
+     "en": "The radius at the point of contact is perpendicular to the tangent; the two right triangles are congruent by hypotenuse-leg."
+    },
+    "formula": {
+     "bn": "△PAO ≅ △PBO",
+     "en": "△PAO ≅ △PBO"
+    },
+    "steps": {
+     "bn": [
+      "PA ⊥ OA ও PB ⊥ OB, ∴ ∠PAO = ∠PBO = ৯০°।",
+      "△PAO ও △PBO-তে অতিভুজ PO সাধারণ এবং OA = OB (একই বৃত্তের ব্যাসার্ধ)।",
+      "∴ △PAO ≅ △PBO [অতিভুজ-বাহু], ∴ PA = PB এবং ∠APO = ∠BPO, অর্থাৎ OP, ∠APB-কে সমদ্বিখণ্ডিত করে। (প্রমাণিত)"
+     ],
+     "en": [
+      "PA ⊥ OA and PB ⊥ OB, so ∠PAO = ∠PBO = 90°.",
+      "The triangles share the hypotenuse PO and OA = OB (radii).",
+      "∴ △PAO ≅ △PBO, so PA = PB and OP bisects ∠APB. (proved)"
+     ]
+    },
+    "answer": {
+     "bn": "PA = PB এবং OP, ∠APB-কে সমদ্বিখণ্ডিত করে",
+     "en": "PA = PB and OP bisects ∠APB"
+    },
+    "check": {
+     "bn": "সর্বসম ত্রিভুজের অনুরূপ বাহু ও কোণ সমান ✓",
+     "en": "corresponding parts of congruent triangles are equal ✓"
+    }
+   },
+   "alt": []
   }
  ],
- "summary": {
+ "concept_check": [
+  {
+   "q": {
+    "bn": "বৃত্তের কেন্দ্র থেকে জ্যায় লম্ব আঁকলে কী ঘটে?",
+    "en": "What happens when a perpendicular is drawn from the centre to a chord?"
+   },
+   "a": {
+    "bn": "লম্বটি জ্যাটিকে সমদ্বিখণ্ডিত করে; আর জ্যার লম্বসমদ্বিখণ্ডক কেন্দ্রগামী হয়।",
+    "en": "It bisects the chord, and conversely the perpendicular bisector of a chord passes through the centre."
+   }
+  },
+  {
+   "q": {
+    "bn": "কেন্দ্রস্থ ও বৃত্তস্থ কোণের সম্পর্ক কী?",
+    "en": "How are central and inscribed angles related?"
+   },
+   "a": {
+    "bn": "একই চাপে দণ্ডায়মান কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ; বৃত্তস্থ কোণ কেন্দ্রস্থ কোণের অর্ধেক।",
+    "en": "On the same arc the central angle is twice the inscribed angle, so the inscribed angle is half the central one."
+   }
+  },
+  {
+   "q": {
+    "bn": "অর্ধবৃত্তস্থ কোণ কেন সমকোণ?",
+    "en": "Why is the angle in a semicircle a right angle?"
+   },
+   "a": {
+    "bn": "অর্ধবৃত্তের কেন্দ্রস্থ কোণ সরলকোণ (দুই সমকোণ), আর বৃত্তস্থ কোণ তার অর্ধেক, ∴ এক সমকোণ।",
+    "en": "The central angle on a semicircle is a straight angle, and the inscribed angle is half of it."
+   }
+  },
+  {
+   "q": {
+    "bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ কেন সম্পূরক?",
+    "en": "Why are opposite angles of a cyclic quadrilateral supplementary?"
+   },
+   "a": {
+    "bn": "দুই বিপরীত কোণের বিপরীত কেন্দ্রস্থ কোণ দুইটি মিলে চার সমকোণ হয়, তাই প্রতিটি কোণের দ্বিগুণের সমষ্টি চার সমকোণ।",
+    "en": "The two reflex central angles on the opposite arcs total four right angles, so twice the sum of the two angles is four right angles."
+   }
+  },
+  {
+   "q": {
+    "bn": "একটি বিন্দুতে কয়টি স্পর্শক আঁকা যায় এবং স্পর্শক-ব্যাসার্ধ সম্পর্ক কী?",
+    "en": "How many tangents pass through a point, and how do tangent and radius relate?"
+   },
+   "a": {
+    "bn": "বৃত্তের উপরিস্থ বিন্দুতে একটি, বহিঃস্থ বিন্দু থেকে দুইটি; স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব।",
+    "en": "One at a point on the circle, two from an external point; the radius at the point of contact is perpendicular to the tangent."
+   }
+  }
+ ],
+ "mistakes": {
   "bn": [
-   "বৃত্ত: নির্দিষ্ট বিন্দু থেকে সমদূরত্বে অবস্থিত সমতলীয় বিন্দুসমূহের সেট; কেন্দ্র O, ব্যাসার্ধ r।",
-   "জ্যা: দুই ভিন্ন বৃত্তস্থ বিন্দুর সংযোজক রেখাংশ; কেন্দ্রগামী জ্যা-ই ব্যাস, দৈর্ঘ্য 2r।",
-   "চাপ দুই প্রকার — উপচাপ ও অধিচাপ; ব্যাসের প্রান্তবিন্দুদ্বয়ের চাপ অর্ধবৃত্ত।",
-   "উপপাদ্য ১৭: কেন্দ্র থেকে ব্যাস ভিন্ন জ্যা-এর উপর অঙ্কিত লম্ব জ্যাটিকে সমদ্বিখণ্ডিত করে; এর লম্বদ্বিখণ্ডক কেন্দ্রগামী।",
-   "উপপাদ্য ১৮: সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী।",
-   "উপপাদ্য ২০: একই চাপের উপর কেন্দ্রস্থ কোণ = ২ × বৃত্তস্থ কোণ; অর্ধবৃত্তে বৃত্তস্থ কোণ ৯০°।"
+   "কেন্দ্রস্থ কোণ ও বৃত্তস্থ কোণ গুলিয়ে ফেলা — কেন্দ্রস্থ কোণ দ্বিগুণ, বৃত্তস্থ কোণ অর্ধেক।",
+   "অর্ধবৃত্তস্থ কোণ বলতে ব্যাসের উপর অবস্থিত যেকোনো কোণ ধরে নেওয়া; শীর্ষবিন্দু বৃত্তের উপর হতে হবে।",
+   "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ সমান ভেবে ফেলা — তারা সম্পূরক, সমান নয়।",
+   "স্পর্শক অঙ্কনে স্পর্শবিন্দুতে ব্যাসার্ধের উপর লম্ব না আঁকা।",
+   "বহিঃস্পর্শ বৃত্তে কেন্দ্রদ্বয়ের দূরত্ব ব্যাসার্ধের সমষ্টি না নিয়ে অন্তর নেওয়া।",
+   "প্রমাণে সর্বসমতার শর্ত (অতিভুজ-বাহু) উল্লেখ না করা।"
   ],
   "en": [
-   "A circle is the set of plane points at a fixed distance from a fixed point: centre O, radius r.",
-   "A chord joins two distinct points of the circle; a chord through the centre is a diameter of length 2r.",
-   "Arcs are minor or major; the arc between the ends of a diameter is a semicircle.",
-   "Theorem 17: the perpendicular from the centre bisects a chord that is not a diameter, and the perpendicular bisector of a chord passes through the centre.",
-   "Theorem 18: equal chords are equidistant from the centre.",
-   "Theorem 20: the central angle on an arc is twice the inscribed angle; the angle in a semicircle is 90°."
+   "Confusing central and inscribed angles — the central angle is double, the inscribed angle half.",
+   "Treating any angle with the diameter as a side as an angle in a semicircle; its vertex must lie on the circle.",
+   "Assuming opposite angles of a cyclic quadrilateral are equal — they are supplementary.",
+   "Drawing a tangent without the perpendicular to the radius at the point of contact.",
+   "Using the difference instead of the sum of the radii for externally tangent circles.",
+   "Omitting the congruence criterion (hypotenuse-leg) when proving with congruent triangles."
+  ]
+ },
+ "summary": {
+  "bn": [
+   "বৃত্ত: কেন্দ্র থেকে সমদূরবর্তী বিন্দুসমূহের সেট; জ্যা, ব্যাস, চাপ, উপচাপ ও অধিচাপ এর অংশ।",
+   "কেন্দ্র থেকে জ্যায় অঙ্কিত লম্ব জ্যাকে সমদ্বিখণ্ডিত করে; ব্যাস বৃহত্তম জ্যা।",
+   "সমান জ্যা কেন্দ্র থেকে সমদূরবর্তী এবং কেন্দ্র থেকে সমদূরবর্তী জ্যা সমান (উপপাদ্য ১৮, ১৯)।",
+   "একই চাপে কেন্দ্রস্থ কোণ = ২ × বৃত্তস্থ কোণ (উপপাদ্য ২০); একই চাপে বৃত্তস্থ কোণ সমান (উপপাদ্য ২১)।",
+   "অর্ধবৃত্তস্থ কোণ এক সমকোণ (উপপাদ্য ২২)।",
+   "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ সম্পূরক (উপপাদ্য ২৩); বিপরীত কোণ সম্পূরক হলে বিন্দু চারটি সমবৃত্তস্থ (উপপাদ্য ২৪)।",
+   "স্পর্শবিন্দুগামী ব্যাসার্ধ স্পর্শকের উপর লম্ব (উপপাদ্য ২৫); বহিঃস্থ বিন্দু থেকে স্পর্শাংশ সমান (উপপাদ্য ২৬); বহিঃস্পর্শ বৃত্তের কেন্দ্র ও স্পর্শবিন্দু সমরেখ (উপপাদ্য ২৭)।",
+   "সম্পাদ্য: কেন্দ্র নির্ণয়, স্পর্শক অঙ্কন, পরিবৃত্ত, অন্তর্বৃত্ত ও বহির্বৃত্ত আঁকা।"
+  ],
+  "en": [
+   "A circle is the set of points at a fixed distance from the centre; chord, diameter, arc, minor and major arc are its parts.",
+   "The perpendicular from the centre bisects a chord; the diameter is the greatest chord.",
+   "Equal chords are equidistant from the centre and chords equidistant from the centre are equal (Theorems 18, 19).",
+   "On the same arc the central angle is twice the inscribed angle (Theorem 20); inscribed angles on the same arc are equal (Theorem 21).",
+   "The angle in a semicircle is a right angle (Theorem 22).",
+   "Opposite angles of a cyclic quadrilateral are supplementary (Theorem 23); the converse also holds (Theorem 24).",
+   "The radius at the point of contact is perpendicular to the tangent (Theorem 25); tangent segments from an external point are equal (Theorem 26); for externally tangent circles the centres and point of contact are collinear (Theorem 27).",
+   "Constructions: the centre of a circle, tangents, and the circumcircle, incircle and excircle of a triangle."
   ]
  },
  "exercises": {
-  "bn": "অনুশীলনী ৮ (পৃষ্ঠা ১৬৬–১৭৩) — এই ডেকে এখনো যুক্ত হয়নি। এছাড়া বৃত্তে অন্তর্লিখিত চতুর্ভুজ, স্পর্শক সংক্রান্ত উপপাদ্য এবং সম্পাদ্যগুলো (পৃষ্ঠা ১৫৫–১৬৫) এখনো যুক্ত হয়নি; এই ডেক ১৫২–১৫৪ ও ১৫৮ পৃষ্ঠা কভার করে।",
-  "en": "Exercise 8 (pages 166–173) is not included yet, and neither are cyclic quadrilaterals, the tangent theorems or the constructions (pages 155–165); this deck covers pages 152–154 and 158."
+  "bn": "এই ডেক অধ্যায় ৮-এর ২২টি পৃষ্ঠা (১৫২–১৭৩) সম্পূর্ণ কভার করে: উপপাদ্য ১৮–২৭ (প্রমাণসহ), অনুসিদ্ধান্ত, চাপ ও কোণের ধারণা, ছেদক-স্পর্শক এবং সম্পাদ্য ৬–১১। অনুশীলনী ৮.১ (পৃষ্ঠা ১৫৫–১৫৬, ১২টি প্রশ্ন), ৮.২ (পৃষ্ঠা ১৬০, ৫টি), ৮.৩ (পৃষ্ঠা ১৬২–১৬৩, ৭টি), ৮.৪ (পৃষ্ঠা ১৬৬–১৬৭, ৬টি) ও ৮.৫ (পৃষ্ঠা ১৭০–১৭১, ১৩টি) থেকে নির্বাচিত প্রশ্ন এখানে সমাধান করা হয়েছে; বাকিগুলো পাঠ্যবইয়ের সংশ্লিষ্ট পৃষ্ঠা থেকে অনুশীলন করতে হবে। অধ্যায়টিতে পাঠ্যবইয়ে আলাদা ‘উদাহরণ’ নেই, তাই কোনো উদাহরণ যোগ করা হয়নি।",
+  "en": "This deck covers all 22 pages of chapter 8 (152-173): Theorems 18-27 with proofs, the corollaries, arcs and angles, secants and tangents, and Constructions 6-11. Selected questions from Exercise 8.1 (pages 155-156, 12 questions), 8.2 (page 160, 5), 8.3 (pages 162-163, 7), 8.4 (pages 166-167, 6) and 8.5 (pages 170-171, 13) are solved here; the rest are to be worked from the textbook. The chapter has no separate worked examples in the book, so none were added."
  }
 }

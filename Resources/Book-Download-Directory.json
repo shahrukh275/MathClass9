@@ -21,7 +21,7 @@
    "direct_status": "VERIFIED",
    "official_page_status": "UNREACHABLE",
    "checked_on": "2026-12-24",
-   "note": "Direct eGovCloud link returned HTTP 200 with Content-Type application/pdf."
+   "note": "Full file downloaded and hashed on 2026-12-24; range check returns 206 application/pdf."
   },
   {
    "serial": 2,
@@ -43,7 +43,7 @@
    "direct_status": "VERIFIED",
    "official_page_status": "UNREACHABLE",
    "checked_on": "2026-12-24",
-   "note": "Pagination differs from the Bangla edition; not used for page references."
+   "note": "Full file downloaded and hashed on 2026-12-24; range check returns 206 application/pdf."
   }
  ]
 }

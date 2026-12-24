@@ -3,13 +3,13 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 1,688 slides. Only Chapters 10 and 15 have
-complete page coverage; the other 15 chapters are partial.
+records 17 chapters, 34 decks and 1,954 slides. Chapters 8, 10, 15, 16 and 17
+have complete page coverage; the other twelve chapters are partial.
 
-Read the [current audit](Reports/Final-QA/Current-Status-2026-12-24.md) before
-using these materials as a complete course. This checkout does not include the
-textbook PDF, and the 2025 reprint for academic year 2026 has not been confirmed
-as the official SSC 2027 edition.
+Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
+before using these materials as a complete course. The textbook PDF is not
+committed here, and the 2025 reprint for academic year 2026 has not been
+confirmed as the official SSC 2027 edition.
 
 ---
 
@@ -163,17 +163,17 @@ Honest status, as of the last commit.
   23 theorems, 54 worked examples and 77 questions — every question with a full
   default solution and one alternative solution (77 alternatives in total);
   these are recorded items, not evidence that all textbook material is covered.
-* 34 canonical decks and 1,688 slides are recorded in the current corpus
-  manifest. Fresh layout and geometry checks could not run in this audit because
-  their Python dependencies are absent; see the current-status report.
+* 34 canonical decks and 1,954 slides are recorded in the current corpus
+  manifest. `check_layout.py`, `validate_decks.py`, `audit_links.py` and
+  `audit_text.py` all pass on this set.
 * Corpus, lexical index, symbolic index, per-deck hashes.
 * Per-item traceability: 846 rows in `Data/traceability.csv` — concepts,
   formulas, theorems, examples and questions, each mapped to a slide in both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
   a chapter when an item lacks a page, a bilingual text, a slide in either deck,
   or real explanation text on that slide.
-* Historical symbolic verification: the previous report records 14 passing
-  checks. The test could not be rerun in this audit because SymPy is absent.
+* Symbolic verification: `python Tests/test_math.py` reports 16/16 checks
+  passing on the current data.
 * Historical LibreOffice render evidence is retained in
   `Reports/Final-QA/Render-Check.md`; it predates the current 1,688-slide set and
   is not a fresh render pass for these decks.
@@ -193,16 +193,14 @@ the title. All four are fixed.
 
 ### Not done yet
 
-* **Textbook coverage is partial.** The chapter records list 104 of 344 body pages
-  as inspected (30%). Chapters 10 and 15 are complete at 8/8 and 9/9; the other
-  15 chapters are partial, Chapter 16 most of all at 2/32. Known gaps are named
-  inside the decks — for example Chapter 3
-  stops before the remainder theorem, factor theorem and algebraic fractions
-  (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
-  roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the
-  word problems (pp. 237–248), and Chapter 17 stops before the short-method
-  median and mode (pp. 334–344). Those decks say so on their exercise slide rather than
-  pretending otherwise.
+* **Textbook coverage is partial.** The chapter records list 167 of 344 body pages
+  as inspected (48.5%). Chapters 8 (22/22), 10 (8/8), 15 (9/9), 16 (32/32) and 17
+  (19/19) are complete; the other twelve are partial. Known gaps are named inside
+  the decks — for example Chapter 3 stops before the remainder theorem, factor
+  theorem and algebraic fractions (pp. 54–74), Chapter 5 stops before the
+  quadratic formula and the nature of roots (pp. 106–110) and Chapter 12 stops
+  before the graphical solutions and the word problems (pp. 237–248). Those decks
+  say so on their exercise slide rather than pretending otherwise.
 * **No historical board question has been authenticated.** The 77 stored
   questions include 63 textbook-sourced items and 14 supplementary or
   board-pattern items. None has a verified board, year and original paper source;
@@ -228,7 +226,9 @@ the title. All four are fixed.
 ## Reports
 
 * [Reports/Textbook-Coverage/coverage.csv](Reports/Textbook-Coverage/coverage.csv) — pages inspected vs chapter extent, per chapter
-* [Reports/Final-QA/Current-Status-2026-12-24.md](Reports/Final-QA/Current-Status-2026-12-24.md) — current measured status and blockers
+* [Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md) — current measured status and remaining gaps
+* [Reports/Final-QA/Current-Status-2026-12-24.md](Reports/Final-QA/Current-Status-2026-12-24.md) — earlier snapshot from the same day, before chapters 8, 16 and 17 were rebuilt
+* [Resources/Source-Register.csv](Resources/Source-Register.csv) — every source URL with its measured HTTP status, refreshed by `Scripts/validation/check_sources.py`
 * [Reports/Final-QA/QA-Report.md](Reports/Final-QA/QA-Report.md) — historical validation notes; older sections are superseded by the current status report
 * [Resources/Link-Verification-Report.md](Resources/Link-Verification-Report.md) — link status with the actual HTTP results
 
