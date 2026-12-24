@@ -156,14 +156,14 @@ Honest status, as of the last commit.
 
 * Official textbook acquired, identified, hashed and page-mapped (362 pp).
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* Chapters 1–5, 11, 12, 13, 17: 64 topics, 173 concepts, 83 formulas, 22 theorems,
+* Chapters 1–5, 11, 12, 13, 17: 66 topics, 176 concepts, 84 formulas, 23 theorems,
   30 worked examples, 39 questions each with a full default solution and an
   alternative solution (39 alternatives in total) — every concept carrying its textbook page number.
-* 34 decks, 1596 slides, all passing `check_layout.py` (0 overflowing frames) and
+* 34 decks, 1618 slides, all passing `check_layout.py` (0 overflowing frames) and
   `validate_decks.py` (0 structural problems, 0 missing link targets, parity
   Bangla = English in every chapter).
 * Corpus, lexical index, symbolic index, per-deck hashes.
-* Per-item traceability: 802 rows in `Data/traceability.csv` — concepts,
+* Per-item traceability: 818 rows in `Data/traceability.csv` — concepts,
   formulas, theorems, examples and questions, each mapped to a slide in both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
   a chapter when an item lacks a page, a bilingual text, a slide in either deck,

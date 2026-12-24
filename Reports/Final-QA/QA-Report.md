@@ -415,3 +415,29 @@ tan 30°, the triangle 14 case by the cosine rule (AD = 96√3), the ladder by
 Pythagoras. Exercise question 2 is figure-dependent — the printed figure cannot be
 reconstructed reliably from the page image, so it is listed but left unsolved rather
 than guessed.
+
+
+## Twelfth build wave — chapter 15 grows to 6 of 9 pages
+
+Added from pages 288 and 290: the closing step of Theorem 37 (the CL = EK argument that
+makes two parallelograms on the same base equal), Theorem 38 — Pythagoras — with its
+full square-on-the-hypotenuse proof, and Construction 14, the triangle equal in area to
+a quadrilateral. Chapter 15 went from 32 to 43 slides per edition, coverage 4/9 to 6/9.
+
+Two real errors were caught by looking at the render rather than trusting the code:
+
+1. The first Pythagoras figure was geometrically wrong. I had placed the three squares
+   by eye, and two of them were not attached to the sides they claimed. It was replaced
+   with coordinates computed from the triangle itself — legs 1.0 and 1.2 in units, the
+   hypotenuse square built from the outward normal of AB, and the perpendicular's foot
+   M found by projection.
+2. The corrected figure still drew its "squares" 17% too wide, because the drawing box
+   is 4.55 x 3.9 inches: a unit in x is wider on screen than a unit in y. The figure
+   coordinates are now built in true units and scaled by 0.217 in x against 0.253 in y,
+   so the squares render square. The same latent problem exists in every figure drawn
+   with axis-aligned shapes in the other chapters; triangles are barely affected, but
+   any figure claiming a square or a circle radius is worth re-checking.
+
+An over-long text label added to that figure also pushed one frame past its box
+(47.6pt needed against 17.3pt available); the label was removed and the decks are back
+to 0 overflowing frames.

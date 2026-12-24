@@ -12,11 +12,13 @@
   285,
   286,
   287,
-  289
+  288,
+  289,
+  290
  ],
  "coverage": {
   "pages_total": 9,
-  "inspected": 4,
+  "inspected": 6,
   "status": "PARTIAL"
  },
  "topics": [
@@ -45,6 +47,24 @@
    "pages": [
     289,
     289
+   ]
+  },
+  {
+   "id": "CH15-T04",
+   "bn": "পিথাগোরাসের উপপাদ্য",
+   "en": "Pythagoras' theorem",
+   "pages": [
+    288,
+    289
+   ]
+  },
+  {
+   "id": "CH15-T05",
+   "bn": "সম্পাদ্য: সমান ক্ষেত্রফলবিশিষ্ট ত্রিভুজ ও সামান্তরিক",
+   "en": "Constructions: equal-area triangle and parallelogram",
+   "pages": [
+    290,
+    291
    ]
   }
  ],
@@ -140,6 +160,32 @@
    "body": {
     "bn": "অনুসিদ্ধান্ত ১: একই ভূমির একই পাশে অবস্থিত সকল ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান হলে, এরা একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হবে। অনুসিদ্ধান্ত ২: কোনো ত্রিভুজ ও সামান্তরিক একই ভূমি ও একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হলে, ত্রিভুজের ক্ষেত্রফল সামান্তরিকের ক্ষেত্রফলের অর্ধেক। যেমন ABCD সামান্তরিকের AC কর্ণ হলে △ABC ≅ △ADC, ∴ △ABC = ½ সামান্তরিক ABCD।",
     "en": "Corollary 1: triangles on the same base and on the same side with equal area lie between the same parallels. Corollary 2: a triangle and a parallelogram on the same base between the same parallels have the area of the triangle equal to half that of the parallelogram — in parallelogram ABCD with diagonal AC, △ABC ≅ △ADC, so △ABC = ½ABCD."
+   }
+  },
+  {
+   "id": "CH15-CON006",
+   "kind": "note",
+   "page": 288,
+   "title": {
+    "bn": "উপপাদ্য ৩৭-এর মূল কৌশল: CL = EK",
+    "en": "The trick in Theorem 37: CL = EK"
+   },
+   "body": {
+    "bn": "উপপাদ্য ৩৭-এর প্রমাণে A, C ও A, E যোগ করে C ও E থেকে ভূমি AB ও তার বর্ধিত রেখার উপর যথাক্রমে CL ও EK লম্ব টানা হয়। AL ∥ FC বলে CL = EK হয় [অঙ্কনানুসারে]। ফলে △ABC = ½ × AB × CL এবং △ABE = ½ × AB × EK সমান হয়, আর এ থেকেই সামান্তরিক ABCD = সামান্তরিক ABEF প্রমাণিত হয়। অর্থাৎ একই ভূমি ও একই সমান্তরালে দুটি সামান্তরিকের ক্ষেত্রফল সমান।",
+    "en": "In Theorem 37, join A,C and A,E and drop CL and EK perpendicular to AB and its extension. Since AL ∥ FC, CL = EK, so △ABC = ½ × AB × CL equals △ABE = ½ × AB × EK, which proves parallelogram ABCD = parallelogram ABEF: parallelograms on the same base between the same parallels are equal in area."
+   }
+  },
+  {
+   "id": "CH15-CON007",
+   "kind": "note",
+   "page": 290,
+   "title": {
+    "bn": "সম্পাদ্যের দুটি ধারণা",
+    "en": "Two construction ideas"
+   },
+   "body": {
+    "bn": "সম্পাদ্য ১৪: এমন একটি ত্রিভুজ আঁকতে হবে যা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল একটি নির্দিষ্ট চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান — কর্ণ BD টেনে △ABD এর সাথে △BDE (CE ∥ DB) যোগ করে △DAE পাওয়া হয়। সম্পাদ্য ১৫: এমন একটি সামান্তরিক আঁকতে হবে যার একটি কোণ দেওয়া আছে এবং যা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি নির্দিষ্ট চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান।",
+    "en": "Construction 14: draw a triangle whose area equals a given quadrilateral — join BD and, with CE ∥ DB, replace △BDC by △BDE to get △DAE. Construction 15: draw a parallelogram with a given angle whose area equals a given quadrilateral."
    }
   }
  ],
@@ -740,6 +786,213 @@
      }
     ]
    }
+  },
+  {
+   "id": "CH15-TH004",
+   "page": 288,
+   "number": {
+    "bn": "উপপাদ্য ৩৮",
+    "en": "Theorem 38"
+   },
+   "statement": {
+    "bn": "সমকোণী ত্রিভুজের অতিভুজের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল অপর দুই বাহুর উপর অঙ্কিত বর্গক্ষেত্রদ্বয়ের ক্ষেত্রফলের সমষ্টির সমান। (পিথাগোরাসের উপপাদ্য)",
+    "en": "In a right triangle the square on the hypotenuse equals in area the sum of the squares on the other two sides. (Pythagoras' theorem)"
+   },
+   "given": {
+    "bn": "ABC সমকোণী ত্রিভুজের ∠ACB সমকোণ এবং AB অতিভুজ। প্রমাণ করতে হবে যে, AB² = BC² + AC²।",
+    "en": "△ABC is right-angled at C with hypotenuse AB. To prove: AB² = BC² + AC²."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: AB, AC ও BC বাহুর উপর যথাক্রমে বর্গক্ষেত্র ABED, ACGF ও BCHK আঁকি। C দিয়ে AD বা BE এর সমান্তরাল CL আঁকি; AB কে M ও DE কে L বিন্দুতে ছেদ করে। C, D এবং B, F যোগ করি।",
+     "ধাপ ১: △CAD ও △BAF-এ CA = AF, AD = AB এবং ∠CAD = ∠CAB + ∠BAD = ∠CAB + ∠CAF = ∠BAF [∠BAD = ∠CAF = ১ সমকোণ]; ∴ △CAD ≅ △BAF।",
+     "ধাপ ২: △CAD এবং আয়তক্ষেত্র ADLM একই ভূমি AD এর উপর ও AD ∥ CL এর মধ্যে; ∴ আয়তক্ষেত্র ADLM = ২△CAD [অনুসিদ্ধান্ত ২]।",
+     "ধাপ ৩: △BAF এবং বর্গক্ষেত্র ACGF একই ভূমি AF এর উপর ও AF ∥ BG এর মধ্যে; ∴ বর্গক্ষেত্র ACGF = ২△BAF = ২△CAD।",
+     "অতএব আয়তক্ষেত্র ADLM = বর্গক্ষেত্র ACGF; একইভাবে আয়তক্ষেত্র MBEL = বর্গক্ষেত্র BCHK। ∴ AB² = AC² + BC²। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: draw squares ABED, ACGF and BCHK on AB, AC and BC; draw CL ∥ AD meeting AB at M and DE at L; join C, D and B, F.",
+     "Step 1: in △CAD and △BAF, CA = AF, AD = AB and ∠CAD = ∠BAF [both are one right angle plus ∠CAB]; ∴ △CAD ≅ △BAF.",
+     "Step 2: △CAD and rectangle ADLM are on the same base AD between AD and CL, so rectangle ADLM = 2△CAD [Corollary 2].",
+     "Step 3: △BAF and square ACGF are on the same base AF between AF and BG, so square ACGF = 2△BAF = 2△CAD.",
+     "Hence rectangle ADLM = square ACGF, and similarly rectangle MBEL = square BCHK; ∴ AB² = AC² + BC². (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: তিন বাহুর উপর বর্গক্ষেত্র ও CL লম্ব (পৃষ্ঠা ২৮৮ অবলম্বনে)",
+     "en": "Figure: squares on the three sides with the perpendicular CL (after page 288)"
+    },
+    "prims": [
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.267,
+        0.344
+       ],
+       [
+        0.527,
+        0.597
+       ],
+       [
+        0.267,
+        0.597
+       ]
+      ]
+     },
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.267,
+        0.597
+       ],
+       [
+        0.267,
+        0.344
+       ],
+       [
+        0.05,
+        0.344
+       ],
+       [
+        0.05,
+        0.597
+       ]
+      ]
+     },
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.267,
+        0.597
+       ],
+       [
+        0.527,
+        0.597
+       ],
+       [
+        0.527,
+        0.9
+       ],
+       [
+        0.267,
+        0.9
+       ]
+      ]
+     },
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.267,
+        0.344
+       ],
+       [
+        0.527,
+        0.597
+       ],
+       [
+        0.744,
+        0.293
+       ],
+       [
+        0.484,
+        0.04
+       ]
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.267,
+       0.597,
+       0.591,
+       0.144
+      ],
+      "dash": true
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.267,
+       0.344
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.527,
+       0.597
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.267,
+       0.597
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.374,
+       0.447
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.267,
+       0.344
+      ],
+      "text": "A",
+      "dx": 0.05,
+      "dy": -0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.527,
+       0.597
+      ],
+      "text": "B",
+      "dx": 0.04,
+      "dy": 0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.267,
+       0.597
+      ],
+      "text": "C",
+      "dx": -0.06,
+      "dy": 0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.374,
+       0.447
+      ],
+      "text": "M",
+      "dx": 0.05
+     },
+     {
+      "t": "label",
+      "at": [
+       0.591,
+       0.144
+      ],
+      "text": "L",
+      "dx": -0.05,
+      "dy": 0.09
+     }
+    ]
+   }
   }
  ],
  "formulas": [
@@ -794,6 +1047,19 @@
     "bn": "একই ভূমি ও একই সমান্তরালে (পৃষ্ঠা ২৮৭)।",
     "en": "Same base, same parallels (page 287)."
    }
+  },
+  {
+   "id": "CH15-F004",
+   "page": 288,
+   "label": {
+    "bn": "পিথাগোরাসের উপপাদ্য",
+    "en": "Pythagoras' theorem"
+   },
+   "expr": "AB² = BC² + AC²",
+   "note": {
+    "bn": "উপপাদ্য ৩৮ (পৃষ্ঠা ২৮৮)।",
+    "en": "Theorem 38 (page 288)."
+   }
   }
  ],
  "examples": [
@@ -825,6 +1091,36 @@
    "answer": {
     "bn": "△ABC = ½ সামান্তরিক ABCD",
     "en": "area △ABC = ½ area ABCD"
+   }
+  },
+  {
+   "id": "CH15-EX002",
+   "page": 290,
+   "source": {
+    "bn": "সম্পাদ্য ১৪ (পৃষ্ঠা ২৯০)",
+    "en": "Construction 14 (page 290)"
+   },
+   "problem": {
+    "bn": "ABCD একটি চতুর্ভুজক্ষেত্র। এমন একটি ত্রিভুজ আঁকতে হবে যা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল ABCD চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান।",
+    "en": "ABCD is a quadrilateral. Draw a triangle whose area equals the area of ABCD."
+   },
+   "steps": {
+    "bn": [
+     "D, B যোগ করি।",
+     "C বিন্দু দিয়ে CE ∥ DB টানি, যা AB বাহুর বর্ধিতাংশকে E বিন্দুতে ছেদ করে।",
+     "D, E যোগ করি; তাহলে △DAE ই উদ্দিষ্ট ত্রিভুজ।",
+     "প্রমাণ: DB ভূমির উপর △BDC ও △BDE এবং DB ∥ CE, ∴ △BDC = △BDE। উভয় পক্ষে △ABD যোগ করে ABCD = △DAE।"
+    ],
+    "en": [
+     "Join D, B.",
+     "Through C draw CE ∥ DB meeting AB produced at E.",
+     "Join D, E; then △DAE is the required triangle.",
+     "Proof: △BDC and △BDE stand on DB with DB ∥ CE, so △BDC = △BDE; adding △ABD to both sides gives ABCD = △DAE."
+    ]
+   },
+   "answer": {
+    "bn": "△DAE-ই উদ্দিষ্ট ত্রিভুজ (ক্ষেত্রফল ABCD এর সমান)",
+    "en": "△DAE is the required triangle"
    }
   }
  ],
@@ -1015,6 +1311,88 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH15-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "উপপাদ্য ৩৮ (পৃষ্ঠা ২৮৮–২৮৯)",
+     "en": "Theorem 38 (pages 288–289)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-TH004",
+    "CH15-F004"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, সমকোণী ত্রিভুজের অতিভুজের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল অপর দুই বাহুর উপর অঙ্কিত বর্গক্ষেত্রদ্বয়ের ক্ষেত্রফলের সমষ্টির সমান।",
+    "en": "Prove that the square on the hypotenuse of a right triangle equals the sum of the squares on the other two sides."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠ACB = ৯০°, AB অতিভুজ",
+     "en": "∠ACB = 90°, AB the hypotenuse"
+    },
+    "required": {
+     "bn": "AB² = AC² + BC² প্রমাণ",
+     "en": "prove AB² = AC² + BC²"
+    },
+    "concept": {
+     "bn": "একই ভূমি ও সমান্তরালে ত্রিভুজের ক্ষেত্রফল সমান, এবং আয়তক্ষেত্র = ২ × ত্রিভুজ (অনুসিদ্ধান্ত ২)।",
+     "en": "Triangles on the same base between the same parallels are equal in area, and a rectangle is twice such a triangle (Corollary 2)."
+    },
+    "formula": {
+     "bn": "আয়তক্ষেত্র ADLM = ২△CAD = বর্গক্ষেত্র ACGF",
+     "en": "rectangle ADLM = 2△CAD = square ACGF"
+    },
+    "steps": {
+     "bn": [
+      "ABED, ACGF, BCHK বর্গক্ষেত্র আঁকি; CL ∥ AD টানি (M-এ AB, L-এ DE ছেদ); C,D ও B,F যোগ করি।",
+      "△CAD ≅ △BAF [CA = AF, AD = AB, ∠CAD = ∠BAF]।",
+      "আয়তক্ষেত্র ADLM = ২△CAD এবং বর্গক্ষেত্র ACGF = ২△BAF, ∴ ADLM = ACGF।",
+      "একইভাবে MBEL = BCHK; ∴ ABED = ACGF + BCHK, অর্থাৎ AB² = AC² + BC²।"
+     ],
+     "en": [
+      "Draw squares ABED, ACGF, BCHK; draw CL ∥ AD (meeting AB at M, DE at L); join C,D and B,F.",
+      "△CAD ≅ △BAF [CA = AF, AD = AB, ∠CAD = ∠BAF].",
+      "Rectangle ADLM = 2△CAD and square ACGF = 2△BAF, so ADLM = ACGF.",
+      "Similarly MBEL = BCHK; ∴ ABED = ACGF + BCHK, that is AB² = AC² + BC²."
+     ]
+    },
+    "answer": {
+     "bn": "AB² = AC² + BC² (প্রমাণিত)",
+     "en": "AB² = AC² + BC² (proved)"
+    },
+    "check": {
+     "bn": "৩-৪-৫ ত্রিভুজে ২৫ = ৯ + ১৬ ✓ — উপপাদ্যটি সংখ্যায় মিলে যায়",
+     "en": "In a 3-4-5 triangle 25 = 9 + 16 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সদৃশ ত্রিভুজ দিয়ে (সংযোজিত)",
+      "en": "Alternative: by similar triangles (supplementary)"
+     },
+     "steps": {
+      "bn": [
+       "C থেকে AB-তে লম্ব CD টানলে △ACD ∼ △ABC এবং △CBD ∼ △ABC।",
+       "∴ AC² = AD·AB এবং BC² = BD·AB; যোগ করলে AC² + BC² = AB(AD + DB) = AB²।"
+      ],
+      "en": [
+       "Drop CD ⊥ AB; then △ACD ∼ △ABC and △CBD ∼ △ABC.",
+       "∴ AC² = AD·AB, BC² = BD·AB; adding gives AC² + BC² = AB²."
+      ]
+     },
+     "answer": {
+      "bn": "AB² = AC² + BC² — একই ফল",
+      "en": "AB² = AC² + BC² — the same result"
+     }
+    }
+   ]
   }
  ],
  "mistakes": {
@@ -1038,7 +1416,9 @@
    "একই ভূমি ও একই সমান্তরালে অবস্থিত ত্রিভুজগুলোর ক্ষেত্রফল সমান (উপপাদ্য ৩৬)।",
    "একই ভূমি ও একই সমান্তরালে সামান্তরিকগুলোর ক্ষেত্রফল সমান (উপপাদ্য ৩৭)।",
    "ত্রিভুজ ও সামান্তরিক একই ভূমি ও সমান্তরালে থাকলে ত্রিভুজের ক্ষেত্রফল সামান্তরিকের অর্ধেক।",
-   "সম্পাদ্য ১৩: ভূমির মধ্যবিন্দু নিয়ে ∠x এর সমান কোণে সামান্তরিক আঁকলে তা ত্রিভুজের সমান ক্ষেত্রফলবিশিষ্ট হয়।"
+   "সম্পাদ্য ১৩: ভূমির মধ্যবিন্দু নিয়ে ∠x এর সমান কোণে সামান্তরিক আঁকলে তা ত্রিভুজের সমান ক্ষেত্রফলবিশিষ্ট হয়।",
+   "উপপাদ্য ৩৮ (পিথাগোরাস): সমকোণী ত্রিভুজে অতিভুজ² = অপর দুই বাহুর বর্গের সমষ্টি।",
+   "সম্পাদ্য ১৪: চতুর্ভুজের সমান ক্ষেত্রফলের ত্রিভুজ আঁকতে কর্ণের সমান্তরাল রেখা টানা হয়।"
   ],
   "en": [
    "Area is measured against a unit square; rectangle ab, square a².",
@@ -1046,7 +1426,9 @@
    "Triangles on the same base between the same parallels have equal area (Theorem 36).",
    "Parallelograms on the same base between the same parallels have equal area (Theorem 37).",
    "A triangle on the same base and parallels as a parallelogram has half its area.",
-   "Construction 13: taking the midpoint of the base and the angle ∠x gives a parallelogram equal in area to the triangle."
+   "Construction 13: taking the midpoint of the base and the angle ∠x gives a parallelogram equal in area to the triangle.",
+   "Theorem 38 (Pythagoras): in a right triangle, hypotenuse² = sum of the squares on the other two sides.",
+   "Construction 14: to draw a triangle equal in area to a quadrilateral, draw a line parallel to the diagonal."
   ]
  },
  "exercises": {

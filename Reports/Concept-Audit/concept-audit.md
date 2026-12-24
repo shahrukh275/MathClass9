@@ -233,9 +233,9 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 15 — ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and Constructions
 
-* Textbook pages: 285–293 (9 pages), pages actually read: 4 (44%)
+* Textbook pages: 285–293 (9 pages), pages actually read: 6 (67%)
 
-* Items: 5 concepts, 4 formulas, 3 theorems, 1 worked examples, 2 questions
+* Items: 7 concepts, 5 formulas, 4 theorems, 2 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -246,6 +246,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * note: CH15-T01 (সমতলক্ষেত্রের ক্ষেত্রফল) has no concept carrying its own id prefix
 * note: CH15-T02 (একই ভূমি ও একই সমান্তরালে অবস্থিত চিত্র) has no concept carrying its own id prefix
 * note: CH15-T03 (সম্পাদ্য ১৩) has no concept carrying its own id prefix
+* note: CH15-T04 (পিথাগোরাসের উপপাদ্য) has no concept carrying its own id prefix
+* note: CH15-T05 (সম্পাদ্য: সমান ক্ষেত্রফলবিশিষ্ট ত্রিভুজ ও সামান্তরিক) has no concept carrying its own id prefix
 
 ### Chapter 16 — পরিমিতি / Mensuration
 
