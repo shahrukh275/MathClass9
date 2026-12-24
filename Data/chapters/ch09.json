@@ -1,0 +1,868 @@
+{
+ "chapter": 9,
+ "title": {
+  "bn": "ত্রিকোণমিতিক অনুপাত",
+  "en": "Trigonometric Ratios"
+ },
+ "book_pages": [
+  174,
+  196
+ ],
+ "pages_inspected": [
+  174,
+  175,
+  177,
+  178,
+  180
+ ],
+ "coverage": {
+  "pages_total": 23,
+  "inspected": 5,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH09-T01",
+   "bn": "সমকোণী ত্রিভুজের বাহুর নামকরণ",
+   "en": "Naming the sides of a right triangle",
+   "pages": [
+    175,
+    175
+   ]
+  },
+  {
+   "id": "CH09-T02",
+   "bn": "অনুপাতসমূহের ধ্রুবতা",
+   "en": "Constancy of the ratios",
+   "pages": [
+    177,
+    177
+   ]
+  },
+  {
+   "id": "CH09-T03",
+   "bn": "সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত",
+   "en": "Trigonometric ratios of an acute angle",
+   "pages": [
+    177,
+    178
+   ]
+  },
+  {
+   "id": "CH09-T04",
+   "bn": "অনুপাতগুলোর পারস্পরিক সম্পর্ক",
+   "en": "Relations between the ratios",
+   "pages": [
+    178,
+    180
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত বর্ণনা করতে পারবে।",
+   "সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাতগুলোর মধ্যে পারস্পরিক সম্পর্ক নির্ণয় করতে পারবে।",
+   "সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাতগুলোর ধ্রুবতা যাচাই করে প্রমাণ ও গাণিতিক সমস্যা সমাধান করতে পারবে।",
+   "জ্যামিতিক পদ্ধতিতে ৩০°, ৪৫°, ৬০° কোণের ত্রিকোণমিতিক অনুপাতের মান নির্ণয় ও প্রয়োগ করতে পারবে।",
+   "০° ও ৯০° কোণের অর্থপূর্ণ ত্রিকোণমিতিক অনুপাতগুলোর মান নির্ণয় করে প্রয়োগ করতে পারবে।",
+   "ত্রিকোণমিতিক অভেদাবলি প্রমাণ করতে পারবে এবং প্রয়োগ করতে পারবে।"
+  ],
+  "en": [
+   "Describe the trigonometric ratios of an acute angle.",
+   "Find the relations among the trigonometric ratios of an acute angle.",
+   "Verify the constancy of the ratios and use them in proofs and problems.",
+   "Find and apply the ratios of 30°, 45° and 60° geometrically.",
+   "Find and apply the meaningful ratios at 0° and 90°.",
+   "Prove and apply trigonometric identities."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "সমকোণী ত্রিভুজ, সমকোণ, অতিভুজ ও পিথাগোরাসের উপপাদ্য।",
+   "সদৃশ ত্রিভুজের ধর্ম: অনুরূপ বাহুগুলো সমানুপাতিক।",
+   "বর্গমূল ও সরল করণ।"
+  ],
+  "en": [
+   "Right triangles, the right angle, the hypotenuse and Pythagoras' theorem.",
+   "Similar triangles: corresponding sides are proportional.",
+   "Square roots and simplification."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH09-CON001",
+   "kind": "definition",
+   "page": 175,
+   "title": {
+    "bn": "বাহুর নামকরণ: অতিভুজ, বিপরীত বাহু, সন্নিহিত বাহু",
+    "en": "Naming the sides: hypotenuse, opposite, adjacent"
+   },
+   "body": {
+    "bn": "আবার সমকোণী ত্রিভুজের সূক্ষ্মকোণগুলোর একটির সাপেক্ষে অবস্থানের প্রেক্ষিতে বাহুগুলোর নামকরণ করা হয়। যথা: ১. ‘অতিভুজ (hypotenuse)’, সমকোণী ত্রিভুজের বৃহত্তম বাহু বা সমকোণের বিপরীত বাহু; ২. ‘বিপরীত বাহু (opposite side)’, যা প্রদত্ত কোণের সরাসরি বিপরীত দিকের বাহু; ৩. ‘সন্নিহিত বাহু (adjacent side)’, যা প্রদত্ত কোণ সৃষ্টিকারী একটি রেখাংশ। যেমন ∠PON কোণের জন্য অতিভুজ OP, সন্নিহিত বাহু ON, বিপরীত বাহু PN; আবার ∠OPN কোণের জন্য অতিভুজ OP, সন্নিহিত বাহু PN, বিপরীত বাহু ON।",
+    "en": "The sides of a right triangle are named relative to one of the acute angles: the hypotenuse, the largest side, opposite the right angle; the opposite side, facing the given angle; and the adjacent side, one of the two arms that form the angle. For ∠PON: hypotenuse OP, adjacent ON, opposite PN. For ∠OPN: hypotenuse OP, adjacent PN, opposite ON."
+   }
+  },
+  {
+   "id": "CH09-CON002",
+   "kind": "note",
+   "page": 175,
+   "title": {
+    "bn": "কোণের নামকরণে গ্রিক বর্ণ",
+    "en": "Greek letters for angles"
+   },
+   "body": {
+    "bn": "জ্যামিতিক চিত্রের শীর্ষবিন্দু চিহ্নিত করার জন্য বড় হাতের বর্ণ ও বাহু নির্দেশ করতে ছোট হাতের বর্ণ ব্যবহার করা হয়। কোণ নির্দেশের জন্য প্রায়শই গ্রিক বর্ণ ব্যবহৃত হয়। গ্রিক বর্ণমালার ছয়টি বর্ণ হলো: alpha α (আলফা), beta β (বিটা), gamma γ (গামা), theta θ (থিটা), phi φ (ফাই), omega ω (ওমেগা)।",
+    "en": "Vertices are labelled with capital letters and sides with small letters; Greek letters are used for angles. Six of them: alpha α, beta β, gamma γ, theta θ, phi φ, omega ω."
+   }
+  },
+  {
+   "id": "CH09-CON003",
+   "kind": "theorem_note",
+   "page": 177,
+   "title": {
+    "bn": "সদৃশ সমকোণী ত্রিভুজে অনুপাতসমূহ ধ্রুব",
+    "en": "The ratios are constant in similar right triangles"
+   },
+   "body": {
+    "bn": "মনে করি, ∠XOA একটি সূক্ষ্মকোণ। OA বাহুতে যেকোনো একটি বিন্দু P নিই। P থেকে OX বাহু পর্যন্ত PM লম্ব টানি। ফলে একটি সমকোণী ত্রিভুজ POM গঠিত হলে ∠POM এর PM, OM ও OP বাহুগুলোর যে তিনটি অনুপাত পাওয়া যায় এদের মান OA বাহুতে নির্ধারিত P বিন্দুর অবস্থানের ওপর নির্ভর করে না। OA বাহুতে যেকোনো বিন্দু P ও P₁ থেকে OX বাহু পর্যন্ত যথাক্রমে PM ও P₁M₁ লম্ব অঙ্কন করলে △POM ও △P₁OM₁ দুইটি সদৃশ সমকোণী ত্রিভুজ গঠিত হয়। এদের অনুরূপ বাহুগুলোর অনুপাত সমান; ফলে PM ⁄ OP = P₁M₁ ⁄ OP₁, OM ⁄ OP = OM₁ ⁄ OP₁ এবং PM ⁄ OM = P₁M₁ ⁄ OM₁। অর্থাৎ, অনুপাতসমূহের প্রত্যেকটি ধ্রুবক। এই অনুপাতসমূহকে ত্রিকোণমিতিক অনুপাত বলে।",
+    "en": "For an acute angle ∠XOA take any point P on OA and drop PM perpendicular to OX, forming right triangle POM. The three ratios of PM, OM and OP do not depend on where P is chosen: dropping PM and P₁M₁ from two points P and P₁ gives similar right triangles △POM and △P₁OM₁, whose corresponding sides are proportional — PM ⁄ OP = P₁M₁ ⁄ OP₁, OM ⁄ OP = OM₁ ⁄ OP₁, PM ⁄ OM = P₁M₁ ⁄ OM₁. Each ratio is therefore constant, and these constants are the trigonometric ratios."
+   }
+  },
+  {
+   "id": "CH09-CON004",
+   "kind": "definition",
+   "page": 177,
+   "title": {
+    "bn": "সাইন ও কোসাইন",
+    "en": "Sine and cosine"
+   },
+   "body": {
+    "bn": "∠XOA সাপেক্ষে সমকোণী ত্রিভুজ POM এর PM বিপরীত বাহু, OM সন্নিহিত বাহু, OP অতিভুজ। এখন ∠XOA = θ ধরলে, θ কোণের যে ছয়টি ত্রিকোণমিতিক অনুপাত পাওয়া যায় তা নিয়ে বর্ণনা করা হলো। চিত্র থেকে, sin θ = PM ⁄ OP = বিপরীত বাহু ⁄ অতিভুজ [θ কোণের সাইন], এবং cos θ = OM ⁄ OP = সন্নিহিত বাহু ⁄ অতিভুজ [θ কোণের কোসাইন]।",
+    "en": "For ∠XOA = θ in right triangle POM, PM is the opposite side, OM the adjacent side and OP the hypotenuse. Then sin θ = PM ⁄ OP = opposite ⁄ hypotenuse, and cos θ = OM ⁄ OP = adjacent ⁄ hypotenuse."
+   }
+  },
+  {
+   "id": "CH09-CON005",
+   "kind": "definition",
+   "page": 178,
+   "title": {
+    "bn": "ট্যানজেন্ট ও এর স্পর্শক অনুপাতগুলো",
+    "en": "Tangent and the reciprocal ratios"
+   },
+   "body": {
+    "bn": "tan θ = PM ⁄ OM = বিপরীত বাহু ⁄ সন্নিহিত বাহু [θ কোণের ট্যানজেন্ট]। এবং এদের বিপরীত অনুপাত: cosec θ = 1 ⁄ sin θ [θ কোণের কোকোসেক্যান্ট], sec θ = 1 ⁄ cos θ [θ কোণের সেক্যান্ট], cot θ = 1 ⁄ tan θ [θ কোণের কোট্যানজেন্ট]। লক্ষ করি, sin θ প্রতীকটি θ কোণের সাইন-এর অনুপাতকে বোঝায়; sin ও θ এর গুণফলকে নয়। θ বাদে sin আলাদা কোনো অর্থ বহন করে না। ত্রিকোণমিতিক অন্যান্য অনুপাতের ক্ষেত্রেও বিষয়টি প্রযোজ্য।",
+    "en": "tan θ = PM ⁄ OM = opposite ⁄ adjacent. The reciprocals are cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ and cot θ = 1 ⁄ tan θ. Note that sin θ denotes the sine of the angle θ, not the product sin × θ; sin alone has no meaning, and the same holds for the other ratios."
+   }
+  },
+  {
+   "id": "CH09-CON006",
+   "kind": "note",
+   "page": 178,
+   "title": {
+    "bn": "tan θ = sin θ ⁄ cos θ কীভাবে আসে",
+    "en": "Where tan θ = sin θ ⁄ cos θ comes from"
+   },
+   "body": {
+    "bn": "পাশের চিত্র সাপেক্ষে, sin θ = PM ⁄ OP, cosec θ = OP ⁄ PM; cos θ = OM ⁄ OP, sec θ = OP ⁄ OM; tan θ = PM ⁄ OM, cot θ = OM ⁄ PM। আবার tan θ = PM ⁄ OM = (PM ⁄ OP) ⁄ (OM ⁄ OP) [লব ও হরকে OP দ্বারা ভাগ করে], বা tan θ = sin θ ⁄ cos θ; এবং একইভাবে cot θ = cos θ ⁄ sin θ।",
+    "en": "From the figure sin θ = PM ⁄ OP, cos θ = OM ⁄ OP, tan θ = PM ⁄ OM. Dividing numerator and denominator by OP, tan θ = (PM ⁄ OP) ⁄ (OM ⁄ OP) = sin θ ⁄ cos θ, and similarly cot θ = cos θ ⁄ sin θ."
+   }
+  },
+  {
+   "id": "CH09-CON007",
+   "kind": "note",
+   "page": 180,
+   "title": {
+    "bn": "মনে রাখার সূত্রতালিকা ও অভেদ",
+    "en": "The relations to remember, and the identities"
+   },
+   "body": {
+    "bn": "পাঠ্যবইয়ের ‘কাজ’ বাক্সে দেওয়া সূত্রতালিকা: cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ, cot θ = 1 ⁄ tan θ; tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ; এবং অভেদ sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ।",
+    "en": "The textbook's own summary box: cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ, cot θ = 1 ⁄ tan θ; tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ; and the identities sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH09-TH001",
+   "page": 177,
+   "kicker": {
+    "bn": "ধ্রুবতার প্রমাণ",
+    "en": "Proof of constancy"
+   },
+   "number": {
+    "bn": "ত্রিকোণমিতিক অনুপাতের ধ্রুবতা",
+    "en": "Constancy of the ratios"
+   },
+   "statement": {
+    "bn": "একই সূক্ষ্মকোণের জন্য সমকোণী ত্রিভুজের বাহুগুলোর অনুপাতসমূহ বিন্দুর অবস্থানের ওপর নির্ভর করে না — প্রত্যেকটি ধ্রুবক।",
+    "en": "For a fixed acute angle the ratios of the sides of the right triangle do not depend on the position of the point chosen; each is constant."
+   },
+   "given": {
+    "bn": "∠XOA একটি সূক্ষ্মকোণ; OA বাহুতে P ও P₁ দুইটি বিন্দু, P ও P₁ থেকে OX-এর উপর যথাক্রমে PM ও P₁M₁ লম্ব।",
+    "en": "∠XOA is an acute angle; P and P₁ lie on OA with PM ⊥ OX and P₁M₁ ⊥ OX."
+   },
+   "proof": {
+    "bn": [
+     "△POM ও △P₁OM₁ সদৃশ, কারণ উভয়ের ∠POM সাধারণ এবং ∠PMO = ∠P₁M₁O = এক সমকোণ।",
+     "সদৃশ ত্রিভুজের অনুরূপ বাহুগুলো সমানুপাতিক, তাই PM ⁄ P₁M₁ = OP ⁄ OP₁, বা PM ⁄ OP = P₁M₁ ⁄ OP₁।",
+     "একইভাবে OM ⁄ OP = OM₁ ⁄ OP₁ এবং PM ⁄ OM = P₁M₁ ⁄ OM₁।",
+     "∴ অনুপাতগুলোর মান P বিন্দুর অবস্থানের ওপর নির্ভর করে না; এদের প্রত্যেকটি ধ্রুবক — এই ধ্রুবকগুলোই ত্রিকোণমিতিক অনুপাত। (প্রমাণিত)"
+    ],
+    "en": [
+     "△POM and △P₁OM₁ are similar: they share ∠POM and both have a right angle (∠PMO = ∠P₁M₁O).",
+     "Corresponding sides of similar triangles are proportional, so PM ⁄ P₁M₁ = OP ⁄ OP₁, that is PM ⁄ OP = P₁M₁ ⁄ OP₁.",
+     "Likewise OM ⁄ OP = OM₁ ⁄ OP₁ and PM ⁄ OM = P₁M₁ ⁄ OM₁.",
+     "∴ the ratios do not depend on where P is; each is constant, and these constants are the trigonometric ratios. (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: একই ∠XOA-এর জন্য দুই অবস্থানে অঙ্কিত লম্ব PM ও P₁M₁ (পৃষ্ঠা ১৭৭)",
+     "en": "Figure: perpendiculars PM and P₁M₁ drawn at two positions for the same ∠XOA (page 177)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.08,
+       0.86,
+       0.94,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.08,
+       0.86,
+       0.58,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.4,
+       0.86,
+       0.4,
+       0.5
+      ],
+      "dash": true
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.66,
+       0.86,
+       0.66,
+       0.32
+      ],
+      "dash": true
+     },
+     {
+      "t": "right",
+      "at": [
+       0.4,
+       0.86
+      ],
+      "s": 0.055
+     },
+     {
+      "t": "right",
+      "at": [
+       0.66,
+       0.86
+      ],
+      "s": 0.055
+     },
+     {
+      "t": "arc",
+      "at": [
+       0.08,
+       0.86
+      ],
+      "r": 0.2,
+      "a1": 0,
+      "a2": 35
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.08,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.4,
+       0.5
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.66,
+       0.32
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.08,
+       0.86
+      ],
+      "text": "O",
+      "dx": -0.06,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.94,
+       0.86
+      ],
+      "text": "X",
+      "dx": 0.03,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.58,
+       0.2
+      ],
+      "text": "A",
+      "dx": 0.03,
+      "dy": -0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.4,
+       0.5
+      ],
+      "text": "P",
+      "dx": -0.07,
+      "dy": 0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.66,
+       0.32
+      ],
+      "text": "P₁",
+      "dx": 0.07,
+      "dy": -0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.4,
+       0.86
+      ],
+      "text": "M",
+      "dx": -0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.66,
+       0.86
+      ],
+      "text": "M₁",
+      "dx": 0.05,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.8
+      ],
+      "text": "θ",
+      "dx": 0.02,
+      "dy": 0.03
+     }
+    ]
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH09-F001",
+   "page": 177,
+   "label": {
+    "bn": "সাইন",
+    "en": "Sine"
+   },
+   "expr": "sin θ = বিপরীত বাহু ⁄ অতিভুজ",
+   "note": {
+    "bn": "পৃষ্ঠা ১৭৭।",
+    "en": "Page 177."
+   }
+  },
+  {
+   "id": "CH09-F002",
+   "page": 177,
+   "label": {
+    "bn": "কোসাইন",
+    "en": "Cosine"
+   },
+   "expr": "cos θ = সন্নিহিত বাহু ⁄ অতিভুজ",
+   "note": {
+    "bn": "পৃষ্ঠা ১৭৭।",
+    "en": "Page 177."
+   }
+  },
+  {
+   "id": "CH09-F003",
+   "page": 178,
+   "label": {
+    "bn": "ট্যানজেন্ট",
+    "en": "Tangent"
+   },
+   "expr": "tan θ = বিপরীত বাহু ⁄ সন্নিহিত বাহু",
+   "note": {
+    "bn": "পৃষ্ঠা ১৭৮।",
+    "en": "Page 178."
+   }
+  },
+  {
+   "id": "CH09-F004",
+   "page": 178,
+   "label": {
+    "bn": "বিপরীত অনুপাত তিনটি",
+    "en": "The three reciprocals"
+   },
+   "expr": "cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ, cot θ = 1 ⁄ tan θ",
+   "note": {
+    "bn": "পৃষ্ঠা ১৭৮।",
+    "en": "Page 178."
+   }
+  },
+  {
+   "id": "CH09-F005",
+   "page": 178,
+   "label": {
+    "bn": "sin ও cos থেকে tan, cot",
+    "en": "tan and cot from sin and cos"
+   },
+   "expr": "tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ",
+   "note": {
+    "bn": "লব ও হরকে OP দ্বারা ভাগ করে প্রমাণ (পৃষ্ঠা ১৭৮)।",
+    "en": "Proved by dividing numerator and denominator by OP (page 178)."
+   }
+  },
+  {
+   "id": "CH09-F006",
+   "page": 180,
+   "label": {
+    "bn": "মৌলিক অভেদ তিনটি",
+    "en": "The three basic identities"
+   },
+   "expr": "sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ",
+   "note": {
+    "bn": "পাঠ্যবইয়ের সূত্রতালিকা (পৃষ্ঠা ১৮০)।",
+    "en": "The textbook's relations table (page 180)."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH09-EX001",
+   "page": 175,
+   "source": {
+    "bn": "উদাহরণ ১ (পৃষ্ঠা ১৭৫)",
+    "en": "Example 1 (page 175)"
+   },
+   "problem": {
+    "bn": "θ কোণের জন্য অতিভুজ, সন্নিহিত বাহু ও বিপরীত বাহু চিহ্নিত করা — (ক) বাহু ৮, ১৫, ১৭ বিশিষ্ট ত্রিভুজ; (খ) বাহু p, q, r বিশিষ্ট ত্রিভুজ; (গ) সমকোণ G-তে, ∠EFG = θ।",
+    "en": "Identify the hypotenuse, adjacent and opposite sides for θ: (a) the 8-15-17 triangle; (b) the triangle with sides p, q, r; (c) the triangle with the right angle at G and ∠EFG = θ."
+   },
+   "steps": {
+    "bn": [
+     "(ক) সমকোণ ৮ ও ১৫ বাহুর মধ্যবর্তী, তাই অতিভুজ ১৭ একক; θ-এর বিপরীতে ৮, সন্নিহিত ১৫।",
+     "(খ) সমকোণটি r ও q বাহুর মধ্যবর্তী, তাই অতিভুজ p একক; বিপরীত বাহু r, সন্নিহিত বাহু q।",
+     "(গ) সমকোণ G-তে, তাই অতিভুজ EF; θ = ∠EFG এর বিপরীতে EG, সন্নিহিত FG।"
+    ],
+    "en": [
+     "(a) The right angle lies between the sides 8 and 15, so the hypotenuse is 17 units; opposite 8, adjacent 15.",
+     "(b) The right angle lies between r and q, so the hypotenuse is p; opposite r, adjacent q.",
+     "(c) The right angle is at G, so the hypotenuse is EF; opposite EG, adjacent FG."
+    ]
+   },
+   "answer": {
+    "bn": "(ক) ১৭, ৮, ১৫ (খ) p, r, q (গ) EF, EG, FG",
+    "en": "(a) 17, 8, 15 (b) p, r, q (c) EF, EG, FG"
+   }
+  },
+  {
+   "id": "CH09-EX002",
+   "page": 180,
+   "source": {
+    "bn": "উদাহরণ (পৃষ্ঠা ১৮০)",
+    "en": "Worked example (page 180)"
+   },
+   "problem": {
+    "bn": "সমকোণী ত্রিভুজে A কোণের বিপরীত বাহু ৪ এবং সন্নিহিত বাহু ৩ হলে A কোণের ত্রিকোণমিতিক অনুপাতগুলো নির্ণয় কর।",
+    "en": "In a right triangle the side opposite A is 4 and the adjacent side is 3. Find the trigonometric ratios of A."
+   },
+   "steps": {
+    "bn": [
+     "অতিভুজ = √(৪² + ৩²) = √২৫ = ৫।",
+     "sin A = ৪ ⁄ ৫, cos A = ৩ ⁄ ৫, tan A = ৪ ⁄ ৩।",
+     "cosec A = ৫ ⁄ ৪, sec A = ৫ ⁄ ৩, cot A = ৩ ⁄ ৪।"
+    ],
+    "en": [
+     "Hypotenuse = √(4² + 3²) = √25 = 5.",
+     "sin A = 4 ⁄ 5, cos A = 3 ⁄ 5, tan A = 4 ⁄ 3.",
+     "cosec A = 5 ⁄ 4, sec A = 5 ⁄ 3, cot A = 3 ⁄ 4."
+    ]
+   },
+   "answer": {
+    "bn": "sin A = ৪⁄৫, cos A = ৩⁄৫, cot A = ৩⁄৪, cosec A = ৫⁄৪, sec A = ৫⁄৩",
+    "en": "sin A = 4⁄5, cos A = 3⁄5, cot A = 3⁄4, cosec A = 5⁄4, sec A = 5⁄3"
+   }
+  },
+  {
+   "id": "CH09-EX003",
+   "page": 180,
+   "source": {
+    "bn": "উদাহরণ (পৃষ্ঠা ১৮০)",
+    "en": "Worked example (page 180)"
+   },
+   "problem": {
+    "bn": "ABC সমকোণী ত্রিভুজের ∠B কোণটি সমকোণ। tan A = 1 হলে 2 sin A · cos A = 1 এর সত্যতা যাচাই কর।",
+    "en": "In right triangle ABC, ∠B is a right angle. If tan A = 1, verify that 2 sin A · cos A = 1."
+   },
+   "steps": {
+    "bn": [
+     "tan A = 1, অতএব বিপরীত বাহু = সন্নিহিত বাহু = a।",
+     "অতিভুজ = √(a² + a²) = √2 a।",
+     "sin A = a ⁄ (√2 a) = ১ ⁄ √২, cos A = a ⁄ (√2 a) = ১ ⁄ √২।",
+     "বামপক্ষ = 2 sin A · cos A = 2 × (১ ⁄ √২) × (১ ⁄ √২) = 2 × ১ ⁄ ২ = 1 = ডানপক্ষ।"
+    ],
+    "en": [
+     "tan A = 1, so the opposite and adjacent sides are both a.",
+     "Hypotenuse = √(a² + a²) = √2 a.",
+     "sin A = 1 ⁄ √2 and cos A = 1 ⁄ √2.",
+     "Left side = 2 × (1 ⁄ √2) × (1 ⁄ √2) = 2 × 1 ⁄ 2 = 1 = right side."
+    ]
+   },
+   "answer": {
+    "bn": "উক্তিটি সত্য; 2 sin A · cos A = 1",
+    "en": "The statement holds: 2 sin A · cos A = 1"
+   }
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "sin θ বলতে কী বোঝায়?",
+    "en": "What does sin θ mean?"
+   },
+   "a": {
+    "bn": "θ কোণের সাইন-এর অনুপাত; sin ও θ এর গুণফল নয়।",
+    "en": "The sine of the angle θ, not the product sin × θ."
+   }
+  },
+  {
+   "q": {
+    "bn": "θ কোণ বাড়লে অতিভুজের সাপেক্ষে অনুপাতগুলো কেন বদলায় না?",
+    "en": "Why do the ratios not change when the point moves along the arm?"
+   },
+   "a": {
+    "bn": "কারণ ত্রিভুজগুলো সদৃশ হয়, আর সদৃশ ত্রিভুজের অনুরূপ বাহুর অনুপাত সমান।",
+    "en": "Because the triangles are similar, and corresponding sides of similar triangles are proportional."
+   }
+  },
+  {
+   "q": {
+    "bn": "sec²θ = 1 + tan²θ কীভাবে পাওয়া যায়?",
+    "en": "How is sec²θ = 1 + tan²θ obtained?"
+   },
+   "a": {
+    "bn": "sin²θ + cos²θ = 1-কে cos²θ দিয়ে ভাগ করলে।",
+    "en": "By dividing sin²θ + cos²θ = 1 by cos²θ."
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "বিপরীত ও সন্নিহিত বাহু গুলিয়ে ফেলা — কোন কোণের সাপেক্ষে নামকরণ হচ্ছে তা আগে ঠিক করতে হবে।",
+   "sin θ-কে sin × θ ধরে নিয়ে ভুল করা; sin একা কোনো মান নয়।",
+   "অতিভুজ সবসময় শীর্ষে থাকে ধরে নেওয়া — অতিভুজ হলো সমকোণের বিপরীত, সবচেয়ে বড় বাহু।",
+   "tan A = 1 থেকে A = ৪৫° বের করে হিসাব না করে 2 sinA cosA-তে সরাসরি θ বসিয়ে ফেলা; দুই পদ্ধতিই বৈধ, তবে ধাপ লিখতে হবে।"
+  ],
+  "en": [
+   "Mixing up the opposite and adjacent sides — decide first which angle the naming is relative to.",
+   "Treating sin θ as sin × θ; sin alone has no value.",
+   "Assuming the hypotenuse is always drawn on top — it is the side opposite the right angle, the longest one.",
+   "Jumping from tan A = 1 to a substitution without writing the step; either method is valid, but the working must be shown."
+  ]
+ },
+ "questions": [
+  {
+   "id": "CH09-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ (পৃষ্ঠা ১৮০)",
+     "en": "Worked example (page 180)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH09-CON006",
+    "CH09-F005"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, tan θ + cot θ = sec θ · cosec θ।",
+    "en": "Prove that tan θ + cot θ = sec θ · cosec θ."
+   },
+   "solution": {
+    "given": {
+     "bn": "θ একটি সূক্ষ্মকোণ",
+     "en": "θ is an acute angle"
+    },
+    "required": {
+     "bn": "tan θ + cot θ = sec θ · cosec θ প্রমাণ",
+     "en": "prove tan θ + cot θ = sec θ · cosec θ"
+    },
+    "concept": {
+     "bn": "tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ এবং sec, cosec এর সংজ্ঞা।",
+     "en": "tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ, and the definitions of sec and cosec."
+    },
+    "formula": {
+     "bn": "sin²θ + cos²θ = 1",
+     "en": "sin²θ + cos²θ = 1"
+    },
+    "steps": {
+     "bn": [
+      "বামপক্ষ = tan θ + cot θ = sin θ ⁄ cos θ + cos θ ⁄ sin θ।",
+      "= (sin²θ + cos²θ) ⁄ (sin θ cos θ) [সাধারণ হর sin θ cos θ]।",
+      "= ১ ⁄ (sin θ cos θ) [∵ sin²θ + cos²θ = 1]।",
+      "= (১ ⁄ cos θ) × (১ ⁄ sin θ) = sec θ · cosec θ = ডানপক্ষ। (প্রমাণিত)"
+     ],
+     "en": [
+      "Left side = tan θ + cot θ = sin θ ⁄ cos θ + cos θ ⁄ sin θ.",
+      "= (sin²θ + cos²θ) ⁄ (sin θ cos θ) over the common denominator.",
+      "= 1 ⁄ (sin θ cos θ), since sin²θ + cos²θ = 1.",
+      "= (1 ⁄ cos θ)(1 ⁄ sin θ) = sec θ · cosec θ = right side. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "tan θ + cot θ = sec θ · cosec θ (প্রমাণিত)",
+     "en": "tan θ + cot θ = sec θ · cosec θ (proved)"
+    },
+    "check": {
+     "bn": "θ = ৪৫° বসালে: ১ + ১ = ২ এবং √২ × √২ = ২ ✓",
+     "en": "At θ = 45°: 1 + 1 = 2 and √2 × √2 = 2 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ডানপক্ষ থেকে শুরু",
+      "en": "Alternative: start from the right side"
+     },
+     "steps": {
+      "bn": [
+       "ডানপক্ষ = sec θ · cosec θ = (১ ⁄ cos θ)(১ ⁄ sin θ) = ১ ⁄ (sin θ cos θ)",
+       "= (sin²θ + cos²θ) ⁄ (sin θ cos θ) = sin θ ⁄ cos θ + cos θ ⁄ sin θ = tan θ + cot θ = বামপক্ষ"
+      ],
+      "en": [
+       "Right side = sec θ · cosec θ = 1 ⁄ (sin θ cos θ).",
+       "= (sin²θ + cos²θ) ⁄ (sin θ cos θ) = tan θ + cot θ = left side."
+      ]
+     },
+     "answer": {
+      "bn": "একই অভেদ, বিপরীত দিক থেকে",
+      "en": "the same identity, proved from the other side"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_activity",
+    "ref": {
+     "bn": "কাজ (পৃষ্ঠা ১৮০)",
+     "en": "Activity box (page 180)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH09-CON004",
+    "CH09-F006"
+   ],
+   "text": {
+    "bn": "ABC সমকোণী ত্রিভুজের ∠C সমকোণ, AB = ২৯ সেমি, BC = ২১ সেমি এবং ∠ABC = θ হলে cos²θ − sin²θ এর মান বের কর।",
+    "en": "In right triangle ABC, ∠C is a right angle, AB = 29 cm, BC = 21 cm and ∠ABC = θ. Find cos²θ − sin²θ."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠C = ৯০°, অতিভুজ AB = ২৯, θ = ∠ABC এর সন্নিহিত বাহু BC = ২১",
+     "en": "∠C = 90°, hypotenuse AB = 29, adjacent side BC = 21 for θ = ∠ABC"
+    },
+    "required": {
+     "bn": "cos²θ − sin²θ",
+     "en": "cos²θ − sin²θ"
+    },
+    "concept": {
+     "bn": "সমকোণ C-তে অতিভুজ AB; পিথাগোরাসে AC নির্ণয় করে sin, cos পাওয়া যায়।",
+     "en": "The hypotenuse is AB (right angle at C); find AC by Pythagoras, then sin and cos."
+    },
+    "formula": {
+     "bn": "AC = √(AB² − BC²)",
+     "en": "AC = √(AB² − BC²)"
+    },
+    "steps": {
+     "bn": [
+      "AC = √(২৯² − ২১²) = √(৮৪১ − ৪৪১) = √৪০০ = ২০ সেমি।",
+      "cos θ = BC ⁄ AB = ২১ ⁄ ২৯, sin θ = AC ⁄ AB = ২০ ⁄ ২৯।",
+      "cos²θ − sin²θ = (২১² − ২০²) ⁄ ২৯² = (৪৪১ − ৪০০) ⁄ ৮৪১ = ৪১ ⁄ ৮৪১।"
+     ],
+     "en": [
+      "AC = √(29² − 21²) = √(841 − 441) = √400 = 20 cm.",
+      "cos θ = BC ⁄ AB = 21 ⁄ 29, sin θ = AC ⁄ AB = 20 ⁄ 29.",
+      "cos²θ − sin²θ = (21² − 20²) ⁄ 29² = 41 ⁄ 841."
+     ]
+    },
+    "answer": {
+     "bn": "৪১ ⁄ ৮৪১",
+     "en": "41 ⁄ 841"
+    },
+    "check": {
+     "bn": "cos²θ + sin²θ = (৪৪১ + ৪০০) ⁄ ৮৪১ = ১ ✓ — অভেদ মিলে যায়",
+     "en": "cos²θ + sin²θ = (441 + 400) ⁄ 841 = 1 ✓ — the identity checks out"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: cos 2θ সূত্র (ঐচ্ছিক, উচ্চতর)",
+      "en": "Alternative: the cos 2θ formula (optional, beyond SSC)"
+     },
+     "steps": {
+      "bn": [
+       "cos²θ − sin²θ = cos 2θ; cos θ = ২১ ⁄ ২৯ হলে cos 2θ = ২(২১ ⁄ ২৯)² − ১ = ৪১ ⁄ ৮৪১"
+      ],
+      "en": [
+       "cos²θ − sin²θ = cos 2θ; with cos θ = 21 ⁄ 29, cos 2θ = 2(21 ⁄ 29)² − 1 = 41 ⁄ 841."
+      ]
+     },
+     "answer": {
+      "bn": "একই মান ৪১ ⁄ ৮৪১ — তবে SSC-তে প্রথম পদ্ধতিই প্রত্যাশিত",
+      "en": "the same 41 ⁄ 841, though the first method is what SSC expects"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ২ (পৃষ্ঠা ১৭৫–১৭৬)",
+     "en": "Example 2 (pages 175–176)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH09-CON001"
+   ],
+   "text": {
+    "bn": "বাহু ৭, ২৪, ২৫ বিশিষ্ট সমকোণী ত্রিভুজে α ও β কোণের জন্য অতিভুজ, সন্নিহিত বাহু ও বিপরীত বাহুর দৈর্ঘ্য নির্ণয় কর।",
+    "en": "In the right triangle with sides 7, 24, 25, find the hypotenuse, adjacent side and opposite side for the angles α and β."
+   },
+   "solution": {
+    "given": {
+     "bn": "সমকোণ ৭ ও ২৪ বাহুর মধ্যবর্তী; অতিভুজ ২৫",
+     "en": "the right angle lies between 7 and 24; hypotenuse 25"
+    },
+    "required": {
+     "bn": "α ও β এর জন্য তিন বাহুর শনাক্তকরণ",
+     "en": "identify the three sides for α and for β"
+    },
+    "concept": {
+     "bn": "অতিভুজ সমকোণের বিপরীতে; বিপরীত বাহু কোণের বিপরীতে; সন্নিহিত বাহু কোণ সৃষ্টিকারী।",
+     "en": "The hypotenuse faces the right angle, the opposite side faces the angle, the adjacent side forms it."
+    },
+    "formula": {
+     "bn": "অতিভুজ = ২৫ একক",
+     "en": "hypotenuse = 25 units"
+    },
+    "steps": {
+     "bn": [
+      "α কোণের জন্য: অতিভুজ ২৫, বিপরীত বাহু ২৪, সন্নিহিত বাহু ৭।",
+      "β কোণের জন্য: অতিভুজ ২৫, বিপরীত বাহু ৭, সন্নিহিত বাহু ২৪।"
+     ],
+     "en": [
+      "For α: hypotenuse 25, opposite 24, adjacent 7.",
+      "For β: hypotenuse 25, opposite 7, adjacent 24."
+     ]
+    },
+    "answer": {
+     "bn": "α: ২৫, ২৪, ৭; β: ২৫, ৭, ২৪",
+     "en": "α: 25, 24, 7; β: 25, 7, 24"
+    },
+    "check": {
+     "bn": "৭² + ২৪² = ৪৯ + ৫৭৬ = ৬২৫ = ২৫² ✓",
+     "en": "7² + 24² = 49 + 576 = 625 = 25² ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাত লিখে যাচাই",
+      "en": "Alternative: write the ratios and check"
+     },
+     "steps": {
+      "bn": [
+       "sin α = ২৪ ⁄ ২৫ এবং sin β = ৭ ⁄ ২৫; α + β = ৯০° বলে একটি অন্যটির কোসাইন",
+       "∴ একই ত্রিভুজে দুই সূক্ষ্মকোণের জন্য সন্নিহিত ও বিপরীত বাহু বদলায়"
+      ],
+      "en": [
+       "sin α = 24 ⁄ 25 and sin β = 7 ⁄ 25; since α + β = 90°, one is the other's cosine.",
+       "So for the two acute angles the adjacent and opposite sides swap."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল, অনুপাত দিয়ে যাচাই করা",
+      "en": "the same result, checked through the ratios"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "সমকোণী ত্রিভুজে অতিভুজ সমকোণের বিপরীতে; বিপরীত ও সন্নিহিত বাহু কোণের সাপেক্ষে নির্ধারিত হয়।",
+   "একই কোণের জন্য বাহুর অনুপাতগুলো ধ্রুব — এদেরই ত্রিকোণমিতিক অনুপাত বলে।",
+   "sin θ = বিপরীত ⁄ অতিভুজ, cos θ = সন্নিহিত ⁄ অতিভুজ, tan θ = বিপরীত ⁄ সন্নিহিত।",
+   "cosec, sec, cot যথাক্রমে sin, cos, tan এর বিপরীত অনুপাত।",
+   "tan θ = sin θ ⁄ cos θ এবং cot θ = cos θ ⁄ sin θ।",
+   "অভেদ: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ।"
+  ],
+  "en": [
+   "In a right triangle the hypotenuse faces the right angle; the opposite and adjacent sides are fixed relative to the angle.",
+   "For a fixed angle the ratios of the sides are constant — these are the trigonometric ratios.",
+   "sin θ = opposite ⁄ hypotenuse, cos θ = adjacent ⁄ hypotenuse, tan θ = opposite ⁄ adjacent.",
+   "cosec, sec and cot are the reciprocals of sin, cos and tan.",
+   "tan θ = sin θ ⁄ cos θ and cot θ = cos θ ⁄ sin θ.",
+   "Identities: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ."
+  ]
+ },
+ "exercises": {
+  "bn": "অনুশীলনী ৯ (পৃষ্ঠা ১৮৮–১৯৬) — এই ডেকে এখনো যুক্ত হয়নি। এছাড়া ৩০°, ৪৫°, ৬০° কোণের মান নির্ণয় (পৃষ্ঠা ১৭৯), ০° ও ৯০° কোণের অনুপাত (পৃষ্ঠা ১৮১), বড় কোণ ও অভেদের বিস্তার (পৃষ্ঠা ১৮২–১৮৭) এখনো যুক্ত হয়নি; এই ডেক ১৭৪–১৭৮ ও ১৮০ পৃষ্ঠা কভার করে।",
+  "en": "Exercise 9 (pages 188–196) is not included yet, and neither are the values for 30°, 45°, 60° (page 179), the ratios at 0° and 90° (page 181), or the later pages on identities (182–187); this deck covers pages 174–178 and 180."
+ }
+}

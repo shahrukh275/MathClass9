@@ -108,6 +108,25 @@ def main():
     print(f"{'PASS' if ok else 'FAIL'}  CH13 sum of naturals, squares, cubes, and even numbers")
     results.append(ok)
 
+    # CH09: the ratios are constant, and the identity in the textbook's activity box holds
+    t = sp.Symbol("t", positive=True)
+    # simplify() alone leaves tan+cot-sec*csc as tan(t)+cot(t)-2/sin(2t), so the left side is
+    # written in sin and cos explicitly and reduced over a common denominator
+    def _sc(e):
+        return sp.simplify(e.rewrite(sp.sin, sp.cos))
+    lhs = sp.sin(t) / sp.cos(t) + sp.cos(t) / sp.sin(t)
+    ok = sp.simplify(sp.together(lhs - 1 / (sp.sin(t) * sp.cos(t)))) == 0
+    ok = ok and _sc(sp.sin(t)**2 + sp.cos(t)**2 - 1) == 0
+    ok = ok and _sc(sp.sec(t)**2 - 1 - sp.tan(t)**2) == 0
+    ok = ok and _sc(sp.csc(t)**2 - 1 - sp.cot(t)**2) == 0
+    print(f"{'PASS' if ok else 'FAIL'}  CH09 tan+cot = sec*csc and the three basic identities")
+    results.append(ok)
+
+    ok = (29**2 - 21**2 == 400) and sp.Rational(21**2 - 20**2, 29**2) == sp.Rational(41, 841)
+    ok = ok and sp.simplify(sp.tan(sp.pi/4) + sp.cot(sp.pi/4) - 2) == 0
+    print(f"{'PASS' if ok else 'FAIL'}  CH09 29-21-20 triangle gives cos^2-sin^2 = 41/841")
+    results.append(ok)
+
     print(f"\n{sum(1 for r in results if r)}/{len(results)} checks passed")
     return 0 if all(results) else 1
 

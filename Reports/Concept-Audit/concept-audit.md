@@ -1,6 +1,6 @@
 # Concept completeness audit
 
-Chapters audited: 14. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
+Chapters audited: 15. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
 
 `Concept completeness` is only PASS when every page of the chapter has been read. A chapter can pass traceability while failing completeness, and that distinction is the point of this report.
 
@@ -131,6 +131,23 @@ Chapters audited: 14. Rules checked: page reference inside the chapter extent; b
 * note: CH08-T01 (বৃত্ত, জ্যা, ব্যাস, চাপ) has no concept carrying its own id prefix
 * note: CH08-T02 (বৃত্তের কোণ) has no concept carrying its own id prefix
 * note: CH08-T03 (বৃত্ত সংক্রান্ত উপপাদ্য) has no concept carrying its own id prefix
+
+### Chapter 09 — ত্রিকোণমিতিক অনুপাত / Trigonometric Ratios
+
+* Textbook pages: 174–196 (23 pages), pages actually read: 5 (22%)
+
+* Items: 7 concepts, 6 formulas, 1 theorems, 3 worked examples, 3 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH09-T01 (সমকোণী ত্রিভুজের বাহুর নামকরণ) has no concept carrying its own id prefix
+* note: CH09-T02 (অনুপাতসমূহের ধ্রুবতা) has no concept carrying its own id prefix
+* note: CH09-T03 (সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত) has no concept carrying its own id prefix
+* note: CH09-T04 (অনুপাতগুলোর পারস্পরিক সম্পর্ক) has no concept carrying its own id prefix
 
 ### Chapter 10 — দূরত্ব ও উচ্চতা / Distance and Elevation
 

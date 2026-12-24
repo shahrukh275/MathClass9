@@ -314,3 +314,30 @@ matches option (খ).
 
 Coverage caveat in the deck: Examples 3 and 4 and exercise questions 9–14 on pages
 200–204 are not included yet.
+
+
+## Eighth build wave — chapter 9 (trigonometric ratios)
+
+Chapter 9, *ত্রিকোণমিতিক অনুপাত / Trigonometric Ratios*, built in both editions: 40
+slides each, parity PASS. Pages read: 174, 175, 177, 178, 180 (5 of 23). Content: the
+naming of the sides relative to an angle (hypotenuse, opposite, adjacent — with the
+book's own ∠PON / ∠OPN figure), the Greek letters the chapter introduces, the proof
+that the three ratios are constant for a fixed angle, the definitions of all six
+ratios, the note that sin θ is not a product, the derivation of tan θ = sin θ ⁄ cos θ
+by dividing through by OP, and the textbook's own relations box (reciprocals plus
+sin²+cos²=1, sec²=1+tan², cosec²=1+cot²). Three worked examples and three questions.
+
+The constancy proof is the deck's theorem slide, and its figure is drawn the way the
+book draws it: two perpendiculars PM and P₁M₁ from different points on the same arm,
+with the right-angle markers, so the similar-triangle argument is visible rather than
+asserted.
+
+Two new SymPy checks were added for this chapter — the four identities and the
+29-21-20 triangle of the activity box (cos²θ − sin²θ = 41/841). The identity check
+failed on its first run: `simplify(tan+cot−sec·csc)` returns tan(t)+cot(t)−2/sin(2t)
+rather than 0, so the test now writes the left side in sin and cos and reduces over a
+common denominator. The suite is at 16/16.
+
+Coverage caveat in the deck: the values for 30°, 45° and 60° (p. 179), the ratios at
+0° and 90° (p. 181), the identity work on pp. 182–187 and Exercise 9 (pp. 188–196)
+are not included yet.
