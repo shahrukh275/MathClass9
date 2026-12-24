@@ -233,13 +233,13 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 15 — ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and Constructions
 
-* Textbook pages: 285–293 (9 pages), pages actually read: 6 (67%)
+* Textbook pages: 285–293 (9 pages), pages actually read: 9 (100%)
 
-* Items: 7 concepts, 5 formulas, 4 theorems, 2 worked examples, 3 questions
+* Items: 9 concepts, 8 formulas, 4 theorems, 3 worked examples, 11 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 

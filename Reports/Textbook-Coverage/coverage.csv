@@ -13,6 +13,6 @@ chapter,title_bn,title_en,book_pages,pages_total,pages_inspected,inspected_list,
 12,দুই চলকবিশিষ্ট সরল সহসমীকরণ,Simple Simultaneous Equations in Two Variables,224-248,25,6,224 225 227 230 233 236,4,10,4,0,3,5,5,PARTIAL
 13,সসীম ধারা,Finite Series,249-265,17,6,249 251 253 258 259 261,4,12,9,0,4,5,5,PARTIAL
 14,"অনুপাত, সদৃশতা ও প্রতিসমতা","Ratio, Similarity and Symmetry",266-284,19,4,266 267 268 269,3,5,5,2,3,3,3,PARTIAL
-15,ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য,Area Related Theorems and Constructions,285-293,9,6,285 286 287 288 289 290,5,7,5,4,2,3,3,PARTIAL
+15,ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য,Area Related Theorems and Constructions,285-293,9,9,285 286 287 288 289 290 291 292 293,5,9,8,4,3,11,11,COMPLETE
 16,পরিমিতি,Mensuration,294-325,32,2,294 296,2,4,5,1,2,2,2,PARTIAL
 17,পরিসংখ্যান,Statistics,326-344,19,4,326 328 330 333,4,10,4,0,3,3,3,PARTIAL

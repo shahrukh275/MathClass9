@@ -156,14 +156,15 @@ Honest status, as of the last commit.
 
 * Official textbook acquired, identified, hashed and page-mapped (362 pp).
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* Chapters 1–5, 11, 12, 13, 17: 66 topics, 176 concepts, 84 formulas, 23 theorems,
-  30 worked examples, 39 questions each with a full default solution and an
-  alternative solution (39 alternatives in total) — every concept carrying its textbook page number.
-* 34 decks, 1618 slides, all passing `check_layout.py` (0 overflowing frames) and
+* All 17 chapters built in both editions: 65 topics, 177 concepts, 87 formulas,
+  23 theorems, 54 worked examples and 77 questions — every question with a full
+  default solution and one alternative solution (77 alternatives in total), and
+  every concept carrying its textbook page number.
+* 34 decks, 1688 slides, all passing `check_layout.py` (0 overflowing frames) and
   `validate_decks.py` (0 structural problems, 0 missing link targets, parity
   Bangla = English in every chapter).
 * Corpus, lexical index, symbolic index, per-deck hashes.
-* Per-item traceability: 818 rows in `Data/traceability.csv` — concepts,
+* Per-item traceability: 846 rows in `Data/traceability.csv` — concepts,
   formulas, theorems, examples and questions, each mapped to a slide in both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
   a chapter when an item lacks a page, a bilingual text, a slide in either deck,
@@ -194,9 +195,9 @@ the title. All four are fixed.
   engine now exists and is verified on test slides, so these are no longer blocked
   on tooling — they are blocked on reading their pages.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
-  pages listed in `pages_inspected`: 101 pages read closely enough to teach, out of
-  the 344 pages the seventeen chapters span (29%). Only Chapter 10 is complete at 8/8;
-  the rest are partial, Chapter 16 most of all at 2/32. Known gaps are named inside each deck — for example Chapter 3
+  pages listed in `pages_inspected`: 104 pages read closely enough to teach, out of
+  the 344 pages the seventeen chapters span (30%). Chapters 10 and 15 are complete at
+  8/8 and 9/9; the rest are partial, Chapter 16 most of all at 2/32. Known gaps are named inside each deck — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
   roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the

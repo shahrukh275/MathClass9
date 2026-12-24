@@ -14,12 +14,15 @@
   287,
   288,
   289,
-  290
+  290,
+  291,
+  292,
+  293
  ],
  "coverage": {
   "pages_total": 9,
-  "inspected": 6,
-  "status": "PARTIAL"
+  "inspected": 9,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -186,6 +189,32 @@
    "body": {
     "bn": "সম্পাদ্য ১৪: এমন একটি ত্রিভুজ আঁকতে হবে যা দ্বারা সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল একটি নির্দিষ্ট চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান — কর্ণ BD টেনে △ABD এর সাথে △BDE (CE ∥ DB) যোগ করে △DAE পাওয়া হয়। সম্পাদ্য ১৫: এমন একটি সামান্তরিক আঁকতে হবে যার একটি কোণ দেওয়া আছে এবং যা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি নির্দিষ্ট চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান।",
     "en": "Construction 14: draw a triangle whose area equals a given quadrilateral — join BD and, with CE ∥ DB, replace △BDC by △BDE to get △DAE. Construction 15: draw a parallelogram with a given angle whose area equals a given quadrilateral."
+   }
+  },
+  {
+   "id": "CH15-CON008",
+   "kind": "note",
+   "page": 291,
+   "title": {
+    "bn": "সম্পাদ্য ১৫-এর ধাপ",
+    "en": "The steps of Construction 15"
+   },
+   "body": {
+    "bn": "ABCD চতুর্ভুজক্ষেত্রের সমান ক্ষেত্রফলবিশিষ্ট এবং ∠x এর সমান কোণবিশিষ্ট সামান্তরিক আঁকতে: B, D যোগ করি; C দিয়ে CF ∥ DB টানি যা AB এর বর্ধিতাংশকে F-এ ছেদ করে; AF এর মধ্যবিন্দু G নির্ণয় করি; AG এর A বিন্দুতে ∠x এর সমান ∠GAK আঁকি; G দিয়ে GH ∥ AK এবং D দিয়ে KDH ∥ AG টানি যা AK ও GH কে যথাক্রমে K ও H-এ ছেদ করে। তাহলে AGHK ই উদ্দিষ্ট সামান্তরিক, কারণ AGHK = △DAF = ABCD।",
+    "en": "To draw a parallelogram of given angle ∠x with the area of quadrilateral ABCD: join B, D; draw CF ∥ DB meeting AB produced at F; take the midpoint G of AF; draw ∠GAK = ∠x at A; draw GH ∥ AK and KDH ∥ AG meeting AK and GH at K and H. Then AGHK is the required parallelogram, because AGHK = △DAF = ABCD."
+   }
+  },
+  {
+   "id": "CH15-CON009",
+   "kind": "note",
+   "page": 292,
+   "title": {
+    "bn": "সূক্ষ্ম ও স্থূলকোণী ত্রিভুজে পিথাগোরাসের সম্প্রসারণ",
+    "en": "Pythagoras extended to acute and obtuse triangles"
+   },
+   "body": {
+    "bn": "অনুশীলনীর ১২ ও ১৩ নং প্রশ্নে AD ⊥ BC নিয়ে দেখানো হয়: ∠C স্থূলকোণ হলে AB² = AC² + BC² + 2BC·CD, আর ∠C সূক্ষ্মকোণ হলে AB² = AC² + BC² − 2BC·CD। অর্থাৎ সমকোণ ছাড়া অন্য ক্ষেত্রে অতিরিক্ত ± 2BC·CD পদটি যোগ হয়।",
+    "en": "Exercise questions 12 and 13, with AD ⊥ BC, give: if ∠C is obtuse, AB² = AC² + BC² + 2BC·CD; if ∠C is acute, AB² = AC² + BC² − 2BC·CD. Away from the right angle the extra ± 2BC·CD term appears."
    }
   }
  ],
@@ -1060,6 +1089,45 @@
     "bn": "উপপাদ্য ৩৮ (পৃষ্ঠা ২৮৮)।",
     "en": "Theorem 38 (page 288)."
    }
+  },
+  {
+   "id": "CH15-F005",
+   "page": 292,
+   "label": {
+    "bn": "সূক্ষ্মকোণী ত্রিভুজে সম্প্রসারিত রূপ",
+    "en": "Extended form for an acute angle"
+   },
+   "expr": "AB² = AC² + BC² − 2BC·CD",
+   "note": {
+    "bn": "অনুশীলনী ১৫, প্রশ্ন ১৩ (পৃষ্ঠা ২৯২)।",
+    "en": "Exercise 15, question 13 (page 292)."
+   }
+  },
+  {
+   "id": "CH15-F006",
+   "page": 292,
+   "label": {
+    "bn": "স্থূলকোণী ত্রিভুজে সম্প্রসারিত রূপ",
+    "en": "Extended form for an obtuse angle"
+   },
+   "expr": "AB² = AC² + BC² + 2BC·CD",
+   "note": {
+    "bn": "অনুশীলনী ১৫, প্রশ্ন ১২ (পৃষ্ঠা ২৯২)।",
+    "en": "Exercise 15, question 12 (page 292)."
+   }
+  },
+  {
+   "id": "CH15-F007",
+   "page": 292,
+   "label": {
+    "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল",
+    "en": "Area of a trapezium"
+   },
+   "expr": "ক্ষেত্রফল = ½ × (AB + CD) × উচ্চতা",
+   "note": {
+    "bn": "অনুশীলনী ১৫, প্রশ্ন ৭ (পৃষ্ঠা ২৯২)।",
+    "en": "Exercise 15, question 7 (page 292)."
+   }
   }
  ],
  "examples": [
@@ -1121,6 +1189,38 @@
    "answer": {
     "bn": "△DAE-ই উদ্দিষ্ট ত্রিভুজ (ক্ষেত্রফল ABCD এর সমান)",
     "en": "△DAE is the required triangle"
+   }
+  },
+  {
+   "id": "CH15-EX003",
+   "page": 291,
+   "source": {
+    "bn": "সম্পাদ্য ১৫ (পৃষ্ঠা ২৯০–২৯১)",
+    "en": "Construction 15 (pages 290–291)"
+   },
+   "problem": {
+    "bn": "ABCD একটি চতুর্ভুজক্ষেত্র এবং ∠x একটি নির্দিষ্ট কোণ। এমন একটি সামান্তরিক আঁকতে হবে যার একটি কোণ ∠x এর সমান এবং সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল ABCD এর ক্ষেত্রফলের সমান।",
+    "en": "ABCD is a quadrilateral and ∠x a given angle. Draw a parallelogram with an angle ∠x whose area equals the area of ABCD."
+   },
+   "steps": {
+    "bn": [
+     "B, D যোগ করি; C দিয়ে CF ∥ DB টানি, যা AB এর বর্ধিতাংশকে F-এ ছেদ করে।",
+     "AF এর মধ্যবিন্দু G নির্ণয় করি; AG এর A বিন্দুতে ∠x এর সমান ∠GAK আঁকি।",
+     "G দিয়ে GH ∥ AK এবং D দিয়ে KDH ∥ AG টানি; AK ও GH কে K ও H-এ ছেদ করে।",
+     "প্রমাণ: AGHK সামান্তরিক, ∠GAK = ∠x; △DAF = ABCD (সম্পাদ্য ১৪) এবং AGHK = △DAF।",
+     "∴ AGHK ই উদ্দিষ্ট সামান্তরিক।"
+    ],
+    "en": [
+     "Join B, D; draw CF ∥ DB meeting AB produced at F.",
+     "Take the midpoint G of AF and draw ∠GAK = ∠x at A.",
+     "Draw GH ∥ AK and KDH ∥ AG, meeting AK and GH at K and H.",
+     "Proof: AGHK is a parallelogram with ∠GAK = ∠x; △DAF = ABCD (Construction 14) and AGHK = △DAF.",
+     "∴ AGHK is the required parallelogram."
+    ]
+   },
+   "answer": {
+    "bn": "AGHK — কোণ ∠x এবং ক্ষেত্রফল ABCD এর সমান",
+    "en": "AGHK — angle ∠x and area equal to ABCD"
    }
   }
  ],
@@ -1393,6 +1493,636 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH15-Q0004",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ১ (পৃষ্ঠা ২৯১)",
+     "en": "Exercise 15, question 1 (page 291)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-F004"
+   ],
+   "text": {
+    "bn": "ত্রিভুজের তিনটি বাহুর দৈর্ঘ্য দেওয়া আছে; নিচের কোন ক্ষেত্রে সমকোণী ত্রিভুজ অঙ্কন সম্ভব নয়? ক) ৩,৪,৫ সে.মি. খ) ৬,৮,১০ সে.মি. গ) ৫,৭,৯ সে.মি. ঘ) ৫,১২,১৩ সে.মি.",
+    "en": "Which set of three sides cannot form a right triangle? (a) 3,4,5 cm (b) 6,8,10 cm (c) 5,7,9 cm (d) 5,12,13 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি বাহু-ত্রয়ী",
+     "en": "four triples of sides"
+    },
+    "required": {
+     "bn": "কোনটিতে সমকোণ সম্ভব নয়",
+     "en": "which one cannot be right-angled"
+    },
+    "concept": {
+     "bn": "পিথাগোরাসের বিপরীত: বৃহত্তম বাহুর বর্গ = অপর দুই বাহুর বর্গের সমষ্টি হলে সমকোণী হয়।",
+     "en": "Converse of Pythagoras: a triangle is right-angled exactly when the largest side squared equals the sum of the other two squares."
+    },
+    "formula": {
+     "bn": "c² = a² + b²",
+     "en": "c² = a² + b²"
+    },
+    "steps": {
+     "bn": [
+      "৩² + ৪² = ৯ + ১৬ = ২৫ = ৫² ✓",
+      "৬² + ৮² = ৩৬ + ৬৪ = ১০০ = ১০² ✓",
+      "৫² + ৭² = ২৫ + ৪৯ = ৭৪ ≠ ৮১ = ৯² ✗",
+      "৫² + ১২² = ২৫ + ১৪৪ = ১৬৯ = ১৩² ✓"
+     ],
+     "en": [
+      "9 + 16 = 25 = 5² ✓",
+      "36 + 64 = 100 = 10² ✓",
+      "25 + 49 = 74 ≠ 81 = 9² ✗",
+      "25 + 144 = 169 = 13² ✓"
+     ]
+    },
+    "answer": {
+     "bn": "গ) ৫, ৭, ৯ সে.মি. — এতে সমকোণী ত্রিভুজ অঙ্কন সম্ভব নয়",
+     "en": "(c) 5, 7, 9 cm — no right triangle there"
+    },
+    "check": {
+     "bn": "৯² = ৮১ > ৭৪, তাই কোণটি স্থূলকোণ, সমকোণ নয়",
+     "en": "9² = 81 > 74, so the angle is obtuse, not right"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোসাইন সূত্রে যাচাই (ঐচ্ছিক)",
+      "en": "Alternative: check by the cosine rule (optional)"
+     },
+     "steps": {
+      "bn": [
+       "cos C = (৫² + ৭² − ৯²) ⁄ (২·৫·৭) = (২৫ + ৪৯ − ৮১) ⁄ ৭০ = −৭ ⁄ ৭০ < ০, ∴ C স্থূলকোণ"
+      ],
+      "en": [
+       "cos C = (25 + 49 − 81) ⁄ 70 = −7 ⁄ 70 < 0, so C is obtuse."
+      ]
+     },
+     "answer": {
+      "bn": "গ) ৫, ৭, ৯",
+      "en": "(c) 5, 7, 9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0005",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ২ (পৃষ্ঠা ২৯১)",
+     "en": "Exercise 15, question 2 (page 291)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-CON001",
+    "CH15-TH001"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, ত্রিভুজের যেকোনো মধ্যমা ত্রিভুজক্ষেত্রটিকে সমান ক্ষেত্রফলবিশিষ্ট দুইটি ত্রিভুজক্ষেত্রে বিভক্ত করে।",
+    "en": "Prove that any median of a triangle divides it into two triangles of equal area."
+   },
+   "solution": {
+    "given": {
+     "bn": "△ABC-এ AD মধ্যমা, ∴ BD = DC",
+     "en": "AD is a median of △ABC, so BD = DC"
+    },
+    "required": {
+     "bn": "△ABD = △ADC প্রমাণ",
+     "en": "prove △ABD = △ADC"
+    },
+    "concept": {
+     "bn": "সমান ভূমি ও একই উচ্চতাবিশিষ্ট ত্রিভুজের ক্ষেত্রফল সমান।",
+     "en": "Triangles with equal bases and the same height have equal areas."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা",
+     "en": "area = ½ × base × height"
+    },
+    "steps": {
+     "bn": [
+      "△ABD ও △ADC-এর সাধারণ শীর্ষবিন্দু A, তাই উভয়ের উচ্চতা একই (A থেকে BC-তে লম্ব)।",
+      "ভূমি BD = DC [মধ্যমার সংজ্ঞা]।",
+      "∴ △ABD = ½ × BD × h = ½ × DC × h = △ADC। (প্রমাণিত)"
+     ],
+     "en": [
+      "Both triangles have vertex A, so their heights to BC are the same.",
+      "BD = DC by definition of a median.",
+      "∴ △ABD = ½ × BD × h = ½ × DC × h = △ADC. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "△ABD = △ADC (প্রমাণিত)",
+     "en": "△ABD = △ADC (proved)"
+    },
+    "check": {
+     "bn": "তিন মধ্যমাই ত্রিভুজকে ছয়টি সমান ক্ষেত্রফলের ত্রিভুজে ভাগ করে — এই ফলটির সম্প্রসারণ",
+     "en": "All three medians together split the triangle into six equal areas — the extension of this result"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উপপাদ্য ৩৭-এর ভাষায়",
+      "en": "Alternative: in the language of Theorem 37"
+     },
+     "steps": {
+      "bn": [
+       "সমান ভূমি BD ও DC এবং একই উচ্চতা হওয়ায় এটি উপপাদ্য ৩৭-এর সরল প্রয়োগ।"
+      ],
+      "en": [
+       "Equal bases with one common height makes this a direct application of Theorem 37."
+      ]
+     },
+     "answer": {
+      "bn": "△ABD = △ADC",
+      "en": "△ABD = △ADC"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0006",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ৩ (পৃষ্ঠা ২৯১)",
+     "en": "Exercise 15, question 3 (page 291)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-F004"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, কোনো বর্গক্ষেত্র তার কর্ণের উপর অঙ্কিত বর্গক্ষেত্রের অর্ধেক।",
+    "en": "Prove that a square is half the square drawn on its diagonal."
+   },
+   "solution": {
+    "given": {
+     "bn": "বর্গক্ষেত্রের বাহু a, কর্ণ d",
+     "en": "square of side a, diagonal d"
+    },
+    "required": {
+     "bn": "বর্গক্ষেত্র = ½ × (কর্ণের উপর বর্গ) প্রমাণ",
+     "en": "prove square = ½ square on the diagonal"
+    },
+    "concept": {
+     "bn": "বর্গক্ষেত্রের কর্ণ d = a√2 (পিথাগোরাস), ক্ষেত্রফল = a²।",
+     "en": "The diagonal is d = a√2 by Pythagoras, and the area is a²."
+    },
+    "formula": {
+     "bn": "d² = a² + a² = ২a²",
+     "en": "d² = a² + a² = 2a²"
+    },
+    "steps": {
+     "bn": [
+      "বর্গক্ষেত্রের ক্ষেত্রফল = a²।",
+      "কর্ণের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল = d² = a² + a² = ২a² [পিথাগোরাস]।",
+      "∴ a² = ½ × ২a², অর্থাৎ বর্গক্ষেত্রটি কর্ণের উপর বর্গের অর্ধেক। (প্রমাণিত)"
+     ],
+     "en": [
+      "Area of the square = a².",
+      "Square on the diagonal = d² = a² + a² = 2a² [Pythagoras].",
+      "∴ a² = ½ × 2a². (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "বর্গক্ষেত্রের ক্ষেত্রফল = ½ d² (প্রমাণিত)",
+     "en": "area of the square = ½ d² (proved)"
+    },
+    "check": {
+     "bn": "a = ৩ হলে ৯ = ½ × ১৮ ✓",
+     "en": "with a = 3: 9 = ½ × 18 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই সমকোণী ত্রিভুজে ভাগ",
+      "en": "Alternative: split into two right triangles"
+     },
+     "steps": {
+      "bn": [
+       "কর্ণ বর্গক্ষেত্রটিকে দুইটি সমান সমকোণী ত্রিভুজে ভাগ করে, প্রতিটির ক্ষেত্রফল ½d²।",
+       "আবার মূল বর্গক্ষেত্রও দুইটি এমন ত্রিভুজে ভাগ হয়, যাদের প্রতিটির অতিভুজ a√2 = d, ক্ষেত্রফল ½a²।",
+       "∴ মূল বর্গ = ২ × ½a² = a² = ½d²।"
+      ],
+      "en": [
+       "The diagonal splits the square into two right triangles of area ½a² each.",
+       "The square on the diagonal splits into two triangles of area ½d² each.",
+       "∴ a² = ½d²."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল: ½d²",
+      "en": "the same: ½d²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0007",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ৬ (পৃষ্ঠা ২৯১)",
+     "en": "Exercise 15, question 6 (page 291)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-CON001"
+   ],
+   "text": {
+    "bn": "△ABC এর AB ও AC বাহুর মধ্যবিন্দু যথাক্রমে X ও Y। প্রমাণ কর যে, △AXY এর ক্ষেত্রফল = ¼ △ABC এর ক্ষেত্রফল।",
+    "en": "X and Y are the midpoints of AB and AC in △ABC. Prove that area △AXY = ¼ area △ABC."
+   },
+   "solution": {
+    "given": {
+     "bn": "AX = ½AB, AY = ½AC, ∠A সাধারণ",
+     "en": "AX = ½AB, AY = ½AC, ∠A common"
+    },
+    "required": {
+     "bn": "△AXY = ¼△ABC প্রমাণ",
+     "en": "prove △AXY = ¼ △ABC"
+    },
+    "concept": {
+     "bn": "দুই বাহু ও অন্তর্ভুক্ত কোণ জানা ত্রিভুজের ক্ষেত্রফল = ½ × বাহু × বাহু × sin(কোণ)।",
+     "en": "The area of a triangle from two sides and the included angle is ½ × side × side × sin(angle)."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = ½ · AX · AY · sin A",
+     "en": "area = ½ · AX · AY · sin A"
+    },
+    "steps": {
+     "bn": [
+      "△ABC = ½ · AB · AC · sin A।",
+      "△AXY = ½ · (½AB) · (½AC) · sin A = ¼ [½ · AB · AC · sin A]।",
+      "∴ △AXY = ¼ △ABC। (প্রমাণিত)"
+     ],
+     "en": [
+      "△ABC = ½ · AB · AC · sin A.",
+      "△AXY = ½ · (½AB) · (½AC) · sin A = ¼ [½ · AB · AC · sin A].",
+      "∴ △AXY = ¼ △ABC. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "△AXY = ¼ × △ABC (প্রমাণিত)",
+     "en": "△AXY = ¼ × △ABC (proved)"
+    },
+    "check": {
+     "bn": "AB = AC = ৪, ∠A = ৯০° হলে △ABC = ৮ এবং △AXY = ২ = ৮ ⁄ ৪ ✓",
+     "en": "with AB = AC = 4 and ∠A = 90°: △ABC = 8 and △AXY = 2 = 8 ⁄ 4 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মধ্যবিন্দুর রেখা অর্ধেক ভূমি",
+      "en": "Alternative: the midpoint segment gives half the base"
+     },
+     "steps": {
+      "bn": [
+       "XY ∥ BC এবং XY = ½BC (মধ্যবিন্দু উপপাদ্য); উচ্চতাও অর্ধেক, ∴ ক্ষেত্রফল = ½ × ½ × ½ = ¼।"
+      ],
+      "en": [
+       "XY ∥ BC with XY = ½BC, and the height is halved, so the area is ½ × ½ × ½ = ¼."
+      ]
+     },
+     "answer": {
+      "bn": "¼ △ABC",
+      "en": "¼ △ABC"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0008",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ৮ (পৃষ্ঠা ২৯১)",
+     "en": "Exercise 15, question 8 (page 291)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-TH001",
+    "CH15-CON001"
+   ],
+   "text": {
+    "bn": "সামান্তরিক ABCD এর অভ্যন্তরে P যেকোনো একটি বিন্দু। প্রমাণ কর যে, △PAB এর ক্ষেত্রফল + △PCD এর ক্ষেত্রফল = ½ (সামান্তরিক ABCD এর ক্ষেত্রফল)।",
+    "en": "P is any point inside parallelogram ABCD. Prove that area △PAB + area △PCD = ½ area ABCD."
+   },
+   "solution": {
+    "given": {
+     "bn": "AB ∥ DC, AB = DC; P অভ্যন্তরে",
+     "en": "AB ∥ DC, AB = DC, P inside"
+    },
+    "required": {
+     "bn": "△PAB + △PCD = ½ ABCD প্রমাণ",
+     "en": "prove area △PAB + △PCD = ½ ABCD"
+    },
+    "concept": {
+     "bn": "△PAB এর উচ্চতা h₁ = P থেকে AB এর দূরত্ব, △PCD এর উচ্চতা h₂ = P থেকে DC এর দূরত্ব; h₁ + h₂ = সামান্তরিকের উচ্চতা।",
+     "en": "The heights are P's distances to AB and to DC, and h₁ + h₂ is the height of the parallelogram."
+    },
+    "formula": {
+     "bn": "△PAB + △PCD = ½ AB·h₁ + ½ DC·h₂",
+     "en": "△PAB + △PCD = ½ AB·h₁ + ½ DC·h₂"
+    },
+    "steps": {
+     "bn": [
+      "AB = DC বলে △PAB + △PCD = ½ AB(h₁ + h₂)।",
+      "h₁ + h₂ = সামান্তরিকের উচ্চতা h, এবং সামান্তরিক ABCD = AB × h।",
+      "∴ △PAB + △PCD = ½ AB × h = ½ ABCD। (প্রমাণিত)"
+     ],
+     "en": [
+      "Since AB = DC, the sum is ½ AB(h₁ + h₂).",
+      "h₁ + h₂ is the parallelogram's height h, and ABCD = AB × h.",
+      "∴ the sum is ½ AB × h = ½ ABCD. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "△PAB + △PCD = ½ ABCD (প্রমাণিত)",
+     "en": "△PAB + △PCD = ½ ABCD (proved)"
+    },
+    "check": {
+     "bn": "AB = ৮, h = ৬ হলে ABCD = ৪৮; P কেন্দ্রে হলে প্রতিটি ১২, যোগফল ২৪ = ৪৮ ⁄ ২ ✓",
+     "en": "AB = 8, h = 6 gives ABCD = 48; at the centre each is 12 and the sum is 24 = 48 ⁄ 2 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই সামান্তরিকের যোগ",
+      "en": "Alternative: two parallelograms"
+     },
+     "steps": {
+      "bn": [
+       "P দিয়ে AB এর সমান্তরাল রেখা টানলে সামান্তরিকটি দুই ভাগে ভাগ হয়; প্রতিটি ভাগের অর্ধেকই সংশ্লিষ্ট ত্রিভুজ।"
+      ],
+      "en": [
+       "A line through P parallel to AB splits the parallelogram; each half contributes its triangle."
+      ]
+     },
+     "answer": {
+      "bn": "½ ABCD",
+      "en": "½ ABCD"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0009",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ১০ (পৃষ্ঠা ২৯২)",
+     "en": "Exercise 15, question 10 (page 292)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-F004"
+   ],
+   "text": {
+    "bn": "ABC ত্রিভুজের ∠A = এক সমকোণ। D, AC এর উপরস্থ একটি বিন্দু। প্রমাণ কর যে, BC² + AD² = BD² + AC²।",
+    "en": "In △ABC, ∠A = 90° and D lies on AC. Prove that BC² + AD² = BD² + AC²."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠A = ৯০°, D ∈ AC",
+     "en": "∠A = 90°, D on AC"
+    },
+    "required": {
+     "bn": "BC² + AD² = BD² + AC² প্রমাণ",
+     "en": "prove the identity"
+    },
+    "concept": {
+     "bn": "∠A সমকোণ বলে △ABC ও △ABD উভয়ই A-তে সমকোণী; দুইটিতেই পিথাগোরাস প্রয়োগ করা যায়।",
+     "en": "∠A is right, so both △ABC and △ABD are right-angled at A and Pythagoras applies to each."
+    },
+    "formula": {
+     "bn": "BC² = AB² + AC², BD² = AB² + AD²",
+     "en": "BC² = AB² + AC², BD² = AB² + AD²"
+    },
+    "steps": {
+     "bn": [
+      "△ABC: BC² = AB² + AC² …… (১)",
+      "△ABD: BD² = AB² + AD² …… (২)",
+      "(১) থেকে BC² + AD² = AB² + AC² + AD²; (২) থেকে BD² + AC² = AB² + AD² + AC²।",
+      "∴ BC² + AD² = BD² + AC²। (প্রমাণিত)"
+     ],
+     "en": [
+      "△ABC: BC² = AB² + AC² …… (1)",
+      "△ABD: BD² = AB² + AD² …… (2)",
+      "From (1), BC² + AD² = AB² + AC² + AD²; from (2), BD² + AC² = the same.",
+      "∴ BC² + AD² = BD² + AC². (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "উভয় পক্ষ AB² + AC² + AD² — প্রমাণিত",
+     "en": "both sides equal AB² + AC² + AD² (proved)"
+    },
+    "check": {
+     "bn": "AB = ৩, AC = ৪, AD = ২ হলে: ২৫ + ৪ = ২৯ এবং ১৩ + ১৬ = ২৯ ✓",
+     "en": "AB = 3, AC = 4, AD = 2: 25 + 4 = 29 and 13 + 16 = 29 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই সমীকরণ বিয়োগ",
+      "en": "Alternative: subtract the two equations"
+     },
+     "steps": {
+      "bn": [
+       "(১) − (২): BC² − BD² = AC² − AD², যা সাজালেই BC² + AD² = BD² + AC²।"
+      ],
+      "en": [
+       "(1) − (2) gives BC² − BD² = AC² − AD², which rearranges to the claim."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল",
+      "en": "the same result"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0010",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৫, প্রশ্ন ১৩ (পৃষ্ঠা ২৯২)",
+     "en": "Exercise 15, question 13 (page 292)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-CON009",
+    "CH15-F005"
+   ],
+   "text": {
+    "bn": "△ABC এর ∠C সূক্ষ্মকোণ। AD, BC এর উপর লম্ব। দেখাও যে, AB² = AC² + BC² − 2BC·CD।",
+    "en": "∠C of △ABC is acute and AD ⊥ BC. Show that AB² = AC² + BC² − 2BC·CD."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠C সূক্ষ্ম, AD ⊥ BC, D ∈ BC",
+     "en": "∠C acute, AD ⊥ BC, D on BC"
+    },
+    "required": {
+     "bn": "AB² = AC² + BC² − 2BC·CD প্রমাণ",
+     "en": "prove the extended identity"
+    },
+    "concept": {
+     "bn": "CD = BC − BD; দুটি সমকোণী ত্রিভুজ △ACD ও △ABD-এ পিথাগোরাস প্রয়োগ করে মেলানো হয়।",
+     "en": "CD = BC − BD; combine Pythagoras in the right triangles △ACD and △ABD."
+    },
+    "formula": {
+     "bn": "AC² = AD² + CD², AB² = AD² + BD²",
+     "en": "AC² = AD² + CD², AB² = AD² + BD²"
+    },
+    "steps": {
+     "bn": [
+      "△ACD: AC² = AD² + CD² …… (১)",
+      "△ABD: AB² = AD² + BD², এবং BD = BC − CD …… (২)",
+      "(২) ⇒ AB² = AD² + (BC − CD)² = AD² + BC² − 2BC·CD + CD²।",
+      "AD² + CD² = AC² বসালে: AB² = AC² + BC² − 2BC·CD। (প্রমাণিত)"
+     ],
+     "en": [
+      "△ACD: AC² = AD² + CD² …… (1)",
+      "△ABD: AB² = AD² + BD² with BD = BC − CD …… (2)",
+      "(2) ⇒ AB² = AD² + BC² − 2BC·CD + CD².",
+      "Substituting AD² + CD² = AC² gives AB² = AC² + BC² − 2BC·CD. (Proved)"
+     ]
+    },
+    "answer": {
+     "bn": "AB² = AC² + BC² − 2BC·CD (প্রমাণিত)",
+     "en": "AB² = AC² + BC² − 2BC·CD (proved)"
+    },
+    "check": {
+     "bn": "সমকোণ হলে CD = ০ এবং সূত্রটি পিথাগোরাসে পরিণত হয় ✓",
+     "en": "When ∠C is right, CD = 0 and the identity reduces to Pythagoras ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: AC² − CD² থেকে শুরু",
+      "en": "Alternative: start from AC² − CD²"
+     },
+     "steps": {
+      "bn": [
+       "AD² = AC² − CD²; এটিকে AB² = AD² + BD²-এ বসিয়ে একই ফল পাওয়া যায়।"
+      ],
+      "en": [
+       "AD² = AC² − CD², substituted into AB² = AD² + BD², gives the same result."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল",
+      "en": "the same result"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0011",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১ ও ২ (পৃষ্ঠা ২৯২)",
+     "en": "Model questions, MCQ 1 and 2 (page 292)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-F004",
+    "CH15-CON001"
+   ],
+   "text": {
+    "bn": "১. একটি সমকোণী ত্রিভুজের দুইটি বাহু ১২ ও ১৩ সে.মি.। অপর বাহুর দৈর্ঘ্য কত হলে ত্রিভুজটি আঁকা সম্ভব? ২. সমতলীয় জ্যামিতিতে (i) প্রত্যেক সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট ক্ষেত্রফল রয়েছে (ii) দুইটি ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান হলেই ত্রিভুজ দুইটি সর্বসম (iii) দুইটি ত্রিভুজ সর্বসম হলে এদের ক্ষেত্রফল সমান — কোনটি সঠিক?",
+    "en": "1. Two sides of a right triangle are 12 and 13 cm; what third side makes it drawable? 2. In plane geometry: (i) every bounded region has a definite area, (ii) equal-area triangles are congruent, (iii) congruent triangles have equal area — which are correct?"
+   },
+   "solution": {
+    "given": {
+     "bn": "১. বাহু ১২ ও ১৩; ২. তিনটি বিবৃতি",
+     "en": "1. sides 12, 13; 2. three statements"
+    },
+    "required": {
+     "bn": "১. তৃতীয় বাহু; ২. সঠিক বিবৃতি",
+     "en": "1. the third side; 2. the correct statements"
+    },
+    "concept": {
+     "bn": "১. ১৩ অতিভুজ হলে তৃতীয় বাহু √(১৩² − ১২²); ২. ক্ষেত্রফল সমান হলেও সর্বসমতা আবশ্যক নয়।",
+     "en": "1. With 13 as hypotenuse the third side is √(13² − 12²); 2. equal area does not imply congruence."
+    },
+    "formula": {
+     "bn": "√(১৩² − ১২²)",
+     "en": "√(13² − 12²)"
+    },
+    "steps": {
+     "bn": [
+      "১. √(১৬৯ − ১৪৪) = √২৫ = ৫ সে.মি. — উত্তর (ঘ) ৫।",
+      "২. (i) সত্য — সীমাবদ্ধ ক্ষেত্রের ক্ষেত্রফল নির্দিষ্ট; (ii) মিথ্যা — সমান ক্ষেত্রফলে সর্বসম হয় না; (iii) সত্য — সর্বসম ত্রিভুজের ক্ষেত্রফল সমান।",
+      "∴ উত্তর (খ) i ও iii।"
+     ],
+     "en": [
+      "1. √(169 − 144) = 5 cm — answer (d) 5.",
+      "2. (i) true; (ii) false — equal area does not make triangles congruent; (iii) true.",
+      "∴ answer (b) i and iii."
+     ]
+    },
+    "answer": {
+     "bn": "১. ৫ সে.মি. (ঘ); ২. i ও iii (খ)",
+     "en": "1. 5 cm (d); 2. i and iii (b)"
+    },
+    "check": {
+     "bn": "৫² + ১২² = ১৬৯ = ১৩² ✓",
+     "en": "5² + 12² = 169 = 13² ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৫-১২-১৩ ত্রিভুজটি মনে রাখা",
+      "en": "Alternative: recognise the 5-12-13 triple"
+     },
+     "steps": {
+      "bn": [
+       "১২ ও ১৩ বাহু মানেই ৫-১২-১৩ ত্রয়ী, ∴ তৃতীয় বাহু ৫।"
+      ],
+      "en": [
+       "Sides 12 and 13 point to the 5-12-13 triple, so the third side is 5."
+      ]
+     },
+     "answer": {
+      "bn": "৫ সে.মি.",
+      "en": "5 cm"
+     }
+    }
+   ]
   }
  ],
  "mistakes": {
@@ -1418,7 +2148,9 @@
    "ত্রিভুজ ও সামান্তরিক একই ভূমি ও সমান্তরালে থাকলে ত্রিভুজের ক্ষেত্রফল সামান্তরিকের অর্ধেক।",
    "সম্পাদ্য ১৩: ভূমির মধ্যবিন্দু নিয়ে ∠x এর সমান কোণে সামান্তরিক আঁকলে তা ত্রিভুজের সমান ক্ষেত্রফলবিশিষ্ট হয়।",
    "উপপাদ্য ৩৮ (পিথাগোরাস): সমকোণী ত্রিভুজে অতিভুজ² = অপর দুই বাহুর বর্গের সমষ্টি।",
-   "সম্পাদ্য ১৪: চতুর্ভুজের সমান ক্ষেত্রফলের ত্রিভুজ আঁকতে কর্ণের সমান্তরাল রেখা টানা হয়।"
+   "সম্পাদ্য ১৪: চতুর্ভুজের সমান ক্ষেত্রফলের ত্রিভুজ আঁকতে কর্ণের সমান্তরাল রেখা টানা হয়।",
+   "সম্পাদ্য ১৫: চতুর্ভুজের সমান ক্ষেত্রফলে প্রদত্ত কোণের সামান্তরিক আঁকা যায় — AF এর মধ্যবিন্দুই মূল কৌশল।",
+   "সূক্ষ্মকোণে AB² = AC² + BC² − 2BC·CD, স্থূলকোণে AB² = AC² + BC² + 2BC·CD।"
   ],
   "en": [
    "Area is measured against a unit square; rectangle ab, square a².",
@@ -1428,11 +2160,13 @@
    "A triangle on the same base and parallels as a parallelogram has half its area.",
    "Construction 13: taking the midpoint of the base and the angle ∠x gives a parallelogram equal in area to the triangle.",
    "Theorem 38 (Pythagoras): in a right triangle, hypotenuse² = sum of the squares on the other two sides.",
-   "Construction 14: to draw a triangle equal in area to a quadrilateral, draw a line parallel to the diagonal."
+   "Construction 14: to draw a triangle equal in area to a quadrilateral, draw a line parallel to the diagonal.",
+   "Construction 15 turns a quadrilateral into a parallelogram of given angle; the midpoint of AF is the key step.",
+   "For an acute angle AB² = AC² + BC² − 2BC·CD; for an obtuse angle the sign is +."
   ]
  },
  "exercises": {
-  "bn": "অনুশীলনী ১৫ (পৃষ্ঠা ২৯০–২৯৩) — এই ডেকে এখনো যুক্ত হয়নি। এছাড়া উপপাদ্য ৩৮, ৩৯ ও ৪০ (পিথাগোরাসের উপপাদ্য, পৃষ্ঠা ২৮৭–২৮৯) এবং সম্পাদ্য ১২, ১৪ এখনো যুক্ত হয়নি।",
-  "en": "Exercise 15 (pages 290–293) is not yet included, and neither are Theorems 38, 39 and 40 (Pythagoras, pages 287–289) or Constructions 12 and 14."
+  "bn": "অনুশীলনী ১৫ (পৃষ্ঠা ২৯১–২৯২) সম্পূর্ণ তালিকা: ১. কোন বাহু-ত্রয়ীতে সমকোণী ত্রিভুজ সম্ভব নয়; ২. মধ্যমা ত্রিভুজকে সমান দুই ভাগে ভাগ করে; ৩. বর্গক্ষেত্র কর্ণের উপর বর্গের অর্ধেক; ৪. সামান্তরিকের কর্ণ দুইটি চারটি সমান ত্রিভুজে ভাগ করে; ৫. একই ভূমিতে সামান্তরিক ও আয়তক্ষেত্রের পরিসীমা; ৬. মধ্যবিন্দু X, Y হলে △AXY = ¼△ABC; ৭. ট্রাপিজিয়ামের ক্ষেত্রফল; ৮. সামান্তরিকের অভ্যন্তরে P হলে △PAB + △PCD = ½ABCD; ৯. DE ∥ BC হলে △DBC = △EBC; ১০. ∠A সমকোণে BC² + AD² = BD² + AC²; ১১. সমবাহু ত্রিভুজে PB² + PC² = 2PA²; ১২. স্থূলকোণে AB² = AC² + BC² + 2BC·CD; ১৩. সূক্ষ্মকোণে AB² = AC² + BC² − 2BC·CD; ১৪. সম্পাদ্য (∠BAD আঁকা, △AED, APML)। এই ডেকে সমাধানসহ: ১, ২, ৩, ৬, ৮, ১০, ১৩ এবং নমুনা ১–২। ৪, ৫, ৭, ৯, ১১, ১২ ও ১৪ এখনো যুক্ত হয়নি; ১১ নং প্রশ্নের বিবৃতিটি পৃষ্ঠার ছবি থেকে নিশ্চিতভাবে পাঠ করা যায়নি, তাই অনুমান না করে বাদ দেওয়া হয়েছে।",
+  "en": "Exercise 15 (pages 291–292) in full: 1 which triple cannot be right-angled; 2 a median halves the area; 3 a square is half the square on its diagonal; 4 the diagonals of a parallelogram make four equal triangles; 5 perimeter of parallelogram vs rectangle on the same base; 6 with midpoints X, Y, △AXY = ¼△ABC; 7 area of a trapezium; 8 with P inside, △PAB + △PCD = ½ABCD; 9 DE ∥ BC gives △DBC = △EBC; 10 with ∠A right, BC² + AD² = BD² + AC²; 11 equilateral triangle, PB² + PC² = 2PA²; 12 obtuse case; 13 acute case; 14 construction (∠BAD, △AED, APML). Solved here: 1, 2, 3, 6, 8, 10, 13 and model 1–2. Questions 4, 5, 7, 9, 11, 12 and 14 are not included; question 11's statement could not be read with certainty from the page image, so it was left out rather than guessed."
  }
 }

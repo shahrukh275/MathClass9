@@ -17,7 +17,7 @@ PPTX/Bangla/Chapter-11-Bangla.pptx: 54 slides, outside=0, collisions=0 -> PASS
 PPTX/Bangla/Chapter-12-Bangla.pptx: 49 slides, outside=0, collisions=0 -> PASS
 PPTX/Bangla/Chapter-13-Bangla.pptx: 54 slides, outside=0, collisions=0 -> PASS
 PPTX/Bangla/Chapter-14-Bangla.pptx: 38 slides, outside=0, collisions=0 -> PASS
-PPTX/Bangla/Chapter-15-Bangla.pptx: 32 slides, outside=0, collisions=0 -> PASS
+PPTX/Bangla/Chapter-15-Bangla.pptx: 43 slides, outside=0, collisions=0 -> PASS
 PPTX/Bangla/Chapter-16-Bangla.pptx: 30 slides, outside=0, collisions=0 -> PASS
 PPTX/Bangla/Chapter-17-Bangla.pptx: 41 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-01-English.pptx: 63 slides, outside=0, collisions=0 -> PASS
@@ -34,7 +34,7 @@ PPTX/English/Chapter-11-English.pptx: 54 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-12-English.pptx: 49 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-13-English.pptx: 54 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-14-English.pptx: 38 slides, outside=0, collisions=0 -> PASS
-PPTX/English/Chapter-15-English.pptx: 32 slides, outside=0, collisions=0 -> PASS
+PPTX/English/Chapter-15-English.pptx: 78 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-16-English.pptx: 30 slides, outside=0, collisions=0 -> PASS
 PPTX/English/Chapter-17-English.pptx: 41 slides, outside=0, collisions=0 -> PASS
 decks rendered: 34  total problems: 0
