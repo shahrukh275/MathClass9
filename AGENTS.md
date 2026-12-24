@@ -162,4 +162,7 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   call can come back as malformed JSON; write the chapter in two files
   (`chNN_a.py` concepts/formulas, `chNN_b.py` examples/questions/summary) and
   assemble from the second.
-* **Complete chapters now:** 4, 7, 8, 10, 13, 15, 16, 17 (201/344 pages).
+* **Complete chapters now:** 4, 5, 7, 8, 10, 13, 15, 16, 17 (212/344 pages).
+* **The chapter-5 deck has no quadratic formula**, because the book does not
+  derive one in pp. 93-110: it solves quadratics by factorising, by substitution
+  and by checking roots. Do not add a formula the textbook never states.

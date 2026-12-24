@@ -76,22 +76,19 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 05 — এক চলকবিশিষ্ট সমীকরণ / Equations in One Variable
 
-* Textbook pages: 93–110 (18 pages), pages actually read: 7 (39%)
+* Textbook pages: 93–110 (18 pages), pages actually read: 18 (100%)
 
-* Items: 9         Concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 14         Concepts, 8 formulas, 0 theorems, 8 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 93, 94, 95, 97, 99, 100, 106, 107, 108, 109, 110
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH05-T01 (এক চলকবিশিষ্ট সরল সমীকরণ) has no concept carrying its own id prefix
-* note: CH05-T02 (সমস্যা সমাধানে সরল সমীকরণ) has no concept carrying its own id prefix
-* note: CH05-T03 (এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ ও সমাধান) has no concept carrying its own id prefix
-* note: CH05-T04 (দ্বিঘাত সমীকরণের ব্যবহার) has no concept carrying its own id prefix
+* note: CH05-T02 (একঘাত সমীকরণের সমাধান) has no concept carrying its own id prefix
+* note: CH05-T03 (বাস্তব সমস্যায় একঘাত সমীকরণ) has no concept carrying its own id prefix
+* note: CH05-T04 (দ্বিঘাত সমীকরণ ও প্রয়োগ) has no concept carrying its own id prefix
 
 ### Chapter 06 — রেখা, কোণ ও ত্রিভুজ / Lines, Angles and Triangles
 

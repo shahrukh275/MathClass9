@@ -1,4 +1,4 @@
-# Status after the chapter 4, 7, 8, 13, 16 and 17 wave — 2026-12-24
+# Status after the 4/5/7/8/13/16/17 wave — 2026-12-24
 
 This report replaces the blocking claims in `Current-Status-2026-12-24.md` for
 the parts this session actually unblocked. Where the two disagree, this file was
@@ -10,9 +10,9 @@ measured later in the same day and is the one to trust.
    resolved and served both files here: Bangla 106,241,164 bytes / 362 pages,
    English 75,544,812 bytes / 390 pages, both without a text layer. Chapters 8,
    16 and 17 were then read page by page from rendered images.
-2. **Six chapters were rebuilt from the textbook**: 4 (pp. 75–92), 7
-   (pp. 136–151), 8 (pp. 152–173), 13 (pp. 249–265), 16 (pp. 294–325) and 17
-   (pp. 326–344). Each now has every page
+2. **Seven chapters were rebuilt from the textbook**: 4 (pp. 75–92), 5
+   (pp. 93–110), 7 (pp. 136–151), 8 (pp. 152–173), 13 (pp. 249–265),
+   16 (pp. 294–325) and 17 (pp. 326–344). Each now has every page
    of its extent recorded, bilingual concepts, theorems or constructions,
    worked examples, school questions and solutions.
 3. **Validation now runs here**, not "blocked": `python-pptx`, `PyMuPDF`,
@@ -28,8 +28,8 @@ measured later in the same day and is the one to trust.
 | Measure | Value | Status |
 |---|---:|---|
 | Chapter extents in inventory | 17 chapters, pp. 1–344 | PASS |
-| Pages recorded as read | 201 / 344 (58.4%) | FAIL (gate is 344/344) |
-| Chapters with the full extent read | 8 / 17 (4, 7, 8, 10, 13, 15, 16, 17) | FAIL |
+| Pages recorded as read | 212 / 344 (61.6%) | FAIL (gate is 344/344) |
+| Chapters with the full extent read | 9 / 17 (4, 5, 7, 8, 10, 13, 15, 16, 17) | FAIL |
 | Topics | 71 | PASS |
 | Concept records | 214 | measured |
 | Concept kinds | 91 definition, 38 formula, 24 note, 18 rule, 16 property, 15 method, 5 construction, 3 derivation, 1 each classification / theorem / theorem note / example | measured |
@@ -47,6 +47,7 @@ chapters:
 
 ```
 CH04: 16 concepts, 18/18 pages (100%), traceability PASS, completeness PASS
+CH05: 14 concepts, 18/18 pages (100%), traceability PASS, completeness PASS
 CH07: 12 concepts, 16/16 pages (100%), traceability PASS, completeness PASS
 CH08: 18 concepts, 22/22 pages (100%), traceability PASS, completeness PASS
 CH13: 13 concepts, 17/17 pages (100%), traceability PASS, completeness PASS
@@ -61,6 +62,7 @@ the project.
 | Chapter | Pages read / extent | Completeness |
 |---|---:|---|
 | 04 | 18 / 18 | PASS |
+| 05 | 18 / 18 | PASS |
 | 07 | 16 / 16 | PASS |
 | 08 | 22 / 22 | PASS |
 | 13 | 17 / 17 | PASS |
@@ -68,13 +70,13 @@ the project.
 | 15 | 9 / 9 | PASS |
 | 16 | 32 / 32 | PASS |
 | 17 | 19 / 19 | PASS |
-| 01–03, 05, 06, 09, 11, 12, 14 | partial | FAIL |
+| 01–03, 06, 09, 11, 12, 14 | partial | FAIL |
 
 ## Structure and links
 
 | Check | Result |
 |---|---|
-| Canonical decks | 34 (17 Bangla + 17 English), 2,064 slides |
+| Canonical decks | 34 (17 Bangla + 17 English), 2,100 slides |
 | Duplicate decks / naming problems | 0 / 0 |
 | Overflowing text frames (`check_layout.py`) | 0 |
 | Structural problems and bn/en parity (`validate_decks.py`) | 0 |
@@ -90,7 +92,7 @@ edition, and no report here claims otherwise.
 
 ## Not done
 
-* Nine chapters still have partial page coverage.
+* Eight chapters still have partial page coverage.
 * No historical SSC board question has been authenticated: the RS Academy PDF
   downloads but has not been imported, and the four archive sites were not read
   in full.
