@@ -381,12 +381,16 @@ With this, all 17 chapters of the textbook exist as decks in both languages. Tha
 structural milestone, not a coverage milestone: 13 of the 17 decks are partial and the
 concept audit fails all 17, which is the honest state.
 
-Chapter-by-chapter coverage after this wave (pages inspected / chapter pages):
-1 (2/20), 2 (2/22), 3 (4/32), 4 (2/18), 5 (6/18), 6 (8/25), 7 (6/16), 8 (4/22),
-9 (5/23), 10 (4/8), 11 (4/19), 12 (5/25), 13 (6/17), 14 (4/19), 15 (4/9), 16 (2/32),
-17 (5/19). Total 83 page readings out of 344 textbook pages.
+Chapter-by-chapter coverage, printed from the chapter JSON files (pages
+inspected / chapter pages):
+1 (8/20) 2 (9/22) 3 (7/32) 4 (5/18) 5 (7/18) 6 (8/25) 7 (6/16) 8 (4/22) 9 (5/23)
+10 (8/8) 11 (6/19) 12 (6/25) 13 (6/17) 14 (4/19) 15 (6/9) 16 (2/32) 17 (4/19).
+Total 101 of 344 pages = 29%.
 
-
+Correction: prose paragraphs in this report used to carry a hand-written coverage
+list, and adding those numbers by hand gave wrong totals — 73, and before that 83,
+against a true 101, because several chapters had been undercounted. The numbers
+above are now printed from the data, and they are the ones the final report uses.
 ## Eleventh build wave — chapter 10 completed (first chapter to PASS the audit)
 
 Chapter 10 now covers all 8 pages: 197, 198, 199, 200, 201, 202, 203 and 204. It grew

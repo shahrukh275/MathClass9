@@ -194,8 +194,9 @@ the title. All four are fixed.
   engine now exists and is verified on test slides, so these are no longer blocked
   on tooling — they are blocked on reading their pages.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
-  pages listed in `pages_inspected`: 58 pages read closely enough to teach, out of
-  the 190 pages those seventeen chapters span (the whole book has 344 body pages). Known gaps are named inside each deck — for example Chapter 3
+  pages listed in `pages_inspected`: 101 pages read closely enough to teach, out of
+  the 344 pages the seventeen chapters span (29%). Only Chapter 10 is complete at 8/8;
+  the rest are partial, Chapter 16 most of all at 2/32. Known gaps are named inside each deck — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
   roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the

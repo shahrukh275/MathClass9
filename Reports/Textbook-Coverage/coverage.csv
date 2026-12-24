@@ -4,3 +4,15 @@ chapter,title_bn,title_en,book_pages,pages_total,pages_inspected,inspected_list,
 3,বীজগাণিতিক রাশি,Algebraic Expressions,43-74,32,7,43 44 45 46 47 51 53,4,12,6,1,4,4,4,PARTIAL
 4,সূচক ও লগারিদম,Exponents and Logarithms,75-92,18,5,76 77 80 82 83,3,13,4,1,2,4,4,PARTIAL
 5,এক চলকবিশিষ্ট সমীকরণ,Equations in One Variable,93-110,18,7,96 98 101 102 103 104 105,4,9,4,1,4,4,4,PARTIAL
+6,"রেখা, কোণ ও ত্রিভুজ","Lines, Angles and Triangles",111-135,25,8,111 113 115 117 119 121 123 125,4,13,5,2,2,3,3,PARTIAL
+7,ব্যবহারিক জ্যামিতি,Practical Geometry,136-151,16,6,136 138 139 141 143 150,3,7,3,3,2,3,3,PARTIAL
+8,বৃত্ত,Circle,152-173,22,4,152 153 154 158,3,7,4,3,2,3,3,PARTIAL
+9,ত্রিকোণমিতিক অনুপাত,Trigonometric Ratios,174-196,23,5,174 175 177 178 180,4,7,6,1,3,3,3,PARTIAL
+10,দূরত্ব ও উচ্চতা,Distance and Elevation,197-204,8,8,197 198 199 200 201 202 203 204,5,7,5,0,7,10,10,COMPLETE
+11,বীজগাণিতিক অনুপাত ও সমানুপাত,Algebraic Ratio and Proportion,205-223,19,6,205 206 207 210 213 215,4,13,8,2,2,5,5,PARTIAL
+12,দুই চলকবিশিষ্ট সরল সহসমীকরণ,Simple Simultaneous Equations in Two Variables,224-248,25,6,224 225 227 230 233 236,4,10,4,0,3,5,5,PARTIAL
+13,সসীম ধারা,Finite Series,249-265,17,6,249 251 253 258 259 261,4,12,9,0,4,5,5,PARTIAL
+14,"অনুপাত, সদৃশতা ও প্রতিসমতা","Ratio, Similarity and Symmetry",266-284,19,4,266 267 268 269,3,5,5,2,3,3,3,PARTIAL
+15,ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য,Area Related Theorems and Constructions,285-293,9,6,285 286 287 288 289 290,5,7,5,4,2,3,3,PARTIAL
+16,পরিমিতি,Mensuration,294-325,32,2,294 296,2,4,5,1,2,2,2,PARTIAL
+17,পরিসংখ্যান,Statistics,326-344,19,4,326 328 330 333,4,10,4,0,3,3,3,PARTIAL
