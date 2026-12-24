@@ -225,3 +225,24 @@ Two validator bugs surfaced while drawing these and were fixed, not worked aroun
   touch along a shallow band are no longer counted.
 
 Both decks pass: 46 pages rendered, no text off-page, no collisions.
+
+
+## Fourth build wave — chapter 7 (practical geometry)
+
+Chapter 7, *ব্যবহারিক জ্যামিতি / Practical Geometry*, built in both editions: 39
+slides each, parity PASS. Pages read: 136, 138, 139, 141, 143, 150 (6 of 16).
+Content: 7 concepts, 3 constructions (base + base angle + sum of the other sides;
+the difference variant; a square from its perimeter) each with steps and proof,
+3 formulas, 2 worked examples, 3 questions with alternatives.
+
+The construction figures are computed, not sketched. For Construction 1 the
+perpendicular bisector of CD, the point A on BF and the point R were solved so that
+AC = AD actually holds in the drawing; the first attempt drew BF as a stray
+horizontal segment and was wrong, which the render caught. For Construction 2 the
+points B, C, D, A, E were placed from one angle and one length so that AD = AC.
+
+The theorem slide now takes an optional `kicker`, so a construction is headed
+"অঙ্কন ও প্রমাণ / Construction and proof" instead of "প্রমাণ".
+
+Coverage caveat recorded in the deck itself: pages 144–149 (trapezium and the
+remaining সম্পাদ্য) are not included yet.

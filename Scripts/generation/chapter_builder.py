@@ -359,8 +359,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         slide_map["sections"].setdefault("theorems", []).append(d.n)
         slide_map.setdefault("theorems", {})[th["id"]] = d.n
         head = L(th.get("title") or th.get("number") or {"bn": "", "en": ""}, lang)
-        d.header(s, f"{t['proof']} · {head}" if head else t["proof"], head or t["proof"],
-                 accent=T.AMBER)
+        kick = L(th["kicker"], lang) if th.get("kicker") else t["proof"]
+        d.header(s, f"{kick} · {head}" if head else kick, head or kick, accent=T.AMBER)
         d.page_badge(s, th["page"])
         d.card(s, 0.6, 1.52, 12.15, 1.02, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
         tf = textbox(s, 0.85, 1.6, 11.6, 0.26)

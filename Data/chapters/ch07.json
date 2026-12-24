@@ -1,0 +1,1131 @@
+{
+ "chapter": 7,
+ "title": {
+  "bn": "ব্যবহারিক জ্যামিতি",
+  "en": "Practical Geometry"
+ },
+ "book_pages": [
+  136,
+  151
+ ],
+ "pages_inspected": [
+  136,
+  138,
+  139,
+  141,
+  143,
+  150
+ ],
+ "coverage": {
+  "pages_total": 16,
+  "inspected": 6,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH07-T01",
+   "bn": "ত্রিভুজ অঙ্কন",
+   "en": "Constructing a triangle",
+   "pages": [
+    136,
+    141
+   ]
+  },
+  {
+   "id": "CH07-T02",
+   "bn": "চতুর্ভুজ ও বর্গক্ষেত্র অঙ্কন",
+   "en": "Constructing quadrilaterals and squares",
+   "pages": [
+    143,
+    143
+   ]
+  },
+  {
+   "id": "CH07-T03",
+   "bn": "অনুশীলনী ৭.১",
+   "en": "Exercise 7.1",
+   "pages": [
+    143,
+    151
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "চিত্রের সাহায্যে ত্রিভুজ ও চতুর্ভুজ ব্যাখ্যা করতে পারবে।",
+   "প্রদত্ত উপাত্ত ব্যবহার করে ত্রিভুজ অঙ্কন করতে পারবে।",
+   "প্রদত্ত উপাত্ত ব্যবহার করে চতুর্ভুজ, সামান্তরিক, ট্রাপিজিয়াম অঙ্কন করতে পারবে।"
+  ],
+  "en": [
+   "Explain triangles and quadrilaterals with the help of figures.",
+   "Construct a triangle from given data.",
+   "Construct a quadrilateral, a parallelogram and a trapezium from given data."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "স্কেল ও পেনসিল কম্পাসের ব্যবহার (ষষ্ঠ–অষ্টম শ্রেণি)।",
+   "কোণ আঁকা ও কোণ সমদ্বিখণ্ডিত করা।",
+   "ত্রিভুজের সর্বসমতার শর্ত (বাহু-বাহু-বাহু, বাহু-কোণ-বাহু)।"
+  ],
+  "en": [
+   "Using a ruler, a pencil and a pair of compasses (Classes 6–8).",
+   "Drawing an angle and bisecting an angle.",
+   "Congruence conditions for triangles (SSS, SAS)."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH07-CON001",
+   "kind": "note",
+   "page": 136,
+   "title": {
+    "bn": "ব্যবহারিক জ্যামিতি কী কাজে লাগে",
+    "en": "What practical geometry is for"
+   },
+   "body": {
+    "bn": "পূর্বের শ্রেণিতে জ্যামিতিক বিভিন্ন উপপাদ্য প্রমাণে ও অনুশীলনীতে চিত্র অঙ্কনের প্রয়োজন ছিল। কিন্তু কখনো কখনো জ্যামিতিক চিত্র সুক্ষ্মভাবে অঙ্কনের প্রয়োজন হয় — যেমন একজন স্থপতি যখন কোনো বাড়ির নকশা করেন, বা প্রকৌশলী যখন যন্ত্রের বিভিন্ন অংশের চিত্র আঁকেন। এ ধরনের জ্যামিতিক অঙ্কনে শুধু স্কেল ও পেন্সিল কম্পাসের সাহায্য নেওয়া হয়; অন্য কোনো যন্ত্র ব্যবহার করা হয় না।",
+    "en": "Earlier classes needed figures for proving theorems and for exercises. Sometimes a figure must be drawn exactly — an architect drawing a house plan, an engineer drawing machine parts. Such constructions use only a ruler, a pencil and compasses; no other instrument is allowed."
+   }
+  },
+  {
+   "id": "CH07-CON002",
+   "kind": "definition",
+   "page": 136,
+   "title": {
+    "bn": "ত্রিভুজ নির্ধারণে কত উপাত্ত লাগে",
+    "en": "How much data fixes a triangle"
+   },
+   "body": {
+    "bn": "প্রত্যেক ত্রিভুজের তিনটি বাহু ও তিনটি কোণ রয়েছে। কিন্তু কোনো ত্রিভুজের আকার ও আকৃতি নির্দিষ্ট করার জন্য সবগুলো বাহু ও কোণের প্রয়োজন হয় না। যেমন, ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণ — তাই যেকোনো দুইটি কোণের মান দেওয়া থাকলে তৃতীয় কোণটির মান বের করা যায়। আবার ত্রিভুজের সর্বসমতা সংক্রান্ত উপপাদ্যগুলো থেকে দেখা যায়, ছয়টি উপাত্তের মধ্যে কেবলমাত্র নির্দিষ্ট তিনটি উপাত্ত অন্য একটি ত্রিভুজের অনুরূপ তিনটি উপাত্তের সমান হলেই ত্রিভুজ দুইটি সর্বসম হয়; অর্থাৎ তিনটি অংশ দ্বারা নির্দিষ্ট আকারের অন্যভিন্ন ত্রিভুজ আঁকা যায়।",
+    "en": "A triangle has three sides and three angles, but not all six are needed to fix its shape: since the angles sum to two right angles, two angles give the third. The congruence theorems show that only certain sets of three of the six parts fix the triangle — three suitable parts determine the figure."
+   }
+  },
+  {
+   "id": "CH07-CON003",
+   "kind": "note",
+   "page": 138,
+   "title": {
+    "bn": "অঙ্কনের ভাষা: রশি, বৃত্তচাপ, ছেদবিন্দু",
+    "en": "The language of a construction"
+   },
+   "body": {
+    "bn": "অঙ্কনের প্রতিটি ধাপে একটি রশি আঁকা হয়, তার উপর কম্পাস দিয়ে নির্দিষ্ট ব্যাসার্ধের বৃত্তচাপ কাটা হয়, এবং দুইটি চিত্রের ছেদবিন্দু নির্ণয় করা হয়। অঙ্কনের পর প্রমাণে দেখানো হয় যে আঁকা চিত্রটির প্রতিটি অংশ প্রদত্ত উপাত্তের সমান — যেমন ‘অঙ্কন অনুসারে ∠ABC = ∠x, BC = a’। উপাত্ত না মিললে বা ছেদবিন্দু না পাওয়া গেলে সমস্যাটি অঙ্কনযোগ্য নয়।",
+    "en": "Each step draws a ray, cuts an arc of a given radius with the compasses, and takes the intersection of two figures. The proof then shows every part of the drawn figure equals the given data — for instance 'by construction ∠ABC = ∠x, BC = a'. If the data cannot meet, the problem has no construction."
+   }
+  },
+  {
+   "id": "CH07-CON004",
+   "kind": "definition",
+   "page": 139,
+   "title": {
+    "bn": "লম্ব সমদ্বিখণ্ডক কেন কাজে লাগে",
+    "en": "Why the perpendicular bisector matters"
+   },
+   "body": {
+    "bn": "কোনো রেখাংশের লম্ব সমদ্বিখণ্ডকের প্রতিটি বিন্দু রেখাংশের দুই প্রান্তবিন্দু থেকে সমান দূরত্বে থাকে। তাই ‘CD এর লম্ব সমদ্বিখণ্ডক PQ আঁকি; PQ রশ্মি BD কে A এবং CD কে R বিন্দুতে ছেদ করে’ — এভাবে আঁকলে AC = AD হয়, এবং △ACR ≅ △ADR প্রমাণ করা যায়। অঙ্কনে দৈর্ঘ্যের সমষ্টি বা অন্তর দেওয়া থাকলে এই ধর্মই কাজে লাগানো হয়।",
+    "en": "Every point of the perpendicular bisector of a segment is equidistant from the segment's ends. So drawing the perpendicular bisector PQ of CD, meeting BD at A and CD at R, gives AC = AD, and △ACR ≅ △ADR follows. This property is what makes the sum and difference constructions work."
+   }
+  },
+  {
+   "id": "CH07-CON005",
+   "kind": "note",
+   "page": 141,
+   "title": {
+    "bn": "কোণ সমদ্বিখণ্ডক পদ্ধতি",
+    "en": "The angle-bisector method"
+   },
+   "body": {
+    "bn": "দুইটি কোণ ও পরিসীমা দেওয়া থাকলে অঙ্কনের এক পদ্ধতি এই: প্রদত্ত পরিসীমার সমান রেখাংশ PQ-এর একই পাশে P ও Q বিন্দুতে যথাক্রমে দুইটি কোণ আঁকা হয়, কোণ দুইটির দ্বিখণ্ডক PG ও QH আঁকা হয় যা A বিন্দুতে ছেদ করে, তারপর PA ও QA-এর লম্ব সমদ্বিখণ্ডক আঁকা হয় যা PQ-কে যথাক্রমে B ও C বিন্দুতে ছেদ করে। তাহলে △ABC-ই উদ্দিষ্ট ত্রিভুজ, কারণ ∠ABC = ½∠x + ½∠x = ∠x এবং ∠ACB = ∠y।",
+    "en": "Given two angles and the perimeter: on PQ equal to the perimeter, draw the two angles at P and Q on the same side; bisect them, the bisectors PG and QH meeting at A; then draw the perpendicular bisectors of PA and QA, meeting PQ at B and C. △ABC is the required triangle because ∠ABC = ½∠x + ½∠x = ∠x, and similarly at C."
+   }
+  },
+  {
+   "id": "CH07-CON006",
+   "kind": "definition",
+   "page": 143,
+   "title": {
+    "bn": "পরিসীমা থেকে বর্গক্ষেত্র",
+    "en": "A square from its perimeter"
+   },
+   "body": {
+    "bn": "বর্গক্ষেত্রের পরিসীমা p দেওয়া থাকলে প্রতিটি বাহুর দৈর্ঘ্য p ⁄ 4। তাই AX রশিতে AB = ¼ p কেটে নিয়ে A বিন্দুতে AE ⊥ AB আঁকা হয় এবং AE থেকে AD = AB কাটা হয়; এরপর B ও D বিন্দুকে কেন্দ্র করে ¼ p এর সমান ব্যাসার্ধ নিয়ে ∠BAD এর অভ্যন্তরে দুইটি বৃত্তচাপ আঁকা হয়, বৃত্তচাপদ্বয় পরস্পর C বিন্দুতে ছেদ করে; B, C এবং C, D যোগ করলে ABCD-ই উদ্দিষ্ট বর্গক্ষেত্র।",
+    "en": "A square of perimeter p has side p ⁄ 4. On ray AX take AB = ¼ p; at A draw AE ⊥ AB and mark AD = AB on AE; then with centres B and D and radius ¼ p cut two arcs inside ∠BAD meeting at C; join B, C and C, D — ABCD is the required square."
+   }
+  },
+  {
+   "id": "CH07-CON007",
+   "kind": "note",
+   "page": 150,
+   "title": {
+    "bn": "চতুর্ভুজ অঙ্কনে কী কী উপাত্ত আসে",
+    "en": "What data a quadrilateral construction uses"
+   },
+   "body": {
+    "bn": "অনুশীলনী ৭.১-এ চতুর্ভুজের জন্য বিভিন্ন ধরনের উপাত্ত দেওয়া আছে: চারটি বাহু ও একটি কোণ; চারটি বাহু ও একটি কর্ণ; তিনটি বাহু ও দুইটি কর্ণ; তিনটি বাহু ও দুইটি কোণ; সামান্তরিকের দুইটি কর্ণ ও এদের অন্তর্ভুক্ত কোণ; সামান্তরিকের একটি বাহু ও দুইটি কর্ণ; রম্বসের বাহু ও কোণ, বাহু ও কর্ণ, অথবা দুইটি কর্ণ। প্রতিটি ক্ষেত্রেই আগে একটি ত্রিভুজ আঁকা হয়, তারপর অবশিষ্ট বিন্দুটি দুইটি বৃত্তচাপের ছেদবিন্দু হিসেবে পাওয়া হয়।",
+    "en": "Exercise 7.1 gives quadrilaterals from: four sides and one angle; four sides and a diagonal; three sides and two diagonals; three sides and two angles; a parallelogram from two diagonals and their included angle, or from one side and two diagonals; a rhombus from side and angle, side and diagonal, or two diagonals. In each case a triangle is drawn first, and the last vertex is the intersection of two arcs."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH07-TH001",
+   "page": 138,
+   "number": {
+    "bn": "সম্পাদ্য ১",
+    "en": "Construction 1"
+   },
+   "kicker": {
+    "bn": "অঙ্কন ও প্রমাণ",
+    "en": "Construction and proof"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের ভূমি, ভূমি সংলগ্ন একটি কোণ এবং অপর দুই বাহুর সমষ্টি দেওয়া আছে। ত্রিভুজটি আঁকতে হবে।",
+    "en": "Given the base of a triangle, one angle at the base, and the sum of the other two sides, construct the triangle."
+   },
+   "given": {
+    "bn": "ভূমি a, ভূমি সংলগ্ন ∠x এবং অপর দুই বাহুর সমষ্টি s দেওয়া আছে।",
+    "en": "Base a, base angle ∠x and the sum s of the other two sides are given."
+   },
+   "proof": {
+    "bn": [
+     "যেকোনো একটি রশি BE থেকে ভূমি a এর সমান করে BC রেখাংশ কেটে নিই। BC রেখাংশের B বিন্দুতে ∠x এর সমান ∠CBF আঁকি।",
+     "BF রশি থেকে s এর সমান BD অংশ কাটি।",
+     "C, D যোগ করি। CD এর লম্ব সমদ্বিখণ্ডক PQ আঁকি। PQ রশি BD রশিকে A এবং CD কে R বিন্দুতে ছেদ করে। A, C যোগ করি।",
+     "তাহলে △ABC ই উদ্দিষ্ট ত্রিভুজ। প্রমাণ: △ACR ও △ADR এ CR = DR, AR = AR এবং অন্তর্ভুক্ত ∠ARC = অন্তর্ভুক্ত ∠ARD [সমকোণ]; ∴ △ACR ≅ △ADR এবং AC = AD।",
+     "এখন △ABC এ ∠ABC = ∠x, BC = a [অঙ্কন অনুসারে] এবং BA + AC = BA + AD = BD = s। অতএব △ABC ই নির্ণেয় ত্রিভুজ।"
+    ],
+    "en": [
+     "From a ray BE cut off BC equal to the base a. At B on BC draw ∠CBF equal to ∠x.",
+     "From ray BF cut off BD equal to s.",
+     "Join C, D. Draw the perpendicular bisector PQ of CD; it meets BD at A and CD at R. Join A, C.",
+     "Then △ABC is the required triangle. Proof: in △ACR and △ADR, CR = DR, AR = AR and the included ∠ARC = ∠ARD [right angles]; ∴ △ACR ≅ △ADR, so AC = AD.",
+     "Now in △ABC, ∠ABC = ∠x and BC = a [by construction], and BA + AC = BA + AD = BD = s. Hence △ABC is the required triangle."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: ভূমি a, ∠x ও সমষ্টি s থেকে ত্রিভুজ অঙ্কন (পৃষ্ঠা ১৩৮)",
+     "en": "Figure: triangle from base a, angle ∠x and sum s (page 138)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.02,
+       0.86,
+       0.96,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.1,
+       0.86,
+       0.582,
+       0.057
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.1,
+       0.86,
+       0.62,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.286,
+       0.551,
+       0.62,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.62,
+       0.86,
+       0.52,
+       0.16
+      ],
+      "dash": true
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.392,
+       0.535,
+       0.748,
+       0.485
+      ],
+      "dash": true
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.1,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.62,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.52,
+       0.16
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.286,
+       0.551
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.57,
+       0.51
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.02,
+       0.86
+      ],
+      "text": "E",
+      "dx": -0.05,
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.1,
+       0.86
+      ],
+      "text": "B",
+      "dx": -0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.86
+      ],
+      "text": "C",
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.286,
+       0.551
+      ],
+      "text": "A",
+      "dx": -0.07,
+      "dy": -0.07
+     },
+     {
+      "t": "label",
+      "at": [
+       0.52,
+       0.16
+      ],
+      "text": "D",
+      "dx": -0.02,
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.582,
+       0.057
+      ],
+      "text": "F",
+      "dx": 0.05,
+      "dy": -0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.57,
+       0.51
+      ],
+      "text": "R",
+      "dx": 0.07,
+      "dy": 0.05
+     },
+     {
+      "t": "arc",
+      "at": [
+       0.1,
+       0.86
+      ],
+      "r": 0.1,
+      "a1": 0,
+      "a2": 48
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH07-TH002",
+   "page": 139,
+   "number": {
+    "bn": "সম্পাদ্য ২",
+    "en": "Construction 2"
+   },
+   "kicker": {
+    "bn": "অঙ্কন ও প্রমাণ",
+    "en": "Construction and proof"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের ভূমি, ভূমি সংলগ্ন একটি সূক্ষ্মকোণ এবং অপর দুই বাহুর অন্তর দেওয়া আছে। ত্রিভুজটি আঁকতে হবে।",
+    "en": "Given the base, one acute angle at the base, and the difference of the other two sides, construct the triangle."
+   },
+   "given": {
+    "bn": "ভূমি a, ভূমি সংলগ্ন সূক্ষ্মকোণ ∠x এবং অপর দুই বাহুর অন্তর d দেওয়া আছে।",
+    "en": "Base a, base angle ∠x and the difference d of the other two sides are given."
+   },
+   "proof": {
+    "bn": [
+     "যেকোনো একটি রশি BF থেকে ভূমি a এর সমান করে BC রেখাংশ কেটে নিই। BC রেখাংশের B বিন্দুতে ∠x এর সমান ∠CBE আঁকি।",
+     "BE রশি থেকে d এর সমান BD অংশ কেটে নিই।",
+     "C, D যোগ করি। DC রেখাংশের যে পাশে E বিন্দু আছে সেই পাশে C বিন্দুতে ∠EDC এর সমান ∠DCA আঁকি।",
+     "CA রশি BE রশিকে A বিন্দুতে ছেদ করে। তাহলে △ABC ই উদ্দিষ্ট ত্রিভুজ। প্রমাণ: অঙ্কন অনুসারে △ACD এ ∠ACD = ∠ADC, ∴ AD = AC; ফলে AB = AD + DB = AC + DB।"
+    ],
+    "en": [
+     "From a ray BF cut off BC equal to the base a. At B draw ∠CBE equal to ∠x.",
+     "From ray BE cut off BD equal to d.",
+     "Join C, D. On the side of DC that contains E, draw at C the angle ∠DCA equal to ∠EDC.",
+     "Ray CA meets BE at A, and △ABC is the required triangle. Proof: by construction ∠ACD = ∠ADC in △ACD, ∴ AD = AC, so AB − AC = DB = d."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: ভূমি a, ∠x ও অন্তর d থেকে ত্রিভুজ অঙ্কন (পৃষ্ঠা ১৩৯)",
+     "en": "Figure: triangle from base a, angle ∠x and difference d (page 139)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.02,
+       0.84,
+       0.92,
+       0.84
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.06,
+       0.84,
+       0.8382,
+       0.2951
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.62,
+       0.84,
+       0.3057,
+       0.6679
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.62,
+       0.84,
+       0.6375,
+       0.4356
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.06,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.62,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.3057,
+       0.6679
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.6375,
+       0.4356
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.06,
+       0.84
+      ],
+      "text": "B",
+      "dx": -0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.84
+      ],
+      "text": "C",
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3057,
+       0.6679
+      ],
+      "text": "D",
+      "dx": -0.07,
+      "dy": 0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.6375,
+       0.4356
+      ],
+      "text": "A",
+      "dx": -0.08,
+      "dy": -0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.8382,
+       0.2951
+      ],
+      "text": "E",
+      "dx": 0.05,
+      "dy": -0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.92,
+       0.84
+      ],
+      "text": "F",
+      "dx": 0.05,
+      "dy": 0.12
+     },
+     {
+      "t": "arc",
+      "at": [
+       0.06,
+       0.84
+      ],
+      "r": 0.1,
+      "a1": 0,
+      "a2": 35
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH07-TH003",
+   "page": 143,
+   "number": {
+    "bn": "সম্পাদ্য ৩",
+    "en": "Construction 3"
+   },
+   "kicker": {
+    "bn": "অঙ্কন ও প্রমাণ",
+    "en": "Construction and proof"
+   },
+   "statement": {
+    "bn": "কোনো বর্গক্ষেত্রের পরিসীমা p দেওয়া আছে। বর্গক্ষেত্রটি আঁকতে হবে।",
+    "en": "Given the perimeter p of a square, construct the square."
+   },
+   "given": {
+    "bn": "বর্গক্ষেত্রের পরিসীমা p; প্রতিটি বাহুর দৈর্ঘ্য ¼ p।",
+    "en": "The perimeter p; each side is ¼ p."
+   },
+   "proof": {
+    "bn": [
+     "AX যেকোনো রশি থেকে AB = ¼ p কেটে নিই।",
+     "A বিন্দুতে AE ⊥ AB আঁকি; AE থেকে AD = AB কাটি।",
+     "এবার B ও D বিন্দুকে কেন্দ্র করে ¼ p এর সমান ব্যাসার্ধ নিয়ে ∠BAD এর অভ্যন্তরে দুইটি বৃত্তচাপ আঁকি; বৃত্তচাপদ্বয় পরস্পর C বিন্দুতে ছেদ করে।",
+     "B, C এবং C, D যোগ করি। ∴ ABCD উদ্দিষ্ট বর্গক্ষেত্র।"
+    ],
+    "en": [
+     "On a ray AX cut off AB = ¼ p.",
+     "At A draw AE ⊥ AB and mark AD = AB on AE.",
+     "With centres B and D and radius ¼ p cut two arcs inside ∠BAD; they meet at C.",
+     "Join B, C and C, D. ∴ ABCD is the required square."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: পরিসীমা p থেকে বর্গক্ষেত্র ABCD (পৃষ্ঠা ১৪৩)",
+     "en": "Figure: square ABCD from its perimeter p (page 143)"
+    },
+    "prims": [
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.18,
+        0.84
+       ],
+       [
+        0.62,
+        0.84
+       ],
+       [
+        0.62,
+        0.34
+       ],
+       [
+        0.18,
+        0.34
+       ]
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.18,
+       0.84,
+       0.9,
+       0.84
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.18,
+       0.84,
+       0.18,
+       0.16
+      ]
+     },
+     {
+      "t": "right",
+      "at": [
+       0.18,
+       0.84
+      ],
+      "s": 0.07
+     },
+     {
+      "t": "label",
+      "at": [
+       0.18,
+       0.84
+      ],
+      "text": "A",
+      "dx": -0.07,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.84
+      ],
+      "text": "B",
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.34
+      ],
+      "text": "C",
+      "dx": 0.07,
+      "dy": -0.06
+     },
+     {
+      "t": "label",
+      "at": [
+       0.18,
+       0.34
+      ],
+      "text": "D",
+      "dx": -0.07,
+      "dy": -0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.18,
+       0.16
+      ],
+      "text": "E",
+      "dx": -0.06,
+      "dy": -0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.9,
+       0.84
+      ],
+      "text": "X",
+      "dx": 0.07,
+      "dy": 0.12
+     }
+    ]
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH07-EX001",
+   "page": 141,
+   "source": {
+    "bn": "উদাহরণ ১ (পৃষ্ঠা ১৪১)",
+    "en": "Example 1 (page 141)"
+   },
+   "problem": {
+    "bn": "একটি ত্রিভুজ ABC আঁক, যার ∠B = ৬০°, ∠C = ৪৫° এবং পরিসীমা AB + BC + CA = ১১ সেমি।",
+    "en": "Construct △ABC with ∠B = 60°, ∠C = 45° and perimeter AB + BC + CA = 11 cm."
+   },
+   "steps": {
+    "bn": [
+     "রেখাংশ PQ = ১১ সেমি আঁকি।",
+     "PQ রেখাংশের একই পাশে P ও Q বিন্দুতে যথাক্রমে ∠QPL = ৬০° ও ∠PQM = ৪৫° আঁকি।",
+     "কোণ দুইটির দ্বিখণ্ডক PG ও QH আঁকি; মনে করি, PG ও QH রশিদ্বয় পরস্পরকে A বিন্দুতে ছেদ করে।",
+     "PA, QA রেখাংশের লম্ব সমদ্বিখণ্ডক আঁকি যা PQ রেখাংশকে যথাক্রমে B ও C বিন্দুতে ছেদ করে।",
+     "A, B এবং A, C যোগ করি। তাহলে △ABC ই উদ্দিষ্ট ত্রিভুজ।"
+    ],
+    "en": [
+     "Draw PQ = 11 cm.",
+     "On the same side of PQ draw ∠QPL = 60° at P and ∠PQM = 45° at Q.",
+     "Bisect the two angles: the bisectors PG and QH meet at A.",
+     "Draw the perpendicular bisectors of PA and QA, meeting PQ at B and C.",
+     "Join A, B and A, C. △ABC is the required triangle."
+    ]
+   },
+   "answer": {
+    "bn": "△ABC, যেখানে ∠B = ৬০°, ∠C = ৪৫° ও পরিসীমা ১১ সেমি",
+    "en": "△ABC with ∠B = 60°, ∠C = 45° and perimeter 11 cm"
+   }
+  },
+  {
+   "id": "CH07-EX002",
+   "page": 143,
+   "source": {
+    "bn": "বর্গক্ষেত্রের অঙ্কন (পৃষ্ঠা ১৪৩)",
+    "en": "Constructing a square (page 143)"
+   },
+   "problem": {
+    "bn": "একটি বর্গক্ষেত্রের পরিসীমা ২০ সেমি হলে বর্গক্ষেত্রটি আঁক।",
+    "en": "Construct a square whose perimeter is 20 cm."
+   },
+   "steps": {
+    "bn": [
+     "প্রতিটি বাহু = ২০ ÷ ৪ = ৫ সেমি।",
+     "AX রশিতে AB = ৫ সেমি কাটি; A বিন্দুতে AE ⊥ AB আঁকি এবং AD = ৫ সেমি কাটি।",
+     "B ও D বিন্দুকে কেন্দ্র করে ৫ সেমি ব্যাসার্ধে দুইটি চাপ আঁকি, ছেদবিন্দু C।",
+     "B, C ও C, D যোগ করি। ABCD-ই উদ্দিষ্ট বর্গক্ষেত্র।"
+    ],
+    "en": [
+     "Each side = 20 ÷ 4 = 5 cm.",
+     "On ray AX take AB = 5 cm; at A draw AE ⊥ AB and take AD = 5 cm.",
+     "With centres B and D and radius 5 cm draw arcs meeting at C.",
+     "Join B, C and C, D; ABCD is the required square."
+    ]
+   },
+   "answer": {
+    "bn": "৫ সেমি বাহুবিশিষ্ট বর্গক্ষেত্র",
+    "en": "a square of side 5 cm"
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH07-F001",
+   "page": 143,
+   "label": {
+    "bn": "বর্গক্ষেত্রের বাহু",
+    "en": "Side of a square"
+   },
+   "expr": "বাহু = পরিসীমা ÷ ৪",
+   "note": {
+    "bn": "পরিসীমা থেকে বর্গক্ষেত্র অঙ্কনে ব্যবহৃত (পৃষ্ঠা ১৪৩)।",
+    "en": "Used when constructing a square from its perimeter (page 143)."
+   }
+  },
+  {
+   "id": "CH07-F002",
+   "page": 141,
+   "label": {
+    "bn": "কোণ-দ্বিখণ্ডক পদ্ধতির যাচাই",
+    "en": "Checking the angle-bisector method"
+   },
+   "expr": "∠ABC = ½∠x + ½∠x = ∠x",
+   "note": {
+    "bn": "দুই কোণ ও পরিসীমা দেওয়া থাকলে অঙ্কনের সত্যতা (পৃষ্ঠা ১৪১)।",
+    "en": "Why the construction from two angles and the perimeter is correct (page 141)."
+   }
+  },
+  {
+   "id": "CH07-F003",
+   "page": 138,
+   "label": {
+    "bn": "সমষ্টি থেকে বাহু",
+    "en": "Sides from the sum"
+   },
+   "expr": "BA + AC = BD = s",
+   "note": {
+    "bn": "সম্পাদ্য ১-এর প্রমাণের মূল সমীকরণ (পৃষ্ঠা ১৩৮)।",
+    "en": "The key equation in the proof of Construction 1 (page 138)."
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "দৈর্ঘ্যের সমষ্টি s দেওয়া থাকলে s-কে সরাসরি একটি বাহু ধরে ফেলা — s হলো দুই বাহুর যোগফল, তাই BD = s কেটে পরে লম্ব সমদ্বিখণ্ডক দিয়ে ভাগ করতে হয়।",
+   "অন্তর d দেওয়া থাকলে ∠EDC = ∠DCA না এঁকে ভুল পাশে কোণ আঁকা; কোণটি অবশ্যই DC-এর সেই পাশে যেখানে E আছে।",
+   "লম্ব সমদ্বিখণ্ডক আঁকার সময় কম্পাসের ব্যাসার্ধ রেখাংশের অর্ধেকের চেয়ে ছোট নেওয়া — তাহলে চাপদ্বয় ছেদ করে না।",
+   "অঙ্কনের পর যাচাই না করা; প্রতিটি ধাপে ‘অঙ্কন অনুসারে’ কোন অংশ সমান হলো তা লিখে প্রমাণ শেষ করা দরকার।"
+  ],
+  "en": [
+   "Treating the given sum s as one side — s is the sum of two sides, so BD = s is cut and then halved by the perpendicular bisector.",
+   "With a given difference d, drawing the equal angle on the wrong side of DC; it must be the side containing E.",
+   "Using a compass radius smaller than half the segment when drawing a perpendicular bisector, so the arcs never meet.",
+   "Skipping the verification; the proof should state, step by step, which part is equal 'by construction'."
+  ]
+ },
+ "concept_check": [
+  {
+   "q": {
+    "bn": "ত্রিভুজের কয়টি উপাত্ত জানা থাকলে ত্রিভুজটি নির্দিষ্ট হয়?",
+    "en": "How many given parts fix a triangle?"
+   },
+   "a": {
+    "bn": "সাধারণত তিনটি উপযুক্ত উপাত্ত (যেমন তিন বাহু, বা দুই বাহু ও অন্তর্ভুক্ত কোণ)।",
+    "en": "Normally three suitable parts (e.g. three sides, or two sides and the included angle)."
+   }
+  },
+  {
+   "q": {
+    "bn": "লম্ব সমদ্বিখণ্ডকের কোন ধর্ম অঙ্কনে কাজে লাগে?",
+    "en": "Which property of the perpendicular bisector is used?"
+   },
+   "a": {
+    "bn": "এর প্রতিটি বিন্দু রেখাংশের দুই প্রান্ত থেকে সমান দূরত্বে থাকে।",
+    "en": "Every point on it is equidistant from the two ends of the segment."
+   }
+  },
+  {
+   "q": {
+    "bn": "পরিসীমা p হলে বর্গক্ষেত্রের বাহু কত?",
+    "en": "If the perimeter is p, what is the side of the square?"
+   },
+   "a": {
+    "bn": "p ⁄ ৪",
+    "en": "p ⁄ 4"
+   }
+  }
+ ],
+ "exercises": {
+  "bn": "অনুশীলনী ৭.১ (পৃষ্ঠা ১৪৩–১৫১): ১. প্রদত্ত উপাত্ত নিয়ে ত্রিভুজ অঙ্কন (তিন বাহু; দুই বাহু ও অন্তর্ভুক্ত কোণ; দুই কোণ ও সংলগ্ন বাহু; দুই কোণ ও বিপরীত বাহু; দুই বাহু ও দ্বিতীয় বাহুর বিপরীত কোণ; সমকোণী ত্রিভুজের অতিভুজ ও বাহু)। ২. ভূমি, ভূমি সংলগ্ন কোণ ও অপর দুই বাহুর সমষ্টি/অন্তর, এবং দুই কোণ ও পরিসীমা থেকে ত্রিভুজ অঙ্কন। ৪–৭. চতুর্ভুজ ও সামান্তরিক অঙ্কন। ৮–১০. রম্বস অঙ্কন। ১১. পরিসীমা থেকে বর্গক্ষেত্র। ১২–১৩. সমকোণী ত্রিভুজ ও চতুর্ভুজ সংক্রান্ত সমস্যা। — এই ডেকে ১৩৬–১৪৩ ও ১৫০ পৃষ্ঠা ব্যবহৃত; ১৪৪–১৪৯ পৃষ্ঠার ট্রাপিজিয়াম ও সম্পাদ্যগুলো এখনো যুক্ত হয়নি।",
+  "en": "Exercise 7.1 (pages 143–151): 1. Triangles from given data (three sides; two sides and the included angle; two angles and the adjacent side; two angles and the opposite side; two sides and an opposite angle; hypotenuse and a leg of a right triangle). 2. Triangles from base, base angle and the sum or difference of the other two sides, and from two angles and the perimeter. 4–7. Quadrilaterals and parallelograms. 8–10. Rhombuses. 11. A square from its perimeter. 12–13. Problems on right triangles and quadrilaterals. This deck uses pages 136–143 and 150; the trapezium constructions and the remaining সম্পাদ্য on pages 144–149 are not yet included."
+ },
+ "questions": [
+  {
+   "id": "CH07-Q0001",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ৭.১, প্রশ্ন ১(ক) (পৃষ্ঠা ১৪৩)",
+     "en": "Exercise 7.1, question 1(ka) (page 143)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH07-CON002",
+    "CH07-CON003"
+   ],
+   "text": {
+    "bn": "তিনটি বাহুর দৈর্ঘ্য যথাক্রমে ৩ সেমি, ৩.৫ সেমি ও ২.৮ সেমি নিয়ে ত্রিভুজ অঙ্কন করো।",
+    "en": "Construct a triangle whose three sides are 3 cm, 3.5 cm and 2.8 cm."
+   },
+   "solution": {
+    "given": {
+     "bn": "তিনটি বাহু a = ৩ সেমি, b = ৩.৫ সেমি, c = ২.৮ সেমি",
+     "en": "three sides a = 3 cm, b = 3.5 cm, c = 2.8 cm"
+    },
+    "required": {
+     "bn": "ত্রিভুজ অঙ্কন",
+     "en": "construct the triangle"
+    },
+    "concept": {
+     "bn": "তিন বাহু জানা থাকলে ত্রিভুজ নির্দিষ্ট হয় (বাহু-বাহু-বাহু সর্বসমতা)।",
+     "en": "Three sides fix a triangle (SSS congruence)."
+    },
+    "formula": {
+     "bn": "যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় হতে হবে",
+     "en": "any two sides must sum to more than the third"
+    },
+    "steps": {
+     "bn": [
+      "BC = ৩ সেমি আঁকি।",
+      "B বিন্দুকে কেন্দ্র করে ৩.৫ সেমি ব্যাসার্ধে একটি চাপ আঁকি।",
+      "C বিন্দুকে কেন্দ্র করে ২.৮ সেমি ব্যাসার্ধে আরেকটি চাপ আঁকি; চাপদ্বয় A বিন্দুতে ছেদ করে।",
+      "A, B এবং A, C যোগ করি। △ABC-ই উদ্দিষ্ট ত্রিভুজ।"
+     ],
+     "en": [
+      "Draw BC = 3 cm.",
+      "With centre B and radius 3.5 cm draw an arc.",
+      "With centre C and radius 2.8 cm draw another arc; the arcs meet at A.",
+      "Join A, B and A, C. △ABC is the required triangle."
+     ]
+    },
+    "answer": {
+     "bn": "△ABC, যার বাহু ৩, ৩.৫ ও ২.৮ সেমি",
+     "en": "△ABC with sides 3, 3.5 and 2.8 cm"
+    },
+    "check": {
+     "bn": "৩ + ২.৮ = ৫.৮ > ৩.৫ ✓ — ত্রিভুজ অসমতা মেনে চলে, তাই চাপদ্বয় ছেদ করে",
+     "en": "3 + 2.8 = 5.8 > 3.5 ✓ — the triangle inequality holds, so the arcs meet"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভিন্ন ভূমি নিয়ে একই অঙ্কন",
+      "en": "Alternative: the same construction on another base"
+     },
+     "steps": {
+      "bn": [
+       "AB = ৩.৫ সেমি-কে ভূমি ধরি",
+       "A ও B বিন্দুকে কেন্দ্র করে ২.৮ সেমি ও ৩ সেমি ব্যাসার্ধে চাপ আঁকি",
+       "ছেদবিন্দু C পাই; তিন বাহু একই, তাই ত্রিভুজ সর্বসম"
+      ],
+      "en": [
+       "Take AB = 3.5 cm as the base.",
+       "With centres A and B draw arcs of radius 2.8 cm and 3 cm.",
+       "The intersection C gives a congruent triangle with the same three sides."
+      ]
+     },
+     "answer": {
+      "bn": "একই ত্রিভুজ, ভিন্ন বিন্যাসে আঁকা",
+      "en": "the same triangle, drawn in another orientation"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ৭.১, প্রশ্ন ২(ক) (পৃষ্ঠা ১৪৩)",
+     "en": "Exercise 7.1, question 2(ka) (page 143)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH07-TH001",
+    "CH07-CON004"
+   ],
+   "text": {
+    "bn": "ভূমি ৩.৫ সেমি, ভূমি সংলগ্ন একটি কোণ ৬০° এবং অপর দুই বাহুর সমষ্টি ৮ সেমি নিয়ে ত্রিভুজ অঙ্কন করো।",
+    "en": "Construct a triangle with base 3.5 cm, a base angle of 60° and the sum of the other two sides 8 cm."
+   },
+   "solution": {
+    "given": {
+     "bn": "ভূমি a = ৩.৫ সেমি, ∠x = ৬০°, সমষ্টি s = ৮ সেমি",
+     "en": "base a = 3.5 cm, ∠x = 60°, sum s = 8 cm"
+    },
+    "required": {
+     "bn": "ত্রিভুজ অঙ্কন (সম্পাদ্য ১)",
+     "en": "construct the triangle (Construction 1)"
+    },
+    "concept": {
+     "bn": "সমষ্টি দেওয়া থাকলে BD = s কেটে CD-এর লম্ব সমদ্বিখণ্ডক আঁকতে হয়; কারণ ওই খণ্ডকের বিন্দু C ও D থেকে সমান দূরত্বে।",
+     "en": "With a given sum, cut BD = s and draw the perpendicular bisector of CD; every point on it is equidistant from C and D."
+    },
+    "formula": {
+     "bn": "BA + AC = BA + AD = BD = s",
+     "en": "BA + AC = BA + AD = BD = s"
+    },
+    "steps": {
+     "bn": [
+      "BC = ৩.৫ সেমি আঁকি; B-তে ∠CBF = ৬০° আঁকি।",
+      "BF থেকে BD = ৮ সেমি কাটি।",
+      "C, D যোগ করি; CD-এর লম্ব সমদ্বিখণ্ডক আঁকি যা BD-কে A বিন্দুতে ছেদ করে।",
+      "A, C যোগ করি। △ABC-ই উদ্দিষ্ট ত্রিভুজ।"
+     ],
+     "en": [
+      "Draw BC = 3.5 cm and at B draw ∠CBF = 60°.",
+      "Cut BD = 8 cm from BF.",
+      "Join C, D; draw the perpendicular bisector of CD, meeting BD at A.",
+      "Join A, C. △ABC is the required triangle."
+     ]
+    },
+    "answer": {
+     "bn": "△ABC, যেখানে BC = ৩.৫ সেমি, ∠B = ৬০°, BA + AC = ৮ সেমি",
+     "en": "△ABC with BC = 3.5 cm, ∠B = 60° and BA + AC = 8 cm"
+    },
+    "check": {
+     "bn": "A লম্ব সমদ্বিখণ্ডকে থাকায় AC = AD, তাই BA + AC = BA + AD = BD = ৮ সেমি ✓",
+     "en": "A lies on the perpendicular bisector, so AC = AD and BA + AC = BD = 8 cm ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: আগে কোণ হিসাব করে SAS পদ্ধতিতে",
+      "en": "Alternative: compute the parts, then use SAS"
+     },
+     "steps": {
+      "bn": [
+       "সমষ্টি ও ভূমি থেকে বাকি দুই বাহুর যোগফল ৮ সেমি — এটি সরাসরি দুই বাহুর মান দেয় না, তাই এখানে সম্পাদ্য ১-ই সংক্ষিপ্ত পথ",
+       "অঙ্কনের পর ∠A ও ∠C মেপে যাচাই করা যায়"
+      ],
+      "en": [
+       "The sum does not give the two sides separately, so Construction 1 is already the shortest route.",
+       "After drawing, ∠A and ∠C can be measured to check the figure."
+      ]
+     },
+     "answer": {
+      "bn": "একই ত্রিভুজ; বিকল্প পদ্ধতি বেশি ধাপ নেয়",
+      "en": "the same triangle; the alternative needs more steps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ৭.১, প্রশ্ন ৪(ক) (পৃষ্ঠা ১৫০)",
+     "en": "Exercise 7.1, question 4(ka) (page 150)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "চারটি বাহুর দৈর্ঘ্য ৩ সেমি, ৩.৫ সেমি, ২.৫ সেমি ও ৩ সেমি এবং একটি কোণ ৪৫° নিয়ে চতুর্ভুজ অঙ্কন করো।",
+    "en": "Construct a quadrilateral with sides 3 cm, 3.5 cm, 2.5 cm, 3 cm and one angle of 45°."
+   },
+   "solution": {
+    "given": {
+     "bn": "AB = ৩ সেমি, BC = ৩.৫ সেমি, CD = ২.৫ সেমি, DA = ৩ সেমি, ∠A = ৪৫°",
+     "en": "AB = 3 cm, BC = 3.5 cm, CD = 2.5 cm, DA = 3 cm, ∠A = 45°"
+    },
+    "required": {
+     "bn": "চতুর্ভুজ ABCD অঙ্কন",
+     "en": "construct quadrilateral ABCD"
+    },
+    "concept": {
+     "bn": "প্রথমে একটি ত্রিভুজ আঁকা হয়, শেষ বিন্দুটি দুইটি বৃত্তচাপের ছেদবিন্দু।",
+     "en": "Draw one triangle first; the last vertex is the intersection of two arcs."
+    },
+    "formula": {
+     "bn": "শেষ বিন্দুর জন্য দুইটি ব্যাসার্ধ: CD এবং CB",
+     "en": "two radii for the last vertex: CD and CB"
+    },
+    "steps": {
+     "bn": [
+      "AB = ৩ সেমি আঁকি; A-তে ∠BAX = ৪৫° আঁকি এবং AD = ৩ সেমি কাটি।",
+      "D ও B বিন্দুকে কেন্দ্র করে যথাক্রমে ২.৫ সেমি ও ৩.৫ সেমি ব্যাসার্ধে দুইটি চাপ আঁকি; তারা C বিন্দুতে ছেদ করে।",
+      "B, C এবং C, D যোগ করি। ABCD-ই উদ্দিষ্ট চতুর্ভুজ।"
+     ],
+     "en": [
+      "Draw AB = 3 cm; at A draw ∠BAX = 45° and cut AD = 3 cm.",
+      "With centres D and B draw arcs of radius 2.5 cm and 3.5 cm; they meet at C.",
+      "Join B, C and C, D. ABCD is the required quadrilateral."
+     ]
+    },
+    "answer": {
+     "bn": "ABCD, যার বাহুগুলো ৩, ৩.৫, ২.৫, ৩ সেমি ও ∠A = ৪৫°",
+     "en": "ABCD with sides 3, 3.5, 2.5, 3 cm and ∠A = 45°"
+    },
+    "check": {
+     "bn": "C দুইটি চাপের ছেদবিন্দু, তাই CD = ২.৫ ও CB = ৩.৫ সেমি ✓",
+     "en": "C is the intersection of the arcs, so CD = 2.5 cm and CB = 3.5 cm ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কর্ণ এঁকে দুই ত্রিভুজে ভাগ",
+      "en": "Alternative: split into two triangles with a diagonal"
+     },
+     "steps": {
+      "bn": [
+       "∠A = ৪৫° ও AB, AD থেকে △ABD আঁকি",
+       "BD মেপে নিয়ে △BCD আঁকি (তিন বাহু: BD, ২.৫, ৩.৫)",
+       "দুই ত্রিভুজ মিলে চতুর্ভুজ হয়"
+      ],
+      "en": [
+       "Draw △ABD from AB, AD and ∠A = 45°.",
+       "Measure BD and draw △BCD from BD, 2.5 cm and 3.5 cm.",
+       "The two triangles together are the quadrilateral."
+      ]
+     },
+     "answer": {
+      "bn": "একই চতুর্ভুজ, দুই ধাপে আঁকা",
+      "en": "the same quadrilateral, built in two steps"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "ব্যবহারিক জ্যামিতিতে কেবল স্কেল, পেন্সিল ও কম্পাস ব্যবহার করা হয়।",
+   "ত্রিভুজের ছয়টি অংশের মধ্যে তিনটি উপযুক্ত অংশ জানা থাকলে ত্রিভুজ নির্দিষ্ট হয়।",
+   "ভূমি, ভূমি সংলগ্ন কোণ ও অপর দুই বাহুর সমষ্টি s: BD = s কেটে CD-এর লম্ব সমদ্বিখণ্ডক আঁকতে হয়।",
+   "অন্তর d হলে: ∠EDC = ∠DCA আঁকতে হয়, ফলে AD = AC এবং AB − AC = d।",
+   "দুই কোণ ও পরিসীমা হলে: পরিসীমার সমান রেখাংশে দুই কোণ এঁকে দ্বিখণ্ডক দুইটির ছেদবিন্দু নিতে হয়।",
+   "চতুর্ভুজ অঙ্কনে আগে একটি ত্রিভুজ আঁকা হয়, শেষ শীর্ষবিন্দু দুইটি বৃত্তচাপের ছেদবিন্দু।"
+  ],
+  "en": [
+   "Practical geometry uses only a ruler, a pencil and compasses.",
+   "Three suitable of the six parts of a triangle fix it.",
+   "Base, base angle and sum s: cut BD = s and draw the perpendicular bisector of CD.",
+   "Difference d: draw ∠EDC = ∠DCA, so AD = AC and AB − AC = d.",
+   "Two angles and the perimeter: draw both angles on the perimeter segment and take the intersection of the bisectors.",
+   "For a quadrilateral, draw one triangle first and find the last vertex as the intersection of two arcs."
+  ]
+ }
+}
