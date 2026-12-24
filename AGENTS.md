@@ -1,0 +1,58 @@
+# Repository notes for future sessions
+
+## What this is
+Bilingual (Bangla/English) slide decks for the NCTB Class 9-10 General
+Mathematics textbook, generated from `Data/chapters/chNN.json` by
+`Scripts/generation/build_all.py`. 17 chapters exist in the textbook; 5 are
+built. **Nothing here is complete until all 17 exist and each chapter's pages
+have actually been read.**
+
+## The one hard constraint you cannot engineer around
+The textbook PDFs are **scanned images with no text layer** (Bangla 362 pp,
+English 390 pp). No OCR is installed and there is no root. Every concept must be
+read from rendered page images:
+
+```bash
+python -c "
+import pymupdf; d=pymupdf.open('.tmp/nctb_bn.pdf')
+d[110].get_pixmap(dpi=132).save('.tmp/pages/p111.png')"
+```
+
+Then view the PNG. `book page = pdf page − 5` (Bangla edition; verified pp. 1-8).
+Never write a textbook page reference you have not looked at.
+
+## Per-chapter workflow
+1. Render and read the pages you are going to teach (typically 3-8 pages for a
+   first pass; record every page you read in `pages_inspected`).
+2. Write `Data/chapters/chNN.json` — see ch03/ch05 for the shape. Every string is
+   `{"bn": ..., "en": ...}`. Every concept needs `id`, `kind`, `page`, `title`,
+   `body` reproducing the textbook's own wording.
+3. `python Scripts/generation/build_all.py --chapters N`
+4. `python Scripts/validation/check_layout.py && python Scripts/validation/validate_decks.py`
+5. `python Scripts/generation/build_corpus.py` (corpus is exported from the PPTX,
+   so it must run after every build)
+6. Update `Reports/Textbook-Coverage/coverage.csv` and the QA report counts.
+
+## Rules that matter
+* Never invent a board question, board name, year, mark or page number. If a
+  question is not from the textbook, mark it `board_pattern` with
+  `verified: false` and no attribution.
+* Never claim a deck is complete when `coverage.status` is `PARTIAL`. The deck
+  itself names its own gap on the exercise slide — keep doing that.
+* No emoji or exotic glyphs in slide text: they render as boxes. Use `•  ×  «  »
+  →` only.
+* Text runs are split by script and glyph coverage in `deck.write()`
+  (Bengali → Nirmala UI, Latin → Calibri, math notation → Cambria Math,
+  superscripts → real `baseline` runs). Do not re-introduce Unicode superscript
+  characters such as `ᵐ ⁿ ⁰`.
+
+## Validation that exists
+`check_layout.py` (font-metric text fit), `validate_decks.py` (overlap, spill,
+bounds, parity, link targets), `audit_links.py` (raw OOXML hyperlinks),
+`audit_duplicates.py` (one canonical deck per chapter per language),
+`render_preview.py` (approximate PNGs; it ignores vertical anchors and cannot
+draw superscripts, so do not "fix" a deck based on it alone).
+
+## Known environment limits
+No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available;
+`unzip` is not (use `python -m zipfile` or `zipfile`).

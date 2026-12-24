@@ -22,6 +22,7 @@ RED_LIGHT = RGBColor(0xF8, 0xE8, 0xE6)
 # Windows 10/11. Noto Sans Bengali is the documented alternative.
 FONT_BN = "Nirmala UI"
 FONT_EN = "Calibri"
+FONT_MATH = "Cambria Math"
 
 SLIDE_W = 13.333
 SLIDE_H = 7.5

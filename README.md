@@ -119,13 +119,31 @@ both decks from that one record. Language parity is therefore structural rather
 than something to check afterwards — the parity check exists to catch builder
 bugs, and it currently reports 5/5 chapters equal in slide count.
 
-### Fonts
+### Fonts and how a run picks one
 
-* Bangla: **Noto Sans Bengali** (bundled at `Assets/Fonts/NotoSansBengali.ttf`)
-* English: **Carlito** (bundled, metric-compatible with Calibri)
+Every run is split by script and by glyph coverage, because no single font in
+this project has all the glyphs and PowerPoint's silent substitution is not
+something to rely on:
+
+| Run content | Font | Why |
+|-------------|------|-----|
+| Bengali script | Nirmala UI | the Bangla body face |
+| Latin letters, digits, ordinary punctuation in a Bangla deck | Calibri | keeps `x`, `12` and `(` visually separate from Bengali |
+| Mathematical notation (`∅ ∈ ∉ ∪ ∩ ⊂ ⊆ ∴ → √ ≠ ≤ ≥ ± ✓ ⟹ ⟺`) | Cambria Math | the Bangla face has no glyph for U+2205, U+222A, U+27F9 and friends |
+| Everything in an English deck | Calibri (Cambria Math for the notation above) | |
+
+Superscripts are **real superscript runs** (`baseline="30000"`, 72% size), not
+Unicode superscript characters. A preview render showed `aᵐ × aⁿ` collapsing
+into empty boxes because U+1D50 and U+207F are missing from the Bangla face; the
+decks now store `a` + superscript `m`, which renders identically everywhere and
+is also better typography.
 
 Bengali digits are used in Bangla decks (`পৃষ্ঠা ২`, `২০২৭`), Latin digits in
 English decks.
+
+Validation fonts: `Assets/Fonts/NotoSansBengali.ttf` and
+`Assets/Fonts/Carlito-Regular.ttf`, both metric-compatible with the faces the
+decks name.
 
 ---
 
@@ -171,8 +189,9 @@ Honest status, as of the last commit.
   not with the textbook's overdot, after a preview render showed the combining
   dot U+0307 collapsing and turning `0.4̇7̇` into `0.47`. The notation itself is
   still taught, in words, on the concept slide that introduces it.
-* **Bullets and buttons use characters that exist in the bundled fonts**
-  (`•`, `×`, `«`, `»`, `→`) instead of emoji, so nothing degrades into a box.
+* **No emoji, no decorative glyphs.** Bullets and buttons use `•`, `×`, `«`,
+  `»`, `→`, which every target font has. An earlier version used emoji arrows
+  and they degraded into boxes.
 * **Concepts are never presented as NCTB wording unless they are.** Each concept
   slide reproduces the textbook's own definitions and rules; supplementary
   explanations are marked as such in the content file.

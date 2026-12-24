@@ -67,13 +67,27 @@ pp. 1–8.
 | Measure | Value |
 |---------|-------|
 | Text-bearing slides indexed | 526 |
-| Lexical terms in the index | 2,096 |
-| Distinct math symbols indexed | 33 |
+| Lexical terms in the index | 2,146 |
+| Distinct math symbols indexed | 29 |
 | Decks with SHA-256 recorded | 10 |
 
 Exported from the generated PPTX files, so the corpus matches what ships. The
 same claim is written into each deck's document properties (`comments` field), so
 a reader of the PPTX alone can find the corpus.
+
+## 4a. Typography (checked by inspecting the OOXML)
+
+| Check | Result |
+|-------|--------|
+| Unicode superscript characters left in decks (`ᵐ ⁿ ⁰ …`, no glyph in the Bangla face) | 0 — all converted to real superscript runs (`baseline="30000"`, 72% size) |
+| Math notation runs assigned Cambria Math | 654 runs across the five Bangla decks (492 in CH02 alone), and the same set in the English decks |
+| Glyphs missing from *both* bundled faces (`∅ ∈ ∉ ∪ ∩ ⊂ ⊆ ∴ ✓ ⟹ ⟺`) | 10 characters — these now name Cambria Math explicitly instead of depending on PowerPoint's silent substitution |
+| Stray non-Bengali character in Bangla text | 1 found (U+0562 Armenian `բ` inside "বাস্তব" in ch05), fixed |
+
+Superscripts were converted after a preview render showed `aᵐ × aⁿ = aᵐ⁺ⁿ`
+rendering as `a▯ × a▯ = a▯▯▯`. The preview renderer cannot draw superscripts, so
+this row is verified by reading `a:rPr/@baseline` in the slide XML, not by the
+image.
 
 ## 5. What could not be tested
 

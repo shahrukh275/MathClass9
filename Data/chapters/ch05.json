@@ -1,191 +1,848 @@
 {
  "chapter": 5,
- "title": {"bn": "এক চলকবিশিষ্ট সমীকরণ", "en": "Equations in One Variable"},
- "book_pages": [93, 110],
- "pages_inspected": [96, 98, 101, 102, 103, 104, 105],
- "coverage": {"pages_total": 18, "inspected": 7, "status": "PARTIAL"},
+ "title": {
+  "bn": "এক চলকবিশিষ্ট সমীকরণ",
+  "en": "Equations in One Variable"
+ },
+ "book_pages": [
+  93,
+  110
+ ],
+ "pages_inspected": [
+  96,
+  98,
+  101,
+  102,
+  103,
+  104,
+  105
+ ],
+ "coverage": {
+  "pages_total": 18,
+  "inspected": 7,
+  "status": "PARTIAL"
+ },
  "topics": [
-  {"id": "CH05-T01", "bn": "এক চলকবিশিষ্ট সরল সমীকরণ", "en": "Linear Equations in One Variable", "pages": [93, 99]},
-  {"id": "CH05-T02", "bn": "সমস্যা সমাধানে সরল সমীকরণ", "en": "Solving Word Problems with Linear Equations", "pages": [98, 100]},
-  {"id": "CH05-T03", "bn": "এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ ও সমাধান", "en": "Quadratic Equations in One Variable", "pages": [101, 104]},
-  {"id": "CH05-T04", "bn": "দ্বিঘাত সমীকরণের ব্যবহার", "en": "Applications of Quadratic Equations", "pages": [104, 106]}
+  {
+   "id": "CH05-T01",
+   "bn": "এক চলকবিশিষ্ট সরল সমীকরণ",
+   "en": "Linear Equations in One Variable",
+   "pages": [
+    93,
+    99
+   ]
+  },
+  {
+   "id": "CH05-T02",
+   "bn": "সমস্যা সমাধানে সরল সমীকরণ",
+   "en": "Solving Word Problems with Linear Equations",
+   "pages": [
+    98,
+    100
+   ]
+  },
+  {
+   "id": "CH05-T03",
+   "bn": "এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ ও সমাধান",
+   "en": "Quadratic Equations in One Variable",
+   "pages": [
+    101,
+    104
+   ]
+  },
+  {
+   "id": "CH05-T04",
+   "bn": "দ্বিঘাত সমীকরণের ব্যবহার",
+   "en": "Applications of Quadratic Equations",
+   "pages": [
+    104,
+    106
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["এক চলকবিশিষ্ট সমীকরণ ব্যাখ্যা করতে পারবে।", "সরল সমীকরণের সমাধান করতে পারবে।", "শর্তের সাহায্যে সরল সমীকরণ গঠন করে সমস্যা সমাধান করতে পারবে।", "দ্বিঘাত সমীকরণ ও তার সমাধান ব্যাখ্যা করতে পারবে।", "উৎপাদকে বিশ্লেষণ ও প্রতিস্থাপন পদ্ধতিতে দ্বিঘাত সমীকরণ সমাধান করতে পারবে।", "বাস্তব সমস্যার সমাধানে অপ্রযোজ্য মূল বর্জন করতে পারবে।"],
-  "en": ["Explain equations in one variable.", "Solve linear equations.", "Form an equation from the given conditions and solve word problems.", "Explain quadratic equations and their solutions.", "Solve quadratic equations by factorisation and by substitution.", "Reject roots that do not fit the real problem."]
+  "bn": [
+   "এক চলকবিশিষ্ট সমীকরণ ব্যাখ্যা করতে পারবে।",
+   "সরল সমীকরণের সমাধান করতে পারবে।",
+   "শর্তের সাহায্যে সরল সমীকরণ গঠন করে সমস্যা সমাধান করতে পারবে।",
+   "দ্বিঘাত সমীকরণ ও তার সমাধান ব্যাখ্যা করতে পারবে।",
+   "উৎপাদকে বিশ্লেষণ ও প্রতিস্থাপন পদ্ধতিতে দ্বিঘাত সমীকরণ সমাধান করতে পারবে।",
+   "বাস্তব সমস্যার সমাধানে অপ্রযোজ্য মূল বর্জন করতে পারবে।"
+  ],
+  "en": [
+   "Explain equations in one variable.",
+   "Solve linear equations.",
+   "Form an equation from the given conditions and solve word problems.",
+   "Explain quadratic equations and their solutions.",
+   "Solve quadratic equations by factorisation and by substitution.",
+   "Reject roots that do not fit the real problem."
+  ]
  },
  "prerequisites": {
-  "bn": ["বীজগাণিতিক রাশির সরলীকরণ (অধ্যায় ৩)।", "উৎপাদকে বিশ্লেষণের সূত্র, বিশেষত a² − b²।", "ভগ্নাংশের যোগ-বিয়োগ ও আড়গুণন।", "শতকরা ও অনুপাতের প্রাথমিক ধারণা।"],
-  "en": ["Simplifying algebraic expressions (Chapter 3).", "Factorisation identities, especially a² − b².", "Adding fractions and cross multiplication.", "Basic percentages and ratios."]
+  "bn": [
+   "বীজগাণিতিক রাশির সরলীকরণ (অধ্যায় ৩)।",
+   "উৎপাদকে বিশ্লেষণের সূত্র, বিশেষত a² − b²।",
+   "ভগ্নাংশের যোগ-বিয়োগ ও আড়গুণন।",
+   "শতকরা ও অনুপাতের প্রাথমিক ধারণা।"
+  ],
+  "en": [
+   "Simplifying algebraic expressions (Chapter 3).",
+   "Factorisation identities, especially a² − b².",
+   "Adding fractions and cross multiplication.",
+   "Basic percentages and ratios."
+  ]
  },
  "concepts": [
-  {"id": "CH05-CON001", "kind": "rule", "page": 96,
-   "title": {"bn": "ভগ্নাংশযুক্ত সমীকরণ সরলীকরণ", "en": "Clearing a linear equation of fractions"},
-   "body": {"bn": "কোনো সমীকরণের পদগুলো ভগ্নাংশ আকারে থাকলে, লবগুলোতে চলকের ঘাত 1 এবং হরগুলো ধ্রুবক হলে, সেগুলো একঘাত সমীকরণ। পক্ষান্তর করে ও হর সমান করে ভগ্নাংশগুলো সরিয়ে ax = b আকারে আনা হয়, তারপর উভয় পক্ষকে a দ্বারা ভাগ করে সমাধান পাওয়া যায়।",
-            "en": "When the terms of an equation are fractions whose numerators contain the variable to the first power and whose denominators are constants, it is a linear equation. Transpose terms, clear the fractions, bring it to the form ax = b and divide both sides by a."}},
-  {"id": "CH05-CON002", "kind": "property", "page": 96,
-   "title": {"bn": "সমতুল্য সমীকরণ", "en": "Equivalent equations"},
-   "body": {"bn": "সমীকরণের উভয় পক্ষে একই রাশি যোগ, বিয়োগ, গুণ বা (শূন্য নয় এমন) রাশি দিয়ে ভাগ করলে সমীকরণের সমাধান অপরিবর্তিত থাকে। পক্ষান্তরে কোনো পদকে এক পক্ষ থেকে অন্যপক্ষে নিলে তার চিহ্ন উল্টে যায় — এই নিয়মেই সমাধান এগোয়।",
-            "en": "Adding, subtracting, multiplying by, or dividing by the same non-zero quantity on both sides leaves the solution unchanged. Transposing a term to the other side reverses its sign — this is the basis of the solution method."}},
-  {"id": "CH05-CON003", "kind": "method", "page": 98,
-   "title": {"bn": "শর্ত থেকে সমীকরণ গঠন", "en": "Forming an equation from conditions"},
-   "body": {"bn": "বাস্তব সমস্যায় প্রথমে অজানা রাশিকে x ধরতে হয়, তারপর প্রশ্নের প্রতিটি শর্তকে গাণিতিক ভাষায় লেখা হয়। ডানপক্ষ ও বামপক্ষ আলাদাভাবে গঠন করে সমান ধরলে সমীকরণ পাওয়া যায়। যেমন দুই অঙ্কবিশিষ্ট সংখ্যার ক্ষেত্রে দশক স্থানীয় অঙ্ক x হলে সংখ্যাটি 10x + (x + 2); অঙ্ক দুটি স্থান বিনিময় করলে সংখ্যা হয় 10(x + 2) + x।",
-            "en": "In a word problem, first let the unknown be x, then translate each condition into symbols. Building both sides separately and equating them gives the equation. For a two-digit number with tens digit x, the number is 10x + (x + 2); swapping the digits gives 10(x + 2) + x."}},
-  {"id": "CH05-CON004", "kind": "definition", "page": 101,
-   "title": {"bn": "এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ", "en": "Quadratic equation in one variable"},
-   "body": {"bn": "ax² + bx + c = 0 [যেখানে a, b, c ধ্রুবক এবং a ≠ 0] আকারের সমীকরণকে এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ বলা হয়। দ্বিঘাত সমীকরণের বামপক্ষ একটি দ্বিমাত্রিক বহুপদী; সমীকরণের ডানপক্ষ শূন্য ধরা হয়। যে সমীকরণে চলকের সর্বোচ্চ ঘাত 2, তাকে দ্বিঘাত সমীকরণ বলে। যেমন 12 বর্গ সে.মি. ক্ষেত্রফলবিশিষ্ট আয়তক্ষেত্রের দৈর্ঘ্য x ও প্রস্থ (x − 1) হলে x(x − 1) = 12, অর্থাৎ x² − x − 12 = 0 একটি দ্বিঘাত সমীকরণ।",
-            "en": "An equation of the form ax² + bx + c = 0 [where a, b, c are constants and a ≠ 0] is a quadratic equation in one variable. Its left side is a polynomial of degree two and the right side is zero. An equation whose highest power of the variable is 2 is quadratic. For example a rectangle of area 12 cm² with length x and width (x − 1) gives x(x − 1) = 12, that is x² − x − 12 = 0."}},
-  {"id": "CH05-CON005", "kind": "property", "page": 102,
-   "title": {"bn": "শূন্যগুণফল ধর্ম", "en": "Zero product property"},
-   "body": {"bn": "উৎপাদকে বিশ্লেষণ পদ্ধতিতে বাস্তব সংখ্যার একটি গুরুত্বপূর্ণ ধর্ম প্রয়োগ করা হয়। ধর্মটি নিম্নরূপ: যদি দুইটি রাশির গুণফল শূন্য হয়, তবে রাশিদ্বয়ের যেকোনোটি অথবা উভয় রাশি শূন্য হবে। অর্থাৎ, দুইটি রাশি a ও b এর গুণফল ab = 0 হলে, a = 0 বা b = 0, অথবা a = 0 এবং b = 0 হবে।",
-            "en": "The factorisation method uses an important property of real numbers: if the product of two quantities is zero, then at least one of them is zero. That is, if ab = 0 then a = 0 or b = 0 (or both)."}},
-  {"id": "CH05-CON006", "kind": "method", "page": 102,
-   "title": {"bn": "উৎপাদকে বিশ্লেষণ পদ্ধতি", "en": "Factorisation method"},
-   "body": {"bn": "সমীকরণকে ax² + bx + c = 0 আকারে এনে বামপক্ষকে দুইটি সরল উৎপাদকের গুণফলে প্রকাশ করা হয়, তারপর শূন্যগুণফল ধর্ম প্রয়োগ করে প্রতিটি উৎপাদককে শূন্য ধরে মূলগুলো পাওয়া যায়। যেমন (x + 2)(x − 3) = 0 হলে x + 2 = 0 বা x − 3 = 0, তাই x = −2 অথবা x = 3।",
-            "en": "Bring the equation to ax² + bx + c = 0, factorise the left side into two linear factors, then apply the zero product property: (x + 2)(x − 3) = 0 gives x + 2 = 0 or x − 3 = 0, so x = −2 or x = 3."}},
-  {"id": "CH05-CON007", "kind": "method", "page": 103,
-   "title": {"bn": "প্রতিস্থাপন পদ্ধতি", "en": "Substitution method"},
-   "body": {"bn": "সমীকরণে একই রাশি বারবার থাকলে তাকে নতুন চলক ধরে নিয়ে দ্বিঘাত সমীকরণে রূপান্তর করা যায়। যেমন ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0 এ (x + a)/(x − a) = y ধরলে y² − 5y + 6 = 0 পাওয়া যায়, যার মূল y = 2, 3; পরে y এর মান ফিরিয়ে বসিয়ে x = 2a, 3a পাওয়া যায়।",
-            "en": "When the same block repeats in an equation, name it with a new variable to reduce the problem to a quadratic. In ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0, putting y = (x + a)/(x − a) gives y² − 5y + 6 = 0 with roots y = 2, 3; substituting back gives x = 2a, 3a."}},
-  {"id": "CH05-CON008", "kind": "rule", "page": 105,
-   "title": {"bn": "প্রাপ্ত মূলের বৈধতা যাচাই", "en": "Checking whether a root is admissible"},
-   "body": {"bn": "দ্বিঘাত সমীকরণ থেকে দুইটি মূল পাওয়া যায়, কিন্তু বাস্তব সমস্যায় দুটিই গ্রহণযোগ্য নয়। প্রাপ্ত মূল সমস্যার শর্ত পূরণ করে কি না তা যাচাই করতে হয় এবং যে মূল শর্ত ভঙ্গ করে তা বর্জন করতে হয়। যেমন 50 মিটার ও 40 মিটার বাগানের চারদিকে x মিটার রাস্তা থাকলে (50 − 2x)(40 − 2x) = 1200 থেকে x = 5 অথবা x = 40 পাওয়া যায়; কিন্তু রাস্তার চওড়া বাগানের প্রস্থ 40 মিটারের কম হতে হবে, তাই x ≠ 40 এবং x = 5 গ্রহণযোগ্য।",
-            "en": "A quadratic gives two roots, but in a real problem both may not be admissible. Each root must be tested against the conditions and any root that breaks them rejected. For a garden 50 m by 40 m with a path of width x metres, (50 − 2x)(40 − 2x) = 1200 gives x = 5 or x = 40; but the path width must be less than the 40 m breadth, so x ≠ 40 and x = 5 is the answer."}},
-  {"id": "CH05-CON009", "kind": "method", "page": 105,
-   "title": {"bn": "অজানা ধরে সমীকরণ গঠনের কৌশল", "en": "Modelling strategy for word problems"},
-   "body": {"bn": "শব্দ সমস্যায়: (১) অজানাকে x ধরো; (২) শর্তগুলো একটি একটি করে সমীকরণে লেখো; (৩) প্রাপ্ত সমীকরণকে সরল আকারে আনো; (৪) সমাধান করো; (৫) মূলগুলো সমস্যার প্রেক্ষিতে যাচাই করো। যেমন শাহিক 240 টাকায় x টি কলম কিনলে প্রতি কলমের দাম 240/x টাকা; 1 টি বেশি পেলে দাম হতো 240/(x + 1) টাকা এবং প্রতি কলমে 1 টাকা কম পড়ত।",
-            "en": "For a word problem: (1) let the unknown be x; (2) translate each condition into an equation; (3) simplify; (4) solve; (5) test the roots against the problem. For example if Shahik buys x pens for 240 taka the price per pen is 240/x; buying one more gives 240/(x + 1) per pen, one taka less each."}}
+  {
+   "id": "CH05-CON001",
+   "kind": "rule",
+   "page": 96,
+   "title": {
+    "bn": "ভগ্নাংশযুক্ত সমীকরণ সরলীকরণ",
+    "en": "Clearing a linear equation of fractions"
+   },
+   "body": {
+    "bn": "কোনো সমীকরণের পদগুলো ভগ্নাংশ আকারে থাকলে, লবগুলোতে চলকের ঘাত 1 এবং হরগুলো ধ্রুবক হলে, সেগুলো একঘাত সমীকরণ। পক্ষান্তর করে ও হর সমান করে ভগ্নাংশগুলো সরিয়ে ax = b আকারে আনা হয়, তারপর উভয় পক্ষকে a দ্বারা ভাগ করে সমাধান পাওয়া যায়।",
+    "en": "When the terms of an equation are fractions whose numerators contain the variable to the first power and whose denominators are constants, it is a linear equation. Transpose terms, clear the fractions, bring it to the form ax = b and divide both sides by a."
+   }
+  },
+  {
+   "id": "CH05-CON002",
+   "kind": "property",
+   "page": 96,
+   "title": {
+    "bn": "সমতুল্য সমীকরণ",
+    "en": "Equivalent equations"
+   },
+   "body": {
+    "bn": "সমীকরণের উভয় পক্ষে একই রাশি যোগ, বিয়োগ, গুণ বা (শূন্য নয় এমন) রাশি দিয়ে ভাগ করলে সমীকরণের সমাধান অপরিবর্তিত থাকে। পক্ষান্তরে কোনো পদকে এক পক্ষ থেকে অন্যপক্ষে নিলে তার চিহ্ন উল্টে যায় — এই নিয়মেই সমাধান এগোয়।",
+    "en": "Adding, subtracting, multiplying by, or dividing by the same non-zero quantity on both sides leaves the solution unchanged. Transposing a term to the other side reverses its sign — this is the basis of the solution method."
+   }
+  },
+  {
+   "id": "CH05-CON003",
+   "kind": "method",
+   "page": 98,
+   "title": {
+    "bn": "শর্ত থেকে সমীকরণ গঠন",
+    "en": "Forming an equation from conditions"
+   },
+   "body": {
+    "bn": "বাস্তব সমস্যায় প্রথমে অজানা রাশিকে x ধরতে হয়, তারপর প্রশ্নের প্রতিটি শর্তকে গাণিতিক ভাষায় লেখা হয়। ডানপক্ষ ও বামপক্ষ আলাদাভাবে গঠন করে সমান ধরলে সমীকরণ পাওয়া যায়। যেমন দুই অঙ্কবিশিষ্ট সংখ্যার ক্ষেত্রে দশক স্থানীয় অঙ্ক x হলে সংখ্যাটি 10x + (x + 2); অঙ্ক দুটি স্থান বিনিময় করলে সংখ্যা হয় 10(x + 2) + x।",
+    "en": "In a word problem, first let the unknown be x, then translate each condition into symbols. Building both sides separately and equating them gives the equation. For a two-digit number with tens digit x, the number is 10x + (x + 2); swapping the digits gives 10(x + 2) + x."
+   }
+  },
+  {
+   "id": "CH05-CON004",
+   "kind": "definition",
+   "page": 101,
+   "title": {
+    "bn": "এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ",
+    "en": "Quadratic equation in one variable"
+   },
+   "body": {
+    "bn": "ax² + bx + c = 0 [যেখানে a, b, c ধ্রুবক এবং a ≠ 0] আকারের সমীকরণকে এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ বলা হয়। দ্বিঘাত সমীকরণের বামপক্ষ একটি দ্বিমাত্রিক বহুপদী; সমীকরণের ডানপক্ষ শূন্য ধরা হয়। যে সমীকরণে চলকের সর্বোচ্চ ঘাত 2, তাকে দ্বিঘাত সমীকরণ বলে। যেমন 12 বর্গ সে.মি. ক্ষেত্রফলবিশিষ্ট আয়তক্ষেত্রের দৈর্ঘ্য x ও প্রস্থ (x − 1) হলে x(x − 1) = 12, অর্থাৎ x² − x − 12 = 0 একটি দ্বিঘাত সমীকরণ।",
+    "en": "An equation of the form ax² + bx + c = 0 [where a, b, c are constants and a ≠ 0] is a quadratic equation in one variable. Its left side is a polynomial of degree two and the right side is zero. An equation whose highest power of the variable is 2 is quadratic. For example a rectangle of area 12 cm² with length x and width (x − 1) gives x(x − 1) = 12, that is x² − x − 12 = 0."
+   }
+  },
+  {
+   "id": "CH05-CON005",
+   "kind": "property",
+   "page": 102,
+   "title": {
+    "bn": "শূন্যগুণফল ধর্ম",
+    "en": "Zero product property"
+   },
+   "body": {
+    "bn": "উৎপাদকে বিশ্লেষণ পদ্ধতিতে বাস্তব সংখ্যার একটি গুরুত্বপূর্ণ ধর্ম প্রয়োগ করা হয়। ধর্মটি নিম্নরূপ: যদি দুইটি রাশির গুণফল শূন্য হয়, তবে রাশিদ্বয়ের যেকোনোটি অথবা উভয় রাশি শূন্য হবে। অর্থাৎ, দুইটি রাশি a ও b এর গুণফল ab = 0 হলে, a = 0 বা b = 0, অথবা a = 0 এবং b = 0 হবে।",
+    "en": "The factorisation method uses an important property of real numbers: if the product of two quantities is zero, then at least one of them is zero. That is, if ab = 0 then a = 0 or b = 0 (or both)."
+   }
+  },
+  {
+   "id": "CH05-CON006",
+   "kind": "method",
+   "page": 102,
+   "title": {
+    "bn": "উৎপাদকে বিশ্লেষণ পদ্ধতি",
+    "en": "Factorisation method"
+   },
+   "body": {
+    "bn": "সমীকরণকে ax² + bx + c = 0 আকারে এনে বামপক্ষকে দুইটি সরল উৎপাদকের গুণফলে প্রকাশ করা হয়, তারপর শূন্যগুণফল ধর্ম প্রয়োগ করে প্রতিটি উৎপাদককে শূন্য ধরে মূলগুলো পাওয়া যায়। যেমন (x + 2)(x − 3) = 0 হলে x + 2 = 0 বা x − 3 = 0, তাই x = −2 অথবা x = 3।",
+    "en": "Bring the equation to ax² + bx + c = 0, factorise the left side into two linear factors, then apply the zero product property: (x + 2)(x − 3) = 0 gives x + 2 = 0 or x − 3 = 0, so x = −2 or x = 3."
+   }
+  },
+  {
+   "id": "CH05-CON007",
+   "kind": "method",
+   "page": 103,
+   "title": {
+    "bn": "প্রতিস্থাপন পদ্ধতি",
+    "en": "Substitution method"
+   },
+   "body": {
+    "bn": "সমীকরণে একই রাশি বারবার থাকলে তাকে নতুন চলক ধরে নিয়ে দ্বিঘাত সমীকরণে রূপান্তর করা যায়। যেমন ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0 এ (x + a)/(x − a) = y ধরলে y² − 5y + 6 = 0 পাওয়া যায়, যার মূল y = 2, 3; পরে y এর মান ফিরিয়ে বসিয়ে x = 2a, 3a পাওয়া যায়।",
+    "en": "When the same block repeats in an equation, name it with a new variable to reduce the problem to a quadratic. In ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0, putting y = (x + a)/(x − a) gives y² − 5y + 6 = 0 with roots y = 2, 3; substituting back gives x = 2a, 3a."
+   }
+  },
+  {
+   "id": "CH05-CON008",
+   "kind": "rule",
+   "page": 105,
+   "title": {
+    "bn": "প্রাপ্ত মূলের বৈধতা যাচাই",
+    "en": "Checking whether a root is admissible"
+   },
+   "body": {
+    "bn": "দ্বিঘাত সমীকরণ থেকে দুইটি মূল পাওয়া যায়, কিন্তু বাস্তব সমস্যায় দুটিই গ্রহণযোগ্য নয়। প্রাপ্ত মূল সমস্যার শর্ত পূরণ করে কি না তা যাচাই করতে হয় এবং যে মূল শর্ত ভঙ্গ করে তা বর্জন করতে হয়। যেমন 50 মিটার ও 40 মিটার বাগানের চারদিকে x মিটার রাস্তা থাকলে (50 − 2x)(40 − 2x) = 1200 থেকে x = 5 অথবা x = 40 পাওয়া যায়; কিন্তু রাস্তার চওড়া বাগানের প্রস্থ 40 মিটারের কম হতে হবে, তাই x ≠ 40 এবং x = 5 গ্রহণযোগ্য।",
+    "en": "A quadratic gives two roots, but in a real problem both may not be admissible. Each root must be tested against the conditions and any root that breaks them rejected. For a garden 50 m by 40 m with a path of width x metres, (50 − 2x)(40 − 2x) = 1200 gives x = 5 or x = 40; but the path width must be less than the 40 m breadth, so x ≠ 40 and x = 5 is the answer."
+   }
+  },
+  {
+   "id": "CH05-CON009",
+   "kind": "method",
+   "page": 105,
+   "title": {
+    "bn": "অজানা ধরে সমীকরণ গঠনের কৌশল",
+    "en": "Modelling strategy for word problems"
+   },
+   "body": {
+    "bn": "শব্দ সমস্যায়: (১) অজানাকে x ধরো; (২) শর্তগুলো একটি একটি করে সমীকরণে লেখো; (৩) প্রাপ্ত সমীকরণকে সরল আকারে আনো; (৪) সমাধান করো; (৫) মূলগুলো সমস্যার প্রেক্ষিতে যাচাই করো। যেমন শাহিক 240 টাকায় x টি কলম কিনলে প্রতি কলমের দাম 240/x টাকা; 1 টি বেশি পেলে দাম হতো 240/(x + 1) টাকা এবং প্রতি কলমে 1 টাকা কম পড়ত।",
+    "en": "For a word problem: (1) let the unknown be x; (2) translate each condition into an equation; (3) simplify; (4) solve; (5) test the roots against the problem. For example if Shahik buys x pens for 240 taka the price per pen is 240/x; buying one more gives 240/(x + 1) per pen, one taka less each."
+   }
+  }
  ],
  "formulas": [
-  {"id": "CH05-F001", "page": 96, "label": {"bn": "একঘাত সমীকরণের আদর্শ রূপ", "en": "Standard form of a linear equation"},
+  {
+   "id": "CH05-F001",
+   "page": 96,
+   "label": {
+    "bn": "একঘাত সমীকরণের আদর্শ রূপ",
+    "en": "Standard form of a linear equation"
+   },
    "expr": "ax + b = 0 (a ≠ 0)  ⟹  x = −b/a",
-   "note": {"bn": "পক্ষান্তর ও সরলীকরণের পর সর্বদা এই আকারে আনা হয়।", "en": "Every linear equation reduces to this form after transposition."}},
-  {"id": "CH05-F002", "page": 101, "label": {"bn": "দ্বিঘাত সমীকরণের আদর্শ রূপ", "en": "Standard form of a quadratic equation"},
+   "note": {
+    "bn": "পক্ষান্তর ও সরলীকরণের পর সর্বদা এই আকারে আনা হয়।",
+    "en": "Every linear equation reduces to this form after transposition."
+   }
+  },
+  {
+   "id": "CH05-F002",
+   "page": 101,
+   "label": {
+    "bn": "দ্বিঘাত সমীকরণের আদর্শ রূপ",
+    "en": "Standard form of a quadratic equation"
+   },
    "expr": "ax² + bx + c = 0  (a, b, c ধ্রুবক, a ≠ 0)",
-   "note": {"bn": "a = 0 হলে সমীকরণ আর দ্বিঘাত থাকে না; তাই a ≠ 0 শর্তটি অপরিহার্য।", "en": "If a = 0 the equation is no longer quadratic, so a ≠ 0 is essential."}},
-  {"id": "CH05-F003", "page": 102, "label": {"bn": "শূন্যগুণফল ধর্ম", "en": "Zero product property"},
+   "note": {
+    "bn": "a = 0 হলে সমীকরণ আর দ্বিঘাত থাকে না; তাই a ≠ 0 শর্তটি অপরিহার্য।",
+    "en": "If a = 0 the equation is no longer quadratic, so a ≠ 0 is essential."
+   }
+  },
+  {
+   "id": "CH05-F003",
+   "page": 102,
+   "label": {
+    "bn": "শূন্যগুণফল ধর্ম",
+    "en": "Zero product property"
+   },
    "expr": "ab = 0  ⟺  a = 0 অথবা b = 0",
-   "note": {"bn": "উৎপাদকে বিশ্লেষণ পদ্ধতির ভিত্তি।", "en": "The basis of the factorisation method."}},
-  {"id": "CH05-F004", "page": 105, "label": {"bn": "মূল যাচাইয়ের নিয়ম", "en": "Root test"},
+   "note": {
+    "bn": "উৎপাদকে বিশ্লেষণ পদ্ধতির ভিত্তি।",
+    "en": "The basis of the factorisation method."
+   }
+  },
+  {
+   "id": "CH05-F004",
+   "page": 105,
+   "label": {
+    "bn": "মূল যাচাইয়ের নিয়ম",
+    "en": "Root test"
+   },
    "expr": "প্রাপ্ত মূল অবশ্যই সমস্যার শর্ত পূরণ করবে; নাহলে বর্জনীয়",
-   "note": {"bn": "দৈর্ঘ্য, প্রস্থ, সংখ্যা ইত্যাদি কখনো ঋণাত্মক বা সীমার বাইরে হতে পারে না।", "en": "A length, breadth or count cannot be negative or out of range."}}
+   "note": {
+    "bn": "দৈর্ঘ্য, প্রস্থ, সংখ্যা ইত্যাদি কখনো ঋণাত্মক বা সীমার বাইরে হতে পারে না।",
+    "en": "A length, breadth or count cannot be negative or out of range."
+   }
+  }
  ],
  "theorems": [
-  {"id": "CH05-TH001", "page": 102, "title": {"bn": "শূন্যগুণফল ধর্মের প্রয়োগ", "en": "Applying the zero product property"},
-   "statement": {"bn": "(x + 2)(x − 3) = 0 ⟹ x = −2 অথবা x = 3", "en": "(x + 2)(x − 3) = 0 ⟹ x = −2 or x = 3"},
-   "method": {"bn": "প্রতিটি উৎপাদক শূন্য ধরে", "en": "Set each factor equal to zero"},
-   "proof_ref": "CH05-CON005"}
+  {
+   "id": "CH05-TH001",
+   "page": 102,
+   "title": {
+    "bn": "শূন্যগুণফল ধর্মের প্রয়োগ",
+    "en": "Applying the zero product property"
+   },
+   "statement": {
+    "bn": "(x + 2)(x − 3) = 0 ⟹ x = −2 অথবা x = 3",
+    "en": "(x + 2)(x − 3) = 0 ⟹ x = −2 or x = 3"
+   },
+   "method": {
+    "bn": "প্রতিটি উৎপাদক শূন্য ধরে",
+    "en": "Set each factor equal to zero"
+   },
+   "proof_ref": "CH05-CON005"
+  }
  ],
  "examples": [
-  {"id": "CH05-EX001", "page": 96, "source": {"bn": "উদাহরণ ১", "en": "Example 1"},
-   "problem": {"bn": "সমাধান করো: 5x/7 − 4/5 = x/5 − 2/7", "en": "Solve: 5x/7 − 4/5 = x/5 − 2/7"},
-   "steps": {"bn": ["পক্ষান্তর করে, 5x/7 − x/5 = 4/5 − 2/7", "হর সমান করে, (25x − 7x)/35 = (28 − 10)/35", "18x/35 = 18/35 ⟹ 18x = 18", "∴ x = 1"],
-             "en": ["Transposing, 5x/7 − x/5 = 4/5 − 2/7", "With a common denominator, (25x − 7x)/35 = (28 − 10)/35", "18x/35 = 18/35 ⟹ 18x = 18", "∴ x = 1"]},
-   "answer": {"bn": "x = 1", "en": "x = 1"}},
-  {"id": "CH05-EX002", "page": 98, "source": {"bn": "উদাহরণ ৫", "en": "Example 5"},
-   "problem": {"bn": "দুই অঙ্কবিশিষ্ট কোনো সংখ্যার একক স্থানীয় অঙ্ক দশক স্থানীয় অঙ্ক অপেক্ষা 2 বেশি। অঙ্কদ্বয় স্থান বিনিময় করলে যে সংখ্যা পাওয়া যায় তা প্রদত্ত সংখ্যার দ্বিগুণ অপেক্ষা 6 কম হবে। সংখ্যাটি নির্ণয় করো।",
-               "en": "In a two-digit number the units digit is 2 more than the tens digit. Swapping the digits gives a number 6 less than twice the original. Find the number."},
-   "steps": {"bn": ["মনে করি দশক স্থানীয় অঙ্ক x, তাই একক স্থানীয় অঙ্ক x + 2", "∴ সংখ্যাটি 10x + (x + 2) = 11x + 2", "অঙ্ক স্থান বিনিময় করলে সংখ্যা 10(x + 2) + x = 11x + 20", "প্রশ্নমতে, 11x + 20 = 2(11x + 2) − 6", "বা, 11x + 20 = 22x + 4 − 6", "বা, 22x − 11x = 20 + 6 − 4 ⟹ 11x = 22 ⟹ x = 2", "∴ সংখ্যাটি = 11 × 2 + 2 = 24"],
-             "en": ["Let the tens digit be x, so the units digit is x + 2", "∴ the number is 10x + (x + 2) = 11x + 2", "Swapping the digits gives 10(x + 2) + x = 11x + 20", "By the condition, 11x + 20 = 2(11x + 2) − 6", "So 11x + 20 = 22x + 4 − 6", "So 22x − 11x = 20 + 6 − 4 ⟹ 11x = 22 ⟹ x = 2", "∴ the number is 11 × 2 + 2 = 24"]},
-   "answer": {"bn": "24", "en": "24"}},
-  {"id": "CH05-EX003", "page": 102, "source": {"bn": "উদাহরণ ১০", "en": "Example 10"},
-   "problem": {"bn": "সমাধান করো এবং সমাধান সেট লেখো: x − 4 = (x − 4)/x", "en": "Solve and write the solution set: x − 4 = (x − 4)/x"},
-   "steps": {"bn": ["আড়গুণন করে, x(x − 4) = x − 4", "পক্ষান্তর করে, x(x − 4) − (x − 4) = 0", "∴ (x − 4)(x − 1) = 0", "∴ x − 4 = 0 অথবা x − 1 = 0 ⟹ x = 4 অথবা x = 1", "∴ সমাধান সেট {1, 4}"],
-             "en": ["Cross multiplying, x(x − 4) = x − 4", "Transposing, x(x − 4) − (x − 4) = 0", "∴ (x − 4)(x − 1) = 0", "∴ x − 4 = 0 or x − 1 = 0 ⟹ x = 4 or x = 1", "∴ solution set {1, 4}"]},
-   "answer": {"bn": "সমাধান সেট {1, 4}", "en": "solution set {1, 4}"}},
-  {"id": "CH05-EX004", "page": 105, "source": {"bn": "উদাহরণ ১৩", "en": "Example 13"},
-   "problem": {"bn": "50 মিটার দৈর্ঘ্য এবং 40 মিটার প্রস্থবিশিষ্ট একটি আয়তাকার বাগানের ভিতরের চারদিকে সমান চওড়া একটি রাস্তা আছে। রাস্তা বাদে বাগানের ক্ষেত্রফল 1200 বর্গমিটার হলে, রাস্তাটি কত মিটার চওড়া?",
-               "en": "A rectangular garden 50 m long and 40 m wide has a path of uniform width inside it all around. If the area left is 1200 m², how wide is the path?"},
-   "steps": {"bn": ["মনে করি রাস্তাটি x মিটার চওড়া।", "রাস্তা বাদে দৈর্ঘ্য (50 − 2x) মিটার এবং প্রস্থ (40 − 2x) মিটার", "∴ (50 − 2x)(40 − 2x) = 1200", "বা, 2000 − 180x + 4x² = 1200", "বা, 4x² − 180x + 800 = 0 ⟹ x² − 45x + 200 = 0", "বা, x² − 5x − 40x + 200 = 0 ⟹ (x − 5)(x − 40) = 0", "∴ x = 5 অথবা x = 40", "কিন্তু রাস্তাটি বাগানের প্রস্থ 40 মিটারের কম চওড়া হবে, ∴ x ≠ 40 ⟹ x = 5"],
-             "en": ["Let the path be x metres wide.", "The remaining length is (50 − 2x) m and breadth (40 − 2x) m", "∴ (50 − 2x)(40 − 2x) = 1200", "So 2000 − 180x + 4x² = 1200", "So 4x² − 180x + 800 = 0 ⟹ x² − 45x + 200 = 0", "So x² − 5x − 40x + 200 = 0 ⟹ (x − 5)(x − 40) = 0", "∴ x = 5 or x = 40", "But the path must be narrower than the 40 m breadth, ∴ x ≠ 40 ⟹ x = 5"]},
-   "answer": {"bn": "রাস্তাটি 5 মিটার চওড়া", "en": "The path is 5 metres wide"}}
+  {
+   "id": "CH05-EX001",
+   "page": 96,
+   "source": {
+    "bn": "উদাহরণ ১",
+    "en": "Example 1"
+   },
+   "problem": {
+    "bn": "সমাধান করো: 5x/7 − 4/5 = x/5 − 2/7",
+    "en": "Solve: 5x/7 − 4/5 = x/5 − 2/7"
+   },
+   "steps": {
+    "bn": [
+     "পক্ষান্তর করে, 5x/7 − x/5 = 4/5 − 2/7",
+     "হর সমান করে, (25x − 7x)/35 = (28 − 10)/35",
+     "18x/35 = 18/35 ⟹ 18x = 18",
+     "∴ x = 1"
+    ],
+    "en": [
+     "Transposing, 5x/7 − x/5 = 4/5 − 2/7",
+     "With a common denominator, (25x − 7x)/35 = (28 − 10)/35",
+     "18x/35 = 18/35 ⟹ 18x = 18",
+     "∴ x = 1"
+    ]
+   },
+   "answer": {
+    "bn": "x = 1",
+    "en": "x = 1"
+   }
+  },
+  {
+   "id": "CH05-EX002",
+   "page": 98,
+   "source": {
+    "bn": "উদাহরণ ৫",
+    "en": "Example 5"
+   },
+   "problem": {
+    "bn": "দুই অঙ্কবিশিষ্ট কোনো সংখ্যার একক স্থানীয় অঙ্ক দশক স্থানীয় অঙ্ক অপেক্ষা 2 বেশি। অঙ্কদ্বয় স্থান বিনিময় করলে যে সংখ্যা পাওয়া যায় তা প্রদত্ত সংখ্যার দ্বিগুণ অপেক্ষা 6 কম হবে। সংখ্যাটি নির্ণয় করো।",
+    "en": "In a two-digit number the units digit is 2 more than the tens digit. Swapping the digits gives a number 6 less than twice the original. Find the number."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি দশক স্থানীয় অঙ্ক x, তাই একক স্থানীয় অঙ্ক x + 2",
+     "∴ সংখ্যাটি 10x + (x + 2) = 11x + 2",
+     "অঙ্ক স্থান বিনিময় করলে সংখ্যা 10(x + 2) + x = 11x + 20",
+     "প্রশ্নমতে, 11x + 20 = 2(11x + 2) − 6",
+     "বা, 11x + 20 = 22x + 4 − 6",
+     "বা, 22x − 11x = 20 + 6 − 4 ⟹ 11x = 22 ⟹ x = 2",
+     "∴ সংখ্যাটি = 11 × 2 + 2 = 24"
+    ],
+    "en": [
+     "Let the tens digit be x, so the units digit is x + 2",
+     "∴ the number is 10x + (x + 2) = 11x + 2",
+     "Swapping the digits gives 10(x + 2) + x = 11x + 20",
+     "By the condition, 11x + 20 = 2(11x + 2) − 6",
+     "So 11x + 20 = 22x + 4 − 6",
+     "So 22x − 11x = 20 + 6 − 4 ⟹ 11x = 22 ⟹ x = 2",
+     "∴ the number is 11 × 2 + 2 = 24"
+    ]
+   },
+   "answer": {
+    "bn": "24",
+    "en": "24"
+   }
+  },
+  {
+   "id": "CH05-EX003",
+   "page": 102,
+   "source": {
+    "bn": "উদাহরণ ১০",
+    "en": "Example 10"
+   },
+   "problem": {
+    "bn": "সমাধান করো এবং সমাধান সেট লেখো: x − 4 = (x − 4)/x",
+    "en": "Solve and write the solution set: x − 4 = (x − 4)/x"
+   },
+   "steps": {
+    "bn": [
+     "আড়গুণন করে, x(x − 4) = x − 4",
+     "পক্ষান্তর করে, x(x − 4) − (x − 4) = 0",
+     "∴ (x − 4)(x − 1) = 0",
+     "∴ x − 4 = 0 অথবা x − 1 = 0 ⟹ x = 4 অথবা x = 1",
+     "∴ সমাধান সেট {1, 4}"
+    ],
+    "en": [
+     "Cross multiplying, x(x − 4) = x − 4",
+     "Transposing, x(x − 4) − (x − 4) = 0",
+     "∴ (x − 4)(x − 1) = 0",
+     "∴ x − 4 = 0 or x − 1 = 0 ⟹ x = 4 or x = 1",
+     "∴ solution set {1, 4}"
+    ]
+   },
+   "answer": {
+    "bn": "সমাধান সেট {1, 4}",
+    "en": "solution set {1, 4}"
+   }
+  },
+  {
+   "id": "CH05-EX004",
+   "page": 105,
+   "source": {
+    "bn": "উদাহরণ ১৩",
+    "en": "Example 13"
+   },
+   "problem": {
+    "bn": "50 মিটার দৈর্ঘ্য এবং 40 মিটার প্রস্থবিশিষ্ট একটি আয়তাকার বাগানের ভিতরের চারদিকে সমান চওড়া একটি রাস্তা আছে। রাস্তা বাদে বাগানের ক্ষেত্রফল 1200 বর্গমিটার হলে, রাস্তাটি কত মিটার চওড়া?",
+    "en": "A rectangular garden 50 m long and 40 m wide has a path of uniform width inside it all around. If the area left is 1200 m², how wide is the path?"
+   },
+   "steps": {
+    "bn": [
+     "মনে করি রাস্তাটি x মিটার চওড়া।",
+     "রাস্তা বাদে দৈর্ঘ্য (50 − 2x) মিটার এবং প্রস্থ (40 − 2x) মিটার",
+     "∴ (50 − 2x)(40 − 2x) = 1200",
+     "বা, 2000 − 180x + 4x² = 1200",
+     "বা, 4x² − 180x + 800 = 0 ⟹ x² − 45x + 200 = 0",
+     "বা, x² − 5x − 40x + 200 = 0 ⟹ (x − 5)(x − 40) = 0",
+     "∴ x = 5 অথবা x = 40",
+     "কিন্তু রাস্তাটি বাগানের প্রস্থ 40 মিটারের কম চওড়া হবে, ∴ x ≠ 40 ⟹ x = 5"
+    ],
+    "en": [
+     "Let the path be x metres wide.",
+     "The remaining length is (50 − 2x) m and breadth (40 − 2x) m",
+     "∴ (50 − 2x)(40 − 2x) = 1200",
+     "So 2000 − 180x + 4x² = 1200",
+     "So 4x² − 180x + 800 = 0 ⟹ x² − 45x + 200 = 0",
+     "So x² − 5x − 40x + 200 = 0 ⟹ (x − 5)(x − 40) = 0",
+     "∴ x = 5 or x = 40",
+     "But the path must be narrower than the 40 m breadth, ∴ x ≠ 40 ⟹ x = 5"
+    ]
+   },
+   "answer": {
+    "bn": "রাস্তাটি 5 মিটার চওড়া",
+    "en": "The path is 5 metres wide"
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["a ≠ 0 শর্ত না লেখা — a = 0 হলে সমীকরণ দ্বিঘাত থাকে না।", "উৎপাদকে বিশ্লেষণ না করে দুই পক্ষ থেকে সাধারণ উৎপাদক কেটে ফেলা, যাতে একটি মূল হারিয়ে যায় (যেমন x(x − 4) = x − 4 এ)।", "բাস্তব সমস্যায় দুইটি মূলকেই গ্রহণ করা — শর্ত যাচাই করা ভুলে যাওয়া।", "সমাধান সেটে '{ }' না দিয়ে শুধু সংখ্যা লেখা।", "পক্ষান্তরে চিহ্ন না উল্টানো।"],
-  "en": ["Not stating a ≠ 0 — with a = 0 the equation is not quadratic.", "Cancelling a common factor from both sides before factorising, which loses a root (e.g. in x(x − 4) = x − 4).", "Accepting both roots in a real problem without testing the conditions.", "Writing loose numbers instead of a solution set in braces.", "Forgetting to flip the sign when transposing."]
+  "bn": [
+   "a ≠ 0 শর্ত না লেখা — a = 0 হলে সমীকরণ দ্বিঘাত থাকে না।",
+   "উৎপাদকে বিশ্লেষণ না করে দুই পক্ষ থেকে সাধারণ উৎপাদক কেটে ফেলা, যাতে একটি মূল হারিয়ে যায় (যেমন x(x − 4) = x − 4 এ)।",
+   "বাস্তব সমস্যায় দুইটি মূলকেই গ্রহণ করা — শর্ত যাচাই করা ভুলে যাওয়া।",
+   "সমাধান সেটে '{ }' না দিয়ে শুধু সংখ্যা লেখা।",
+   "পক্ষান্তরে চিহ্ন না উল্টানো।"
+  ],
+  "en": [
+   "Not stating a ≠ 0 — with a = 0 the equation is not quadratic.",
+   "Cancelling a common factor from both sides before factorising, which loses a root (e.g. in x(x − 4) = x − 4).",
+   "Accepting both roots in a real problem without testing the conditions.",
+   "Writing loose numbers instead of a solution set in braces.",
+   "Forgetting to flip the sign when transposing."
+  ]
  },
  "concept_check": [
-  {"q": {"bn": "x² − 5x + 6 = 0 এর মূল কয়টি ও কী কী?", "en": "How many roots has x² − 5x + 6 = 0 and what are they?"}, "a": {"bn": "দুইটি: x = 2, 3", "en": "two: x = 2, 3"}},
-  {"q": {"bn": "ab = 0 হলে কী বলা যায়?", "en": "If ab = 0, what follows?"}, "a": {"bn": "a = 0 অথবা b = 0 (বা উভয়ই)", "en": "a = 0 or b = 0 (or both)"}},
-  {"q": {"bn": "2x − 6 = 0 এর সমাধান কত?", "en": "Solve 2x − 6 = 0."}, "a": {"bn": "x = 3", "en": "x = 3"}}
+  {
+   "q": {
+    "bn": "x² − 5x + 6 = 0 এর মূল কয়টি ও কী কী?",
+    "en": "How many roots has x² − 5x + 6 = 0 and what are they?"
+   },
+   "a": {
+    "bn": "দুইটি: x = 2, 3",
+    "en": "two: x = 2, 3"
+   }
+  },
+  {
+   "q": {
+    "bn": "ab = 0 হলে কী বলা যায়?",
+    "en": "If ab = 0, what follows?"
+   },
+   "a": {
+    "bn": "a = 0 অথবা b = 0 (বা উভয়ই)",
+    "en": "a = 0 or b = 0 (or both)"
+   }
+  },
+  {
+   "q": {
+    "bn": "2x − 6 = 0 এর সমাধান কত?",
+    "en": "Solve 2x − 6 = 0."
+   },
+   "a": {
+    "bn": "x = 3",
+    "en": "x = 3"
+   }
+  }
  ],
  "exercises": {
   "bn": "অনুশীলনী ৫.১ (সরল সমীকরণ ও শব্দ সমস্যা) এবং ৫.২ (দ্বিঘাত সমীকরণ), পাঠ্যপুস্তক পৃষ্ঠা ৯৩–১১০। এই ডেকে পৃষ্ঠা ৯৬–১০৫ ব্যবহৃত; সূত্র পদ্ধতি ও মূলের প্রকৃতি (পৃষ্ঠা ১০৬–১১০) এখনো যুক্ত হয়নি।",
   "en": "Exercises 5.1 (linear equations and word problems) and 5.2 (quadratic equations), textbook pages 93–110. This deck uses pages 96–105; the formula method and the nature of roots (pages 106–110) are not yet included."
  },
  "questions": [
-  {"id": "CH05-Q0001", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৬ (পৃষ্ঠা ৯৮)", "en": "Example 6 (page 98)"}, "verified": true},
-   "concept_ids": ["CH05-CON003", "CH05-CON001"],
-   "text": {"bn": "একটি শ্রেণির প্রতিবেঞ্চে 4 জন করে ছাত্র বসালে 3টি বেঞ্চ খালি থাকে। আবার প্রতিবেঞ্চে 3 জন করে ছাত্র বসালে 6 জন ছাত্রকে দাঁড়িয়ে থাকতে হয়। ঐ শ্রেণির ছাত্র সংখ্যা কত?",
-            "en": "If 4 students sit on each bench of a class, 3 benches stay empty. If 3 students sit on each bench, 6 students must stand. How many students are in the class?"},
-   "solution": {"given": {"bn": "প্রতিবেঞ্চে 4 জনে 3 বেঞ্চ খালি; প্রতিবেঞ্চে 3 জনে 6 জন দাঁড়ায়", "en": "4 per bench leaves 3 benches empty; 3 per bench leaves 6 standing"},
-    "required": {"bn": "শ্রেণির ছাত্র সংখ্যা", "en": "the number of students"},
-    "concept": {"bn": "বেঞ্চের সংখ্যা উভয় ক্ষেত্রে একই — এই শর্ত থেকে সমীকরণ গঠন।", "en": "The number of benches is the same either way — that gives the equation."},
-    "formula": {"bn": "বেঞ্চ সংখ্যা = x/4 + 3 = (x − 6)/3", "en": "benches = x/4 + 3 = (x − 6)/3"},
-    "steps": {"bn": ["মনে করি শ্রেণির ছাত্র সংখ্যা x", "প্রতিবেঞ্চে 4 জন বসলে বেঞ্চের সংখ্যা = x/4 + 3", "প্রতিবেঞ্চে 3 জন বসলে বেঞ্চের সংখ্যা = (x − 6)/3", "যেহেতু বেঞ্চের সংখ্যা একই, x/4 + 3 = (x − 6)/3", "বা, (x + 12)/4 = (x − 6)/3", "বা, 4x − 24 = 3x + 36 ⟹ x = 60"],
-              "en": ["Let the number of students be x", "With 4 per bench the number of benches is x/4 + 3", "With 3 per bench it is (x − 6)/3", "Since the number of benches is the same, x/4 + 3 = (x − 6)/3", "So (x + 12)/4 = (x − 6)/3", "So 4x − 24 = 3x + 36 ⟹ x = 60"]},
-    "answer": {"bn": "60 জন ছাত্র", "en": "60 students"},
-    "check": {"bn": "x = 60: 60/4 = 15 বেঞ্চ পূর্ণ, 3 খালি ⟹ মোট 18 বেঞ্চ। আবার 18 × 3 = 54, 60 − 54 = 6 জন দাঁড়ায় ✓", "en": "x = 60: 15 benches full plus 3 empty = 18 benches. And 18 × 3 = 54, leaving 6 standing ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: বেঞ্চ সংখ্যাকে অজানা ধরে", "en": "Alternative: let the number of benches be the unknown"},
-            "steps": {"bn": ["মনে করি বেঞ্চের সংখ্যা y", "ছাত্র সংখ্যা = 4(y − 3) এবং অন্যদিকে = 3y + 6", "∴ 4y − 12 = 3y + 6 ⟹ y = 18", "∴ ছাত্র সংখ্যা = 3 × 18 + 6 = 60"],
-                      "en": ["Let the number of benches be y", "Students = 4(y − 3) and also = 3y + 6", "∴ 4y − 12 = 3y + 6 ⟹ y = 18", "∴ students = 3 × 18 + 6 = 60"]},
-            "answer": {"bn": "60 জন", "en": "60 students"}}]},
-
-  {"id": "CH05-Q0002", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ১৩ (পৃষ্ঠা ১০৫)", "en": "Example 13 (page 105)"}, "verified": true},
-   "concept_ids": ["CH05-CON004", "CH05-CON008"],
-   "text": {"bn": "50 মিটার দৈর্ঘ্য ও 40 মিটার প্রস্থবিশিষ্ট আয়তাকার বাগানের ভিতরে চারদিকে সমান চওড়া রাস্তা আছে; রাস্তা বাদে ক্ষেত্রফল 1200 বর্গমিটার হলে রাস্তার চওড়া নির্ণয় করো।",
-            "en": "A 50 m by 40 m rectangular garden has a path of uniform width inside it all around. If the remaining area is 1200 m², find the width of the path."},
-   "solution": {"given": {"bn": "বাগান 50 m × 40 m, অবশিষ্ট ক্ষেত্রফল 1200 m²", "en": "Garden 50 m × 40 m, remaining area 1200 m²"},
-    "required": {"bn": "রাস্তার চওড়া x", "en": "the path width x"},
-    "concept": {"bn": "চারদিকে সমান রাস্তা হলে প্রতিটি মাপ থেকে 2x বিয়োগ হয়।", "en": "With a uniform path all round, each dimension shrinks by 2x."},
-    "formula": {"bn": "(50 − 2x)(40 − 2x) = 1200", "en": "(50 − 2x)(40 − 2x) = 1200"},
-    "steps": {"bn": ["(50 − 2x)(40 − 2x) = 1200", "2000 − 180x + 4x² = 1200 ⟹ 4x² − 180x + 800 = 0", "x² − 45x + 200 = 0", "(x − 5)(x − 40) = 0 ⟹ x = 5 অথবা x = 40", "রাস্তার চওড়া 40 m এর কম হবে, তাই x = 40 অগ্রাহ্য; x = 5"],
-              "en": ["(50 − 2x)(40 − 2x) = 1200", "2000 − 180x + 4x² = 1200 ⟹ 4x² − 180x + 800 = 0", "x² − 45x + 200 = 0", "(x − 5)(x − 40) = 0 ⟹ x = 5 or x = 40", "The width must be less than 40 m, so x = 40 is rejected; x = 5"]},
-    "answer": {"bn": "5 মিটার", "en": "5 metres"},
-    "check": {"bn": "(50 − 10)(40 − 10) = 40 × 30 = 1200 ✓", "en": "(50 − 10)(40 − 10) = 40 × 30 = 1200 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: সূত্রে না গিয়ে উৎপাদকে বিশ্লেষণ", "en": "Alternative: factorise directly without the formula"},
-            "steps": {"bn": ["x² − 45x + 200 = 0 এ 200 এর এমন দুই উৎপাদক দরকার যাদের যোগফল −45: −5 ও −40", "x² − 5x − 40x + 200 = x(x − 5) − 40(x − 5) = (x − 5)(x − 40)", "∴ x = 5 বা 40; শর্তে x = 5"],
-                      "en": ["For x² − 45x + 200 = 0 we need factors of 200 summing to −45: −5 and −40", "x² − 5x − 40x + 200 = x(x − 5) − 40(x − 5) = (x − 5)(x − 40)", "∴ x = 5 or 40; the condition keeps x = 5"]},
-            "answer": {"bn": "5 মিটার", "en": "5 metres"}}]},
-
-  {"id": "CH05-Q0003", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ১১ (পৃষ্ঠা ১০৩)", "en": "Example 11 (page 103)"}, "verified": true},
-   "concept_ids": ["CH05-CON007"],
-   "text": {"bn": "সমাধান করো: ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0", "en": "Solve: ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0"},
-   "solution": {"given": {"bn": "((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0", "en": "((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0"},
-    "required": {"bn": "x এর মান", "en": "the values of x"},
-    "concept": {"bn": "পুনরাবৃত্ত রাশিকে নতুন চলক ধরে দ্বিঘাত সমীকরণে রূপান্তর।", "en": "Name the repeated block as a new variable to get a quadratic."},
-    "formula": {"bn": "y = (x + a)/(x − a) ⟹ y² − 5y + 6 = 0", "en": "y = (x + a)/(x − a) ⟹ y² − 5y + 6 = 0"},
-    "steps": {"bn": ["ধরি, (x + a)/(x − a) = y", "∴ y² − 5y + 6 = 0 ⟹ (y − 2)(y − 3) = 0 ⟹ y = 2 অথবা y = 3", "y = 2 হলে, (x + a)/(x − a) = 2 ⟹ x + a = 2x − 2a ⟹ x = 3a", "y = 3 হলে, (x + a)/(x − a) = 3 ⟹ x + a = 3x − 3a ⟹ x = 2a", "∴ x = 2a অথবা x = 3a"],
-              "en": ["Let (x + a)/(x − a) = y", "∴ y² − 5y + 6 = 0 ⟹ (y − 2)(y − 3) = 0 ⟹ y = 2 or y = 3", "If y = 2: (x + a)/(x − a) = 2 ⟹ x + a = 2x − 2a ⟹ x = 3a", "If y = 3: (x + a)/(x − a) = 3 ⟹ x + a = 3x − 3a ⟹ x = 2a", "∴ x = 2a or x = 3a"]},
-    "answer": {"bn": "x = 2a অথবা x = 3a", "en": "x = 2a or x = 3a"},
-    "check": {"bn": "x = 2a: (3a/(a)) = 3 ⟹ 9 − 15 + 6 = 0 ✓ ; x = 3a: (4a/2a) = 2 ⟹ 4 − 10 + 6 = 0 ✓", "en": "x = 2a: (3a/a) = 3 ⟹ 9 − 15 + 6 = 0 ✓; x = 3a: (4a/2a) = 2 ⟹ 4 − 10 + 6 = 0 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: সরাসরি উৎপাদকে বিশ্লেষণ (প্রতিস্থাপন ছাড়া)", "en": "Alternative: factorise without naming a variable"},
-            "steps": {"bn": ["y² − 5y + 6 = (y − 2)(y − 3) — এখানে y হলো (x + a)/(x − a)", "তাই সরাসরি {(x + a)/(x − a) − 2}{(x + a)/(x − a) − 3} = 0", "প্রথম উৎপাদক শূন্য: x + a = 2x − 2a ⟹ x = 3a", "দ্বিতীয় উৎপাদক শূন্য: x + a = 3x − 3a ⟹ x = 2a"],
-                      "en": ["y² − 5y + 6 = (y − 2)(y − 3) where y is (x + a)/(x − a)", "So directly {(x + a)/(x − a) − 2}{(x + a)/(x − a) − 3} = 0", "First factor zero: x + a = 2x − 2a ⟹ x = 3a", "Second factor zero: x + a = 3x − 3a ⟹ x = 2a"]},
-            "answer": {"bn": "x = 2a, 3a", "en": "x = 2a, 3a"}}]},
-
-  {"id": "CH05-Q0004", "marks": 4,
-   "source": {"type": "board_pattern", "ref": {"bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ৫)", "en": "SSC board-pattern practice (Chapter 5)"}, "verified": false},
-   "concept_ids": ["CH05-CON006", "CH05-CON005"],
-   "text": {"bn": "সমাধান করো এবং সমাধান সেট লেখো: x/(x − 2) + (x − 2)/x = 2", "en": "Solve and write the solution set: x/(x − 2) + (x − 2)/x = 2"},
-   "solution": {"given": {"bn": "x/(x − 2) + (x − 2)/x = 2", "en": "x/(x − 2) + (x − 2)/x = 2"},
-    "required": {"bn": "সমাধান সেট (x ≠ 0, 2)", "en": "the solution set (x ≠ 0, 2)"},
-    "concept": {"bn": "হর সমান করে ভগ্নাংশ সরানো; শূন্যগুণফল ধর্মে মূল নির্ণয়।", "en": "Clear denominators, then use the zero product property."},
-    "formula": {"bn": "(a + b)² = a² + 2ab + b² ;  ab = 0 ⟹ a = 0 বা b = 0", "en": "(a + b)² = a² + 2ab + b² ;  ab = 0 ⟹ a = 0 or b = 0"},
-    "steps": {"bn": ["হর সমান করে, {x² + (x − 2)²}/{x(x − 2)} = 2", "⟹ x² + x² − 4x + 4 = 2x² − 4x", "⟹ 2x² − 4x + 4 = 2x² − 4x ⟹ 4 = 0 — অসঙ্গত", "∴ প্রদত্ত সমীকরণের কোনো বাস্তব সমাধান নেই; সমাধান সেট ∅"],
-              "en": ["With a common denominator, {x² + (x − 2)²}/{x(x − 2)} = 2", "⟹ x² + x² − 4x + 4 = 2x² − 4x", "⟹ 2x² − 4x + 4 = 2x² − 4x ⟹ 4 = 0, a contradiction", "∴ the equation has no real solution; solution set ∅"]},
-    "answer": {"bn": "সমাধান সেট ∅ (কোনো বাস্তব সমাধান নেই)", "en": "solution set ∅ (no real solution)"},
-    "check": {"bn": "বামপক্ষ = 2 + 2xy/(x²−y²) ধরনের রাশি; x = y = x − 2 হলে অসম্ভব — তাই 4 = 0 আসা স্বাভাবিক।", "en": "The left side exceeds 2 whenever x ≠ x − 2, so the contradiction is expected."}},
-   "alt": [{"title": {"bn": "বিকল্প: y = x − 2 ধরে", "en": "Alternative: set y = x − 2"},
-            "steps": {"bn": ["x = y + 2 বসিয়ে, (y + 2)/y + y/(y + 2) = 2", "{(y + 2)² + y²}/{y(y + 2)} = 2", "2y² + 4y + 4 = 2y² + 4y ⟹ 4 = 0", "একই সিদ্ধান্ত: সমাধান নেই।"],
-                      "en": ["Put x = y + 2: (y + 2)/y + y/(y + 2) = 2", "{(y + 2)² + y²}/{y(y + 2)} = 2", "2y² + 4y + 4 = 2y² + 4y ⟹ 4 = 0", "Same conclusion: no solution."]},
-            "answer": {"bn": "∅", "en": "∅"}}]}
+  {
+   "id": "CH05-Q0001",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৬ (পৃষ্ঠা ৯৮)",
+     "en": "Example 6 (page 98)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH05-CON003",
+    "CH05-CON001"
+   ],
+   "text": {
+    "bn": "একটি শ্রেণির প্রতিবেঞ্চে 4 জন করে ছাত্র বসালে 3টি বেঞ্চ খালি থাকে। আবার প্রতিবেঞ্চে 3 জন করে ছাত্র বসালে 6 জন ছাত্রকে দাঁড়িয়ে থাকতে হয়। ঐ শ্রেণির ছাত্র সংখ্যা কত?",
+    "en": "If 4 students sit on each bench of a class, 3 benches stay empty. If 3 students sit on each bench, 6 students must stand. How many students are in the class?"
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রতিবেঞ্চে 4 জনে 3 বেঞ্চ খালি; প্রতিবেঞ্চে 3 জনে 6 জন দাঁড়ায়",
+     "en": "4 per bench leaves 3 benches empty; 3 per bench leaves 6 standing"
+    },
+    "required": {
+     "bn": "শ্রেণির ছাত্র সংখ্যা",
+     "en": "the number of students"
+    },
+    "concept": {
+     "bn": "বেঞ্চের সংখ্যা উভয় ক্ষেত্রে একই — এই শর্ত থেকে সমীকরণ গঠন।",
+     "en": "The number of benches is the same either way — that gives the equation."
+    },
+    "formula": {
+     "bn": "বেঞ্চ সংখ্যা = x/4 + 3 = (x − 6)/3",
+     "en": "benches = x/4 + 3 = (x − 6)/3"
+    },
+    "steps": {
+     "bn": [
+      "মনে করি শ্রেণির ছাত্র সংখ্যা x",
+      "প্রতিবেঞ্চে 4 জন বসলে বেঞ্চের সংখ্যা = x/4 + 3",
+      "প্রতিবেঞ্চে 3 জন বসলে বেঞ্চের সংখ্যা = (x − 6)/3",
+      "যেহেতু বেঞ্চের সংখ্যা একই, x/4 + 3 = (x − 6)/3",
+      "বা, (x + 12)/4 = (x − 6)/3",
+      "বা, 4x − 24 = 3x + 36 ⟹ x = 60"
+     ],
+     "en": [
+      "Let the number of students be x",
+      "With 4 per bench the number of benches is x/4 + 3",
+      "With 3 per bench it is (x − 6)/3",
+      "Since the number of benches is the same, x/4 + 3 = (x − 6)/3",
+      "So (x + 12)/4 = (x − 6)/3",
+      "So 4x − 24 = 3x + 36 ⟹ x = 60"
+     ]
+    },
+    "answer": {
+     "bn": "60 জন ছাত্র",
+     "en": "60 students"
+    },
+    "check": {
+     "bn": "x = 60: 60/4 = 15 বেঞ্চ পূর্ণ, 3 খালি ⟹ মোট 18 বেঞ্চ। আবার 18 × 3 = 54, 60 − 54 = 6 জন দাঁড়ায় ✓",
+     "en": "x = 60: 15 benches full plus 3 empty = 18 benches. And 18 × 3 = 54, leaving 6 standing ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বেঞ্চ সংখ্যাকে অজানা ধরে",
+      "en": "Alternative: let the number of benches be the unknown"
+     },
+     "steps": {
+      "bn": [
+       "মনে করি বেঞ্চের সংখ্যা y",
+       "ছাত্র সংখ্যা = 4(y − 3) এবং অন্যদিকে = 3y + 6",
+       "∴ 4y − 12 = 3y + 6 ⟹ y = 18",
+       "∴ ছাত্র সংখ্যা = 3 × 18 + 6 = 60"
+      ],
+      "en": [
+       "Let the number of benches be y",
+       "Students = 4(y − 3) and also = 3y + 6",
+       "∴ 4y − 12 = 3y + 6 ⟹ y = 18",
+       "∴ students = 3 × 18 + 6 = 60"
+      ]
+     },
+     "answer": {
+      "bn": "60 জন",
+      "en": "60 students"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH05-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ১৩ (পৃষ্ঠা ১০৫)",
+     "en": "Example 13 (page 105)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH05-CON004",
+    "CH05-CON008"
+   ],
+   "text": {
+    "bn": "50 মিটার দৈর্ঘ্য ও 40 মিটার প্রস্থবিশিষ্ট আয়তাকার বাগানের ভিতরে চারদিকে সমান চওড়া রাস্তা আছে; রাস্তা বাদে ক্ষেত্রফল 1200 বর্গমিটার হলে রাস্তার চওড়া নির্ণয় করো।",
+    "en": "A 50 m by 40 m rectangular garden has a path of uniform width inside it all around. If the remaining area is 1200 m², find the width of the path."
+   },
+   "solution": {
+    "given": {
+     "bn": "বাগান 50 m × 40 m, অবশিষ্ট ক্ষেত্রফল 1200 m²",
+     "en": "Garden 50 m × 40 m, remaining area 1200 m²"
+    },
+    "required": {
+     "bn": "রাস্তার চওড়া x",
+     "en": "the path width x"
+    },
+    "concept": {
+     "bn": "চারদিকে সমান রাস্তা হলে প্রতিটি মাপ থেকে 2x বিয়োগ হয়।",
+     "en": "With a uniform path all round, each dimension shrinks by 2x."
+    },
+    "formula": {
+     "bn": "(50 − 2x)(40 − 2x) = 1200",
+     "en": "(50 − 2x)(40 − 2x) = 1200"
+    },
+    "steps": {
+     "bn": [
+      "(50 − 2x)(40 − 2x) = 1200",
+      "2000 − 180x + 4x² = 1200 ⟹ 4x² − 180x + 800 = 0",
+      "x² − 45x + 200 = 0",
+      "(x − 5)(x − 40) = 0 ⟹ x = 5 অথবা x = 40",
+      "রাস্তার চওড়া 40 m এর কম হবে, তাই x = 40 অগ্রাহ্য; x = 5"
+     ],
+     "en": [
+      "(50 − 2x)(40 − 2x) = 1200",
+      "2000 − 180x + 4x² = 1200 ⟹ 4x² − 180x + 800 = 0",
+      "x² − 45x + 200 = 0",
+      "(x − 5)(x − 40) = 0 ⟹ x = 5 or x = 40",
+      "The width must be less than 40 m, so x = 40 is rejected; x = 5"
+     ]
+    },
+    "answer": {
+     "bn": "5 মিটার",
+     "en": "5 metres"
+    },
+    "check": {
+     "bn": "(50 − 10)(40 − 10) = 40 × 30 = 1200 ✓",
+     "en": "(50 − 10)(40 − 10) = 40 × 30 = 1200 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্রে না গিয়ে উৎপাদকে বিশ্লেষণ",
+      "en": "Alternative: factorise directly without the formula"
+     },
+     "steps": {
+      "bn": [
+       "x² − 45x + 200 = 0 এ 200 এর এমন দুই উৎপাদক দরকার যাদের যোগফল −45: −5 ও −40",
+       "x² − 5x − 40x + 200 = x(x − 5) − 40(x − 5) = (x − 5)(x − 40)",
+       "∴ x = 5 বা 40; শর্তে x = 5"
+      ],
+      "en": [
+       "For x² − 45x + 200 = 0 we need factors of 200 summing to −45: −5 and −40",
+       "x² − 5x − 40x + 200 = x(x − 5) − 40(x − 5) = (x − 5)(x − 40)",
+       "∴ x = 5 or 40; the condition keeps x = 5"
+      ]
+     },
+     "answer": {
+      "bn": "5 মিটার",
+      "en": "5 metres"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH05-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ১১ (পৃষ্ঠা ১০৩)",
+     "en": "Example 11 (page 103)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH05-CON007"
+   ],
+   "text": {
+    "bn": "সমাধান করো: ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0",
+    "en": "Solve: ((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0",
+     "en": "((x + a)/(x − a))² − 5((x + a)/(x − a)) + 6 = 0"
+    },
+    "required": {
+     "bn": "x এর মান",
+     "en": "the values of x"
+    },
+    "concept": {
+     "bn": "পুনরাবৃত্ত রাশিকে নতুন চলক ধরে দ্বিঘাত সমীকরণে রূপান্তর।",
+     "en": "Name the repeated block as a new variable to get a quadratic."
+    },
+    "formula": {
+     "bn": "y = (x + a)/(x − a) ⟹ y² − 5y + 6 = 0",
+     "en": "y = (x + a)/(x − a) ⟹ y² − 5y + 6 = 0"
+    },
+    "steps": {
+     "bn": [
+      "ধরি, (x + a)/(x − a) = y",
+      "∴ y² − 5y + 6 = 0 ⟹ (y − 2)(y − 3) = 0 ⟹ y = 2 অথবা y = 3",
+      "y = 2 হলে, (x + a)/(x − a) = 2 ⟹ x + a = 2x − 2a ⟹ x = 3a",
+      "y = 3 হলে, (x + a)/(x − a) = 3 ⟹ x + a = 3x − 3a ⟹ x = 2a",
+      "∴ x = 2a অথবা x = 3a"
+     ],
+     "en": [
+      "Let (x + a)/(x − a) = y",
+      "∴ y² − 5y + 6 = 0 ⟹ (y − 2)(y − 3) = 0 ⟹ y = 2 or y = 3",
+      "If y = 2: (x + a)/(x − a) = 2 ⟹ x + a = 2x − 2a ⟹ x = 3a",
+      "If y = 3: (x + a)/(x − a) = 3 ⟹ x + a = 3x − 3a ⟹ x = 2a",
+      "∴ x = 2a or x = 3a"
+     ]
+    },
+    "answer": {
+     "bn": "x = 2a অথবা x = 3a",
+     "en": "x = 2a or x = 3a"
+    },
+    "check": {
+     "bn": "x = 2a: (3a/(a)) = 3 ⟹ 9 − 15 + 6 = 0 ✓ ; x = 3a: (4a/2a) = 2 ⟹ 4 − 10 + 6 = 0 ✓",
+     "en": "x = 2a: (3a/a) = 3 ⟹ 9 − 15 + 6 = 0 ✓; x = 3a: (4a/2a) = 2 ⟹ 4 − 10 + 6 = 0 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সরাসরি উৎপাদকে বিশ্লেষণ (প্রতিস্থাপন ছাড়া)",
+      "en": "Alternative: factorise without naming a variable"
+     },
+     "steps": {
+      "bn": [
+       "y² − 5y + 6 = (y − 2)(y − 3) — এখানে y হলো (x + a)/(x − a)",
+       "তাই সরাসরি {(x + a)/(x − a) − 2}{(x + a)/(x − a) − 3} = 0",
+       "প্রথম উৎপাদক শূন্য: x + a = 2x − 2a ⟹ x = 3a",
+       "দ্বিতীয় উৎপাদক শূন্য: x + a = 3x − 3a ⟹ x = 2a"
+      ],
+      "en": [
+       "y² − 5y + 6 = (y − 2)(y − 3) where y is (x + a)/(x − a)",
+       "So directly {(x + a)/(x − a) − 2}{(x + a)/(x − a) − 3} = 0",
+       "First factor zero: x + a = 2x − 2a ⟹ x = 3a",
+       "Second factor zero: x + a = 3x − 3a ⟹ x = 2a"
+      ]
+     },
+     "answer": {
+      "bn": "x = 2a, 3a",
+      "en": "x = 2a, 3a"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH05-Q0004",
+   "marks": 4,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ৫)",
+     "en": "SSC board-pattern practice (Chapter 5)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH05-CON006",
+    "CH05-CON005"
+   ],
+   "text": {
+    "bn": "সমাধান করো এবং সমাধান সেট লেখো: x/(x − 2) + (x − 2)/x = 2",
+    "en": "Solve and write the solution set: x/(x − 2) + (x − 2)/x = 2"
+   },
+   "solution": {
+    "given": {
+     "bn": "x/(x − 2) + (x − 2)/x = 2",
+     "en": "x/(x − 2) + (x − 2)/x = 2"
+    },
+    "required": {
+     "bn": "সমাধান সেট (x ≠ 0, 2)",
+     "en": "the solution set (x ≠ 0, 2)"
+    },
+    "concept": {
+     "bn": "হর সমান করে ভগ্নাংশ সরানো; শূন্যগুণফল ধর্মে মূল নির্ণয়।",
+     "en": "Clear denominators, then use the zero product property."
+    },
+    "formula": {
+     "bn": "(a + b)² = a² + 2ab + b² ;  ab = 0 ⟹ a = 0 বা b = 0",
+     "en": "(a + b)² = a² + 2ab + b² ;  ab = 0 ⟹ a = 0 or b = 0"
+    },
+    "steps": {
+     "bn": [
+      "হর সমান করে, {x² + (x − 2)²}/{x(x − 2)} = 2",
+      "⟹ x² + x² − 4x + 4 = 2x² − 4x",
+      "⟹ 2x² − 4x + 4 = 2x² − 4x ⟹ 4 = 0 — অসঙ্গত",
+      "∴ প্রদত্ত সমীকরণের কোনো বাস্তব সমাধান নেই; সমাধান সেট ∅"
+     ],
+     "en": [
+      "With a common denominator, {x² + (x − 2)²}/{x(x − 2)} = 2",
+      "⟹ x² + x² − 4x + 4 = 2x² − 4x",
+      "⟹ 2x² − 4x + 4 = 2x² − 4x ⟹ 4 = 0, a contradiction",
+      "∴ the equation has no real solution; solution set ∅"
+     ]
+    },
+    "answer": {
+     "bn": "সমাধান সেট ∅ (কোনো বাস্তব সমাধান নেই)",
+     "en": "solution set ∅ (no real solution)"
+    },
+    "check": {
+     "bn": "বামপক্ষ = 2 + 2xy/(x²−y²) ধরনের রাশি; x = y = x − 2 হলে অসম্ভব — তাই 4 = 0 আসা স্বাভাবিক।",
+     "en": "The left side exceeds 2 whenever x ≠ x − 2, so the contradiction is expected."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: y = x − 2 ধরে",
+      "en": "Alternative: set y = x − 2"
+     },
+     "steps": {
+      "bn": [
+       "x = y + 2 বসিয়ে, (y + 2)/y + y/(y + 2) = 2",
+       "{(y + 2)² + y²}/{y(y + 2)} = 2",
+       "2y² + 4y + 4 = 2y² + 4y ⟹ 4 = 0",
+       "একই সিদ্ধান্ত: সমাধান নেই।"
+      ],
+      "en": [
+       "Put x = y + 2: (y + 2)/y + y/(y + 2) = 2",
+       "{(y + 2)² + y²}/{y(y + 2)} = 2",
+       "2y² + 4y + 4 = 2y² + 4y ⟹ 4 = 0",
+       "Same conclusion: no solution."
+      ]
+     },
+     "answer": {
+      "bn": "∅",
+      "en": "∅"
+     }
+    }
+   ]
+  }
  ],
  "summary": {
-  "bn": ["একঘাত সমীকরণ ax + b = 0 ⟹ x = −b/a।", "পক্ষান্তরে চিহ্ন উল্টায়; উভয় পক্ষে একই কাজ করলে সমাধান অপরিবর্তিত থাকে।", "শব্দ সমস্যায় অজানা x ধরে শর্ত থেকে সমীকরণ গঠন করতে হয়।", "দ্বিঘাত সমীকরণের আদর্শ রূপ ax² + bx + c = 0, a ≠ 0।", "শূন্যগুণফল ধর্ম: ab = 0 ⟹ a = 0 বা b = 0।", "উৎপাদকে বিশ্লেষণ ও প্রতিস্থাপন — দুই পদ্ধতিতেই সমাধান করা যায়।", "বাস্তব সমস্যায় অপ্রযোজ্য মূল বর্জন করতে হয়।"],
-  "en": ["A linear equation ax + b = 0 gives x = −b/a.", "Transposing flips the sign; the same operation on both sides preserves the solution.", "In word problems, name the unknown x and translate the conditions into an equation.", "Standard quadratic form: ax² + bx + c = 0 with a ≠ 0.", "Zero product property: ab = 0 ⟹ a = 0 or b = 0.", "Factorisation and substitution are both valid solution methods.", "In a real problem, reject roots that break the conditions."]
+  "bn": [
+   "একঘাত সমীকরণ ax + b = 0 ⟹ x = −b/a।",
+   "পক্ষান্তরে চিহ্ন উল্টায়; উভয় পক্ষে একই কাজ করলে সমাধান অপরিবর্তিত থাকে।",
+   "শব্দ সমস্যায় অজানা x ধরে শর্ত থেকে সমীকরণ গঠন করতে হয়।",
+   "দ্বিঘাত সমীকরণের আদর্শ রূপ ax² + bx + c = 0, a ≠ 0।",
+   "শূন্যগুণফল ধর্ম: ab = 0 ⟹ a = 0 বা b = 0।",
+   "উৎপাদকে বিশ্লেষণ ও প্রতিস্থাপন — দুই পদ্ধতিতেই সমাধান করা যায়।",
+   "বাস্তব সমস্যায় অপ্রযোজ্য মূল বর্জন করতে হয়।"
+  ],
+  "en": [
+   "A linear equation ax + b = 0 gives x = −b/a.",
+   "Transposing flips the sign; the same operation on both sides preserves the solution.",
+   "In word problems, name the unknown x and translate the conditions into an equation.",
+   "Standard quadratic form: ax² + bx + c = 0 with a ≠ 0.",
+   "Zero product property: ab = 0 ⟹ a = 0 or b = 0.",
+   "Factorisation and substitution are both valid solution methods.",
+   "In a real problem, reject roots that break the conditions."
+  ]
  }
 }

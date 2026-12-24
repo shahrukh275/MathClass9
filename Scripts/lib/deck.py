@@ -5,6 +5,7 @@ predictable: no placeholders, no inherited layout surprises, and navigation that
 is wired through real slide relationships (which PowerPoint resolves natively).
 """
 import math
+import re
 
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE
@@ -93,6 +94,58 @@ def textbox(slide, x, y, w, h, anchor=MSO_ANCHOR.TOP):
     return tf
 
 
+BN_CHAR = re.compile(r"[\u0980-\u09FF]")
+MATH_ONLY = set("±²³¹′→∅∈∉∓√∩∪∴≈≠≤≥⊂⊆✓⟹⟺")
+
+
+def split_script(text):
+    """Split a chunk into (script, piece) so each piece can use a font that has
+    the glyphs. 'bn' is Bengali script, 'lat' is Latin letters, digits and
+    punctuation, and 'math' is notation that Cambria Math owns — the Bangla font
+    has no glyph for characters such as U+2205 or U+222A, and PowerPoint would
+    otherwise substitute an unpredictable face for them.
+    """
+    out, buf, cur = [], "", None
+    for ch in text:
+        script = "bn" if BN_CHAR.match(ch) else "math" if ch in MATH_ONLY else "lat"
+        if cur is None or script == cur:
+            buf += ch
+        else:
+            out.append((cur, buf))
+            buf, cur = ch, script
+        cur = script
+    if buf:
+        out.append((cur, buf))
+    return out
+
+SUP = {"⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9",
+       "⁺":"+","⁻":"−","⁼":"=","ⁿ":"n","ᵐ":"m","ʳ":"r","ˣ":"x","ᵖ":"p","ᵃ":"a","ᵇ":"b",
+       "ᶜ":"c","ᵈ":"d","ᵏ":"k","ʸ":"y","ᵗ":"t","ᵍ":"g","ʰ":"h","ʲ":"j","ˡ":"l","ˢ":"s",
+       "ᵘ":"u","ᵛ":"v","ʷ":"w","ᶻ":"z","ᵒ":"o","ᶠ":"f","ⁱ":"i"}
+SUB = {"₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9",
+       "₊":"+","₋":"−","ₙ":"n","ₓ":"x","ₘ":"m"}
+
+
+def segments(text):
+    """Split text into (kind, chunk) with kind in normal/sup/sub.
+
+    True superscript runs are used instead of Unicode superscript characters
+    because the Bangla font has no glyphs for characters such as U+1D50 and
+    they would fall back to a box.
+    """
+    out, buf, kind = [], "", "n"
+    for ch in text:
+        k = "sup" if ch in SUP else "sub" if ch in SUB else "n"
+        mapped = SUP.get(ch) or SUB.get(ch) or ch
+        if k != kind:
+            if buf:
+                out.append((kind, buf))
+            buf, kind = "", k
+        buf += mapped
+    if buf:
+        out.append((kind, buf))
+    return out
+
 def write(tf, text, size=16, color=T.DARK, bold=False, italic=False, font=None,
           align=PP_ALIGN.LEFT, space_after=4, space_before=0, first=False,
           bullet=None, line_spacing=1.0):
@@ -102,15 +155,26 @@ def write(tf, text, size=16, color=T.DARK, bold=False, italic=False, font=None,
     p.space_before = Pt(space_before)
     if line_spacing:
         p.line_spacing = line_spacing
-    run = p.add_run()
-    run.text = text
-    run.font.size = Pt(size)
-    run.font.bold = bold
-    run.font.italic = italic
-    run.font.color.rgb = color
-    _apply_font(run, font or T.FONT_EN)
-    if bullet:
-        run.text = f"{bullet}  {text}"
+    body = f"{bullet}  {text}" if bullet else text
+    base = font or T.FONT_EN
+    for kind, chunk in segments(body):
+        for script, piece in split_script(chunk):
+            run = p.add_run()
+            run.text = piece
+            run.font.size = Pt(size * (0.72 if kind != "n" else 1.0))
+            if kind == "sup":
+                run.font._element.set("baseline", "30000")
+            elif kind == "sub":
+                run.font._element.set("baseline", "-25000")
+            run.font.bold = bold
+            run.font.italic = italic
+            run.font.color.rgb = color
+            if script == "math":
+                _apply_font(run, T.FONT_MATH)
+            elif base == T.FONT_BN and script == "lat":
+                _apply_font(run, T.FONT_EN)
+            else:
+                _apply_font(run, base)
     return p
 
 
