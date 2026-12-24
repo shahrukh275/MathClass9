@@ -37,12 +37,19 @@ and partial page records prevent a truthful page-by-page completion claim.
 | Worked-example records | 54 | FAIL |
 | Current textbook PDFs available in this checkout or attachment | 0 | BLOCKED |
 | 2027 textbook edition verified against NCTB | No | NOT TESTED |
+| Fresh official 2026 starting-PDF download | 0 files | BLOCKED |
 
 The 177 concept records are records currently present, not a measured total of
 all concepts in the textbook. Definition, rule, property, exception, activity
 and diagram counts are not independently inventoried as separate totals.
 Consequently, a numeric count of missing textbook concepts cannot be established
 from the partial page review.
+
+A fresh direct download was attempted on 2026-12-24, but this environment could
+not resolve `drive.egovcloud.gov.bd`. Web fetches of the NCTB catalogue and
+Dhaka Board notice also failed at DNS lookup. The repository therefore remains
+blocked from independently confirming the official 2027 edition or inspecting
+unavailable textbook pages.
 
 ## Chapter completeness results
 
