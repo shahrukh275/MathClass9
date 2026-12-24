@@ -1,13 +1,15 @@
 # MathClass9 — SSC 2027 General Mathematics, bilingual teaching decks
 
-Classroom-ready PowerPoint decks for the NCTB **Class 9–10 General Mathematics**
-textbook, one deck per chapter per language (Bangla and English), generated from a
-bilingual content database and checked by scripts that measure the real glyphs.
+This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
+deck per chapter in Bangla and English, generated from bilingual chapter data.
+**Deck existence does not mean textbook-complete coverage.** The current audit
+records 17 chapters, 34 decks and 1,688 slides. Only Chapters 10 and 15 have
+complete page coverage; the other 15 chapters are partial.
 
-**Status: 17 of 17 chapters built.** Chapters 1–5, 11, 12, 13 and 17 exist in both
-languages (34 decks, 924 text-bearing slides). Chapters 6–10 and 14–16 are not
-built, and the built chapters are partial — see
-[What is and is not done](#what-is-and-is-not-done) before using this in class.
+Read the [current audit](Reports/Final-QA/Current-Status-2026-12-24.md) before
+using these materials as a complete course. This checkout does not include the
+textbook PDF, and the 2025 reprint for academic year 2026 has not been confirmed
+as the official SSC 2027 edition.
 
 ---
 
@@ -116,9 +118,9 @@ in place. There are no `final-2`, `copy` or `updated` variants anywhere.
 ### Why the content database is bilingual
 
 Every string is a `{"bn": …, "en": …}` pair in one file, and the builder emits
-both decks from that one record. Language parity is therefore structural rather
-than something to check afterwards — the parity check exists to catch builder
-bugs, and it currently reports 5/5 chapters equal in slide count.
+both decks from that one record. This provides structural parity, not an
+independent review of translation accuracy. The current corpus manifest records
+equal slide counts in both languages for all 17 chapters.
 
 ### Fonts and how a run picks one
 
@@ -154,27 +156,27 @@ Honest status, as of the last commit.
 
 ### Done
 
-* Official textbook acquired, identified, hashed and page-mapped (362 pp).
+* The earlier project audit records the official textbook as acquired, identified,
+  hashed and page-mapped (362 pp); the PDF is not committed here.
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
 * All 17 chapters built in both editions: 65 topics, 177 concepts, 87 formulas,
   23 theorems, 54 worked examples and 77 questions — every question with a full
-  default solution and one alternative solution (77 alternatives in total), and
-  every concept carrying its textbook page number.
-* 34 decks, 1688 slides, all passing `check_layout.py` (0 overflowing frames) and
-  `validate_decks.py` (0 structural problems, 0 missing link targets, parity
-  Bangla = English in every chapter).
+  default solution and one alternative solution (77 alternatives in total);
+  these are recorded items, not evidence that all textbook material is covered.
+* 34 canonical decks and 1,688 slides are recorded in the current corpus
+  manifest. Fresh layout and geometry checks could not run in this audit because
+  their Python dependencies are absent; see the current-status report.
 * Corpus, lexical index, symbolic index, per-deck hashes.
 * Per-item traceability: 846 rows in `Data/traceability.csv` — concepts,
   formulas, theorems, examples and questions, each mapped to a slide in both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
   a chapter when an item lacks a page, a bilingual text, a slide in either deck,
   or real explanation text on that slide.
-* Symbolic verification of the worked mathematics: `python Tests/test_math.py`
-  (14 checks, all passing).
-* Render verification: `python Scripts/validation/render_check.py` converts all 18
-  decks with LibreOffice Impress and inspects the PDFs — 0 pages with text outside
-  the page, 0 colliding text blocks, page count equal to slide count in every deck.
-  This is a PowerPoint-compatible renderer, not Microsoft PowerPoint itself.
+* Historical symbolic verification: the previous report records 14 passing
+  checks. The test could not be rerun in this audit because SymPy is absent.
+* Historical LibreOffice render evidence is retained in
+  `Reports/Final-QA/Render-Check.md`; it predates the current 1,688-slide set and
+  is not a fresh render pass for these decks.
 * Geometric figure engine (`Scripts/lib/figures.py`): native PowerPoint shapes for
   triangles, circles, chords, labelled points, right-angle markers and angle arcs,
   specified in normalised coordinates inside the content JSON.
@@ -191,26 +193,20 @@ the title. All four are fixed.
 
 ### Not done yet
 
-* **Chapters 6–10 and 14–16 are not built.** No decks, no content JSON. The figure
-  engine now exists and is verified on test slides, so these are no longer blocked
-  on tooling — they are blocked on reading their pages.
-* **Chapter coverage is partial, not complete.** Each built chapter covers the
-  pages listed in `pages_inspected`: 104 pages read closely enough to teach, out of
-  the 344 pages the seventeen chapters span (30%). Chapters 10 and 15 are complete at
-  8/8 and 9/9; the rest are partial, Chapter 16 most of all at 2/32. Known gaps are named inside each deck — for example Chapter 3
+* **Textbook coverage is partial.** The chapter records list 104 of 344 body pages
+  as inspected (30%). Chapters 10 and 15 are complete at 8/8 and 9/9; the other
+  15 chapters are partial, Chapter 16 most of all at 2/32. Known gaps are named
+  inside the decks — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
   roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the
   word problems (pp. 237–248), and Chapter 17 stops before the short-method
   median and mode (pp. 334–344). Those decks say so on their exercise slide rather than
   pretending otherwise.
-* **No board question is labelled as verified unless it is genuinely from the
-  textbook.** Questions whose source is a textbook example or exercise carry
-  `verified: true` and the page. Questions marked `board_pattern` are practice in
-  board style, carry `verified: false`, and are deliberately *not* attributed to
-  any board or year — no board question paper could be authenticated from this
-  environment, and inventing "Dhaka Board 2019" attributions would be worse than
-  leaving them unattributed.
+* **No historical board question has been authenticated.** The 77 stored
+  questions include 63 textbook-sourced items and 14 supplementary or
+  board-pattern items. None has a verified board, year and original paper source;
+  do not present them as historical SSC board questions.
 * Chapter cross-checking against the English edition (390 pp, different
   pagination) has not been done.
 
@@ -232,7 +228,8 @@ the title. All four are fixed.
 ## Reports
 
 * [Reports/Textbook-Coverage/coverage.csv](Reports/Textbook-Coverage/coverage.csv) — pages inspected vs chapter extent, per chapter
-* [Reports/Final-QA/QA-Report.md](Reports/Final-QA/QA-Report.md) — every check, what it measured, and what it could not test
+* [Reports/Final-QA/Current-Status-2026-12-24.md](Reports/Final-QA/Current-Status-2026-12-24.md) — current measured status and blockers
+* [Reports/Final-QA/QA-Report.md](Reports/Final-QA/QA-Report.md) — historical validation notes; older sections are superseded by the current status report
 * [Resources/Link-Verification-Report.md](Resources/Link-Verification-Report.md) — link status with the actual HTTP results
 
 ## Licence and attribution

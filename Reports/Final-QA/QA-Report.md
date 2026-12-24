@@ -1,5 +1,10 @@
 # QA Report — MathClass9
 
+> **Historical report:** the original sections below contain stale snapshots
+> (for example, 10-deck and 18-deck stages) retained as project history. Use
+> [Current-Status-2026-12-24.md](Current-Status-2026-12-24.md) for the latest
+> measured inventory and validation results.
+
 Last full run: 2026-12-24, on the commit that added the corpus exporter and the
 audit scripts. Every number below is measured, not estimated.
 

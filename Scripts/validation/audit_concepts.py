@@ -91,8 +91,29 @@ def audit_chapter(n, ch, trace, corpus):
     # 6. questions need a default solution and, where a second method exists, an alternative
     for q in ch["questions"]:
         sol = q.get("solution", {})
-        if not sol.get("steps") or not sol.get("answer"):
-            problems.append(f"{q['id']}: default solution incomplete")
+        required_fields = ("given", "required", "concept", "formula", "steps", "answer", "check")
+        for field in required_fields:
+            value = sol.get(field)
+            if field == "steps":
+                valid = isinstance(value, dict) and all(
+                    isinstance(value.get(lang), list) and value[lang]
+                    and all(str(step).strip() for step in value[lang])
+                    for lang in ("bn", "en")
+                )
+            else:
+                valid = has_both_languages(value)
+            if not valid:
+                problems.append(f"{q['id']}: default solution field {field} incomplete")
+        for alt_index, alt in enumerate(q.get("alt", []), 1):
+            if not has_both_languages(alt.get("title", {})):
+                problems.append(f"{q['id']}: alternative {alt_index} title missing in one language")
+            steps = alt.get("steps", {})
+            if not isinstance(steps, dict) or not all(
+                isinstance(steps.get(lang), list) and steps[lang]
+                and all(str(step).strip() for step in steps[lang])
+                for lang in ("bn", "en")
+            ):
+                problems.append(f"{q['id']}: alternative {alt_index} steps incomplete")
 
     return counts, problems, notes
 
@@ -101,17 +122,27 @@ def main():
     chapters, trace, corpus = load()
     os.makedirs(os.path.join(ROOT, "Reports", "Concept-Audit"), exist_ok=True)
     rows, report = [], []
-    hard_fail = False
+    gate_failures = False
 
     for n, ch in sorted(chapters.items()):
         counts, problems, notes = audit_chapter(n, ch, trace, corpus)
         cov = ch["coverage"]
         ratio = len(ch["pages_inspected"]) / cov["pages_total"]
         traceability = "PASS" if not problems else "FAIL"
-        completeness = "PASS" if cov["status"] == "COMPLETE" else "FAIL"
+        inspected = set(ch["pages_inspected"])
+        expected = set(range(ch["book_pages"][0], ch["book_pages"][1] + 1))
+        missing_pages = sorted(expected - inspected)
+        unexpected_pages = sorted(inspected - expected)
+        page_list_valid = (
+            not missing_pages
+            and not unexpected_pages
+            and len(ch["pages_inspected"]) == len(inspected)
+            and cov["pages_total"] == len(expected)
+        )
+        completeness = "PASS" if cov["status"] == "COMPLETE" and page_list_valid else "FAIL"
         parity = "PASS"  # both decks are generated from this one record
-        if problems:
-            hard_fail = True
+        if problems or completeness == "FAIL":
+            gate_failures = True
         rows.append({
             "chapter": f"CH{n:02d}", "title_bn": ch["title"]["bn"],
             "book_pages": f"{ch['book_pages'][0]}-{ch['book_pages'][1]}",
@@ -128,12 +159,17 @@ def main():
         report.append(f"* Textbook pages: {ch['book_pages'][0]}–{ch['book_pages'][1]} "
                       f"({cov['pages_total']} pages), pages actually read: "
                       f"{len(ch['pages_inspected'])} ({ratio * 100:.0f}%)\n")
-        report.append(f"* Items: {counts['concept']} concepts, {counts['formula']} formulas, "
+        report.append(f"* Items: {counts['concept']}         Concepts, {counts['formula']} formulas, "
                       f"{counts['theorem']} theorems, {counts['example']} worked examples, "
                       f"{counts['question']} questions\n")
         report.append(f"* Textbook traceability: **{traceability}**\n")
         report.append(f"* Concept completeness: **{completeness}**"
                       f"{'' if completeness == 'PASS' else ' — not every page of the chapter has been read, so coverage is partial'}\n")
+        if missing_pages:
+            report.append(f"* Pages not recorded as inspected: {', '.join(map(str, missing_pages))}\n")
+        if unexpected_pages or len(ch["pages_inspected"]) != len(inspected):
+            report.append(f"* Invalid inspected-page entries: outside chapter={unexpected_pages}; "
+                          f"duplicate count={len(ch['pages_inspected']) - len(inspected)}\n")
         report.append(f"* Language parity: **{parity}** (both decks generated from one bilingual record)\n")
         if problems:
             report.append(f"\nMissing or broken items ({len(problems)}):\n")
@@ -166,8 +202,8 @@ def main():
         print(f"{r['chapter']}: {r['concepts']} concepts, {r['pages_inspected']}/{r['pages_total']} "
               f"pages ({r['page_coverage_pct']}%), traceability {r['traceability']}, "
               f"completeness {r['concept_completeness']}")
-    print(f"\nhard failures: {'yes' if hard_fail else 'none'}")
-    return 1 if hard_fail else 0
+    print(f"\nchapter QA gate failures: {'yes' if gate_failures else 'none'}")
+    return 1 if gate_failures else 0
 
 
 if __name__ == "__main__":

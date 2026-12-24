@@ -14,6 +14,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH01-T03 (অমূলদ সংখ্যা প্রমাণ) has no concept carrying its own id prefix
@@ -29,6 +31,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 23, 25, 27, 29, 32, 33, 36, 37, 38, 39, 40, 41, 42
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -46,6 +50,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 48, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH03-T02 (বর্গ সংবলিত সূত্রাবলি ও অনুসিদ্ধান্ত) has no concept carrying its own id prefix
@@ -62,6 +68,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 75, 78, 79, 81, 84, 85, 86, 87, 88, 89, 90, 91, 92
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH04-T02 (শূন্য, ঋণাত্মক ও ভগ্ন সূচক) has no concept carrying its own id prefix
@@ -76,6 +84,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 93, 94, 95, 97, 99, 100, 106, 107, 108, 109, 110
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -94,6 +104,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 112, 114, 116, 118, 120, 122, 124, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH06-T02 (কোণের প্রকারভেদ) has no concept carrying its own id prefix
@@ -109,6 +121,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 137, 140, 142, 144, 145, 146, 147, 148, 149, 151
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -126,6 +140,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 155, 156, 157, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH08-T01 (বৃত্ত, জ্যা, ব্যাস, চাপ) has no concept carrying its own id prefix
@@ -141,6 +157,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 176, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -177,6 +195,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 208, 209, 211, 212, 214, 216, 217, 218, 219, 220, 221, 222, 223
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH11-T02 (সমানুপাত ও ক্রমিক সমানুপাতী) has no concept carrying its own id prefix
@@ -192,6 +212,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 226, 228, 229, 231, 232, 234, 235, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -209,6 +231,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 250, 252, 254, 255, 256, 257, 260, 262, 263, 264, 265
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH13-T02 (সমান্তর ধারা) has no concept carrying its own id prefix
@@ -224,6 +248,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
@@ -259,6 +285,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
 
+* Pages not recorded as inspected: 295, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325
+
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH16-T01 (পরিমাপের ধারণা) has no concept carrying its own id prefix
@@ -273,6 +301,8 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 * Textbook traceability: **PASS**
 
 * Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Pages not recorded as inspected: 327, 329, 331, 332, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 

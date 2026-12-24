@@ -3,14 +3,15 @@
 ## What this is
 Bilingual (Bangla/English) slide decks for the NCTB Class 9-10 General
 Mathematics textbook, generated from `Data/chapters/chNN.json` by
-`Scripts/generation/build_all.py`. 17 chapters exist in the textbook; 5 are
-built. **Nothing here is complete until all 17 exist and each chapter's pages
-have actually been read.**
+`Scripts/generation/build_all.py`. The repository has decks for all 17 chapters
+in both languages. Only Chapters 10 and 15 have complete recorded page coverage;
+the remaining 15 are partial. **Deck existence is not evidence of completeness.**
 
 ## The one hard constraint you cannot engineer around
-The textbook PDFs are **scanned images with no text layer** (Bangla 362 pp,
-English 390 pp). No OCR is installed and there is no root. Every concept must be
-read from rendered page images:
+The referenced textbook PDFs are **scanned images with no text layer** (Bangla
+362 pp, English 390 pp). The PDFs are not included in the repository. Every
+concept must be read from rendered page images when the textbook files are
+available:
 
 ```bash
 python -c "
@@ -54,8 +55,10 @@ bounds, parity, link targets), `audit_links.py` (raw OOXML hyperlinks),
 draw superscripts, so do not "fix" a deck based on it alone).
 
 ## Known environment limits
-No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available;
-`unzip` is not (use `python -m zipfile` or `zipfile`).
+Rendering was recorded in the historical `Reports/Final-QA/Render-Check.md`;
+rerun it in the current environment before claiming a fresh render pass. The
+required Python packages may not be installed in a new checkout.
+Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 
 
 ## Notes added after chapters 11–13 and 17
@@ -75,18 +78,14 @@ No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available
   (identities, solutions, series sums). SymPy symbols are declared `positive=True`
   by default there — use fresh unconstrained symbols when a solution can be
   negative, or `solve` silently returns an empty list.
-* **Still unbuilt:** chapters 6–10 (geometry, needs a diagram engine) and 14–16
-  (ratio/similarity/symmetry, area theorems and constructions). The builder draws
-  no figures yet; adding labelled shapes (`MSO_SHAPE`, connectors, or inline SVG →
-  PNG) is the prerequisite for those chapters.
+* **Still incomplete:** 15 chapters have only partial page coverage. All chapters
+  have decks, and the figure engine is already in `Scripts/lib/figures.py`.
 
 
 ## Rendering and figures
 
-* LibreOffice Impress is installed in this image (`sudo apt-get install
-  libreoffice-common libreoffice-impress-nogui`); `soffice` needs
-  `LD_LIBRARY_PATH=/usr/lib/libreoffice/program` or it fails with
-  `libreglo.so: cannot open shared object file`.
+* LibreOffice was used for an earlier render report, but do not assume it is
+  installed in a new checkout; check `soffice` before rerunning render validation.
 * `python Scripts/validation/render_check.py` renders every deck, compares page
   count to slide count, and flags text outside the page or colliding blocks. Run it
   after any layout change — it catches what `check_layout.py` cannot.
