@@ -1,0 +1,77 @@
+{
+  "chapter": 5,
+  "laws": [
+    {
+      "id": "CH05-L001",
+      "page": 95,
+      "topic": "CH05-T02",
+      "title": {"bn": "একঘাত সমীকরণের সমাধান", "en": "Solving a linear equation"},
+      "statement": {"bn": "ax + b = 0 আকারের সমীকরণের একটিই সমাধান, কারণ x-এর ঘাত এক এবং সহগ শূন্য নয়।", "en": "An equation of the form ax + b = 0 has exactly one solution, because x appears only to the first power and its coefficient is not zero."},
+      "expr": "ax + b = 0 ⟹ x = −b/a,   (a ≠ 0)",
+      "why": {"bn": ["উভয় পাশ থেকে b বিয়োগ করলে ax = −b পাওয়া যায়।", "উভয় পাশকে a দিয়ে ভাগ করলে x = −b/a।", "a ≠ 0 হলে ভাগটি সম্ভব এবং সমাধানটি অনন্য; a = 0 হলে সমীকরণটি আর একঘাত থাকে না।"], "en": ["Subtracting b from both sides gives ax = −b.", "Dividing both sides by a gives x = −b/a.", "With a ≠ 0 the division is allowed and the solution is unique; if a = 0 the equation is no longer linear."]},
+      "condition": {"bn": "a ≠ 0; a = 0 এবং b = 0 হলে অসংখ্য সমাধান, a = 0, b ≠ 0 হলে কোনো সমাধান নেই।", "en": "a ≠ 0; if a = 0 and b = 0 every x works, and if a = 0 with b ≠ 0 there is no solution."},
+      "example": {"bn": "৩x − ৭ = ০ ⟹ x = ৭/৩।", "en": "3x − 7 = 0 gives x = 7/3."},
+      "pitfall": {"bn": "পক্ষান্তরে চিহ্ন না বদলানো; −b কে b লিখে ফেলা।", "en": "When moving a term across the equals sign its sign must change."}
+    },
+    {
+      "id": "CH05-L002",
+      "page": 95,
+      "topic": "CH05-T02",
+      "title": {"bn": "সমতুল্য সমীকরণ ও পক্ষান্তর", "en": "Equivalent equations and transposition"},
+      "statement": {"bn": "সমীকরণের দুই পাশে একই সংখ্যা যোগ, বিয়োগ, গুণ বা ভাগ করলে সমাধান বদলায় না; এভাবেই পক্ষান্তর কাজ করে।", "en": "Adding, subtracting, multiplying or dividing both sides by the same number leaves the solution unchanged, and that is why transposition works."},
+      "expr": "a = b + c ⟹ a − b = c ;   x = a ⟹ x ± c = a ± c,  xc = ac,  x/c = a/c",
+      "why": {"bn": ["সমতার দুই পাশ সমান থাকলে দুই পাশে একই কাজ করলে সমতা টিকে থাকে।", "b যোগ আছে কেটে দিতে দুই পাশ থেকে b বিয়োগ করা হয় — এটাই পক্ষান্তর।", "গুণ বা ভাগে গুণনীয়ক শূন্য হলে সমতুল্যতা ভাঙে, তাই c ≠ 0 শর্ত লাগে।"], "en": ["Equal quantities stay equal when the same operation is applied to both.", "To remove an added b, subtract b from both sides, which is what transposition means.", "Division requires a non-zero divisor, so c ≠ 0 is needed for equivalence to hold."]},
+      "condition": {"bn": "ভাগের ক্ষেত্রে Divisor ≠ 0; দুই পাশে ভিন্ন কাজ করলে সমাধান বদলে যাবে।", "en": "A divisor must not be zero; doing different operations on each side changes the solution."},
+      "example": {"bn": "৫x + ৩ = ১৮ ⟹ ৫x = ১৫ ⟹ x = ৩।", "en": "5x + 3 = 18 gives 5x = 15 and then x = 3."},
+      "pitfall": {"bn": "এক পাশে যোগ করে অন্য পাশে বিয়োগ করা — সমতুল্যতা নষ্ট হয়।", "en": "Adding to one side and subtracting from the other destroys the equation."}
+    },
+    {
+      "id": "CH05-L003",
+      "page": 97,
+      "topic": "CH05-T02",
+      "title": {"bn": "ভগ্নাংশ আকারের সমীকরণ", "en": "Equations written as equal fractions"},
+      "statement": {"bn": "দুই ভগ্নাংশ সমান হলে ক্রস গুণ করলে দুই লব ও বিপরীত হরের গুণফল সমান হয়।", "en": "When two fractions are equal, cross multiplication makes each numerator times the opposite denominator equal."},
+      "expr": "a/b = c/d ⟺ ad = bc,   (b ≠ 0, d ≠ 0)",
+      "why": {"bn": ["উভয় পাশে bd (শূন্য নয়) দিয়ে গুণ করলে a/b × bd = c/d × bd।", "বাম পাশে b কেটে ad এবং ডান পাশে d কেটে bc থাকে।", "তাই ad = bc, আর b, d ≠ 0 হলে কথাটি বিপরীতভাবেও সত্য।"], "en": ["Multiply both sides by bd, which is non-zero: a/b × bd = c/d × bd.", "On the left b cancels leaving ad, and on the right d cancels leaving bc.", "So ad = bc, and since b, d ≠ 0 the step also runs backwards."]},
+      "condition": {"bn": "হর দুইটি শূন্য নয়; হরে চলক থাকলে সেই মান বাদ দিতে হবে।", "en": "Neither denominator is zero; when a denominator holds a variable, exclude the value that makes it zero."},
+      "example": {"bn": "(x + ১)/৩ = ৫/৪ ⟹ ৪(x + ১) = ১৫ ⟹ x = ১১/৪।", "en": "(x + 1)/3 = 5/4 gives 4(x + 1) = 15, so x = 11/4."},
+      "pitfall": {"bn": "ক্রস গুণে একটি পদ বাদ দেওয়া, বা হর শূন্য হওয়ার শর্ত না দেখা।", "en": "Losing a term in the cross multiplication, or ignoring that a denominator can vanish."}
+    },
+    {
+      "id": "CH05-L004",
+      "page": 102,
+      "topic": "CH05-T04",
+      "title": {"bn": "শূন্য গুণফল বিধি", "en": "Zero product property"},
+      "statement": {"bn": "দুই রাশির গুণফল শূন্য হলে অন্তত একটি রাশি শূন্য হবে; দ্বিঘাত সমীকরণের উৎপাদক পদ্ধতি এই বিধির ওপর দাঁড়ানো।", "en": "If a product of two expressions is zero then at least one factor is zero; the factorisation method for quadratics rests on this."},
+      "expr": "ab = 0 ⟺ a = 0 অথবা b = 0",
+      "why": {"bn": ["দুই অশূন্য সংখ্যার গুণফল কখনো শূন্য হয় না।", "তাই গুণফল শূন্য হতে হলে কোনো একটি উৎপাদককে শূন্য হতে হবে।", "ax² + bx + c = 0-কে (x − p)(x − q) = 0 আকারে ভাঙলে x = p বা x = q পাওয়া যায়।"], "en": ["A product of two non-zero numbers can never be zero.", "So for the product to vanish, one of the factors must vanish.", "Writing ax² + bx + c = 0 as (x − p)(x − q) = 0 gives x = p or x = q."]},
+      "condition": {"bn": "গুণফল শূন্য হতে হবে; সমীকরণকে এক পাশে শূন্য রেখে উৎপাদকে বিশ্লেষণ করতে হবে।", "en": "The product must equal zero, so the equation is first rearranged with zero on one side."},
+      "example": {"bn": "x² − ৫x + ৬ = ০ ⟹ (x − ২)(x − ৩) = ০ ⟹ x = ২ বা ৩।", "en": "x² − 5x + 6 = 0 gives (x − 2)(x − 3) = 0, so x = 2 or x = 3."},
+      "pitfall": {"bn": "(x − ২)(x − ৩) = ৬ থেকে x − ২ = ৬ ধরা ভুল; বিধিটি কেবল গুণফল শূন্য হলে খাটে।", "en": "From (x − 2)(x − 3) = 6 you may not set x − 2 = 6; the rule needs a zero product."}
+    },
+    {
+      "id": "CH05-L005",
+      "page": 103,
+      "topic": "CH05-T04",
+      "title": {"bn": "প্রতিস্থাপন পদ্ধতির যুক্তি", "en": "Why the substitution method works"},
+      "statement": {"bn": "চতুর্ঘাত বা জটিল আকারের সমীকরণে একটি নতুন চলক বসালে সেটি দ্বিঘাতে পরিণত হয় এবং সমাধান সহজ হয়।", "en": "In a quartic or awkwardly shaped equation a new variable turns the equation into a quadratic and makes it solvable."},
+      "expr": "x⁴ − ৫x² + ৪ = ০ ;  y = x² ⟹ y² − ৫y + ৪ = ০",
+      "why": {"bn": ["y = x² বসালে x⁴ = y², ফলে সমীকরণটি y-এর দ্বিঘাত হয়।", "y-এর মান বের করে আবার x² = y সমাধান করতে হয়।", "শেষে মূল চলকে ফিরে গিয়ে সব মূল লেখা হয়; প্রতিটি মূল মূল সমীকরণে বসিয়ে যাচাই করা যায়।"], "en": ["Putting y = x² turns x⁴ into y², so the equation becomes a quadratic in y.", "Solve for y, then solve x² = y for x.", "Finally return to the original variable, and each root can be checked in the original equation."]},
+      "condition": {"bn": "সমীকরণটি ‘দ্বিঘাত আকারে’ থাকতে হবে, অর্থাৎ একই রাশির দুই ঘাত পাওয়া যাবে; নতুন চলকের শর্ত লিখতে হবে।", "en": "The equation must be quadratic in form, showing one expression in two powers; state the condition on the new variable."},
+      "example": {"bn": "y² − ৫y + ৪ = ০ ⟹ y = ১ বা ৪ ⟹ x = ±১ বা ±২।", "en": "y² − 5y + 4 = 0 gives y = 1 or 4, so x = ±1 or ±2."},
+      "pitfall": {"bn": "মূল চলকে ফিরে না গিয়ে y-এর মানকেই উত্তর লেখা।", "en": "Stopping at the value of y instead of returning to the original variable."}
+    },
+    {
+      "id": "CH05-L006",
+      "page": 105,
+      "topic": "CH05-T04",
+      "title": {"bn": "মূল যাচাই ও শর্তপূরণ", "en": "Testing roots against the conditions"},
+      "statement": {"bn": "কোনো মূল তখনই গ্রহণযোগ্য যখন তা মূল সমীকরণ এবং সমস্যার শর্ত — যেমন দৈর্ঘ্য ধনাত্মক — দুটোই মানে।", "en": "A root counts only when it satisfies the original equation and the conditions of the problem, such as a length being positive."},
+      "expr": "প্রাপ্ত মূল মূল সমীকরণে বসিয়ে যাচাই ;  শর্ত: দৈর্ঘ্য > ০, সময় > ০ ইত্যাদি",
+      "why": {"bn": ["বর্গ করা, হর কাটানো বা উৎপাদক বাদ দেওয়ার সময় নতুন মূল ঢুকে পড়তে পারে।", "সেই মূল মূল সমীকরণে বসালে সমতা টেকে না, তখন সেটি বাদ দিতে হয়।", "বাস্তব সমস্যায় চলকের অর্থ (দৈর্ঘ্য, সংখ্যা, বয়স) ঋণাত্মক হতে পারে না, তাই সেই শর্তও দেখতে হয়।"], "en": ["Squaring, clearing denominators or cancelling factors can introduce roots that were not there.", "Such a root fails when substituted back into the original equation and must be rejected.", "In a real problem the variable has a meaning — length, number of items, age — that cannot be negative, so that condition is checked too."]},
+      "condition": {"bn": "সমীকরণে বর্গকরণ বা হর কাটা থাকলে যাচাই বাধ্যতামূলক; নাহলে অন্তর্ভুক্ত মূলও থাকতে পারে।", "en": "Testing is compulsory when the working involved squaring or clearing a denominator; otherwise extraneous roots slip in."},
+      "example": {"bn": "x = ৩ ও x = −২ পাওয়া গেলে বাহুর দৈর্ঘ্য হিসেবে −২ বাদ পড়ে, উত্তর কেবল ৩।", "en": "If the roots are x = 3 and x = −2, then −2 is rejected as a side length and only 3 stands."},
+      "pitfall": {"bn": "উত্তর লিখে যাচাই না করা — বহির্মুখী মূল উত্তরপত্রে থেকে যায়।", "en": "Writing the answer without the check leaves an extraneous root in the answer script."}
+    }
+  ]
+}

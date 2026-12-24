@@ -1,0 +1,309 @@
+{
+  "chapter": 17,
+  "laws": [
+    {
+      "id": "CH17-L001",
+      "page": 328,
+      "topic": "CH17-T01",
+      "title": {
+        "bn": "পরিসর ও শ্রেণিসংখ্যা",
+        "en": "Range and the number of classes"
+      },
+      "statement": {
+        "bn": "পরিসর হলো উপাত্তের বিস্তার; শ্রেণিসংখ্যা ঠিক করার সময় পরিসরকে শ্রেণি ব্যবধানের মাপে ভাগ করা হয়।",
+        "en": "The range is the spread of the data, and the number of classes comes from dividing it by the class width."
+      },
+      "expr": "R = (max − min) + 1 ;   classes = R/h",
+      "why": {
+        "bn": [
+          "সর্বোচ্চ ও সর্বনিম্ন মানের অন্তরই উপাত্তের বিস্তার দেখায়।",
+          "১ যোগ করা হয় যাতে সর্বোচ্চ ও সর্বনিম্ন দুটো মানই শ্রেণিতে ধরা পড়ে।",
+          "এই বিস্তারকে কাঙ্ক্ষিত শ্রেণি ব্যবধান দিয়ে ভাগ করলে শ্রেণিসংখ্যা পাওয়া যায়।"
+        ],
+        "en": [
+          "The gap between the largest and smallest value measures the spread.",
+          "Adding 1 keeps both extreme values inside the classes.",
+          "Dividing that spread by the chosen class width gives the number of classes."
+        ]
+      },
+      "condition": {
+        "bn": "উপাত্ত সংখ্যায় (discrete) হলে ১ যোগ প্রযোজ্য; অবিচ্ছিন্ন উপাত্তে সরাসরি অন্তর নেওয়া হয়।",
+        "en": "The +1 belongs to discrete data; for continuous data the plain difference is used."
+      },
+      "example": {
+        "bn": "সর্বোচ্চ ৯৫ ও সর্বনিম্ন ৪৫ হলে পরিসর = ৫১; ব্যবধান ১০ হলে শ্রেণি ৬টি (কাছাকাছি পূর্ণসংখ্যা)।",
+        "en": "With maximum 95 and minimum 45 the range is 51; a width of 10 gives about 6 classes."
+      },
+      "pitfall": {
+        "bn": "শ্রেণিসংখ্যা ভগ্নাংশে এলে সেটিকেই লেখা; নিকটতম পূর্ণসংখ্যা নিতে হয়।",
+        "en": "Leaving the class count as a fraction; round it to the nearest whole number."
+      }
+    },
+    {
+      "id": "CH17-L002",
+      "page": 328,
+      "topic": "CH17-T02",
+      "title": {
+        "bn": "প্রকৃত শ্রেণিসীমা ও শ্রেণি মধ্যমান",
+        "en": "True class limits and class midpoint"
+      },
+      "statement": {
+        "bn": "শ্রেণির ঊর্ধ্ব ও নিম্নসীমার গড়ই শ্রেণি মধ্যমান, আর পরপর শ্রেণির সীমানা মিলিয়ে প্রকৃত সীমা পাওয়া যায়।",
+        "en": "The midpoint of a class is the average of its limits, and matching neighbouring boundaries gives the true limits."
+      },
+      "expr": "x_mid = (upper limit + lower limit)/2",
+      "why": {
+        "bn": [
+          "শ্রেণির সব মানকে তার মধ্যমান দিয়েই প্রতিনিধিত্ব করা হয়।",
+          "মধ্যমান শ্রেণির ঠিক মাঝখানে, তাই ঊর্ধ্ব ও নিম্নসীমার গড়।",
+          "পরপর শ্রেণিতে ফাঁক থাকলে সেই ফাঁকের অর্ধেক দুই সীমায় যোগ-বিয়োগ করে প্রকৃত সীমা ঠিক করা হয়।"
+        ],
+        "en": [
+          "Every value in a class is represented by the class midpoint.",
+          "The midpoint sits exactly halfway, so it is the average of the limits.",
+          "If consecutive classes leave a gap, half of it is added and subtracted to get the true limits."
+        ]
+      },
+      "condition": {
+        "bn": "শ্রেণি ব্যবধান সমান হলে এই গড় সরলভাবে প্রযোজ্য; অসমান ব্যবধানে আলাদা হিসাব লাগে।",
+        "en": "The averaging is direct when class widths are equal; unequal widths need separate handling."
+      },
+      "example": {
+        "bn": "শ্রেণি ২০–২৯ হলে মধ্যমান = (২০ + ২৯)/২ = ২৪.৫।",
+        "en": "For the class 20–29 the midpoint is (20 + 29)/2 = 24.5."
+      },
+      "pitfall": {
+        "bn": "প্রকৃত সীমা ও প্রদর্শিত সীমা গুলিয়ে ফেলা; দুটো এক নয়।",
+        "en": "Mixing true limits with the displayed limits; they are not the same."
+      }
+    },
+    {
+      "id": "CH17-L003",
+      "page": 334,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "গড় নির্ণয়: সরাসরি পদ্ধতি",
+        "en": "The arithmetic mean: direct method"
+      },
+      "statement": {
+        "bn": "প্রতিটি মানকে তার গণসংখ্যা দিয়ে গুণ করে যোগফলকে মোট গণসংখ্যা দিয়ে ভাগ করলে গড় পাওয়া যায়।",
+        "en": "Multiplying each value by its frequency and dividing the total by the number of observations gives the mean."
+      },
+      "expr": "mean = (Σfx)/n ,   n = Σf",
+      "why": {
+        "bn": [
+          "গণসংখ্যা f মানে ওই মানটি fবার আছে।",
+          "Σfx হলো সব মানের মোট যোগফল।",
+          "মোট উপাত্তসংখ্যা দিয়ে ভাগ করলে প্রতিটি উপাত্তের অংশ বের হয়, অর্থাৎ গড়।"
+        ],
+        "en": [
+          "A frequency f means the value occurs f times.",
+          "Σfx is the grand total of all observations.",
+          "Dividing by the number of observations gives each one's share, which is the mean."
+        ]
+      },
+      "condition": {
+        "bn": "উপাত্তের সব মান ও গণসংখ্যা জানা থাকলে; শ্রেণিবদ্ধ উপাত্তে মধ্যমান ব্যবহার করতে হয়।",
+        "en": "All values and frequencies must be known; grouped data uses class midpoints."
+      },
+      "example": {
+        "bn": "মান ২, ৪, ৬ এবং গণসংখ্যা ৩, ২, ১ হলে গড় = (৬ + ৮ + ৬)/৬ = ২০/৬ = ৩.৩৩।",
+        "en": "Values 2, 4, 6 with frequencies 3, 2, 1 give mean (6 + 8 + 6)/6 = 20/6 = 3.33."
+      },
+      "pitfall": {
+        "bn": "হরে মানের সংখ্যা বসানো, গণসংখ্যার সমষ্টি নয়।",
+        "en": "Dividing by the number of distinct values instead of the total frequency."
+      }
+    },
+    {
+      "id": "CH17-L004",
+      "page": 335,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "গড় নির্ণয়: স্বল্প পদ্ধতি",
+        "en": "The shortcut method for the mean"
+      },
+      "statement": {
+        "bn": "একটি অনুমিত গড় ধরে বিচ্যুতি নিয়ে হিসাব করলে বড় সংখ্যার গড়ও সহজে বের করা যায়।",
+        "en": "Assuming a working mean and using deviations makes the mean of large numbers easy to compute."
+      },
+      "expr": "mean = a + (Σfu/n)h ,   u = (x − a)/h",
+      "why": {
+        "bn": [
+          "a হলো অনুমিত গড়, সাধারণত মাঝের শ্রেণির মধ্যমান।",
+          "u = (x − a)/h বিচ্যুতিকে শ্রেণি ব্যবধানের এককে ছোট করে আনে।",
+          "Σfu/n দিয়ে গড় বিচ্যুতি পাওয়া যায়, যা a-এর সঙ্গে যোগ করলে প্রকৃত গড়।"
+        ],
+        "en": [
+          "a is the assumed mean, usually the midpoint of a middle class.",
+          "u = (x − a)/h scales the deviation down by the class width.",
+          "Σfu/n is the mean deviation, which added to a gives the true mean."
+        ]
+      },
+      "condition": {
+        "bn": "শ্রেণি ব্যবধান h সমান হলে সবচেয়ে সুবিধাজনক; a যত কেন্দ্রের কাছে, হিসাব তত সহজ।",
+        "en": "Best when the class width h is constant; the closer a is to the centre, the simpler the arithmetic."
+      },
+      "example": {
+        "bn": "a = ৩৫, Σfu = ১২, n = ৩০, h = ১০ হলে গড় = ৩৫ + ৪ = ৩৯।",
+        "en": "With a = 35, Σfu = 12, n = 30 and h = 10 the mean is 35 + 4 = 39."
+      },
+      "pitfall": {
+        "bn": "শেষে h দিয়ে গুণ করতে ভুলে যাওয়া, বা a যোগ না করা।",
+        "en": "Forgetting to multiply by h at the end, or to add a back."
+      }
+    },
+    {
+      "id": "CH17-L005",
+      "page": 335,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "ওজনকৃত গড়",
+        "en": "Weighted mean"
+      },
+      "statement": {
+        "bn": "প্রতিটি মানের গুরুত্ব (ওজন) ভিন্ন হলে ওজন দিয়ে গুণ করে যোগফলকে মোট ওজন দিয়ে ভাগ করতে হয়।",
+        "en": "When values carry different importance, multiply each by its weight and divide the total by the sum of the weights."
+      },
+      "expr": "weighted mean = (Σxw)/(Σw)",
+      "why": {
+        "bn": [
+          "সাধারণ গড়ে প্রতিটি মানকে সমান গুরুত্ব দেওয়া হয়।",
+          "ওজন w দিয়ে গুণ করলে বেশি গুরুত্বপূর্ণ মান বেশি প্রভাব ফেলে।",
+          "মোট ওজন দিয়ে ভাগ করলে ওজনগুলোর অনুপাত ঠিক রেখে গড় পাওয়া যায়।"
+        ],
+        "en": [
+          "An ordinary mean gives every value the same importance.",
+          "Multiplying by w lets the heavier items count for more.",
+          "Dividing by the total weight keeps the balance of the weights correct."
+        ]
+      },
+      "condition": {
+        "bn": "সব ওজন ধনাত্মক এবং একই ধরনের হতে হবে; Σw ≠ ০।",
+        "en": "All weights are positive and comparable, with Σw ≠ 0."
+      },
+      "example": {
+        "bn": "নম্বর ৮০ (ওজন ৩) ও ৬০ (ওজন ১) হলে গড় = (২৪০ + ৬০)/৪ = ৭৫।",
+        "en": "Marks 80 with weight 3 and 60 with weight 1 give (240 + 60)/4 = 75."
+      },
+      "pitfall": {
+        "bn": "ওজন ভুলে সরল গড় নেওয়া, বা হরে মানের সংখ্যা বসানো।",
+        "en": "Ignoring the weights, or dividing by the number of values instead of the total weight."
+      }
+    },
+    {
+      "id": "CH17-L006",
+      "page": 336,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "মধ্যমা: অবিন্যস্ত উপাত্ত",
+        "en": "Median of ungrouped data"
+      },
+      "statement": {
+        "bn": "উপাত্তগুলো সাজিয়ে মাঝখানের মানই মধ্যমা; উপাত্তসংখ্যা জোড় হলে মাঝের দুই মানের গড় নিতে হয়।",
+        "en": "After arranging the data the middle value is the median; with an even count the two middle values are averaged."
+      },
+      "expr": "n odd: ((n + 1)/2)-th term ;   n even: ½(n/2-th + (n/2 + 1)-th)",
+      "why": {
+        "bn": [
+          "মধ্যমা উপাত্তকে দুই সমান ভাগে ভাগ করে, তাই অবস্থানই মুখ্য।",
+          "n বিজোড় হলে ঠিক একটি মান মাঝখানে পড়ে।",
+          "n জোড় হলে দুইটি মান মাঝখানে পড়ে, তাই তাদের গড় নেওয়া হয়।"
+        ],
+        "en": [
+          "The median splits the data into two equal halves, so position is what matters.",
+          "For odd n exactly one value sits in the middle.",
+          "For even n two values sit there, so their average is taken."
+        ]
+      },
+      "condition": {
+        "bn": "আগে উপাত্তগুলোকে ঊর্ধ্বক্রমে বা অধঃক্রমে সাজাতে হবে।",
+        "en": "The data must first be arranged in ascending or descending order."
+      },
+      "example": {
+        "bn": "৩, ৫, ৭, ৯, ১১-এ মধ্যমা ৭; ৩, ৫, ৭, ৯-এ মধ্যমা (৫ + ৭)/২ = ৬।",
+        "en": "For 3, 5, 7, 9, 11 the median is 7; for 3, 5, 7, 9 it is (5 + 7)/2 = 6."
+      },
+      "pitfall": {
+        "bn": "সাজানো না করেই মাঝের মান ধরা — ভুল মধ্যমা আসে।",
+        "en": "Picking the middle entry without sorting gives a wrong median."
+      }
+    },
+    {
+      "id": "CH17-L007",
+      "page": 337,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "মধ্যমা: শ্রেণিবদ্ধ উপাত্ত",
+        "en": "Median of grouped data"
+      },
+      "statement": {
+        "bn": "শ্রেণিবদ্ধ উপাত্তে যে শ্রেণিতে মধ্যমা পড়ে, সেই শ্রেণির নিম্নসীমা থেকে সমানুপাতে এগিয়ে মধ্যমা নির্ণয় করা হয়।",
+        "en": "For grouped data the median is found by moving proportionally from the lower limit of the class that contains it."
+      },
+      "expr": "median = L + {(n/2 − F_c)/f_m} h",
+      "why": {
+        "bn": [
+          "n/২ হলো মধ্যমার অবস্থান, যা ক্রমযোজিত গণসংখ্যায় খুঁজতে হয়।",
+          "F_c হলো মধ্যমা-শ্রেণির আগের শ্রেণিগুলোর ক্রমযোজিত গণসংখ্যা।",
+          "বাকি (n/২ − F_c) সংখ্যক উপাত্ত মধ্যমা-শ্রেণিতে সমানভাবে ছড়ানো ধরে h দিয়ে অনুপাত করা হয়।"
+        ],
+        "en": [
+          "n/2 is the median position, located in the cumulative frequency column.",
+          "F_c is the cumulative frequency of the classes before the median class.",
+          "The remaining (n/2 − F_c) observations are assumed spread evenly across the class, so the fraction of h is added."
+        ]
+      },
+      "condition": {
+        "bn": "শ্রেণি ব্যবধান সমান হতে হবে; L মধ্যমা-শ্রেণির নিম্নসীমা এবং f_m তার গণসংখ্যা।",
+        "en": "Class widths must be equal; L is the lower limit of the median class and f_m its frequency."
+      },
+      "example": {
+        "bn": "L = ৩০, n = ৪০, F_c = ১৪, f_m = ১০, h = ৫ হলে মধ্যমা = ৩০ + (৬/১০) × ৫ = ৩৩।",
+        "en": "With L = 30, n = 40, F_c = 14, f_m = 10 and h = 5 the median is 30 + (6/10) × 5 = 33."
+      },
+      "pitfall": {
+        "bn": "F_c-তে মধ্যমা-শ্রেণির গণসংখ্যাও যোগ করে ফেলা।",
+        "en": "Including the median class's own frequency in F_c."
+      }
+    },
+    {
+      "id": "CH17-L008",
+      "page": 339,
+      "topic": "CH17-T04",
+      "title": {
+        "bn": "প্রচুরক: শ্রেণিবদ্ধ উপাত্ত",
+        "en": "Mode of grouped data"
+      },
+      "statement": {
+        "bn": "সবচেয়ে বেশি গণসংখ্যাবিশিষ্ট শ্রেণির ভেতরে প্রতিবেশী শ্রেণির গণসংখ্যার পার্থক্যের অনুপাতে প্রচুরক অবস্থান করে।",
+        "en": "The mode lies inside the most frequent class, positioned by the difference between its frequency and those of its neighbours."
+      },
+      "expr": "mode = L + {f₁/(f₁ + f₂)} h",
+      "why": {
+        "bn": [
+          "সর্বোচ্চ গণসংখ্যাবিশিষ্ট শ্রেণিই প্রচুরক-শ্রেণি, নিম্নসীমা L।",
+          "f₁ হলো সেই শ্রেণির গণসংখ্যা ও আগের শ্রেণির গণসংখ্যার পার্থক্য, f₂ পরের শ্রেণির সঙ্গে পার্থক্য।",
+          "এই দুই পার্থক্যের অনুপাতে শ্রেণির ভেতরে অবস্থান ঠিক হয়, তাই f₁/(f₁ + f₂) × h।"
+        ],
+        "en": [
+          "The class with the highest frequency is the modal class, with lower limit L.",
+          "f₁ is its frequency minus the previous class's, and f₂ its frequency minus the next class's.",
+          "The position inside the class follows that ratio, giving f₁/(f₁ + f₂) × h."
+        ]
+      },
+      "condition": {
+        "bn": "শ্রেণি ব্যবধান সমান এবং একটি শ্রেণির গণসংখ্যা স্পষ্টভাবে সর্বোচ্চ হতে হবে।",
+        "en": "Class widths must be equal and one class must be clearly the most frequent."
+      },
+      "example": {
+        "bn": "L = ২০, f₁ = ৫, f₂ = ৩, h = ১০ হলে প্রচুরক = ২০ + (৫/৮) × ১০ = ২৬.২৫।",
+        "en": "With L = 20, f₁ = 5, f₂ = 3 and h = 10 the mode is 20 + (5/8) × 10 = 26.25."
+      },
+      "pitfall": {
+        "bn": "f₁, f₂-তে শ্রেণির নিজের গণসংখ্যা না নিয়ে শুধু প্রতিবেশীর গণসংখ্যা বসানো।",
+        "en": "Taking the neighbour's frequency itself instead of the difference from the modal class."
+      }
+    }
+  ]
+}

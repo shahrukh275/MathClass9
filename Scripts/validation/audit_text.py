@@ -29,7 +29,8 @@ def scan(obj, path="", out=None):
 
 
 def main():
-    files = sorted((ROOT / "Data" / "chapters").glob("*.json"))
+    files = sorted((ROOT / "Data" / "chapters").glob("*.json")) + \
+        sorted((ROOT / "Data" / "laws").glob("*.json"))
     total = 0
     lines = ["# Text script audit", "",
              "Flags Devanagari, CJK or other non-Bengali scripts inside Bangla/English content.",

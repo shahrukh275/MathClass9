@@ -166,3 +166,40 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **The chapter-5 deck has no quadratic formula**, because the book does not
   derive one in pp. 93-110: it solves quadratics by factorising, by substitution
   and by checking roots. Do not add a formula the textbook never states.
+
+## Notes added after the laws-and-reasoning wave
+
+* **The derivation layer lives in `Data/laws/chNN.json`**, not in the chapter
+  JSON. `build_all.py` merges it into `ch["laws"]`; `audit_concepts.py` and
+  `build_coverage.py` read it from disk. 115 laws across 17 chapters.
+* Law schema: `id` (`CHnn-Lnnn`), `page`, `topic`, `title`, `statement`, `expr`,
+  `why` (list of steps, per language), `condition`, `example`, `pitfall`. All
+  text fields are `{"bn": ..., "en": ...}`; `why` is a list of strings per
+  language and the two lists must have the same length.
+* `law_block()` in `chapter_builder.py` emits one "at a glance" table per six
+  laws plus one slide per law. The layout is fixed (statement 1.12-1.97, formula
+  2.05-2.97, why 3.05-5.90 left, condition and example right, pitfall
+  5.98-6.95), so a law costs exactly one slide in each language and parity holds
+  automatically.
+* Keep `expr` language-neutral (`A`, `P`, `S`, `V`, `d`, `mean`, `median`,
+  `mode`) because the same string is shown in both editions.
+* Text budgets that keep the layout clean: statement <= ~130 chars, `why` <= 5
+  steps totalling <= ~330 chars, condition <= ~150, example <= ~160, pitfall
+  <= ~150.
+* **Do not write the fraction slash U+2044 expecting the Bangla font to draw
+  it.** Noto Sans Bengali has neither U+2044 nor U+2260. `deck.write()` sends
+  Bengali to Nirmala UI and math notation to Cambria Math, and Bengali runs now
+  go to the Bangla face even in English decks (the language badge). Use `/` in
+  new prose to be safe.
+* `audit_text.py` now scans `Data/laws/*.json` as well. It caught three stray
+  non-Bengali words typed into Bengali sentences; run it after writing any
+  chapter or law file.
+* **Write law files with `file_editor`, not a heredoc.** One heredoc-produced
+  JSON came out with `why` as a string instead of a list and failed at load time
+  with a confusing column number.
+* Validation gate after every law edit: `build_all.py`, `check_layout.py`,
+  `validate_decks.py`, `build_corpus.py`, `audit_concepts.py`,
+  `build_coverage.py`, `audit_duplicates.py`, `audit_links.py`, `audit_text.py`.
+* LibreOffice is **not** installed in this checkout, so the render check could
+  not be re-run; layout was verified with the font-metric engine and
+  `render_preview.py` only. Say so rather than implying a fresh render pass.

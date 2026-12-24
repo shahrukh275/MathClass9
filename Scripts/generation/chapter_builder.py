@@ -90,6 +90,22 @@ LBL = {
 }
 
 
+LAW_LBL = {
+    "bn": {"law": "সূত্র", "statement": "সূত্রটি যা বলে",
+           "why": "কেন সত্য — ধাপে ধাপে যুক্তি", "condition": "প্রযোজ্য শর্ত",
+           "example": "সংখ্যায় যাচাই", "pitfall": "সতর্কতা",
+           "glance": "সূত্রগুলো এক নজরে",
+           "formula": "সূত্র", "page": "পৃষ্ঠা",
+           "support": "যুক্তিটি এই ডেকের জন্য লেখা; ফলটি পাঠ্যপুস্তকের যে পৃষ্ঠায় আছে তা পাশের ব্যাজে দেখানো হয়েছে।"},
+    "en": {"law": "Law", "statement": "What the law says",
+           "why": "Why it is true — step by step", "condition": "When it applies",
+           "example": "Checked with numbers", "pitfall": "Watch out",
+           "glance": "The laws of this chapter at a glance",
+           "formula": "Formula", "page": "Page",
+           "support": "The reasoning is written for this deck; the badge shows the textbook page that states the result."},
+}
+
+
 def L(obj, lang):
     if isinstance(obj, dict) and "bn" in obj and "en" in obj:
         return obj[lang]
@@ -130,12 +146,90 @@ def concept_topic_map(ch):
     return out
 
 
+def law_block(d, ch, lang, t, slide_map, topic_name):
+    """One 'at a glance' summary plus one detailed slide per law.
+
+    A law slide states the rule, gives the step-by-step reason it holds, the
+    conditions under which it applies, a numeric check and the usual error.
+    """
+    laws = ch.get("laws") or []
+    if not laws:
+        return
+    lb = LAW_LBL[lang]
+    f = d.font
+
+    groups = [laws[i:i + 6] for i in range(0, len(laws), 6)]
+    for gi, group in enumerate(groups):
+        s = d.blank()
+        slide_map["sections"].setdefault("laws", []).append(d.n)
+        head = lb["glance"] if gi == 0 else lb["glance"] + " " + t["contd"]
+        d.header(s, f"CH{ch['chapter']:02d} · {t['chapter']} {ch['chapter']}", head, accent=T.GREEN)
+        rows = [[("#" if lang == "en" else "ক্রম"), lb["law"], lb["formula"], lb["page"]]]
+        for k, lw in enumerate(group, 1 + gi * 6):
+            rows.append([str(k), L(lw["title"], lang), lw["expr"], str(lw["page"])])
+        d.table(s, 0.55, 1.3, 12.2, rows, [0.65, 4.55, 5.95, 1.05], size=11, row_h=0.52)
+        tf = textbox(s, 0.55, 1.3 + 0.52 * len(rows) + 0.18, 12.2, 0.5)
+        write(tf, lb["support"], size=10, color=T.GRAY, italic=True, font=f, first=True)
+        d.footer(s)
+
+    for i, lw in enumerate(laws, 1):
+        s = d.blank()
+        slide_map["laws"][lw["id"]] = d.n
+        kick = f"{lb['law']} {i}/{len(laws)} · {topic_name.get(lw.get('topic'), '')}"
+        d.header(s, kick, L(lw["title"], lang), accent=T.GREEN)
+
+        d.card(s, 0.6, 1.12, 10.55, 0.85, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
+        tf = textbox(s, 0.82, 1.16, 10.1, 0.24)
+        write(tf, lb["statement"].upper(), size=8.5, color=T.AMBER, bold=True, font=f,
+              first=True, space_after=0)
+        st = L(lw["statement"], lang)
+        tf = textbox(s, 0.82, 1.40, 10.15, 0.5, anchor=MSO_ANCHOR.MIDDLE)
+        write(tf, st, size=fit_size(st, 10.0, 0.48, base=13.5, minimum=10.5),
+              color=T.NAVY, font=f, first=True, space_after=0, line_spacing=1.05)
+        d.page_badge(s, lw["page"], x=11.4, y=1.12, w=1.35, h=0.32)
+
+        d.formula_box(s, 0.6, 2.05, 12.15, 0.92, lw["expr"], label=None,
+                      size=fit_size(lw["expr"], 11.6, 0.7, base=20, minimum=11.5))
+
+        d.card(s, 0.6, 3.05, 7.5, 2.85, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+        tf = textbox(s, 0.82, 3.11, 7.1, 0.26)
+        write(tf, lb["why"].upper(), size=9, color=T.TEAL, bold=True, font=f,
+              first=True, space_after=0)
+        steps = L(lw["why"], lang)
+        tf = textbox(s, 0.82, 3.40, 7.1, 2.42, anchor=MSO_ANCHOR.TOP)
+        size = 11.5 if sum(len(x) for x in steps) < 320 else 10.5
+        for k, step in enumerate(steps):
+            write(tf, step, size=size, color=T.DARK, font=f, bullet=f"{k + 1}.",
+                  space_after=4, first=(k == 0), line_spacing=1.08)
+
+        for label, key, y, h in ((lb["condition"], "condition", 3.05, 1.32),
+                                 (lb["example"], "example", 4.45, 1.45)):
+            d.card(s, 8.3, y, 4.45, h, fill=T.LIGHT, line=T.LINE, bar=T.GREEN)
+            tf = textbox(s, 8.5, y + 0.06, 4.1, 0.24)
+            write(tf, label.upper(), size=8.5, color=T.GREEN, bold=True, font=f,
+                  first=True, space_after=0)
+            text = L(lw[key], lang)
+            tf = textbox(s, 8.5, y + 0.30, 4.1, h - 0.38)
+            write(tf, text, size=fit_size(text, 4.05, h - 0.4, base=11.5, minimum=9.5),
+                  color=T.DARK, font=f, first=True, space_after=0, line_spacing=1.06)
+
+        d.card(s, 0.6, 5.98, 12.15, 0.97, fill=T.RED_LIGHT, line=T.RED, bar=T.RED)
+        tf = textbox(s, 0.82, 6.02, 11.7, 0.24)
+        write(tf, lb["pitfall"].upper(), size=8.5, color=T.RED, bold=True, font=f,
+              first=True, space_after=0)
+        pit = L(lw["pitfall"], lang)
+        tf = textbox(s, 0.82, 6.26, 11.7, 0.64)
+        write(tf, pit, size=fit_size(pit, 11.65, 0.62, base=11.5, minimum=9.5),
+              color=T.DARK, font=f, first=True, space_after=0, line_spacing=1.05)
+        d.footer(s)
+
+
 def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     t = LBL[lang]
     title = ch["title"][lang]
     d = Deck(prs, lang, ch["chapter"], title, other_deck, total_chapters)
     f = d.font
-    slide_map = {"concepts": {}, "questions": {}, "sections": {}}
+    slide_map = {"concepts": {}, "questions": {}, "sections": {}, "laws": {}}
     c2t = concept_topic_map(ch)
     topic_name = {tp["id"]: tp[lang] for tp in ch["topics"]}
 
@@ -173,6 +267,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         (("বিষয়" if lang == "bn" else "Topics"), str(len(ch["topics"]))),
         (("মৌলিক ধারণা" if lang == "bn" else "Core concepts"), str(len(ch["concepts"]))),
         (("সূত্র" if lang == "bn" else "Formulas"), str(len(ch["formulas"]))),
+        (("সূত্র ও যুক্তি" if lang == "bn" else "Laws & reasoning"),
+         str(len(ch.get("laws") or []))),
         (("সমাধানসহ প্রশ্ন" if lang == "bn" else "Solved questions"), str(len(ch["questions"]))),
     ]
     y = 1.7
@@ -352,6 +448,9 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                 slide_map.setdefault("formulas", {}).setdefault(fm["id"], []).append(d.n)
                 y += h + gap
             d.footer(s)
+
+    # ---------------------------------------------------------------- laws & logic
+    law_block(d, ch, lang, t, slide_map, topic_name)
 
     # ---------------------------------------------------------------- theorems
     for th in ch.get("theorems", []):

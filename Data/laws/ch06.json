@@ -1,0 +1,65 @@
+{
+  "chapter": 6,
+  "laws": [
+    {
+      "id": "CH06-L001",
+      "page": 119,
+      "topic": "CH06-T02",
+      "title": {"bn": "সরল কোণ ও সমকোণ", "en": "Straight angle and right angle"},
+      "statement": {"bn": "একটি রশ্মি ঘুরে প্রথম অবস্থানের বিপরীত দিকে গেলে যে কোণ হয় তা সরল কোণ, যার মান দুই সমকোণ বা ১৮০°।", "en": "When a ray turns to the opposite direction of its first position the angle is a straight angle, equal to two right angles or 180°."},
+      "expr": "সরল কোণ = ২ সমকোণ = ১৮০° ;   সমকোণ = ৯০°",
+      "why": {"bn": ["সমকোণ হলো সরল কোণের অর্ধেক, কারণ ১৮০°-কে দুই ভাগ করলে ৯০° পাওয়া যায়।", "সন্নিহিত কোণদ্বয়ের সাধারণ বাহু ঘুরে সরলরেখা তৈরি করলে তাদের যোগফল ১৮০°।", "এ কারণেই সরলরেখার ওপর একটি বিন্দুতে সব কোণের সমষ্টি ১৮০°।"], "en": ["A right angle is half a straight angle, since 180° divided by two is 90°.", "Two adjacent angles whose outer arms form a straight line add to 180°.", "That is why all the angles at a point on a straight line add to 180°."]},
+      "condition": {"bn": "কোণগুলো একই সরলরেখার ওপর এবং সাধারণ শীর্ষবিন্দুতে সন্নিহিত হতে হবে।", "en": "The angles must be adjacent on the same straight line with a common vertex."},
+      "example": {"bn": "একটি সন্নিহিত কোণ ৬৫° হলে অন্যটি ১৮০° − ৬৫° = ১১৫°।", "en": "If one adjacent angle is 65° the other is 180° − 65° = 115°."},
+      "pitfall": {"bn": "সন্নিহিত না হয়েও যোগফল ১৮০° ধরে নেওয়া — শর্তটি আগে মিলিয়ে নিতে হবে।", "en": "Do not assume 180° unless the angles really are adjacent on a line."}
+    },
+    {
+      "id": "CH06-L002",
+      "page": 121,
+      "topic": "CH06-T03",
+      "title": {"bn": "সমান্তরাল রেখা ও ছেদক", "en": "Parallel lines cut by a transversal"},
+      "statement": {"bn": "দুই সমান্তরাল রেখাকে ছেদক ছেদ করলে অনুরূপ কোণ সমান, একান্তর কোণ সমান এবং একই পাশের অন্তঃস্থ কোণ দুইটির যোগফল ১৮০°।", "en": "When a transversal cuts two parallel lines the corresponding angles are equal, the alternate angles are equal, and the co-interior angles add to 180°."},
+      "expr": "অনুরূপ ∠ = ∠ ;  একান্তর ∠ = ∠ ;  একই পাশের অন্তঃস্থ ∠দ্বয়ের সমষ্টি = ১৮০°",
+      "why": {"bn": ["সমান্তরাল রেখা দুইটি কখনো মেলে না, তাই ছেদকের একই পাশে তৈরি কোণগুলোর মাপ অপরিবর্তিত থাকে।", "একান্তর কোণ দুইটি অনুরূপ কোণের সঙ্গে সরল কোণের সম্পর্কে যুক্ত, তাই তারা সমান।", "একই পাশের অন্তঃস্থ কোণ দুইটি মিলে সরল কোণ জোড়া তৈরি করে, তাই যোগফল ১৮০°।"], "en": ["Parallel lines never meet, so the angles on the same side of the transversal keep the same measure.", "An alternate angle is tied to a corresponding angle through a straight angle, so the two are equal.", "The co-interior pair forms a straight-angle pair, so the two add to 180°."]},
+      "condition": {"bn": "রেখা দুইটি অবশ্যই সমান্তরাল হতে হবে; নাহলে সমতা ও ১৮০° কোনোটিই খাটে না।", "en": "The two lines must actually be parallel; otherwise neither the equalities nor the 180° sum holds."},
+      "example": {"bn": "একান্তর কোণ একটি ৭৫° হলে অন্যটিও ৭৫°, আর একই পাশের অন্তঃস্থ কোণটি ১০৫°।", "en": "If one alternate angle is 75° the other is 75°, and the co-interior angle is 105°."},
+      "pitfall": {"bn": "রেখা সমান্তরাল কিনা যাচাই না করে কোণ সমান ধরে নেওয়া।", "en": "Assuming equal angles without first checking that the lines are parallel."}
+    },
+    {
+      "id": "CH06-L003",
+      "page": 125,
+      "topic": "CH06-T04",
+      "title": {"bn": "ত্রিভুজের তিন কোণের সমষ্টি", "en": "Angle sum of a triangle"},
+      "statement": {"bn": "যেকোনো ত্রিভুজের তিনটি অন্তঃস্থ কোণের সমষ্টি দুই সমকোণ বা ১৮০°।", "en": "The three interior angles of any triangle add to two right angles, that is 180°."},
+      "expr": "∠A + ∠B + ∠C = ১৮০°",
+      "why": {"bn": ["একটি বাহুর সমান্তরাল রেখা টানলে দুই প্রান্তে একান্তর কোণ পাওয়া যায়।", "সেই দুই কোণ ত্রিভুজের দুই অন্তঃস্থ কোণের সমান, আর শীর্ষবিন্দুতে তৃতীয় কোণটি থাকে।", "তিনটি কোণ মিলে সরল কোণ তৈরি করে, তাই সমষ্টি ১৮০°।"], "en": ["Draw a line through one vertex parallel to the opposite side; alternate angles appear at the ends.", "Those alternate angles equal two interior angles of the triangle, and the third angle sits at the vertex.", "The three together form a straight angle, so the sum is 180°."]},
+      "condition": {"bn": "কোণগুলো একই ত্রিভুজের অন্তঃস্থ কোণ হতে হবে; বহিঃস্থ কোণ ধরা যাবে না।", "en": "The angles must be the interior angles of one triangle, not exterior angles."},
+      "example": {"bn": "দুই কোণ ৫০° ও ৬০° হলে তৃতীয়টি ১৮০° − ১১০° = ৭০°।", "en": "With two angles 50° and 60° the third is 180° − 110° = 70°."},
+      "pitfall": {"bn": "ত্রিভুজের বাইরের কোণ যোগ করে ১৮০° খোঁজা; বহিঃস্থ কোণ এই সমষ্টিতে পড়ে না।", "en": "Do not include an exterior angle in the 180° sum."}
+    },
+    {
+      "id": "CH06-L004",
+      "page": 125,
+      "topic": "CH06-T04",
+      "title": {"bn": "বহিঃস্থ কোণের উপপাদ্য", "en": "Exterior angle theorem"},
+      "statement": {"bn": "ত্রিভুজের একটি বাহু বর্ধিত করলে যে বহিঃস্থ কোণ তৈরি হয়, তা বিপরীত দুই অন্তঃস্থ কোণের সমষ্টির সমান।", "en": "Extending one side of a triangle makes an exterior angle equal to the sum of the two opposite interior angles."},
+      "expr": "বহিঃস্থ ∠ACD = ∠ABC + ∠BAC",
+      "why": {"bn": ["শীর্ষবিন্দু C-তে অন্তঃস্থ কোণ ∠ACB এবং বহিঃস্থ কোণ ∠ACD সন্নিহিত হয়ে সরল কোণ তৈরি করে।", "তাই ∠ACD = ১৮০° − ∠ACB।", "আবার ∠A + ∠B = ১৮০° − ∠C, ফলে ∠ACD = ∠A + ∠B।"], "en": ["At vertex C the interior angle ∠ACB and the exterior angle ∠ACD are adjacent on a straight line.", "So ∠ACD = 180° − ∠ACB.", "And ∠A + ∠B = 180° − ∠C, hence ∠ACD = ∠A + ∠B."]},
+      "condition": {"bn": "একটি বাহু বর্ধিত করতে হবে; বহিঃস্থ কোণটি বিপরীত দুই অন্তঃস্থ কোণের সমষ্টির সমান, তৃতীয়টির নয়।", "en": "One side must be extended; the exterior angle equals the two opposite interior angles, not the adjacent one."},
+      "example": {"bn": "∠A = ৪৫°, ∠B = ৬৫° হলে বহিঃস্থ ∠ACD = ১১০°।", "en": "With ∠A = 45° and ∠B = 65° the exterior angle ∠ACD is 110°."},
+      "pitfall": {"bn": "সন্নিহিত অন্তঃস্থ কোণটির সঙ্গে বহিঃস্থ কোণ যোগ করা।", "en": "Pairing the exterior angle with the adjacent interior angle instead of the two opposite ones."}
+    },
+    {
+      "id": "CH06-L005",
+      "page": 125,
+      "topic": "CH06-T04",
+      "title": {"bn": "সমকোণী ত্রিভুজের সূক্ষ্মকোণ", "en": "Acute angles of a right triangle"},
+      "statement": {"bn": "সমকোণী ত্রিভুজের দুইটি সূক্ষ্মকোণের সমষ্টি ৯০°, অর্থাৎ তারা পরস্পর পূরক।", "en": "The two acute angles of a right triangle add to 90°, so they are complementary."},
+      "expr": "∠A + ∠B = ৯০°   (∠C = ৯০°)",
+      "why": {"bn": ["ত্রিভুজের তিন কোণের সমষ্টি ১৮০°, তার মধ্যে একটি ৯০°।", "বাকি দুই কোণের জন্য থাকে ১৮০° − ৯০° = ৯০°।", "তাই একটি সূক্ষ্মকোণ জানা থাকলে অন্যটি ৯০° থেকে বিয়োগ করে পাওয়া যায়।"], "en": ["The three angles sum to 180° and one of them is 90°.", "The remaining two share 180° − 90° = 90°.", "So one acute angle gives the other by subtracting from 90°."]},
+      "condition": {"bn": "ত্রিভুজটি সমকোণী হতে হবে; সাধারণ ত্রিভুজে এই যোগফল ৯০° হয় না।", "en": "The triangle must be right-angled; in a general triangle the pair does not add to 90°."},
+      "example": {"bn": "একটি সূক্ষ্মকোণ ৩৭° হলে অন্যটি ৯০° − ৩৭° = ৫৩°।", "en": "If one acute angle is 37° the other is 90° − 37° = 53°."},
+      "pitfall": {"bn": "১৮০° থেকে বিয়োগ করা — সমকোণী ত্রিভুজে বাকি দুই কোণের যোগফল ৯০°।", "en": "Do not subtract from 180°; the two acute angles share 90°."}
+    }
+  ]
+}

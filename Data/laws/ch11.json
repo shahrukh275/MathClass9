@@ -1,0 +1,101 @@
+{
+  "chapter": 11,
+  "laws": [
+    {
+      "id": "CH11-L001",
+      "page": 206,
+      "topic": "CH11-T02",
+      "title": {"bn": "সমানুপাত যাচাই: ক্রস গুণ", "en": "Testing a proportion by cross multiplication"},
+      "statement": {"bn": "দুই অনুপাত সমান হবে যদি ও কেবল যদি প্রথম পদের সঙ্গে চতুর্থ পদের গুণফল দ্বিতীয় ও তৃতীয় পদের গুণফলের সমান হয়।", "en": "Two ratios are equal exactly when the product of the outer terms equals the product of the inner terms."},
+      "expr": "a : b = c : d ⟺ ad = bc",
+      "why": {"bn": ["a : b = c : d মানে a/b = c/d, যেখানে b, d ≠ 0।", "উভয় পাশে bd দিয়ে গুণ করলে ad = bc পাওয়া যায়।", "তাই ক্রস গুণের ফল সমান হলে অনুপাত দুইটি সমানুপাত গঠন করে।"], "en": ["a : b = c : d means a/b = c/d with b, d ≠ 0.", "Multiplying both sides by bd gives ad = bc.", "So equal cross products mean the four quantities are in proportion."]},
+      "condition": {"bn": "b, d ≠ 0; পদগুলো সমজাতীয় হতে হবে (একই এককে)।", "en": "b, d ≠ 0, and the quantities must be of the same kind in the same unit."},
+      "example": {"bn": "৩ : ৪ = ৯ : ১২, কারণ ৩ × ১২ = ৩৬ = ৪ × ৯।", "en": "3 : 4 = 9 : 12 because 3 × 12 = 36 = 4 × 9."},
+      "pitfall": {"bn": "ভিন্ন এককের রাশি দিয়ে অনুপাত গঠন করা; তখন সমানুপাতের অর্থ থাকে না।", "en": "Forming a ratio from quantities in different units makes the proportion meaningless."}
+    },
+    {
+      "id": "CH11-L002",
+      "page": 206,
+      "topic": "CH11-T02",
+      "title": {"bn": "ক্রমিক সমানুপাত", "en": "Continued proportion"},
+      "statement": {"bn": "তিনটি রাশিতে প্রথম ও দ্বিতীয়ের অনুপাত দ্বিতীয় ও তৃতীয়ের অনুপাতের সমান হলে দ্বিতীয় রাশিটির বর্গ প্রথম ও তৃতীয়ের গুণফলের সমান।", "en": "If the first is to the second as the second is to the third, the square of the middle term equals the product of the other two."},
+      "expr": "a : b = b : c ⟺ b² = ac",
+      "why": {"bn": ["a : b = b : c মানে a/b = b/c।", "ক্রস গুণ করলে ac = b² পাওয়া যায়।", "b-কে মধ্য সমানুপাতী বলা হয়, আর b = √(ac)।"], "en": ["a : b = b : c means a/b = b/c.", "Cross multiplying gives ac = b².", "The middle term b is the mean proportional, and b = √(ac)."]},
+      "condition": {"bn": "a, b, c একই ধরনের ধনাত্মক রাশি; b ≠ 0।", "en": "a, b, c are positive quantities of the same kind with b ≠ 0."},
+      "example": {"bn": "৪ : ৬ = ৬ : ৯, কারণ ৬² = ৩৬ = ৪ × ৯।", "en": "4 : 6 = 6 : 9 because 6² = 36 = 4 × 9."},
+      "pitfall": {"bn": "b² = ac-কে a² = bc ভাবা; মধ্যবর্তী পদটিরই বর্গ হয়।", "en": "It is the middle term that is squared, so b² = ac rather than a² = bc."}
+    },
+    {
+      "id": "CH11-L003",
+      "page": 207,
+      "topic": "CH11-T03",
+      "title": {"bn": "ইনভার্টেন্ডো", "en": "Invertendo"},
+      "statement": {"bn": "সমানুপাতের দুই পক্ষের অনুপাত উল্টে দিলেও সমানুপাত অপরিবর্তিত থাকে।", "en": "Inverting both ratios of a proportion leaves the proportion unchanged."},
+      "expr": "a : b = c : d ⟹ b : a = d : c",
+      "why": {"bn": ["a/b = c/d থেকে ক্রস গুণে ad = bc পাওয়া যায়।", "একই সমতা b/a = d/c থেকেও পাওয়া যায়, কারণ উভয় পাশে গুণ করলে আবার ad = bc হয়।", "তাই দুই পাশ একসঙ্গে উল্টানো নিরাপদ, কেবল এক পাশ উল্টানো নয়।"], "en": ["From a/b = c/d the cross product is ad = bc.", "The equality b/a = d/c gives the same cross product ad = bc.", "So inverting both sides together is safe; inverting only one is not."]},
+      "condition": {"bn": "a, b, c, d সব শূন্য নয়; এক পাশে উল্টালে অন্যটিতেও করতে হবে।", "en": "None of a, b, c, d is zero, and both sides must be inverted together."},
+      "example": {"bn": "২ : ৩ = ৪ : ৬ ⟹ ৩ : ২ = ৬ : ৪।", "en": "2 : 3 = 4 : 6 implies 3 : 2 = 6 : 4."},
+      "pitfall": {"bn": "কেবল এক পাশ উল্টে দেওয়া — সমানুপাত ভেঙে যায়।", "en": "Inverting one side only destroys the proportion."}
+    },
+    {
+      "id": "CH11-L004",
+      "page": 207,
+      "topic": "CH11-T03",
+      "title": {"bn": "অল্টারনেন্ডো", "en": "Alternendo"},
+      "statement": {"bn": "সমানুপাতে মধ্য পদ দুইটি বা প্রান্ত পদ দুইটি পরস্পর স্থান বদলালেও সমানুপাত ঠিক থাকে।", "en": "In a proportion the inner terms, or the outer terms, may be interchanged without breaking it."},
+      "expr": "a : b = c : d ⟹ a : c = b : d",
+      "why": {"bn": ["ad = bc সমতাটি স্থান বদলেও একই থাকে, কারণ গুণ বিনিময়যোগ্য।", "a : c = b : d থেকে ক্রস গুণে ad = bc মেলে।", "তাই পদ সাজানোর ক্রম বদলালেও সমানুপাত বৈধ।"], "en": ["The equality ad = bc survives any interchange because multiplication is commutative.", "From a : c = b : d cross multiplication again gives ad = bc.", "So rearranging the terms keeps the proportion valid."]},
+      "condition": {"bn": "সব পদ অশূন্য; রাশিগুলো সমজাতীয় হতে হবে।", "en": "All terms are non-zero and of the same kind."},
+      "example": {"bn": "২ : ৩ = ৪ : ৬ ⟹ ২ : ৪ = ৩ : ৬।", "en": "2 : 3 = 4 : 6 implies 2 : 4 = 3 : 6."},
+      "pitfall": {"bn": "একই অনুপাতের মধ্যে পদ এলোমেলো করা — কেবল নির্দিষ্ট বিনিময়ই বৈধ।", "en": "Only the documented interchanges are allowed; arbitrary shuffling is not."}
+    },
+    {
+      "id": "CH11-L005",
+      "page": 207,
+      "topic": "CH11-T03",
+      "title": {"bn": "কম্পোনেন্ডো", "en": "Componendo"},
+      "statement": {"bn": "সমানুপাতের প্রতিটি অনুপাতে পদের যোগফল ও দ্বিতীয় পদের অনুপাত দুই পক্ষে সমান হয়।", "en": "Adding the terms of each ratio and comparing with the second term keeps the two sides equal."},
+      "expr": "a : b = c : d ⟹ (a + b)/b = (c + d)/d",
+      "why": {"bn": ["a/b = c/d-এর দুই পাশে ১ যোগ করলে a/b + ১ = c/d + ১।", "a/b + ১ = (a + b)/b এবং c/d + ১ = (c + d)/d।", "তাই (a + b)/b = (c + d)/d।"], "en": ["Add 1 to both sides of a/b = c/d.", "a/b + 1 = (a + b)/b and c/d + 1 = (c + d)/d.", "Hence (a + b)/b = (c + d)/d."]},
+      "condition": {"bn": "b, d ≠ 0; দুই পক্ষে একই কাজ করতে হবে।", "en": "b, d ≠ 0, and the same operation is applied to both sides."},
+      "example": {"bn": "২ : ৩ = ৪ : ৬ ⟹ ৫/৩ = ১০/৬।", "en": "2 : 3 = 4 : 6 gives 5/3 = 10/6."},
+      "pitfall": {"bn": "প্রথম পদের সঙ্গে দ্বিতীয় পদ যোগ না করে ভুল পদ যোগ করা।", "en": "Adding the wrong terms; each numerator is added to its own denominator."}
+    },
+    {
+      "id": "CH11-L006",
+      "page": 215,
+      "topic": "CH11-T03",
+      "title": {"bn": "কম্পোনেন্ডো ও ডিভিডেন্ডো", "en": "Componendo and dividendo"},
+      "statement": {"bn": "যোগফল ও বিয়োগফলের অনুপাত নিলে দুই পক্ষে একই মান পাওয়া যায় এবং ভগ্নাংশটি সরল হয়।", "en": "Taking the ratio of the sum to the difference gives equal values on both sides and simplifies the fraction."},
+      "expr": "a/b = c/d ⟹ (a + b)/(a − b) = (c + d)/(c − d)",
+      "why": {"bn": ["কম্পোনেন্ডো থেকে (a + b)/b = (c + d)/d এবং ডিভিডেন্ডো থেকে (a − b)/b = (c − d)/d।", "প্রথম সমতাকে দ্বিতীয় দিয়ে ভাগ করলে b ও d কেটে যায়।", "ফলে (a + b)/(a − b) = (c + d)/(c − d) পাওয়া যায়।"], "en": ["Componendo gives (a + b)/b = (c + d)/d and dividendo gives (a − b)/b = (c − d)/d.", "Dividing the first equality by the second cancels b and d.", "The result is (a + b)/(a − b) = (c + d)/(c − d)."]},
+      "condition": {"bn": "a ≠ b এবং c ≠ d, নাহলে হর শূন্য হয়; a, b, c, d ≠ ০।", "en": "a ≠ b and c ≠ d so the denominators do not vanish; also none of them is zero."},
+      "example": {"bn": "৩/২ = ৯/৬ ⟹ ৫/১ = ১৫/৩ = ৫।", "en": "3/2 = 9/6 gives 5/1 = 15/3 = 5."},
+      "pitfall": {"bn": "a = b হলে সূত্র প্রয়োগ করা — তখন হর শূন্য হয়ে অর্থহীন হয়।", "en": "Applying it when a = b makes the denominator zero and the statement meaningless."}
+    },
+    {
+      "id": "CH11-L007",
+      "page": 210,
+      "topic": "CH11-T04",
+      "title": {"bn": "k-পদ্ধতির যুক্তি", "en": "The logic of the k-method"},
+      "statement": {"bn": "কয়েকটি অনুপাত সমান হলে সেগুলোর সাধারণ মানকে k ধরে প্রতিটি রাশিকে k দিয়ে প্রকাশ করা যায়।", "en": "When several ratios are equal, naming their common value k expresses every quantity through k."},
+      "expr": "a/b = c/d = k ⟹ a = bk, c = dk",
+      "why": {"bn": ["সমান অনুপাতগুলোর সাধারণ মান k ধরলে a = bk এবং c = dk।", "এতে দুই চলকের জায়গায় একটিমাত্র চলক k থাকে।", "k বাদ দিলে প্রমাণ করতে হবে এমন সম্পর্কটি প্রায়ই স্বতঃসিদ্ধ হয়ে যায়।"], "en": ["Naming the common value k gives a = bk and c = dk.", "Two unknowns are replaced by the single parameter k.", "Eliminating k usually turns the required identity into a routine simplification."]},
+      "condition": {"bn": "হরগুলো শূন্য নয়; k বাস্তব ধরা হয়, এবং k = 0 হলে কিছু পদ শূন্য হয়ে যেতে পারে।", "en": "The denominators are non-zero; k is real, and k = 0 may force some numerators to vanish."},
+      "example": {"bn": "a/b = c/d = k হলে (a + c)/(b + d) = k, অর্থাৎ অনুপাতটি অপরিবর্তিত।", "en": "If a/b = c/d = k then (a + c)/(b + d) = k, so the ratio is unchanged."},
+      "pitfall": {"bn": "k-এর মান বের করে শেষে মূল রাশিতে ফিরে না যাওয়া।", "en": "Finding k but forgetting to return to the original quantities."}
+    },
+    {
+      "id": "CH11-L008",
+      "page": 213,
+      "topic": "CH11-T04",
+      "title": {"bn": "তিনটি সমান অনুপাতের যোগ-বিয়োগ", "en": "Adding and subtracting three equal ratios"},
+      "statement": {"bn": "তিনটি অনুপাত সমান হলে লবগুলোর যোগফল ও হরগুলোর যোগফলের অনুপাতও সেই একই মান হয়।", "en": "If three ratios are equal then the sum of the numerators over the sum of the denominators has that same value."},
+      "expr": "a/b = c/d = e/f = k ⟹ (a + c + e)/(b + d + f) = k",
+      "why": {"bn": ["k-পদ্ধতিতে a = bk, c = dk, e = fk।", "লবগুলোর যোগফল = k(b + d + f)।", "হরগুলোর যোগফল দিয়ে ভাগ করলে আবার k পাওয়া যায় (যদি b + d + f ≠ 0)।"], "en": ["By the k-method a = bk, c = dk and e = fk.", "The sum of the numerators is k(b + d + f).", "Dividing by the sum of the denominators returns k, provided b + d + f ≠ 0."]},
+      "condition": {"bn": "হরগুলোর যোগফল শূন্য হতে পারবে না; k-ধরা প্রতিটি অনুপাতে একই হতে হবে।", "en": "The sum of the denominators must not be zero, and the same k must serve all three ratios."},
+      "example": {"bn": "১/২ = ২/৪ = ৩/৬ = ১/২, এবং (১ + ২ + ৩)/(২ + ৪ + ৬) = ৬/১২ = ১/২।", "en": "1/2 = 2/4 = 3/6 = 1/2, and (1 + 2 + 3)/(2 + 4 + 6) = 6/12 = 1/2."},
+      "pitfall": {"bn": "হরগুলোর যোগফল শূন্য হলে সূত্রটি ব্যবহার করা — তখন ভাগ সংজ্ঞায়িত নয়।", "en": "Using the rule when the denominators sum to zero; the division is then undefined."}
+    }
+  ]
+}

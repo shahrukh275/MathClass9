@@ -8,7 +8,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 1–20 (20 pages), pages actually read: 8 (40%)
 
-* Items: 20         Concepts, 3 formulas, 1 theorems, 4 worked examples, 5 questions
+* Items: 20 concepts, 3 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -26,7 +26,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 21–42 (22 pages), pages actually read: 9 (41%)
 
-* Items: 19         Concepts, 4 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 19 concepts, 4 formulas, 5 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -44,7 +44,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 43–74 (32 pages), pages actually read: 7 (22%)
 
-* Items: 12         Concepts, 6 formulas, 1 theorems, 4 worked examples, 4 questions
+* Items: 12 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
 
 * Textbook traceability: **PASS**
 
@@ -62,7 +62,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 75–92 (18 pages), pages actually read: 18 (100%)
 
-* Items: 16         Concepts, 14 formulas, 0 theorems, 9 worked examples, 9 questions
+* Items: 16 concepts, 14 formulas, 9 laws with reasoning, 0 theorems, 9 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
@@ -78,7 +78,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 93–110 (18 pages), pages actually read: 18 (100%)
 
-* Items: 14         Concepts, 8 formulas, 0 theorems, 8 worked examples, 9 questions
+* Items: 14 concepts, 8 formulas, 6 laws with reasoning, 0 theorems, 8 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
@@ -94,7 +94,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 111–135 (25 pages), pages actually read: 8 (32%)
 
-* Items: 13         Concepts, 5 formulas, 2 theorems, 2 worked examples, 3 questions
+* Items: 13 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 2 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -112,7 +112,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 136–151 (16 pages), pages actually read: 16 (100%)
 
-* Items: 12         Concepts, 6 formulas, 0 theorems, 4 worked examples, 8 questions
+* Items: 12 concepts, 6 formulas, 6 laws with reasoning, 0 theorems, 4 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
@@ -127,7 +127,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 152–173 (22 pages), pages actually read: 22 (100%)
 
-* Items: 18         Concepts, 6 formulas, 10 theorems, 0 worked examples, 8 questions
+* Items: 18 concepts, 6 formulas, 8 laws with reasoning, 10 theorems, 0 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
@@ -144,7 +144,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 174–196 (23 pages), pages actually read: 5 (22%)
 
-* Items: 7         Concepts, 6 formulas, 1 theorems, 3 worked examples, 3 questions
+* Items: 7 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 3 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -163,7 +163,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 197–204 (8 pages), pages actually read: 8 (100%)
 
-* Items: 7         Concepts, 5 formulas, 0 theorems, 7 worked examples, 10 questions
+* Items: 7 concepts, 5 formulas, 4 laws with reasoning, 0 theorems, 7 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
@@ -181,7 +181,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 205–223 (19 pages), pages actually read: 6 (32%)
 
-* Items: 13         Concepts, 8 formulas, 2 theorems, 2 worked examples, 5 questions
+* Items: 13 concepts, 8 formulas, 8 laws with reasoning, 2 theorems, 2 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -199,7 +199,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 224–248 (25 pages), pages actually read: 6 (24%)
 
-* Items: 10         Concepts, 4 formulas, 0 theorems, 3 worked examples, 5 questions
+* Items: 10 concepts, 4 formulas, 6 laws with reasoning, 0 theorems, 3 worked examples, 5 questions
 
 * Textbook traceability: **PASS**
 
@@ -217,7 +217,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 249–265 (17 pages), pages actually read: 17 (100%)
 
-* Items: 13         Concepts, 11 formulas, 0 theorems, 8 worked examples, 8 questions
+* Items: 13 concepts, 11 formulas, 9 laws with reasoning, 0 theorems, 8 worked examples, 8 questions
 
 * Textbook traceability: **PASS**
 
@@ -233,7 +233,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 266–284 (19 pages), pages actually read: 4 (21%)
 
-* Items: 5         Concepts, 5 formulas, 2 theorems, 3 worked examples, 3 questions
+* Items: 5 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 3 worked examples, 3 questions
 
 * Textbook traceability: **PASS**
 
@@ -251,7 +251,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 285–293 (9 pages), pages actually read: 9 (100%)
 
-* Items: 9         Concepts, 8 formulas, 4 theorems, 3 worked examples, 11 questions
+* Items: 9 concepts, 8 formulas, 7 laws with reasoning, 4 theorems, 3 worked examples, 11 questions
 
 * Textbook traceability: **PASS**
 
@@ -269,7 +269,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 294–325 (32 pages), pages actually read: 32 (100%)
 
-* Items: 23         Concepts, 15 formulas, 4 theorems, 20 worked examples, 10 questions
+* Items: 23 concepts, 15 formulas, 11 laws with reasoning, 4 theorems, 20 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
@@ -286,7 +286,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 326–344 (19 pages), pages actually read: 19 (100%)
 
-* Items: 17         Concepts, 8 formulas, 0 theorems, 10 worked examples, 9 questions
+* Items: 17 concepts, 8 formulas, 8 laws with reasoning, 0 theorems, 10 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 

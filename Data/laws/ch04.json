@@ -1,0 +1,113 @@
+{
+  "chapter": 4,
+  "laws": [
+    {
+      "id": "CH04-L001",
+      "page": 76,
+      "topic": "CH04-T01",
+      "title": {"bn": "গুণ ও ভাগের নিয়ম", "en": "Product and quotient rule"},
+      "statement": {"bn": "একই ভিত্তির দুটি ঘাত গুণ করলে সূচক যোগ হয়, ভাগ করলে সূচক বিয়োগ হয়।", "en": "Two powers of the same base multiply by adding the indices and divide by subtracting them."},
+      "expr": "aᵐ × aⁿ = aᵐ⁺ⁿ ;   aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+      "why": {"bn": ["aᵐ মানে mটি a পাশাপাশি গুণ, aⁿ মানে nটি a পাশাপাশি গুণ।", "গুণফলে মোট (m + n)টি a থাকে, তাই ফল aᵐ⁺ⁿ।", "ভাগে হরের nটি a লবের nটি a-এর সঙ্গে কেটে যায়, তাই m − nটি a থাকে।"], "en": ["aᵐ is m factors of a written side by side, and aⁿ is n such factors.", "The product holds m + n factors of a, so it is aᵐ⁺ⁿ.", "In the quotient the n factors in the denominator cancel n of the numerator, leaving m − n factors."]},
+      "condition": {"bn": "ভিত্তি একই হতে হবে এবং a ≠ 0; m, n পূর্ণসংখ্যা। m < n হলে ফল 1 ⁄ aⁿ⁻ᵐ।", "en": "The base must be the same with a ≠ 0; m and n are integers. If m < n the result is 1 ⁄ aⁿ⁻ᵐ."},
+      "example": {"bn": "৫² × ৫³ = ৫⁵ = ৩১২৫; ৫⁵ ÷ ৫² = ৫³ = ১২৫।", "en": "5² × 5³ = 5⁵ = 3125; and 5⁵ ÷ 5² = 5³ = 125."},
+      "pitfall": {"bn": "ভিন্ন ভিত্তিতে নিয়ম খাটে না — ২³ × ৩² কে ৬⁵ লেখা যায় না।", "en": "It does not apply across different bases: 2³ × 3² is not 6⁵."}
+    },
+    {
+      "id": "CH04-L002",
+      "page": 77,
+      "topic": "CH04-T01",
+      "title": {"bn": "গুণফল ও ভাগফলের ঘাত", "en": "Power of a product and of a quotient"},
+      "statement": {"bn": "গুণফলের ঘাতের ক্ষেত্রে প্রতিটি উৎপাদক আলাদা ঘাতে উত্থাপিত হয়; ভাগফলেও লব ও হর দুটোই ঘাতে উত্থাপিত হয়।", "en": "A power of a product raises every factor, and a power of a quotient raises both the numerator and the denominator."},
+      "expr": "(ab)ⁿ = aⁿbⁿ ;   (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ",
+      "why": {"bn": ["(ab)ⁿ মানে (ab)(ab)…(ab), মোট nটি বন্ধনী।", "প্রতিটি বন্ধনী থেকে একটি করে a ও একটি করে b নিলে nটি a এবং nটি b পাওয়া যায়, অর্থাৎ aⁿbⁿ।", "ভাগফলেও একইভাবে nটি লব ও nটি হর জোড়ায় জোড়ায় ভাগ হয়, তাই aⁿ ⁄ bⁿ।"], "en": ["(ab)ⁿ means n brackets, each written (ab).", "Each bracket supplies one a and one b, so the product is n copies of a and n copies of b, that is aⁿbⁿ.", "For a quotient the same pairing gives n copies of a over n copies of b, that is aⁿ ⁄ bⁿ."]},
+      "condition": {"bn": "n পূর্ণসংখ্যা; ভাগফলের ক্ষেত্রে b ≠ 0।", "en": "n is an integer; for the quotient b ≠ 0."},
+      "example": {"bn": "(২ × ৩)² = ৬² = ৩৬ = ২² × ৩²; (২ ⁄ ৩)³ = ৮ ⁄ ২৭।", "en": "(2 × 3)² = 6² = 36 = 2² × 3²; and (2 ⁄ 3)³ = 8 ⁄ 27."},
+      "pitfall": {"bn": "(a + b)ⁿ কে aⁿ + bⁿ লেখা যায় না — নিয়মটি কেবল গুণ ও ভাগের জন্য।", "en": "(a + b)ⁿ is not aⁿ + bⁿ; the rule covers products and quotients only."}
+    },
+    {
+      "id": "CH04-L003",
+      "page": 77,
+      "topic": "CH04-T01",
+      "title": {"bn": "ঘাতের ঘাত", "en": "Power of a power"},
+      "statement": {"bn": "কোনো ঘাতকে আবার ঘাতে উত্থাপন করলে সূচকগুলো যোগ না হয়ে গুণ হয়।", "en": "Raising a power to another power multiplies the two indices instead of adding them."},
+      "expr": "(aᵐ)ⁿ = aᵐⁿ",
+      "why": {"bn": ["(aᵐ)ⁿ মানে aᵐ-কে nবার গুণ করা।", "প্রতিবার সূচক m যোগ হলে মোট যোগফল m + m + … + m (nবার) = mn।", "তাই (aᵐ)ⁿ = aᵐⁿ, যা সূচকের যোগফল হিসেবেই পাওয়া যায়।"], "en": ["(aᵐ)ⁿ means the factor aᵐ taken n times.", "Adding the index m on each occasion gives m + m + … + m, n times, which is mn.", "So (aᵐ)ⁿ = aᵐⁿ, obtained from the addition rule itself."]},
+      "condition": {"bn": "m, n পূর্ণসংখ্যা; a যেকোনো বাস্তব সংখ্যা।", "en": "m and n are integers and a any real number."},
+      "example": {"bn": "(২³)⁴ = ২¹² = ৪০৯৬; (৫⁻²)³ = ৫⁻⁶ = ১ ⁄ ১৫৬২৫।", "en": "(2³)⁴ = 2¹² = 4096; and (5⁻²)³ = 5⁻⁶ = 1 ⁄ 15625."},
+      "pitfall": {"bn": "(aᵐ)ⁿ কে aᵐ⁺ⁿ লেখা ভুল; এখানে সূচক গুণ হয়।", "en": "Do not write (aᵐ)ⁿ as aᵐ⁺ⁿ; here the indices multiply."}
+    },
+    {
+      "id": "CH04-L004",
+      "page": 78,
+      "topic": "CH04-T01",
+      "title": {"bn": "শূন্য ও ঋণাত্মক সূচক", "en": "Zero and negative indices"},
+      "statement": {"bn": "শূন্য সূচকে অশূন্য ভিত্তির মান ১, আর ঋণাত্মক সূচকে ভিত্তি উল্টে গিয়ে ধনাত্মক ঘাত হয়।", "en": "A non-zero base to the power zero is 1, and a negative index turns the base upside down."},
+      "expr": "a⁰ = 1 ;   a⁻ⁿ = 1 ⁄ aⁿ",
+      "why": {"bn": ["aⁿ ÷ aⁿ = aⁿ⁻ⁿ = a⁰, আবার একই রাশি নিজের ওপর ভাগ করলে মান ১।", "সুতরাং a⁰ = ১, যদি a ≠ 0 হয়।", "১ ⁄ aⁿ = a⁰ ÷ aⁿ = a⁰⁻ⁿ = a⁻ⁿ, তাই a⁻ⁿ = ১ ⁄ aⁿ।"], "en": ["aⁿ ÷ aⁿ is aⁿ⁻ⁿ = a⁰ by the quotient rule, and the same quantity divided by itself is 1.", "Hence a⁰ = 1 whenever a ≠ 0.", "Also 1 ⁄ aⁿ = a⁰ ÷ aⁿ = a⁰⁻ⁿ = a⁻ⁿ, so a⁻ⁿ = 1 ⁄ aⁿ."]},
+      "condition": {"bn": "a ≠ 0; ০⁰ অনির্ধারিত, তাই শূন্যের শূন্য ঘাত লেখা হয় না।", "en": "a ≠ 0; the value 0⁰ is undefined, so a zero base to the power zero is never used."},
+      "example": {"bn": "৭⁰ = ১; ২⁻³ = ১ ⁄ ৮; (২ ⁄ ৩)⁻² = (৩ ⁄ ২)² = ৯ ⁄ ৪।", "en": "7⁰ = 1; 2⁻³ = 1 ⁄ 8; and (2 ⁄ 3)⁻² = (3 ⁄ 2)² = 9 ⁄ 4."},
+      "pitfall": {"bn": "a⁻ⁿ কে ঋণাত্মক সংখ্যা ভাবা ভুল — সূচক ঋণাত্মক, ফল ধনাত্মক হতে পারে।", "en": "a⁻ⁿ is not a negative number; only the index is negative. For example 2⁻³ = 1 ⁄ 8."}
+    },
+    {
+      "id": "CH04-L005",
+      "page": 79,
+      "topic": "CH04-T02",
+      "title": {"bn": "n তম মূল ও ভগ্নাংশ সূচক", "en": "The nth root and fractional indices"},
+      "statement": {"bn": "১ ⁄ n সূচক মানে n তম মূল; ভগ্নাংশ সূচকের হরটি মূল বোঝায় এবং লবটি ঘাত বোঝায়।", "en": "An index of 1 ⁄ n means the nth root; in a general fraction the denominator gives the root and the numerator gives the power."},
+      "expr": "(a^(১ ⁄ n))ⁿ = a ;   ⁿ√a = a^(১ ⁄ n) ;   a^(m ⁄ n) = (ⁿ√a)ᵐ",
+      "why": {"bn": ["৫^(১ ⁄ ২) কে দুইবার গুণ করলে (৫^(১ ⁄ ২))² = ৫^(২ × ১ ⁄ ২) = ৫।", "যে সংখ্যার বর্গ ৫, সে-ই ৫-এর বর্গমূল, তাই ৫^(১ ⁄ ২) = √৫।", "একই যুক্তিতে a^(১ ⁄ n) = ⁿ√a, আর লব m থাকলে সেটি অতিরিক্ত ঘাত: a^(m ⁄ n) = (ⁿ√a)ᵐ।"], "en": ["Multiplying 5^(1 ⁄ 2) by itself gives (5^(1 ⁄ 2))² = 5^(2 × 1 ⁄ 2) = 5.", "The number whose square is 5 is the square root of 5, so 5^(1 ⁄ 2) = √5.", "The same reasoning gives a^(1 ⁄ n) = ⁿ√a, and a numerator m adds a power on top: a^(m ⁄ n) = (ⁿ√a)ᵐ."]},
+      "condition": {"bn": "n ধনাত্মক পূর্ণসংখ্যা; জোড় n-এর ক্ষেত্রে a ≥ 0 (বাস্তব সংখ্যায়)।", "en": "n is a positive integer; for even n over the reals, a ≥ 0."},
+      "example": {"bn": "৮^(১ ⁄ ৩) = ∛৮ = ২; ২৭^(২ ⁄ ৩) = (∛২৭)² = ৩² = ৯।", "en": "8^(1 ⁄ 3) = ∛8 = 2; and 27^(2 ⁄ 3) = (∛27)² = 3² = 9."},
+      "pitfall": {"bn": "a^(১ ⁄ ২)-কে a ⁄ ২ লেখা ভুল; ভগ্নাংশটি গুণক নয়, মূল।", "en": "a^(1 ⁄ 2) is not a ⁄ 2; the fraction is a root, not a factor."}
+    },
+    {
+      "id": "CH04-L006",
+      "page": 82,
+      "topic": "CH04-T03",
+      "title": {"bn": "লগারিদমের সংজ্ঞা", "en": "Definition of a logarithm"},
+      "statement": {"bn": "aˣ = N হলে x-কে a ভিত্তিতে N-এর লগারিদম বলে; লগারিদম আসলে সূচকটিকেই অন্যভাবে লেখা।", "en": "If aˣ = N then x is the logarithm of N to base a; a logarithm is simply the exponent written the other way round."},
+      "expr": "aˣ = N ⟺ x = log_a N",
+      "why": {"bn": ["a > 0, a ≠ 1 এবং N > 0 হলে aˣ = N সমীকরণের একটি নির্দিষ্ট সমাধান x থাকে।", "সেই x-এর জন্যই সংজ্ঞা দিয়ে লেখা হয় x = log_a N।", "তাই a⁰ = ১ থেকে log_a ১ = ০, এবং a¹ = a থেকে log_a a = ১ পাওয়া যায়।"], "en": ["For a > 0, a ≠ 1 and N > 0 the equation aˣ = N has exactly one solution x.", "That x is what the definition names log_a N.", "So a⁰ = 1 gives log_a 1 = 0 and a¹ = a gives log_a a = 1."]},
+      "condition": {"bn": "a > 0, a ≠ 1 এবং N > 0; শূন্য বা ঋণাত্মক সংখ্যার লগারিদম নেই।", "en": "a > 0, a ≠ 1 and N > 0; zero and negative numbers have no logarithm."},
+      "example": {"bn": "২³ = ৮ ⟺ log₂ ৮ = ৩; ১০² = ১০০ ⟺ log₁₀ ১০০ = ২।", "en": "2³ = 8 ⟺ log₂ 8 = 3; and 10² = 100 ⟺ log₁₀ 100 = 2."},
+      "pitfall": {"bn": "ভিত্তি ১ বা ঋণাত্মক হলে লগারিদম সংজ্ঞায়িত হয় না; ১ˣ = N-এ x অনন্য নয়।", "en": "A base of 1 or a negative base is not allowed; 1ˣ = N has no unique exponent."}
+    },
+    {
+      "id": "CH04-L007",
+      "page": 83,
+      "topic": "CH04-T03",
+      "title": {"bn": "গুণফল ও ভাগফলের লগারিদম", "en": "Logarithm of a product and of a quotient"},
+      "statement": {"bn": "গুণফলের লগারিদম যোগফলে পরিণত হয়, ভাগফলের লগারিদম বিয়োগফলে পরিণত হয়।", "en": "The logarithm of a product becomes a sum, and the logarithm of a quotient becomes a difference."},
+      "expr": "log_a(MN) = log_a M + log_a N ;   log_a(M ⁄ N) = log_a M − log_a N",
+      "why": {"bn": ["ধরি log_a M = x এবং log_a N = y, অর্থাৎ M = aˣ, N = aʸ।", "তাহলে MN = aˣ × aʸ = aˣ⁺ʸ, সুতরাং log_a(MN) = x + y।", "একইভাবে M ⁄ N = aˣ ÷ aʸ = aˣ⁻ʸ, তাই log_a(M ⁄ N) = x − y।"], "en": ["Let log_a M = x and log_a N = y, so M = aˣ and N = aʸ.", "Then MN = aˣ × aʸ = aˣ⁺ʸ, hence log_a(MN) = x + y.", "Likewise M ⁄ N = aˣ ÷ aʸ = aˣ⁻ʸ, so log_a(M ⁄ N) = x − y."]},
+      "condition": {"bn": "একই ভিত্তি a (a > 0, a ≠ 1) এবং M > 0, N > 0।", "en": "One common base a with a > 0, a ≠ 1, and M > 0, N > 0."},
+      "example": {"bn": "log₂(৮ × ৪) = ৩ + ২ = ৫; log₂(৮ ⁄ ৪) = ৩ − ২ = ১।", "en": "log₂(8 × 4) = 3 + 2 = 5; and log₂(8 ⁄ 4) = 3 − 2 = 1."},
+      "pitfall": {"bn": "log_a(M + N) কে log_a M + log_a N লেখা যায় না; সূত্রটি গুণফলের জন্য।", "en": "log_a(M + N) is not log_a M + log_a N; the sum rule belongs to products."}
+    },
+    {
+      "id": "CH04-L008",
+      "page": 83,
+      "topic": "CH04-T03",
+      "title": {"bn": "ঘাতের লগারিদম ও ভিত্তি পরিবর্তন", "en": "Logarithm of a power and change of base"},
+      "statement": {"bn": "ঘাতের লগারিদমে সূচকটি গুণক হিসেবে সামনে আসে; আর এক ভিত্তির লগারিদম অন্য ভিত্তিতে প্রকাশ করা যায়।", "en": "A power inside a logarithm comes forward as a multiplier, and a logarithm in one base can be rewritten in another base."},
+      "expr": "log_a M^r = r log_a M ;   log_a M = log_b M × log_a b ;   log_b a = 1 ⁄ log_a b",
+      "why": {"bn": ["M^r মানে M-কে rবার গুণ; লগারিদমের যোগ-সূত্রে প্রতিবার একই log_a M যোগ হয়।", "তাই log_a M^r = r log_a M।", "log_b M = log_b(a^(log_a M)) = log_a M × log_b a, যা থেকেই ভিত্তি পরিবর্তনের সূত্র।", "এখানে M = a বসালে log_b a = ১ ⁄ log_a b পাওয়া যায়।"], "en": ["M^r is M multiplied r times, and the sum rule adds log_a M that many times.", "Therefore log_a M^r = r log_a M.", "log_b M = log_b(a^(log_a M)) = log_a M × log_b a, which is the change-of-base formula.", "Putting M = a gives the corollary log_b a = 1 ⁄ log_a b."]},
+      "condition": {"bn": "সব ভিত্তি ধনাত্মক ও ১ থেকে ভিন্ন; M > 0; r যেকোনো বাস্তব সংখ্যা।", "en": "Every base is positive and not 1; M > 0; r may be any real number."},
+      "example": {"bn": "log₂ ৮³ = ৩ × ৩ = ৯; log₂ ৮ = log₁₀ ৮ × log₂ ১০ ≈ ০.৯০৩ × ৩.৩২২ ≈ ৩।", "en": "log₂ 8³ = 3 × 3 = 9; and log₂ 8 = log₁₀ 8 × log₂ 10 ≈ 0.903 × 3.322 ≈ 3."},
+      "pitfall": {"bn": "log_a M^r-এ r কে সূচকের বাইরে আনার সময় ঋণাত্মকের চিহ্ন হারানো যায় না।", "en": "When r is brought forward keep its sign: log_a M^(−r) = −r log_a M."}
+    },
+    {
+      "id": "CH04-L009",
+      "page": 88,
+      "topic": "CH04-T04",
+      "title": {"bn": "বৈজ্ঞানিক রূপ, পূর্ণক ও অংশক", "en": "Scientific form, characteristic and mantissa"},
+      "statement": {"bn": "সংখ্যাকে a × 10ⁿ (১ ≤ a < ১০) আকারে লিখলে তার সাধারণ লগারিদমের পূর্ণ অংশই পূর্ণক, আর log a-ই অংশক।", "en": "Writing a number as a × 10ⁿ with 1 ≤ a < 10 splits its common logarithm into an integer characteristic n and a non-negative mantissa log a."},
+      "expr": "N = a × 10ⁿ, 1 ≤ a < 10 ;   log N = n + log a",
+      "why": {"bn": ["N = a × 10ⁿ-এ দুই পাশে ১০ ভিত্তিক লগ নিলে log N = log a + n log ১০।", "log ১০ = ১, তাই log N = n + log a।", "১ ≤ a < ১০ হলে ০ ≤ log a < ১; তাই n পূর্ণক এবং log a অংশক।"], "en": ["Taking log base 10 of N = a × 10ⁿ gives log N = log a + n log 10.", "Since log 10 = 1, log N = n + log a.", "Because 1 ≤ a < 10 we have 0 ≤ log a < 1, so n is the characteristic and log a the mantissa."]},
+      "condition": {"bn": "N > 0; ১ ≤ a < ১০; অংশক কখনো ঋণাত্মক হয় না।", "en": "N > 0 and 1 ≤ a < 10; the mantissa is never negative."},
+      "example": {"bn": "৫৫৭০ = ৫.৫৭ × ১০³, তাই পূর্ণক ৩; ০.০০৪৩৫ = ৪.৩৫ × ১০⁻³, তাই পূর্ণক −৩।", "en": "5570 = 5.57 × 10³ so the characteristic is 3; 0.00435 = 4.35 × 10⁻³ so the characteristic is −3."},
+      "pitfall": {"bn": "অংশককে ঋণাত্মক লেখা ভুল; ঋণাত্মক চিহ্ন পূর্ণকের, অংশক সর্বদা অঋণাত্মক।", "en": "Never make the mantissa negative; the minus sign belongs to the characteristic."}
+    }
+  ]
+}

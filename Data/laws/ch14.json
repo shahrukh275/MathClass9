@@ -1,0 +1,65 @@
+{
+  "chapter": 14,
+  "laws": [
+    {
+      "id": "CH14-L001",
+      "page": 266,
+      "topic": "CH14-T01",
+      "title": {"bn": "সমানুপাতের ক্রস গুণ", "en": "Cross multiplication in a proportion"},
+      "statement": {"bn": "চারটি রাশি সমানুপাতে থাকলে প্রান্ত পদ দুইটির গুণফল মধ্য পদ দুইটির গুণফলের সমান।", "en": "In a proportion the product of the outer terms equals the product of the inner terms."},
+      "expr": "a : b = c : d ⟹ ad = bc",
+      "why": {"bn": ["a : b = c : d মানে a/b = c/d।", "উভয় পাশে bd দিয়ে গুণ করলে ad = bc পাওয়া যায়।", "এই সমতাটিই সব রূপান্তর সূত্রের ভিত্তি।"], "en": ["a : b = c : d means a/b = c/d.", "Multiplying both sides by bd gives ad = bc.", "This equality is the base of every transformation rule that follows."]},
+      "condition": {"bn": "b, d ≠ 0; রাশিগুলো একই এককে ও সমজাতীয় হতে হবে।", "en": "b, d ≠ 0, and the quantities must be of the same kind in one unit."},
+      "example": {"bn": "৪ : ৬ = ১০ : ১৫, কারণ ৪ × ১৫ = ৬০ = ৬ × ১০।", "en": "4 : 6 = 10 : 15 because 4 × 15 = 60 = 6 × 10."},
+      "pitfall": {"bn": "প্রান্ত ও মধ্য পদ গুলিয়ে ফেলা; ক্রস গুণে বিপরীত দিকের পদ গুণ হয়।", "en": "Mixing inner and outer terms; cross multiplication pairs the opposite corners."}
+    },
+    {
+      "id": "CH14-L002",
+      "page": 266,
+      "topic": "CH14-T01",
+      "title": {"bn": "কম্পোনেন্ডো ও ডিভিডেন্ডো", "en": "Componendo and dividendo"},
+      "statement": {"bn": "সমানুপাতে যোগফল ও বিয়োগফলের অনুপাত নিলে দুই পক্ষে একই মান পাওয়া যায়।", "en": "Taking the ratio of sum to difference in a proportion gives equal values on both sides."},
+      "expr": "a/b = c/d ⟹ (a + b)/(a − b) = (c + d)/(c − d)",
+      "why": {"bn": ["কম্পোনেন্ডো: (a + b)/b = (c + d)/d এবং ডিভিডেন্ডো: (a − b)/b = (c − d)/d।", "প্রথম সমতাকে দ্বিতীয়টি দিয়ে ভাগ করলে b ও d কেটে যায়।", "ফলে (a + b)/(a − b) = (c + d)/(c − d)।"], "en": ["Componendo gives (a + b)/b = (c + d)/d and dividendo gives (a − b)/b = (c − d)/d.", "Dividing one by the other cancels b and d.", "What remains is (a + b)/(a − b) = (c + d)/(c − d)."]},
+      "condition": {"bn": "a ≠ b, c ≠ d এবং b, d ≠ 0; নাহলে হর শূন্য হয়।", "en": "a ≠ b, c ≠ d and b, d ≠ 0, otherwise a denominator vanishes."},
+      "example": {"bn": "৫/৩ = ১০/৬ ⟹ ৮/২ = ১৬/৪ = ৪।", "en": "5/3 = 10/6 gives 8/2 = 16/4 = 4."},
+      "pitfall": {"bn": "a = b হলে সূত্র প্রয়োগ করা — তখন হর শূন্য।", "en": "Using it when a = b makes the denominator zero."}
+    },
+    {
+      "id": "CH14-L003",
+      "page": 267,
+      "topic": "CH14-T02",
+      "title": {"bn": "সমান উচ্চতার ত্রিভুজের ক্ষেত্রফলের অনুপাত", "en": "Areas of triangles with equal height"},
+      "statement": {"bn": "সমান উচ্চতাবিশিষ্ট ত্রিভুজগুলোর ক্ষেত্রফলের অনুপাত তাদের ভূমিগুলোর অনুপাতের সমান।", "en": "Triangles with the same height have areas in the ratio of their bases."},
+      "expr": "△ABC : △DEF = BC : EF   (উচ্চতা সমান)",
+      "why": {"bn": ["ত্রিভুজের ক্ষেত্রফল = ½ × ভূমি × উচ্চতা।", "উচ্চতা একই হলে ক্ষেত্রফল কেবল ভূমির সমানুপাতিক।", "তাই অনুপাত নিলে ½ ও উচ্চতা কেটে গিয়ে ভূমির অনুপাতই থাকে।"], "en": ["The area of a triangle is ½ × base × height.", "With the same height the area is proportional to the base alone.", "Taking the ratio cancels ½ and the height, leaving the ratio of the bases."]},
+      "condition": {"bn": "উচ্চতা দুইটি সমান হতে হবে; নাহলে উচ্চতার অনুপাতও হিসাবে ধরতে হবে।", "en": "The two heights must be equal; otherwise the ratio of heights enters the calculation."},
+      "example": {"bn": "ভূমি ৬ ও ৯ হলে ক্ষেত্রফলের অনুপাত ২ : ৩।", "en": "Bases 6 and 9 give areas in the ratio 2 : 3."},
+      "pitfall": {"bn": "উচ্চতা ভিন্ন হলেও এই অনুপাত ব্যবহার করা।", "en": "Using the ratio when the heights differ."}
+    },
+    {
+      "id": "CH14-L004",
+      "page": 268,
+      "topic": "CH14-T03",
+      "title": {"bn": "সমান্তরাল রেখা বাহুগুলোকে সমানুপাতে ভাগ করে", "en": "A parallel line divides two sides proportionally"},
+      "statement": {"bn": "ত্রিভুজের এক বাহুর সমান্তরাল রেখা অন্য দুই বাহুকে সমান অনুপাতে ভাগ করে।", "en": "A line parallel to one side of a triangle divides the other two sides in the same ratio."},
+      "expr": "DE ∥ BC ⟹ AD : DB = AE : EC",
+      "why": {"bn": ["DE ∥ BC হলে △ADE ও △ABC সদৃশ হয়।", "সদৃশ ত্রিভুজে অনুরূপ বাহুগুলো সমানুপাতিক, তাই AD/AB = AE/AC।", "এই সমতা থেকে বিয়োগ করে AD/DB = AE/EC পাওয়া যায়।"], "en": ["With DE ∥ BC the triangles △ADE and △ABC are similar.", "Similar triangles have proportional sides, so AD/AB = AE/AC.", "Subtracting from 1 in each ratio gives AD/DB = AE/EC."]},
+      "condition": {"bn": "রেখাটি বাহুর সমান্তরাল হতে হবে এবং দুই বাহুকে ভেতরে ছেদ করতে হবে।", "en": "The line must be parallel to the side and cut the other two sides internally."},
+      "example": {"bn": "AD = ৪, DB = ৬ এবং AE = ৬ হলে EC = ৯।", "en": "With AD = 4, DB = 6 and AE = 6, EC = 9."},
+      "pitfall": {"bn": "AD : AB অনুপাতকে AD : DB ভেবে ফেলা — দুইটি আলাদা অনুপাত।", "en": "Confusing AD : AB with AD : DB; they are different ratios."}
+    },
+    {
+      "id": "CH14-L005",
+      "page": 269,
+      "topic": "CH14-T03",
+      "title": {"bn": "কোণ সমদ্বিখণ্ডকের উপপাদ্য", "en": "The angle bisector theorem"},
+      "statement": {"bn": "ত্রিভুজের একটি কোণের সমদ্বিখণ্ডক বিপরীত বাহুকে যে দুই অংশে ভাগ করে, তাদের অনুপাত সংলগ্ন দুই বাহুর অনুপাতের সমান।", "en": "The bisector of an angle of a triangle divides the opposite side in the ratio of the two adjacent sides."},
+      "expr": "AD কোণ সমদ্বিখণ্ডক ⟹ BD : DC = AB : AC",
+      "why": {"bn": ["AD-এর সমান্তরাল করে C দিয়ে রেখা টানলে AB-এর বর্ধিত অংশে E পাওয়া যায়।", "সদৃশ ত্রিভুজ ও সমদ্বিবাহু ত্রিভুজের কোণ-সমতার মাধ্যমে BD/DC = AB/AE পাওয়া যায়, যেখানে AE = AC।", "তাই BD : DC = AB : AC।"], "en": ["Draw through C a line parallel to AD meeting AB extended at E.", "Similar triangles together with the equal angles of the isosceles triangle give BD/DC = AB/AE, where AE = AC.", "Hence BD : DC = AB : AC."]},
+      "condition": {"bn": "AD অবশ্যই অন্তঃস্থ কোণের সমদ্বিখণ্ডক হতে হবে; বহিঃস্থ কোণের ক্ষেত্রে ভিন্ন রূপ হয়।", "en": "AD must bisect the interior angle; the exterior bisector has a different form."},
+      "example": {"bn": "AB = ৬, AC = ৯ এবং BD = ৪ হলে DC = ৬।", "en": "With AB = 6, AC = 9 and BD = 4, DC = 6."},
+      "pitfall": {"bn": "অনুপাতটি উল্টে BD : DC = AC : AB লেখা।", "en": "Reversing the ratio: it is BD : DC = AB : AC."}
+    }
+  ]
+}

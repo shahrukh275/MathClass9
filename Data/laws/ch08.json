@@ -1,0 +1,101 @@
+{
+  "chapter": 8,
+  "laws": [
+    {
+      "id": "CH08-L001",
+      "page": 154,
+      "topic": "CH08-T01",
+      "title": {"bn": "কেন্দ্র থেকে লম্ব জ্যা-কে সমদ্বিখণ্ডিত করে", "en": "The perpendicular from the centre bisects a chord"},
+      "statement": {"bn": "বৃত্তের কেন্দ্র থেকে কোনো জ্যাকে লম্বভাবে আঁকা রেখাংশ জ্যাটিকে দুই সমান ভাগে ভাগ করে।", "en": "The perpendicular drawn from the centre to a chord cuts the chord into two equal parts."},
+      "expr": "OM ⊥ AB ⟹ AM = MB",
+      "why": {"bn": ["কেন্দ্র O থেকে জ্যার প্রান্ত A ও B-তে যোগ করলে OA = OB হয়, কারণ দুটোই ব্যাসার্ধ।", "তাই △OAM ও △OBM সমকোণী এবং অতিভুজ ও এক বাহু সমান।", "সুতরাং তৃতীয় বাহুও সমান: AM = MB।"], "en": ["Joining the centre O to the ends A and B gives OA = OB, both being radii.", "So △OAM and △OBM are right-angled with equal hypotenuse and a common side.", "Hence the third sides are equal: AM = MB."]},
+      "condition": {"bn": "রেখাটি কেন্দ্র দিয়ে যাবে এবং জ্যাটির ওপর লম্ব হবে; দুই শর্ত একসঙ্গে দরকার।", "en": "The line must pass through the centre and be perpendicular to the chord; both conditions are needed."},
+      "example": {"bn": "জ্যা ১০ সে.মি. হলে কেন্দ্র থেকে লম্ব জ্যাটিকে ৫ সে.মি. ও ৫ সে.মি. করে ভাগ করে।", "en": "A chord of 10 cm is cut into 5 cm and 5 cm by the perpendicular from the centre."},
+      "pitfall": {"bn": "কেন্দ্র দিয়ে গেলেই জ্যা সমদ্বিখণ্ডিত হয় ভাবা — লম্ব হওয়াও আবশ্যক।", "en": "Passing through the centre is not enough; the line must also be perpendicular."}
+    },
+    {
+      "id": "CH08-L002",
+      "page": 155,
+      "topic": "CH08-T01",
+      "title": {"bn": "ব্যাসই বৃহত্তম জ্যা", "en": "The diameter is the greatest chord"},
+      "statement": {"bn": "বৃত্তের সব জ্যার মধ্যে কেন্দ্র দিয়ে যাওয়া জ্যা অর্থাৎ ব্যাসই দীর্ঘতম।", "en": "Among all chords of a circle the one through the centre, the diameter, is the longest."},
+      "expr": "ব্যাস = ২r ≥ যেকোনো জ্যা",
+      "why": {"bn": ["কেন্দ্র O থেকে জ্যাটির দুই প্রান্তে যোগ করলে দুইটি ব্যাসার্ধ r পাওয়া যায়।", "ত্রিভুজ OAB-তে ত্রিভুজ অসমতা অনুযায়ী AB ≤ OA + OB = ২r।", "কেন্দ্র জ্যার ওপর অবস্থিত হলে জ্যাটি ব্যাস এবং তখনই সমতা হয়।"], "en": ["Joining O to both ends of a chord gives two radii of length r.", "By the triangle inequality in △OAB, AB ≤ OA + OB = 2r.", "Equality holds exactly when the centre lies on the chord, that is for the diameter."]},
+      "condition": {"bn": "জ্যাটি বৃত্তের ভেতরে থাকা রেখাংশ; কেন্দ্র জ্যার ওপর থাকলে সেটি ব্যাস।", "en": "A chord is a segment inside the circle; when the centre lies on it the chord is a diameter."},
+      "example": {"bn": "ব্যাসার্ধ ৭ সে.মি. হলে দীর্ঘতম জ্যা ১৪ সে.মি.।", "en": "With radius 7 cm the longest chord is 14 cm."},
+      "pitfall": {"bn": "কোনো জ্যাকে ব্যাসের চেয়ে বড় লেখা — জ্যাটির দৈর্ঘ্য ২r ছাড়াতে পারে না।", "en": "No chord can exceed 2r, so a chord longer than the diameter is impossible."}
+    },
+    {
+      "id": "CH08-L003",
+      "page": 158,
+      "topic": "CH08-T02",
+      "title": {"bn": "কেন্দ্রস্থ কোণ ও বৃত্তস্থ কোণ", "en": "Central angle and inscribed angle"},
+      "statement": {"bn": "একই চাপের ওপর দাঁড়ানো কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ।", "en": "The central angle standing on an arc is twice the inscribed angle on the same arc."},
+      "expr": "∠BOC = ২∠BAC",
+      "why": {"bn": ["কেন্দ্র O থেকে A-এর মধ্য দিয়ে রেখা টানলে ∠BOC দুইটি বহিঃস্থ কোণে ভাগ হয়।", "△OAB সমদ্বিবাহু, তাই ∠OAB = ∠OBA, আর বহিঃস্থ কোণ ∠BOD = ২∠OAB।", "দুই অংশ যোগ করলে ∠BOC = ২∠BAC পাওয়া যায়।"], "en": ["Drawing the line from O through A splits ∠BOC into two exterior angles.", "△OAB is isosceles, so ∠OAB = ∠OBA, and the exterior angle ∠BOD = 2∠OAB.", "Adding the two parts gives ∠BOC = 2∠BAC."]},
+      "condition": {"bn": "দুই কোণ একই চাপের ওপর এবং শীর্ষবিন্দু বৃত্তের একই পাশে থাকতে হবে।", "en": "Both angles must stand on the same arc with their vertices on the same side of it."},
+      "example": {"bn": "বৃত্তস্থ কোণ ৩৫° হলে কেন্দ্রস্থ কোণ ৭০°।", "en": "An inscribed angle of 35° corresponds to a central angle of 70°."},
+      "pitfall": {"bn": "কেন্দ্রস্থ কোণকে বৃত্তস্থ কোণের অর্ধেক লেখা — সম্পর্কটি উল্টো।", "en": "The central angle is double, not half, the inscribed angle."}
+    },
+    {
+      "id": "CH08-L004",
+      "page": 159,
+      "topic": "CH08-T02",
+      "title": {"bn": "অর্ধবৃত্তে বৃত্তস্থ কোণ", "en": "Angle in a semicircle"},
+      "statement": {"bn": "ব্যাসের ওপর দাঁড়ানো যেকোনো বৃত্তস্থ কোণ সমকোণ, অর্থাৎ ৯০°।", "en": "Any angle inscribed in a semicircle is a right angle, that is 90°."},
+      "expr": "∠ACB = ৯০°   (AB ব্যাস)",
+      "why": {"bn": ["ব্যাস AB-এর ওপর কেন্দ্রস্থ কোণ ∠AOB = ১৮০°।", "কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ, তাই ∠ACB = ১৮০°/২ = ৯০°।", "এ কারণে অর্ধবৃত্তস্থ কোণ সবসময় সমকোণ হয়।"], "en": ["The central angle on the diameter AB is ∠AOB = 180°.", "The central angle is twice the inscribed angle, so ∠ACB = 180°/2 = 90°.", "That is why every angle in a semicircle is a right angle."]},
+      "condition": {"bn": "AB অবশ্যই ব্যাস হতে হবে এবং C বৃত্তের পরিধিতে (A, B ছাড়া) থাকবে।", "en": "AB must be a diameter and C must lie on the circle, not at A or B."},
+      "example": {"bn": "ব্যাস AB-এর উপর C বিন্দুতে ∠ACB = ৯০°, তাই AC² + BC² = AB²।", "en": "For C on the semicircle ∠ACB = 90°, so AC² + BC² = AB²."},
+      "pitfall": {"bn": "জ্যা-এর ক্ষেত্রে ৯০° ধরে নেওয়া; কেবল ব্যাসের ক্ষেত্রেই সমকোণ।", "en": "The 90° holds only on a diameter, not on an ordinary chord."}
+    },
+    {
+      "id": "CH08-L005",
+      "page": 161,
+      "topic": "CH08-T03",
+      "title": {"bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ", "en": "Opposite angles of a cyclic quadrilateral"},
+      "statement": {"bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত দুই কোণের সমষ্টি ১৮০°, অর্থাৎ তারা পরস্পর সম্পূরক।", "en": "The opposite angles of a cyclic quadrilateral add to 180°, so each pair is supplementary."},
+      "expr": "∠ABC + ∠ADC = ১৮০° ;   ∠BAD + ∠BCD = ১৮০°",
+      "why": {"bn": ["∠ABC ও ∠ADC একই জ্যা AC-এর দুই পাশে দাঁড়ানো বৃত্তস্থ কোণ।", "এরা মিলে সম্পূর্ণ বৃত্তের চাপ কভার করে, আর কেন্দ্রে সংশ্লিষ্ট কোণদ্বয়ের সমষ্টি ৩৬০°।", "কেন্দ্রস্থ কোণ দ্বিগুণ নিয়মে ∠ABC + ∠ADC = ৩৬০°/২ = ১৮০°।"], "en": ["∠ABC and ∠ADC are inscribed angles standing on the same chord AC from opposite sides.", "Together they cover the whole circle, whose central angles sum to 360°.", "By the doubling rule, ∠ABC + ∠ADC = 360°/2 = 180°."]},
+      "condition": {"bn": "চারটি শীর্ষবিন্দুই একই বৃত্তের ওপর থাকতে হবে; নাহলে যোগফল ১৮০° হয় না।", "en": "All four vertices must lie on one circle; otherwise the sum is not 180°."},
+      "example": {"bn": "একটি কোণ ১১০° হলে বিপরীত কোণ ৭০°।", "en": "If one angle is 110° the opposite angle is 70°."},
+      "pitfall": {"bn": "সন্নিহিত কোণ দুইটির যোগফল ১৮০° ধরা — নিয়মটি বিপরীত কোণের জন্য।", "en": "The rule pairs opposite angles, not adjacent ones."}
+    },
+    {
+      "id": "CH08-L006",
+      "page": 162,
+      "topic": "CH08-T03",
+      "title": {"bn": "বৃত্তস্থ চতুর্ভুজের বহিঃস্থ কোণ", "en": "Exterior angle of a cyclic quadrilateral"},
+      "statement": {"bn": "বৃত্তস্থ চতুর্ভুজের একটি বাহু বর্ধিত করলে যে বহিঃস্থ কোণ হয়, তা বিপরীত অন্তঃস্থ কোণের সমান।", "en": "Extending a side of a cyclic quadrilateral makes an exterior angle equal to the opposite interior angle."},
+      "expr": "বহিঃকোণ = বিপরীত অন্তঃস্থ কোণ",
+      "why": {"bn": ["বর্ধিত বাহুর সঙ্গের অন্তঃস্থ কোণ ও বহিঃস্থ কোণ মিলে সরল কোণ তৈরি করে।", "ঐ অন্তঃস্থ কোণের বিপরীত কোণের সঙ্গে তার যোগফলও ১৮০°।", "দুই সম্পর্ক মিলিয়ে বহিঃকোণ = বিপরীত অন্তঃস্থ কোণ পাওয়া যায়।"], "en": ["The interior angle at the extended side and the exterior angle form a straight angle.", "The same interior angle and its opposite angle also add to 180°.", "Comparing the two relations gives exterior angle = opposite interior angle."]},
+      "condition": {"bn": "চতুর্ভুজটি বৃত্তস্থ হতে হবে এবং কোণটি বিপরীত শীর্ষবিন্দুর অন্তঃস্থ কোণের সঙ্গে তুলনা করতে হবে।", "en": "The quadrilateral must be cyclic, and the exterior angle is compared with the interior angle at the opposite vertex."},
+      "example": {"bn": "বিপরীত অন্তঃস্থ কোণ ৮৫° হলে বহিঃস্থ কোণও ৮৫°।", "en": "If the opposite interior angle is 85° the exterior angle is 85° too."},
+      "pitfall": {"bn": "বহিঃকোণকে সন্নিহিত অন্তঃস্থ কোণের সমান ভাবা।", "en": "Equating the exterior angle with the adjacent interior angle instead of the opposite one."}
+    },
+    {
+      "id": "CH08-L007",
+      "page": 164,
+      "topic": "CH08-T04",
+      "title": {"bn": "স্পর্শক ও ব্যাসার্ধ পরস্পর লম্ব", "en": "The tangent is perpendicular to the radius"},
+      "statement": {"bn": "স্পর্শবিন্দুতে অঙ্কিত ব্যাসার্ধ স্পর্শকের ওপর লম্ব।", "en": "The radius drawn to the point of contact is perpendicular to the tangent."},
+      "expr": "OP ⊥ PT",
+      "why": {"bn": ["স্পর্শক বৃত্তকে কেবল স্পর্শবিন্দুতে ছোঁয়, তাই বৃত্তের অন্য সব বিন্দু স্পর্শকের একই পাশে থাকে।", "কেন্দ্র O থেকে স্পর্শকের সবচেয়ে কাছের বিন্দুটি স্পর্শবিন্দুই।", "কেন্দ্র থেকে রেখার সবচেয়ে ছোট দূরত্ব লম্ব দূরত্ব, তাই OP স্পর্শকের ওপর লম্ব।"], "en": ["A tangent meets the circle at exactly one point, so every other point of the circle lies on one side of it.", "The nearest point of the tangent to the centre O is the point of contact.", "The shortest distance from a point to a line is perpendicular, so OP is perpendicular to the tangent."]},
+      "condition": {"bn": "P স্পর্শবিন্দু হতে হবে; ছেদক রেখার ক্ষেত্রে এই লম্বতা খাটে না।", "en": "P must be the point of contact; a secant does not satisfy this."},
+      "example": {"bn": "কেন্দ্র O, স্পর্শবিন্দু P হলে ∠OPT = ৯০°।", "en": "For centre O and point of contact P, ∠OPT = 90°."},
+      "pitfall": {"bn": "স্পর্শককে ব্যাসার্ধের সমান ধরে নেওয়া বা লম্বতা না দেখানো।", "en": "Assuming the tangent equals the radius, or omitting the perpendicularity in a proof."}
+    },
+    {
+      "id": "CH08-L008",
+      "page": 165,
+      "topic": "CH08-T04",
+      "title": {"bn": "বহিঃস্থ বিন্দু থেকে স্পর্শকের দৈর্ঘ্য", "en": "Tangent segments from an external point"},
+      "statement": {"bn": "বৃত্তের বাইরের একটি বিন্দু থেকে আঁকা দুইটি স্পর্শকের দৈর্ঘ্য সমান।", "en": "The two tangents drawn from an external point to a circle have equal length."},
+      "expr": "PA = PB",
+      "why": {"bn": ["কেন্দ্র O থেকে A ও B স্পর্শবিন্দুতে ব্যাসার্ধ আঁকলে OA = OB হয়।", "∠OAP = ∠OBP = ৯০°, আর OP দুই ত্রিভুজের সাধারণ অতিভুজ।", "তাই △OAP ≅ △OBP (অতিভুজ-বাহু), ফলে PA = PB।"], "en": ["Radii OA and OB to the points of contact are equal.", "∠OAP = ∠OBP = 90°, and OP is a common hypotenuse.", "So △OAP ≅ △OBP by hypotenuse-side, giving PA = PB."]},
+      "condition": {"bn": "বিন্দুটি বৃত্তের বাইরে হতে হবে; ভেতরের বিন্দু থেকে স্পর্শক আঁকা যায় না।", "en": "The point must lie outside the circle; no tangent can be drawn from an interior point."},
+      "example": {"bn": "বাইরের বিন্দু P থেকে স্পর্শক PA = ১২ সে.মি. হলে PB-ও ১২ সে.মি.।", "en": "If PA = 12 cm from an external P then PB = 12 cm as well."},
+      "pitfall": {"bn": "OP-কে স্পর্শকের দৈর্ঘ্য ধরা — OP কেন্দ্র-দূরত্ব, স্পর্শক নয়।", "en": "OP is the distance to the centre, not a tangent length."}
+    }
+  ]
+}

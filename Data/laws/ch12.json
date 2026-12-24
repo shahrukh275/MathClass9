@@ -1,0 +1,77 @@
+{
+  "chapter": 12,
+  "laws": [
+    {
+      "id": "CH12-L001",
+      "page": 227,
+      "topic": "CH12-T01",
+      "title": {"bn": "একটিমাত্র সমাধানের শর্ত", "en": "Condition for exactly one solution"},
+      "statement": {"bn": "দুই সমীকরণের x ও y-এর সহগের অনুপাত সমান না হলে রেখা দুইটি একটি বিন্দুতে ছেদ করে, তাই একটিমাত্র সমাধান পাওয়া যায়।", "en": "If the coefficients of x and y are not in the same ratio the two lines meet at one point, so the system has exactly one solution."},
+      "expr": "a₁/a₂ ≠ b₁/b₂ ⟹ একটিমাত্র সমাধান",
+      "why": {"bn": ["সহগের অনুপাত ভিন্ন হলে রেখা দুইটির ঢাল ভিন্ন, তাই তারা সমান্তরাল নয়।", "সমান্তরাল না হলে রেখা দুইটি ঠিক একটি বিন্দুতে ছেদ করে।", "সেই ছেদবিন্দুর স্থানাঙ্কই সমীকরণদ্বয়ের অনন্য সমাধান।"], "en": ["Different coefficient ratios mean different slopes, so the lines are not parallel.", "Non-parallel lines meet at exactly one point.", "The coordinates of that point are the unique solution of the pair."]},
+      "condition": {"bn": "a₂, b₂ ≠ 0; সমীকরণ দুইটি সরলরেখা প্রকাশ করতে হবে।", "en": "a₂, b₂ ≠ 0, and both equations must represent straight lines."},
+      "example": {"bn": "x + y = ৫ ও x − y = ১: ১/১ ≠ ১/(−১), তাই একটি সমাধান (৩, ২)।", "en": "x + y = 5 and x − y = 1 have 1/1 ≠ 1/(−1), so there is one solution, (3, 2)."},
+      "pitfall": {"bn": "অনুপাত মেলানোয় শুধু প্রথম সহগ দেখে সিদ্ধান্ত নেওয়া।", "en": "Deciding from the x-coefficients alone; both ratios must be compared."}
+    },
+    {
+      "id": "CH12-L002",
+      "page": 227,
+      "topic": "CH12-T01",
+      "title": {"bn": "অসংখ্য সমাধানের শর্ত", "en": "Condition for infinitely many solutions"},
+      "statement": {"bn": "তিনটি সহগের অনুপাতই সমান হলে দুই সমীকরণ একই রেখা প্রকাশ করে, ফলে অসংখ্য সমাধান থাকে।", "en": "If all three coefficient ratios are equal the two equations describe the same line, so there are infinitely many solutions."},
+      "expr": "a₁/a₂ = b₁/b₂ = c₁/c₂ ⟹ অসংখ্য সমাধান",
+      "why": {"bn": ["অনুপাত সমান মানে দ্বিতীয় সমীকরণটি প্রথমটির একটি গুণিতক।", "একই রেখার ওপর সব বিন্দুই দুই সমীকরণ মেনে চলে।", "তাই একটিমাত্র বিন্দু নয়, রেখার সব বিন্দুই সমাধান।"], "en": ["Equal ratios mean the second equation is a multiple of the first.", "Every point of that common line satisfies both equations.", "So the solution is the whole line, not a single point."]},
+      "condition": {"bn": "তিনটি অনুপাতই সমান হতে হবে; কেবল দুইটি সমান হলে সমাধান থাকবে না।", "en": "All three ratios must match; if only two match there is no solution at all."},
+      "example": {"bn": "x + y = ৩ ও ২x + ২y = ৬: সব অনুপাত ১/২, তাই অসংখ্য সমাধান।", "en": "x + y = 3 and 2x + 2y = 6 have all ratios 1/2, hence infinitely many solutions."},
+      "pitfall": {"bn": "তৃতীয় অনুপাত না মিলিয়েই ‘অসংখ্য সমাধান’ ঘোষণা করা।", "en": "Declaring infinitely many solutions without checking the constant ratio."}
+    },
+    {
+      "id": "CH12-L003",
+      "page": 227,
+      "topic": "CH12-T01",
+      "title": {"bn": "সমাধান না থাকার শর্ত", "en": "Condition for no solution"},
+      "statement": {"bn": "x ও y-এর সহগের অনুপাত সমান কিন্তু ধ্রুবকের অনুপাত ভিন্ন হলে রেখা দুইটি সমান্তরাল, তাই কোনো সমাধান নেই।", "en": "If the x and y coefficients are in the same ratio but the constants are not, the lines are parallel and there is no solution."},
+      "expr": "a₁/a₂ = b₁/b₂ ≠ c₁/c₂ ⟹ কোনো সমাধান নেই",
+      "why": {"bn": ["সহগের অনুপাত সমান হলে রেখা দুইটির ঢাল সমান, অর্থাৎ তারা সমান্তরাল।", "ধ্রুবকের অনুপাত ভিন্ন হলে রেখা দুটি এক নয়, তাই কখনো মেলে না।", "ছেদবিন্দু না থাকায় সমীকরণদ্বয়ের কোনো সাধারণ সমাধান নেই।"], "en": ["Equal coefficient ratios give equal slopes, so the lines are parallel.", "A different constant ratio means the lines are distinct, so they never meet.", "With no meeting point the pair has no common solution."]},
+      "condition": {"bn": "a₂, b₂ ≠ 0; সহগের অনুপাত সমান হওয়া সত্ত্বেও ধ্রুবক আলাদা হতে হবে।", "en": "a₂, b₂ ≠ 0; the coefficients must match while the constants differ."},
+      "example": {"bn": "x + y = ৩ ও ২x + ২y = ১০: সহগ ১/২ = ১/২ কিন্তু ৩/১০ ≠ ১/২, তাই সমাধান নেই।", "en": "x + y = 3 and 2x + 2y = 10 have 1/2 = 1/2 but 3/10 ≠ 1/2, so there is no solution."},
+      "pitfall": {"bn": "সমান্তরাল রেখার ক্ষেত্রে ‘সমাধান নেই’ লিখতে ভুলে যাওয়া।", "en": "Forgetting to state that no solution exists for parallel distinct lines."}
+    },
+    {
+      "id": "CH12-L004",
+      "page": 230,
+      "topic": "CH12-T02",
+      "title": {"bn": "প্রতিস্থাপন পদ্ধতির যুক্তি", "en": "Why the substitution method works"},
+      "statement": {"bn": "একটি সমীকরণ থেকে একটি চলককে অন্যটির মাধ্যমে প্রকাশ করে দ্বিতীয় সমীকরণে বসালে এক চলকের সমীকরণ পাওয়া যায়।", "en": "Solving one equation for one variable and putting it into the other reduces the pair to a single equation in one variable."},
+      "expr": "y = f(x) বসালে a₂x + b₂f(x) = c₂",
+      "why": {"bn": ["সমাধান মানে এমন (x, y) যা দুই সমীকরণই সন্তুষ্ট করে।", "প্রথম সমীকরণ থেকে y-কে x-এর রাশিতে লেখা যায়।", "দ্বিতীয় সমীকরণে বসালে শুধু x থাকে; x পাওয়ার পর y প্রথম সম্পর্ক থেকে পাওয়া যায়।"], "en": ["A solution is a pair (x, y) satisfying both equations.", "The first equation expresses y in terms of x.", "Substituting into the second leaves only x; once x is known, y follows from the first relation."]},
+      "condition": {"bn": "যে চলকটি প্রতিস্থাপন করা হবে তার সহগ শূন্য হওয়া যাবে না; প্রকাশটি দুই সমীকরণেই বৈধ।", "en": "The variable being replaced must have a non-zero coefficient, and the expression must hold in both equations."},
+      "example": {"bn": "y = ২x − ১ ও ৩x + y = ৯ ⟹ ৩x + ২x − ১ = ৯ ⟹ x = ২, y = ৩।", "en": "y = 2x − 1 and 3x + y = 9 give 3x + 2x − 1 = 9, so x = 2 and y = 3."},
+      "pitfall": {"bn": "একই সমীকরণেই প্রতিস্থাপন করা — তাতে নতুন তথ্য পাওয়া যায় না।", "en": "Substituting back into the same equation adds nothing; use the other one."}
+    },
+    {
+      "id": "CH12-L005",
+      "page": 230,
+      "topic": "CH12-T02",
+      "title": {"bn": "অপনয়ন পদ্ধতির যুক্তি", "en": "Why the elimination method works"},
+      "statement": {"bn": "একটি চলকের সহগ সমান (বা বিপরীত) করতে দুই সমীকরণকে গুণ করে যোগ বা বিয়োগ করলে সেই চলকটি বাদ পড়ে।", "en": "Scaling the equations so that one variable has equal or opposite coefficients lets addition or subtraction remove that variable."},
+      "expr": "সমীকরণদ্বয়কে গুণ করে যোগ/বিয়োগ ⟹ এক চলক বাদ",
+      "why": {"bn": ["সমীকরণের দুই পাশে একই সংখ্যা দিয়ে গুণ করলে সমাধান বদলায় না।", "এভাবে এক চলকের সহগ সমান করলে বিয়োগে সেটি কেটে যায়; বিপরীত চিহ্ন করলে যোগে কেটে যায়।", "এক চলক বাদ গেলে বাকি চলকটি সরাসরি পাওয়া যায়।"], "en": ["Multiplying both sides of an equation by the same number keeps its solutions.", "Equal coefficients cancel under subtraction, opposite coefficients cancel under addition.", "With one variable gone the other is found directly."]},
+      "condition": {"bn": "গুণ করার সংখ্যা শূন্য নয়; সহগ সমান বা বিপরীত করাটা আগে পরিকল্পনা করতে হয়।", "en": "The multiplier must be non-zero, and the equal-or-opposite coefficients are planned in advance."},
+      "example": {"bn": "২x + ৩y = ১২ ও ২x − y = ৪ বিয়োগে ৪y = ৮ ⟹ y = ২, x = ৩।", "en": "Subtracting 2x − y = 4 from 2x + 3y = 12 gives 4y = 8, so y = 2 and x = 3."},
+      "pitfall": {"bn": "শুধু একটি পদকে গুণ করা — গোটা সমীকরণকে গুণ করতে হয়।", "en": "Scaling a single term instead of the whole equation."}
+    },
+    {
+      "id": "CH12-L006",
+      "page": 233,
+      "topic": "CH12-T03",
+      "title": {"bn": "ক্রস-গুণন সূত্র", "en": "The cross-multiplication formula"},
+      "statement": {"bn": "সহগগুলো সাজিয়ে নির্ধারক আকারে লিখলে এক ধাপে x ও y দুটোই পাওয়া যায়।", "en": "Arranging the coefficients in determinant form gives x and y in one step."},
+      "expr": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+      "why": {"bn": ["অপনয়নে x-এর সহগ সমান করতে প্রথম সমীকরণকে a₂ ও দ্বিতীয়টিকে a₁ দিয়ে গুণ করা হয়।", "বিয়োগ করলে (a₁b₂ − a₂b₁)y = c₁a₂ − c₂a₁ পাওয়া যায়।", "একইভাবে x-এর জন্যও সমাধান করে অনুপাত আকারে লেখা হয়, যা সূত্রটি দেয়।"], "en": ["Eliminating x scales the first equation by a₂ and the second by a₁.", "Subtracting gives (a₁b₂ − a₂b₁)y = c₁a₂ − c₂a₁.", "Solving for x in the same way and writing the two results as a continued equality gives the formula."]},
+      "condition": {"bn": "a₁b₂ − a₂b₁ ≠ 0, অর্থাৎ হর শূন্য নয়; শূন্য হলে সূত্রটি খাটে না।", "en": "a₁b₂ − a₂b₁ ≠ 0; if the denominator is zero the formula cannot be used."},
+      "example": {"bn": "x + y = ৫, x − y = ১: হর ১ × (−১) − ১ × ১ = −২, তাই x = −৬/−২ = ৩, y = −৪/−২ = ২।", "en": "For x + y = 5 and x − y = 1 the denominator is 1 × (−1) − 1 × 1 = −2, so x = −6/−2 = 3 and y = −4/−2 = 2."},
+      "pitfall": {"bn": "ক্রস-গুণনে পদগুলোর ক্রম ও চিহ্ন গুলিয়ে ফেলা; সূত্রটি মুখস্থ নয়, সাজিয়ে লেখা ভালো।", "en": "Mixing the order and signs of the terms; writing the table out is safer than reciting."}
+    }
+  ]
+}

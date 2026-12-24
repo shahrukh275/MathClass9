@@ -23,6 +23,9 @@ def load():
     for fn in sorted(os.listdir(os.path.join(ROOT, "Data", "chapters"))):
         if fn.endswith(".json"):
             ch = json.load(open(os.path.join(ROOT, "Data", "chapters", fn), encoding="utf-8"))
+            laws_path = os.path.join(ROOT, "Data", "laws", f"ch{ch['chapter']:02d}.json")
+            ch["laws"] = (json.load(open(laws_path, encoding="utf-8"))["laws"]
+                          if os.path.exists(laws_path) else [])
             chapters[ch["chapter"]] = ch
     trace = {}
     with open(os.path.join(ROOT, "Data", "traceability.csv"), encoding="utf-8") as fh:
@@ -51,6 +54,8 @@ def audit_chapter(n, ch, trace, corpus):
         items.append(("formula", f["id"], f.get("page"), f))
     for t in ch.get("theorems", []):
         items.append(("theorem", t["id"], t.get("page"), t))
+    for lw in ch.get("laws", []):
+        items.append(("law", lw["id"], lw.get("page"), lw))
     for e in ch.get("examples", []):
         items.append(("example", e["id"], e.get("page"), e))
     for q in ch["questions"]:
@@ -66,7 +71,7 @@ def audit_chapter(n, ch, trace, corpus):
             problems.append(f"{iid}: no textbook page")
         # 2. bilingual content
         field = {"concept": "body", "formula": "label", "theorem": "statement",
-                 "example": "problem", "question": "text"}[kind]
+                 "law": "statement", "example": "problem", "question": "text"}[kind]
         if not has_both_languages(obj.get(field, {})):
             problems.append(f"{iid}: {field} missing in one language")
         # 3. a slide in both decks
@@ -150,7 +155,7 @@ def main():
             "pages_total": cov["pages_total"],
             "page_coverage_pct": f"{ratio * 100:.0f}",
             "concepts": counts["concept"], "formulas": counts["formula"],
-            "theorems": counts["theorem"], "examples": counts["example"],
+            "laws": counts["law"], "theorems": counts["theorem"], "examples": counts["example"],
             "questions": counts["question"],
             "traceability": traceability, "concept_completeness": completeness,
             "language_parity": parity,
@@ -159,9 +164,9 @@ def main():
         report.append(f"* Textbook pages: {ch['book_pages'][0]}–{ch['book_pages'][1]} "
                       f"({cov['pages_total']} pages), pages actually read: "
                       f"{len(ch['pages_inspected'])} ({ratio * 100:.0f}%)\n")
-        report.append(f"* Items: {counts['concept']}         Concepts, {counts['formula']} formulas, "
-                      f"{counts['theorem']} theorems, {counts['example']} worked examples, "
-                      f"{counts['question']} questions\n")
+        report.append(f"* Items: {counts['concept']} concepts, {counts['formula']} formulas, "
+                      f"{counts['law']} laws with reasoning, {counts['theorem']} theorems, "
+                      f"{counts['example']} worked examples, {counts['question']} questions\n")
         report.append(f"* Textbook traceability: **{traceability}**\n")
         report.append(f"* Concept completeness: **{completeness}**"
                       f"{'' if completeness == 'PASS' else ' — not every page of the chapter has been read, so coverage is partial'}\n")
@@ -199,7 +204,8 @@ def main():
         fh.write("\n".join(header) + "\n" + "\n".join(report))
 
     for r in rows:
-        print(f"{r['chapter']}: {r['concepts']} concepts, {r['pages_inspected']}/{r['pages_total']} "
+        print(f"{r['chapter']}: {r['concepts']} concepts, {r['laws']} laws, "
+              f"{r['pages_inspected']}/{r['pages_total']} "
               f"pages ({r['page_coverage_pct']}%), traceability {r['traceability']}, "
               f"completeness {r['concept_completeness']}")
     print(f"\nchapter QA gate failures: {'yes' if gate_failures else 'none'}")

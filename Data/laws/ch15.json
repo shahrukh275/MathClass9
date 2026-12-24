@@ -1,0 +1,271 @@
+{
+  "chapter": 15,
+  "laws": [
+    {
+      "id": "CH15-L001",
+      "page": 286,
+      "topic": "CH15-T01",
+      "title": {
+        "bn": "আয়ত ও বর্গের ক্ষেত্রফল",
+        "en": "Area of a rectangle and of a square"
+      },
+      "statement": {
+        "bn": "একক বর্গ দিয়ে মাপার ফলে আয়তের ক্ষেত্রফল দুই বাহুর গুণফল এবং বর্গের ক্ষেত্রফল বাহুর বর্গ।",
+        "en": "Measuring with unit squares makes the area of a rectangle the product of its sides and the area of a square the square of its side."
+      },
+      "expr": "A = ab (rectangle) ;   A = a² (square)",
+      "why": {
+        "bn": [
+          "দৈর্ঘ্য a ও প্রস্থ b হলে আয়তটিকে a × b সংখ্যক একক বর্গে ভাগ করা যায়।",
+          "প্রতিটি একক বর্গের ক্ষেত্রফল ১ বর্গ একক, তাই মোট ক্ষেত্রফল ab।",
+          "বর্গের ক্ষেত্রে a = b, তাই ক্ষেত্রফল a²।"
+        ],
+        "en": [
+          "A rectangle of length a and width b splits into a × b unit squares.",
+          "Each unit square has area 1, so the total is ab.",
+          "For a square a = b, giving area a²."
+        ]
+      },
+      "condition": {
+        "bn": "দৈর্ঘ্য ও প্রস্থ একই এককে হতে হবে; ক্ষেত্রফলের একক হবে বর্গ একক।",
+        "en": "Length and width must be in the same unit, and the area is in square units."
+      },
+      "example": {
+        "bn": "৭ সে.মি. × ৪ সে.মি. আয়তের ক্ষেত্রফল ২৮ বর্গ সে.মি.।",
+        "en": "A 7 cm by 4 cm rectangle has area 28 square centimetres."
+      },
+      "pitfall": {
+        "bn": "একক না মিলিয়ে সরাসরি গুণ করা; মিটার ও সে.মি. মিশিয়ে ফেলা।",
+        "en": "Multiplying lengths given in different units."
+      }
+    },
+    {
+      "id": "CH15-L002",
+      "page": 287,
+      "topic": "CH15-T02",
+      "title": {
+        "bn": "ত্রিভুজের ক্ষেত্রফল",
+        "en": "Area of a triangle"
+      },
+      "statement": {
+        "bn": "ত্রিভুজের ক্ষেত্রফল ভূমি ও উচ্চতার গুণফলের অর্ধেক।",
+        "en": "The area of a triangle is half the product of its base and height."
+      },
+      "expr": "A = ½ × b × h",
+      "why": {
+        "bn": [
+          "একই ভূমি ও একই উচ্চতার দুইটি সর্বসম ত্রিভুজ মিলে একটি সামান্তরিক তৈরি করে।",
+          "সামান্তরিকের ক্ষেত্রফল ভূমি × উচ্চতা।",
+          "তাই একটি ত্রিভুজের ক্ষেত্রফল তার অর্ধেক।"
+        ],
+        "en": [
+          "Two congruent triangles with the same base and height form a parallelogram.",
+          "The area of the parallelogram is base × height.",
+          "So one triangle has half of that area."
+        ]
+      },
+      "condition": {
+        "bn": "উচ্চতা ভূমির ওপর লম্বভাবে মাপতে হবে; তির্যক বাহুকে উচ্চতা ধরা যাবে না।",
+        "en": "The height must be measured perpendicular to the base, not along a slanted side."
+      },
+      "example": {
+        "bn": "ভূমি ১০ মি. ও উচ্চতা ৬ মি. হলে ক্ষেত্রফল ৩০ বর্গ মি.।",
+        "en": "A base of 10 m and height 6 m give an area of 30 square metres."
+      },
+      "pitfall": {
+        "bn": "তির্যক বাহুকে উচ্চতা ধরে বেশি ক্ষেত্রফল পাওয়া।",
+        "en": "Using a slanted side as the height inflates the area."
+      }
+    },
+    {
+      "id": "CH15-L003",
+      "page": 287,
+      "topic": "CH15-T02",
+      "title": {
+        "bn": "একই ভূমি ও সমান্তরালে ত্রিভুজ ও সামান্তরিক",
+        "en": "Triangle and parallelogram on the same base"
+      },
+      "statement": {
+        "bn": "একই ভূমি ও একই সমান্তরাল রেখা-জোড়ার মধ্যে অবস্থিত ত্রিভুজের ক্ষেত্রফল সামান্তরিকের অর্ধেক।",
+        "en": "A triangle and a parallelogram on the same base between the same parallels have areas in the ratio one to two."
+      },
+      "expr": "A(△ABC) = ½ A(ABCD)",
+      "why": {
+        "bn": [
+          "উভয়ের ভূমি একই এবং উচ্চতাও একই, কারণ দুইটি একই সমান্তরাল রেখার মধ্যে আছে।",
+          "সামান্তরিকের ক্ষেত্রফল = ভূমি × উচ্চতা, ত্রিভুজের = ½ × ভূমি × উচ্চতা।",
+          "তাই ত্রিভুজের ক্ষেত্রফল সামান্তরিকের ঠিক অর্ধেক।"
+        ],
+        "en": [
+          "Both share the same base and the same height, since they lie between the same parallels.",
+          "The parallelogram has base × height and the triangle ½ × base × height.",
+          "So the triangle is exactly half the parallelogram."
+        ]
+      },
+      "condition": {
+        "bn": "একই ভূমি এবং একই সমান্তরাল রেখা-জোড়া — দুই শর্তই লাগবে।",
+        "en": "Same base and the same pair of parallels; both conditions are required."
+      },
+      "example": {
+        "bn": "সামান্তরিকের ক্ষেত্রফল ৪৮ বর্গ সে.মি. হলে ত্রিভুজের ২৪ বর্গ সে.মি.।",
+        "en": "If the parallelogram has area 48 cm², the triangle has 24 cm²."
+      },
+      "pitfall": {
+        "bn": "ভূমি এক কিন্তু সমান্তরাল আলাদা হলে অনুপাত ১ : ২ ধরে নেওয়া।",
+        "en": "Assuming the 1 : 2 ratio when only the base matches."
+      }
+    },
+    {
+      "id": "CH15-L004",
+      "page": 288,
+      "topic": "CH15-T04",
+      "title": {
+        "bn": "পিথাগোরাসের উপপাদ্য",
+        "en": "Pythagoras' theorem"
+      },
+      "statement": {
+        "bn": "সমকোণী ত্রিভুজে অতিভুজের ওপর অঙ্কিত বর্গের ক্ষেত্রফল অন্য দুই বাহুর ওপর অঙ্কিত বর্গের ক্ষেত্রফলের সমষ্টির সমান।",
+        "en": "In a right triangle the square on the hypotenuse equals the sum of the squares on the other two sides."
+      },
+      "expr": "AB² = BC² + AC²   (∠C = 90°)",
+      "why": {
+        "bn": [
+          "সমকোণী ত্রিভুজের চারপাশে তিনটি বর্গ এঁকে ক্ষেত্রফল তুলনা করা হয়।",
+          "শীর্ষবিন্দু থেকে অতিভুজের ওপর লম্ব টানলে অতিভুজের বর্গ দুইটি আয়তক্ষেত্রে ভাগ হয়।",
+          "প্রতিটি আয়তক্ষেত্রের ক্ষেত্রফল একেকটি বাহুর বর্গের সমান, তাই সমষ্টি মিলে যায়।"
+        ],
+        "en": [
+          "Squares are drawn on all three sides and their areas compared.",
+          "The perpendicular from the right angle to the hypotenuse splits the square on it into two rectangles.",
+          "Each rectangle equals the square on one leg, so the two areas add up."
+        ]
+      },
+      "condition": {
+        "bn": "ত্রিভুজে একটি কোণ অবশ্যই ৯০° হতে হবে; সমকোণ না থাকলে উপপাদ্যটি সরাসরি খাটে না।",
+        "en": "One angle must be exactly 90°; without a right angle the theorem does not apply directly."
+      },
+      "example": {
+        "bn": "বাহু ৩ ও ৪ হলে অতিভুজ = √(৯ + ১৬) = ৫।",
+        "en": "Legs 3 and 4 give hypotenuse √(9 + 16) = 5."
+      },
+      "pitfall": {
+        "bn": "যেকোনো বাহুকে অতিভুজ ধরে নেওয়া — অতিভুজ সর্বদা সমকোণের বিপরীত বাহু।",
+        "en": "The hypotenuse is always the side opposite the right angle, not any side."
+      }
+    },
+    {
+      "id": "CH15-L005",
+      "page": 292,
+      "topic": "CH15-T04",
+      "title": {
+        "bn": "সূক্ষ্মকোণী ত্রিভুজে সম্প্রসারিত রূপ",
+        "en": "The extended form for an acute triangle"
+      },
+      "statement": {
+        "bn": "সূক্ষ্মকোণী ত্রিভুজে এক বাহুর বর্গ অন্য দুই বাহুর বর্গের সমষ্টি থেকে একটি পদ বিয়োগ করে পাওয়া যায়।",
+        "en": "In an acute triangle the square of one side is the sum of the other two squares minus a correction term."
+      },
+      "expr": "AB² = AC² + BC² − 2 BC·CD",
+      "why": {
+        "bn": [
+          "শীর্ষবিন্দু থেকে ভূমির ওপর লম্ব টানলে দুইটি সমকোণী ত্রিভুজ তৈরি হয়।",
+          "প্রতিটিতে পিথাগোরাসের সূত্র প্রয়োগ করে পদের বিস্তার করা হয়।",
+          "দুই ফল মিলিয়ে যে পদটি থাকে তা −২ × ভূমি × লম্বপাদ দূরত্ব।"
+        ],
+        "en": [
+          "Dropping the perpendicular to the base creates two right triangles.",
+          "Applying Pythagoras in each and expanding gives the side squares plus cross terms.",
+          "Combining the two results leaves a correction of −2 × base × the foot distance."
+        ]
+      },
+      "condition": {
+        "bn": "ত্রিভুজটি সূক্ষ্মকোণী হতে হবে, অর্থাৎ লম্বপাদ ভূমির ভেতরে পড়বে।",
+        "en": "The triangle must be acute, so the foot of the perpendicular falls inside the base."
+      },
+      "example": {
+        "bn": "AC = ৫, BC = ৬, CD = ২ হলে AB² = ২৫ + ৩৬ − ২৪ = ৩৭।",
+        "en": "With AC = 5, BC = 6 and CD = 2, AB² = 25 + 36 − 24 = 37."
+      },
+      "pitfall": {
+        "bn": "সূক্ষ্ম ও স্থূলকোণের সূত্রে চিহ্ন গুলিয়ে ফেলা; সূক্ষ্মে বিয়োগ, স্থূলে যোগ।",
+        "en": "Mixing the signs: minus for acute, plus for obtuse."
+      }
+    },
+    {
+      "id": "CH15-L006",
+      "page": 292,
+      "topic": "CH15-T04",
+      "title": {
+        "bn": "স্থূলকোণী ত্রিভুজে সম্প্রসারিত রূপ",
+        "en": "The extended form for an obtuse triangle"
+      },
+      "statement": {
+        "bn": "স্থূলকোণী ত্রিভুজে এক বাহুর বর্গ অন্য দুই বাহুর বর্গের সমষ্টির সঙ্গে একটি পদ যোগ করে পাওয়া যায়।",
+        "en": "In an obtuse triangle the square of one side is the sum of the other two squares plus a correction term."
+      },
+      "expr": "AB² = AC² + BC² + 2 BC·CD",
+      "why": {
+        "bn": [
+          "স্থূলকোণে লম্বপাদ ভূমির বাইরে পড়ে, তাই ভূমি বর্ধিত করতে হয়।",
+          "বর্ধিত অংশ নিয়ে গঠিত সমকোণী ত্রিভুজে পিথাগোরাস প্রয়োগ করা হয়।",
+          "দুই ফল মিলিয়ে এবার +২ × ভূমি × বর্ধিত অংশ পাওয়া যায়।"
+        ],
+        "en": [
+          "In an obtuse triangle the foot of the perpendicular falls outside the base, so the base is extended.",
+          "Pythagoras is applied in the right triangle formed with the extension.",
+          "Combining the results now gives +2 × base × the extension."
+        ]
+      },
+      "condition": {
+        "bn": "ত্রিভুজে একটি স্থূলকোণ থাকতে হবে; সূক্ষ্মকোণী ত্রিভুজে এই রূপ খাটে না।",
+        "en": "The triangle must have an obtuse angle; the form fails for an acute triangle."
+      },
+      "example": {
+        "bn": "AC = ৪, BC = ৫, CD = ৩ হলে AB² = ১৬ + ২৫ + ৩০ = ৭১।",
+        "en": "With AC = 4, BC = 5 and CD = 3, AB² = 16 + 25 + 30 = 71."
+      },
+      "pitfall": {
+        "bn": "বর্ধিত অংশের দূরত্ব ঋণাত্মক ধরে চিহ্ন ভুল করা।",
+        "en": "Treating the extension as negative and flipping the sign."
+      }
+    },
+    {
+      "id": "CH15-L007",
+      "page": 292,
+      "topic": "CH15-T04",
+      "title": {
+        "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল",
+        "en": "Area of a trapezium"
+      },
+      "statement": {
+        "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল সমান্তরাল বাহু দুইটির গড়ের সঙ্গে উচ্চতার গুণফল।",
+        "en": "The area of a trapezium is the mean of the two parallel sides times the height."
+      },
+      "expr": "A = ½ (AB + CD) h",
+      "why": {
+        "bn": [
+          "একটি কর্ণ টানলে ট্রাপিজিয়াম দুইটি ত্রিভুজে ভাগ হয়, যাদের ভূমি AB ও CD এবং উচ্চতা একই।",
+          "ক্ষেত্রফল = ½ × AB × h + ½ × CD × h।",
+          "h কমন নিলে ½(AB + CD)h পাওয়া যায়।"
+        ],
+        "en": [
+          "One diagonal splits the trapezium into two triangles with bases AB and CD and the same height.",
+          "Their areas are ½ × AB × h and ½ × CD × h.",
+          "Factoring out h gives ½(AB + CD)h."
+        ]
+      },
+      "condition": {
+        "bn": "AB ও CD সমান্তরাল হতে হবে; উচ্চতা এই দুই বাহুর মধ্যবর্তী লম্ব দূরত্ব।",
+        "en": "AB and CD must be parallel, and the height is the perpendicular distance between them."
+      },
+      "example": {
+        "bn": "সমান্তরাল বাহু ৮ ও ৫ এবং উচ্চতা ৪ হলে ক্ষেত্রফল ২৬ বর্গ একক।",
+        "en": "Parallel sides 8 and 5 with height 4 give an area of 26 square units."
+      },
+      "pitfall": {
+        "bn": "তির্যক বাহুকে উচ্চতা ধরা; উচ্চতা দুই সমান্তরাল বাহুর মধ্যবর্তী লম্ব দূরত্ব।",
+        "en": "Using a slanted side as the height; it is the perpendicular gap between the parallels."
+      }
+    }
+  ]
+}

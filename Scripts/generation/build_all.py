@@ -37,6 +37,21 @@ def chapter_files():
     return sorted(glob.glob(os.path.join(ROOT, "Data", "chapters", "ch*.json")))
 
 
+def attach_laws(ch):
+    """Merge Data/laws/chNN.json into the chapter record.
+
+    The law layer is authored separately from the concept inventory because it
+    is derivation-level teaching material, not textbook wording.
+    """
+    path = os.path.join(ROOT, "Data", "laws", f"ch{ch['chapter']:02d}.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            ch["laws"] = json.load(fh)["laws"]
+    else:
+        ch.setdefault("laws", [])
+    return ch
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chapters", default="", help="comma separated chapter numbers")
@@ -51,6 +66,7 @@ def main():
         with open(path, encoding="utf-8") as fh:
             ch = json.load(fh)
         n = ch["chapter"]
+        attach_laws(ch)
         if wanted and n not in wanted:
             continue
         for lang in langs:
@@ -80,6 +96,7 @@ def main():
                                  c["kind"], c["page"],
                                  os.path.basename(out), idx, lang, "OK"])
             for kind, key, items in (("formula", "formulas", ch.get("formulas", [])),
+                                     ("law", "laws", ch.get("laws", [])),
                                      ("theorem", "theorems", ch.get("theorems", [])),
                                      ("example", "examples", ch.get("examples", []))):
                 for it in items:

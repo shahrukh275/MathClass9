@@ -2,3 +2,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Reference decks supplied for style comparison only; not project output.
+NCTB_Class9-10_Math_Ch4_Exponents_Logarithms_EN.pptx
+NCTB_Class9-10_Math_Ch4_Exponents_Logarithms (2).pptx

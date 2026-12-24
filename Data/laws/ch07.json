@@ -1,0 +1,77 @@
+{
+  "chapter": 7,
+  "laws": [
+    {
+      "id": "CH07-L001",
+      "page": 148,
+      "topic": "CH07-T03",
+      "title": {"bn": "ত্রিভুজ অসমতা", "en": "Triangle inequality"},
+      "statement": {"bn": "ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বড় এবং তাদের অন্তর তৃতীয় বাহু অপেক্ষা ছোট।", "en": "In a triangle the sum of any two sides exceeds the third side, and their difference is less than the third side."},
+      "expr": "|b − c| < a < b + c",
+      "why": {"bn": ["দুই বাহুর প্রান্তবিন্দু দুইটি জোড়া দিলে সরলপথই সবচেয়ে ছোট দূরত্ব।", "তাই ভাঙা পথ b + c সরল পথ a অপেক্ষা বড়: a < b + c।", "একই যুক্তিতে b < a + c এবং c < a + b; এগুলো থেকে |b − c| < a পাওয়া যায়।", "শর্ত ভাঙলে তিন বাহু মিলে ত্রিভুজই তৈরি হয় না, কেবল ভাঙা রেখা হয়।"], "en": ["Joining the two endpoints by a straight path always gives the shortest distance.", "So the broken path b + c is longer than the straight side a: a < b + c.", "The same argument gives b < a + c and c < a + b, and these yield |b − c| < a.", "If the condition fails the three segments do not close into a triangle at all."]},
+      "condition": {"bn": "তিনটি দৈর্ঘ্য ত্রিভুজের বাহু হবে কেবল যদি বড় বাহুটি বাকি দুইটির সমষ্টি অপেক্ষা ছোট হয়।", "en": "Three lengths form a triangle only when the largest is smaller than the sum of the other two."},
+      "example": {"bn": "৩, ৪, ৫ ত্রিভুজ গঠন করে; ২, ৩, ৬ করে না, কারণ ২ + ৩ < ৬।", "en": "3, 4, 5 form a triangle; 2, 3, 6 do not, because 2 + 3 < 6."},
+      "pitfall": {"bn": "কেবল বড় বাহুর শর্ত দেখে ছোট বাহুর অন্তরের শর্ত বাদ দেওয়া।", "en": "Checking only the sum condition and ignoring the difference condition."}
+    },
+    {
+      "id": "CH07-L002",
+      "page": 140,
+      "topic": "CH07-T01",
+      "title": {"bn": "পরিসীমা থেকে বাহু নির্ণয়ের যুক্তি", "en": "Building a triangle from its perimeter"},
+      "statement": {"bn": "দুই কোণ ও পরিসীমা দেওয়া থাকলে ভূমির ওপর দুই কোণ বসিয়ে ত্রিভুজ আঁকা যায়; কারণ পরিসীমা তিন বাহুর সমষ্টি।", "en": "Given two angles and the perimeter, the triangle is drawn by placing the two base angles on the base, because the perimeter is the sum of the three sides."},
+      "expr": "AB + BC + CA = p",
+      "why": {"bn": ["কোণ দুইটি জানা থাকলে ত্রিভুজের আকার নির্ধারিত, কেবল আকার-অনুপাত অজানা।", "ভূমির দুই প্রান্তে দেওয়া দুই কোণ আঁকলে দুই বাহুর দিক নির্দিষ্ট হয়ে যায়।", "পরিসীমা p থেকে ভূমি বাদ দিলে বাকি দুই বাহুর সমষ্টি পাওয়া যায়, যা দিয়ে ছেদবিন্দু পাওয়া যায়।"], "en": ["Two given angles fix the shape of the triangle; only its scale is unknown.", "Drawing the two given angles at the ends of the base fixes the directions of two sides.", "Subtracting the base from the perimeter p gives the sum of the other two sides, which locates the third vertex."]},
+      "condition": {"bn": "দুই কোণের সমষ্টি ১৮০° অপেক্ষা কম হতে হবে; পরিসীমা ধনাত্মক।", "en": "The two angles must add to less than 180°, and the perimeter must be positive."},
+      "example": {"bn": "∠B = ৬০°, ∠C = ৪৫° এবং পরিসীমা ১১ সে.মি. হলে ভূমি বাদ দিয়ে বাকি দুই বাহুর সমষ্টি পাওয়া যায়।", "en": "With ∠B = 60°, ∠C = 45° and perimeter 11 cm, subtracting the base leaves the sum of the other two sides."},
+      "pitfall": {"bn": "তিন বাহুর সমষ্টিকে এক বাহুর মান ধরে নেওয়া।", "en": "Treating the perimeter as if it were the length of one side."}
+    },
+    {
+      "id": "CH07-L003",
+      "page": 138,
+      "topic": "CH07-T01",
+      "title": {"bn": "দুই বাহুর সমষ্টি থেকে ত্রিভুজ", "en": "Triangle from the sum of two sides"},
+      "statement": {"bn": "ভূমি, ভূমি-সংলগ্ন একটি কোণ ও অন্য দুই বাহুর সমষ্টি দেওয়া থাকলে সমষ্টিকে এক বাহু ধরে ত্রিভুজ আঁকা যায়।", "en": "Given the base, one base angle and the sum of the other two sides, the triangle is built by treating that sum as a single side."},
+      "expr": "AB + AC = s  (s জানা)",
+      "why": {"bn": ["AB + AC = s ধরলে A-কে এমন বিন্দু ধরা যায় যেখানে সেই সমষ্টি এক রেখাংশে বসে।", "ঐ বিন্দু ও B যোগ করলে যে ত্রিভুজ হয় তার দুই বাহুর অন্তর জানা যায়।", "লম্ব সমদ্বিখণ্ডক আঁকলে সমষ্টির ওপর এমন বিন্দু পাওয়া যায় যার দুই অংশ সমান, সেই বিন্দুই A।"], "en": ["Treating AB + AC as one segment places A at the end of a single ray of length s.", "Joining that end to B gives a triangle whose side difference is known.", "The perpendicular bisector of the segment produces the point with equal parts, and that point is A."]},
+      "condition": {"bn": "সমষ্টি s বড় বাহুর চেয়ে বড় হতে হবে, নাহলে ত্রিভুজ গঠিত হবে না।", "en": "The sum s must exceed the base, otherwise no triangle can close."},
+      "example": {"bn": "ভূমি ৫ সে.মি., ∠B = ৭০° এবং AB + AC = ৯ সে.মি. হলে A পাওয়া যায়।", "en": "Base 5 cm, ∠B = 70° and AB + AC = 9 cm determine A by this construction."},
+      "pitfall": {"bn": "সমষ্টির দুই অংশ সমান না ধরে ইচ্ছেমতো বিন্দু নেওয়া।", "en": "Picking an arbitrary point on the sum instead of using the perpendicular bisector."}
+    },
+    {
+      "id": "CH07-L004",
+      "page": 139,
+      "topic": "CH07-T01",
+      "title": {"bn": "দুই বাহুর অন্তর থেকে ত্রিভুজ", "en": "Triangle from the difference of two sides"},
+      "statement": {"bn": "ভূমি, ভূমি-সংলগ্ন কোণ ও অন্য দুই বাহুর অন্তর দেওয়া থাকলে অন্তরকে এক বাহু ধরে ত্রিভুজ আঁকা যায়।", "en": "Given the base, one base angle and the difference of the other two sides, the triangle is built by treating the difference as a single side."},
+      "expr": "AB − AC = d  (d জানা)",
+      "why": {"bn": ["AB − AC = d মানে AB = AC + d, অর্থাৎ বড় বাহুটি ছোটটির চেয়ে d বেশি।", "দেওয়া কোণের বাহুতে d দূরত্বে একটি বিন্দু নিলে সেটি বড় বাহুর অংশ নির্দেশ করে।", "লম্ব সমদ্বিখণ্ডক আঁকলে যে বিন্দু দুই প্রান্ত থেকে সমদূরত্বে থাকে, সেটিই তৃতীয় শীর্ষবিন্দু।"], "en": ["AB − AC = d means AB = AC + d, so the longer side exceeds the shorter by d.", "Marking a point at distance d along the given angle's arm represents that excess.", "The perpendicular bisector locates the point equidistant from both ends, which is the third vertex."]},
+      "condition": {"bn": "অন্তর d ভূমির চেয়ে ছোট হতে হবে; নাহলে ত্রিভুজ পাওয়া যাবে না।", "en": "The difference d must be smaller than the base, else no triangle is possible."},
+      "example": {"bn": "ভূমি ৬ সে.মি., ∠C = ৫০° এবং AB − AC = ২ সে.মি. হলে অঙ্কনটি সম্পন্ন হয়।", "en": "Base 6 cm, ∠C = 50° and AB − AC = 2 cm complete the construction."},
+      "pitfall": {"bn": "অন্তরকে সমষ্টি ধরে ফেলা — দুই ক্ষেত্রে কোণকে বিপরীত দিকে নিতে হয়।", "en": "Confusing the difference with the sum; the auxiliary point is placed on the opposite side."}
+    },
+    {
+      "id": "CH07-L005",
+      "page": 142,
+      "topic": "CH07-T02",
+      "title": {"bn": "পরিসীমা থেকে বর্গের বাহু", "en": "Side of a square from its perimeter"},
+      "statement": {"bn": "বর্গের চারটি বাহু সমান, তাই পরিসীমাকে ৪ দিয়ে ভাগ করলে বাহুর দৈর্ঘ্য পাওয়া যায়।", "en": "All four sides of a square are equal, so dividing the perimeter by 4 gives the side."},
+      "expr": "বাহু = পরিসীমা/৪ ;   পরিসীমা = ৪ × বাহু",
+      "why": {"bn": ["বর্গের প্রতিটি বাহুর দৈর্ঘ্য একই, ধরি a।", "পরিসীমা = a + a + a + a = ৪a।", "তাই পরিসীমা জানা থাকলে a = পরিসীমা/৪।"], "en": ["Every side of a square has the same length a.", "The perimeter is a + a + a + a = 4a.", "So a known perimeter gives a = perimeter/4."]},
+      "condition": {"bn": "আকৃতিটি বর্গ হতে হবে; আয়তক্ষেত্রে দুই জোড়া বাহু আলাদা।", "en": "The figure must be a square; in a rectangle the two pairs differ."},
+      "example": {"bn": "পরিসীমা ২০ সে.মি. হলে বাহু ৫ সে.মি.।", "en": "A perimeter of 20 cm gives a side of 5 cm."},
+      "pitfall": {"bn": "আয়তক্ষেত্রের পরিসীমাকে ৪ দিয়ে ভাগ করা।", "en": "Dividing a rectangle's perimeter by 4 as though it were a square."}
+    },
+    {
+      "id": "CH07-L006",
+      "page": 149,
+      "topic": "CH07-T02",
+      "title": {"bn": "এক বাহু ও এক কোণ থেকে রম্বস", "en": "Rhombus from one side and one angle"},
+      "statement": {"bn": "রম্বসের চারটি বাহু সমান, তাই একটি বাহু ও একটি কোণ জানা থাকলে পুরো রম্বস আঁকা যায়।", "en": "A rhombus has four equal sides, so one side and one angle determine the whole figure."},
+      "expr": "বাহু = পরিসীমা/৪ ;   সন্নিহিত কোণদ্বয়ের সমষ্টি = ১৮০°",
+      "why": {"bn": ["এক বাহুর দৈর্ঘ্য জানা থাকলে বাকি তিন বাহুও একই দৈর্ঘ্যের।", "সন্নিহিত কোণ দুইটির সমষ্টি ১৮০°, তাই একটি কোণ জানলেই অন্যটি পাওয়া যায়।", "এই তথ্যগুলো দিয়ে ধাপে ধাপে চারটি শীর্ষবিন্দু স্থাপন করা যায়।"], "en": ["Knowing one side fixes the other three sides at the same length.", "Adjacent angles of a rhombus add to 180°, so one angle gives the other.", "With those facts the four vertices can be placed step by step."]},
+      "condition": {"bn": "দেওয়া কোণ ০° ও ১৮০°-এর মধ্যে; বাহুর দৈর্ঘ্য ধনাত্মক।", "en": "The given angle lies between 0° and 180°, and the side is positive."},
+      "example": {"bn": "বাহু ৪ সে.মি. ও একটি কোণ ৬০° হলে সন্নিহিত কোণ ১২০°।", "en": "With a side of 4 cm and one angle 60°, the adjacent angle is 120°."},
+      "pitfall": {"bn": "রম্বসের কর্ণ দুইটিকে সমান ধরে নেওয়া — কেবল বর্গে সেটি সত্য।", "en": "Assuming the diagonals of a rhombus are equal; that is true only for a square."}
+    }
+  ]
+}

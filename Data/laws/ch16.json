@@ -1,0 +1,423 @@
+{
+  "chapter": 16,
+  "laws": [
+    {
+      "id": "CH16-L001",
+      "page": 295,
+      "topic": "CH16-T02",
+      "title": {
+        "bn": "দুই বাহু ও অন্তর্ভুক্ত কোণ থেকে ক্ষেত্রফল",
+        "en": "Area from two sides and the included angle"
+      },
+      "statement": {
+        "bn": "ত্রিভুজের দুই বাহু ও তাদের অন্তর্ভুক্ত কোণ জানা থাকলে উচ্চতা না মেপেই ক্ষেত্রফল বের করা যায়।",
+        "en": "With two sides and the angle between them the area follows without measuring the height."
+      },
+      "expr": "A = ½ ab sinC = ½ bc sinA = ½ ca sinB",
+      "why": {
+        "bn": [
+          "উচ্চতা h = a sinC, কারণ সমকোণী ত্রিভুজে sinC = h/a।",
+          "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা = ½ × b × a sinC।",
+          "তাই ½ab sinC; অন্য কোণ ধরলেও একই যুক্তি খাটে।"
+        ],
+        "en": [
+          "The height is h = a sinC, since sinC = h/a in the right triangle formed.",
+          "Area = ½ × base × height = ½ × b × a sinC.",
+          "So the area is ½ab sinC, and the same argument works for either other angle."
+        ]
+      },
+      "condition": {
+        "bn": "কোণটি অবশ্যই দুই বাহুর অন্তর্ভুক্ত কোণ হতে হবে; sinC ≤ ১ বলে ক্ষেত্রফল কখনো ঋণাত্মক হয় না।",
+        "en": "The angle must lie between the two given sides; since sinC ≤ 1 the area stays non-negative."
+      },
+      "example": {
+        "bn": "a = ৬, b = ৮, C = ৩০° হলে ক্ষেত্রফল = ½ × ৬ × ৮ × ½ = ১২।",
+        "en": "With a = 6, b = 8 and C = 30° the area is ½ × 6 × 8 × ½ = 12."
+      },
+      "pitfall": {
+        "bn": "অন্তর্ভুক্ত নয় এমন কোণ বসানো — সূত্রটি তখন আর খাটে না।",
+        "en": "Using an angle that is not included between the two sides."
+      }
+    },
+    {
+      "id": "CH16-L002",
+      "page": 296,
+      "topic": "CH16-T02",
+      "title": {
+        "bn": "হেরনের সূত্র",
+        "en": "Heron's formula"
+      },
+      "statement": {
+        "bn": "তিনটি বাহুর দৈর্ঘ্য জানা থাকলে উচ্চতা বা কোণ না জেনেও ত্রিভুজের ক্ষেত্রফল নির্ণয় করা যায়।",
+        "en": "With all three sides known the area can be found without any height or angle."
+      },
+      "expr": "A = √{s(s − a)(s − b)(s − c)} ,   s = (a + b + c)/2",
+      "why": {
+        "bn": [
+          "s হলো অর্ধপরিসীমা, অর্থাৎ তিন বাহুর সমষ্টির অর্ধেক।",
+          "s − a, s − b, s − c প্রতিটি বাহুর সঙ্গে অর্ধপরিসীমার পার্থক্য।",
+          "এই চারটি রাশির গুণফলের বর্গমূলই ক্ষেত্রফল — কোসাইন সূত্র থেকে এটি প্রতিপাদিত হয়।"
+        ],
+        "en": [
+          "s is the semi-perimeter, half the sum of the three sides.",
+          "s − a, s − b, s − c are its differences from each side.",
+          "The square root of their product is the area; the result is derived from the cosine rule."
+        ]
+      },
+      "condition": {
+        "bn": "তিন বাহু ত্রিভুজ অসমতা মানতে হবে, নাহলে ভেতরের রাশি ঋণাত্মক হয়ে যায়।",
+        "en": "The sides must satisfy the triangle inequality, otherwise the radicand turns negative."
+      },
+      "example": {
+        "bn": "বাহু ৩, ৪, ৫ হলে s = ৬ এবং ক্ষেত্রফল = √(৬ × ৩ × ২ × ১) = ৬।",
+        "en": "Sides 3, 4, 5 give s = 6 and area √(6 × 3 × 2 × 1) = 6."
+      },
+      "pitfall": {
+        "bn": "s-এর জায়গায় পরিসীমা বসানো; s সর্বদা অর্ধপরিসীমা।",
+        "en": "Using the full perimeter instead of the semi-perimeter."
+      }
+    },
+    {
+      "id": "CH16-L003",
+      "page": 296,
+      "topic": "CH16-T02",
+      "title": {
+        "bn": "সমবাহু ত্রিভুজের উচ্চতা ও ক্ষেত্রফল",
+        "en": "Height and area of an equilateral triangle"
+      },
+      "statement": {
+        "bn": "সমবাহু ত্রিভুজের উচ্চতা বাহুর √৩/২ গুণ এবং ক্ষেত্রফল বাহুর বর্গের √৩/৪ গুণ।",
+        "en": "In an equilateral triangle the height is √3/2 of the side and the area is √3/4 of the square of the side."
+      },
+      "expr": "h = (√3/2)a ;   A = (√3/4)a²",
+      "why": {
+        "bn": [
+          "উচ্চতা শীর্ষবিন্দু থেকে ভূমিকে সমদ্বিখণ্ডিত করে, তাই ভূমির অর্ধেক a/২।",
+          "পিথাগোরাসে h² = a² − (a/২)² = ৩a²/৪, তাই h = (√৩/২)a।",
+          "ক্ষেত্রফল = ½ × a × h = (√৩/৪)a²।"
+        ],
+        "en": [
+          "The height bisects the base, so half the base is a/2.",
+          "By Pythagoras h² = a² − (a/2)² = 3a²/4, so h = (√3/2)a.",
+          "Area = ½ × a × h = (√3/4)a²."
+        ]
+      },
+      "condition": {
+        "bn": "তিনটি বাহুই সমান হতে হবে; সমদ্বিবাহু ত্রিভুজে এই সূত্র খাটে না।",
+        "en": "All three sides must be equal; an isosceles triangle needs its own formula."
+      },
+      "example": {
+        "bn": "বাহু ৪ হলে ক্ষেত্রফল = ৪√৩ বর্গ একক।",
+        "en": "A side of 4 gives an area of 4√3 square units."
+      },
+      "pitfall": {
+        "bn": "উচ্চতাকে বাহুর সমান ধরা বা √৩ দিয়ে ভাগ-গুণ উল্টে ফেলা।",
+        "en": "Taking the height equal to the side, or inverting the √3 factor."
+      }
+    },
+    {
+      "id": "CH16-L004",
+      "page": 301,
+      "topic": "CH16-T03",
+      "title": {
+        "bn": "আয়তের কর্ণ ও পরিসীমা",
+        "en": "Diagonal and perimeter of a rectangle"
+      },
+      "statement": {
+        "bn": "আয়তের কর্ণ দুই বাহুর ওপর পিথাগোরাসের সূত্রে পাওয়া যায়, আর পরিসীমা দুই বাহুর সমষ্টির দ্বিগুণ।",
+        "en": "The diagonal of a rectangle comes from Pythagoras on its two sides, and the perimeter is twice their sum."
+      },
+      "expr": "d = √(a² + b²) ;   P = 2(a + b)",
+      "why": {
+        "bn": [
+          "আয়তের একটি কর্ণ দুই বাহুর সঙ্গে সমকোণী ত্রিভুজ গঠন করে।",
+          "পিথাগোরাসে কর্ণ² = a² + b²।",
+          "পরিসীমায় দুই জোড়া সমান বাহু যোগ হয়, তাই ২(a + b)।"
+        ],
+        "en": [
+          "A diagonal forms a right triangle with two sides of the rectangle.",
+          "Pythagoras gives diagonal² = a² + b².",
+          "The perimeter has two pairs of equal sides, so it is 2(a + b)."
+        ]
+      },
+      "condition": {
+        "bn": "আয়তের কোণগুলো সমকোণ; বাহুর একক একই হতে হবে।",
+        "en": "The corners are right angles and the sides share one unit."
+      },
+      "example": {
+        "bn": "বাহু ৩ ও ৪ হলে কর্ণ ৫ এবং পরিসীমা ১৪।",
+        "en": "Sides 3 and 4 give a diagonal of 5 and a perimeter of 14."
+      },
+      "pitfall": {
+        "bn": "কর্ণকে দুই বাহুর যোগফল ভাবা; কর্ণ সর্বদা ছোট।",
+        "en": "The diagonal is shorter than the sum of the sides, not equal to it."
+      }
+    },
+    {
+      "id": "CH16-L005",
+      "page": 302,
+      "topic": "CH16-T03",
+      "title": {
+        "bn": "সামান্তরিক ও রম্বসের ক্ষেত্রফল",
+        "en": "Area of a parallelogram and a rhombus"
+      },
+      "statement": {
+        "bn": "সামান্তরিকের ক্ষেত্রফল ভূমি ও উচ্চতার গুণফল, আর রম্বসের ক্ষেত্রফল কর্ণ দুইটির গুণফলের অর্ধেক।",
+        "en": "A parallelogram has area base × height, and a rhombus half the product of its diagonals."
+      },
+      "expr": "parallelogram A = bh ;   rhombus A = ½ d₁d₂",
+      "why": {
+        "bn": [
+          "সামান্তরিককে কেটে সাজালে একই ভূমি ও উচ্চতার আয়ত পাওয়া যায়, তাই ক্ষেত্রফল bh।",
+          "রম্বসের কর্ণ দুইটি পরস্পরকে সমকোণে সমদ্বিখণ্ডিত করে, ফলে চারটি সমকোণী ত্রিভুজ হয়।",
+          "চারটি ত্রিভুজের যোগফল = ৪ × ½ × (d₁/২)(d₂/২) = ½ d₁d₂।"
+        ],
+        "en": [
+          "Cutting and rearranging a parallelogram gives a rectangle of the same base and height, so the area is bh.",
+          "The diagonals of a rhombus bisect each other at right angles, making four right triangles.",
+          "Their total is 4 × ½ × (d₁/2)(d₂/2) = ½ d₁d₂."
+        ]
+      },
+      "condition": {
+        "bn": "সামান্তরিকে উচ্চতা ভূমির লম্ব; রম্বসের ক্ষেত্রে কর্ণ দুইটি জানা থাকতে হবে।",
+        "en": "The height is perpendicular to the base; the rhombus formula needs both diagonals."
+      },
+      "example": {
+        "bn": "রম্বসের কর্ণ ৬ ও ৮ হলে ক্ষেত্রফল ২৪ বর্গ একক।",
+        "en": "Diagonals 6 and 8 give a rhombus area of 24 square units."
+      },
+      "pitfall": {
+        "bn": "রম্বসের ক্ষেত্রে বাহুর বর্গ ব্যবহার করা; সেখানে কর্ণ দিয়ে হিসাব করতে হয়।",
+        "en": "Using side² for a rhombus when the diagonals are what the formula needs."
+      }
+    },
+    {
+      "id": "CH16-L006",
+      "page": 303,
+      "topic": "CH16-T03",
+      "title": {
+        "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল",
+        "en": "Area of a trapezium"
+      },
+      "statement": {
+        "bn": "ট্রাপিজিয়ামের ক্ষেত্রফল সমান্তরাল বাহু দুইটির গড়ের সঙ্গে উচ্চতার গুণফল।",
+        "en": "The area of a trapezium is the average of the parallel sides times the height."
+      },
+      "expr": "A = h(a + b)/2",
+      "why": {
+        "bn": [
+          "একটি কর্ণ দিয়ে ট্রাপিজিয়ামকে দুইটি ত্রিভুজে ভাগ করা হয়, উচ্চতা দুইটিরই h।",
+          "ক্ষেত্রফল = ½ah + ½bh।",
+          "h কমন নিলে h(a + b)/২।"
+        ],
+        "en": [
+          "A diagonal splits the trapezium into two triangles of the same height h.",
+          "Their areas are ½ah and ½bh.",
+          "Factoring h gives h(a + b)/2."
+        ]
+      },
+      "condition": {
+        "bn": "a ও b সমান্তরাল বাহু এবং h তাদের মধ্যবর্তী লম্ব দূরত্ব।",
+        "en": "a and b are the parallel sides and h the perpendicular distance between them."
+      },
+      "example": {
+        "bn": "a = ১০, b = ৬, h = ৫ হলে ক্ষেত্রফল ৪০ বর্গ একক।",
+        "en": "With a = 10, b = 6 and h = 5 the area is 40 square units."
+      },
+      "pitfall": {
+        "bn": "অসমান্তরাল বাহুকে সূত্রে বসানো।",
+        "en": "Putting a non-parallel side into the formula."
+      }
+    },
+    {
+      "id": "CH16-L007",
+      "page": 308,
+      "topic": "CH16-T04",
+      "title": {
+        "bn": "সুষম বহুভুজের ক্ষেত্রফল",
+        "en": "Area of a regular polygon"
+      },
+      "statement": {
+        "bn": "সুষম বহুভুজকে কেন্দ্র থেকে ভাগ করলে সমান সমদ্বিবাহু ত্রিভুজ পাওয়া যায়, তাই ক্ষেত্রফল বাহু ও বহুভুজের সংখ্যা দিয়ে লেখা যায়।",
+        "en": "Splitting a regular polygon from its centre gives equal isosceles triangles, so the area is written through the side and the number of sides."
+      },
+      "expr": "A = (na²/4)cot(180°/n)",
+      "why": {
+        "bn": [
+          "কেন্দ্রে প্রতিটি ত্রিভুজের কোণ ৩৬০°/n, তাই অর্ধকোণ ১৮০°/n।",
+          "অপোটেম = (a/২)cot(১৮০°/n), যা ত্রিভুজের উচ্চতা।",
+          "nটি ত্রিভুজের যোগফল = n × ½ × a × অপোটেম = (na²/৪)cot(১৮০°/n)।"
+        ],
+        "en": [
+          "Each triangle at the centre has angle 360°/n, so its half-angle is 180°/n.",
+          "The apothem is (a/2)cot(180°/n), the height of one triangle.",
+          "Summing n triangles gives n × ½ × a × apothem = (na²/4)cot(180°/n)."
+        ]
+      },
+      "condition": {
+        "bn": "বহুভুজের সব বাহু ও সব কোণ সমান হতে হবে; n ≥ ৩।",
+        "en": "All sides and angles must be equal, with n ≥ 3."
+      },
+      "example": {
+        "bn": "সুষম ষড়ভুজে n = ৬, বাহু a হলে ক্ষেত্রফল = (৩√৩/২)a²।",
+        "en": "For a regular hexagon with side a the area is (3√3/2)a²."
+      },
+      "pitfall": {
+        "bn": "কোণ ডিগ্রিতে বসিয়ে ক্যালকুলেটরের রেডিয়ান মোডে হিসাব করা।",
+        "en": "Computing with the calculator in radian mode while the angle is in degrees."
+      }
+    },
+    {
+      "id": "CH16-L008",
+      "page": 312,
+      "topic": "CH16-T05",
+      "title": {
+        "bn": "বৃত্তচাপের দৈর্ঘ্য",
+        "en": "Length of an arc"
+      },
+      "statement": {
+        "bn": "বৃত্তচাপের দৈর্ঘ্য পরিধির সেই অংশ, যা কেন্দ্রস্থ কোণের অনুপাতে নির্ধারিত হয়।",
+        "en": "An arc is that fraction of the circumference given by the ratio of its central angle to 360°."
+      },
+      "expr": "C = 2πr ;   arc s = πrθ/180",
+      "why": {
+        "bn": [
+          "সম্পূর্ণ বৃত্তের পরিধি ২πr এবং কেন্দ্রে কোণ ৩৬০°।",
+          "θ কোণের চাপ = (θ/৩৬০°) × ২πr।",
+          "সরল করলে s = πrθ/১৮০।"
+        ],
+        "en": [
+          "The full circumference is 2πr and the full central angle 360°.",
+          "The arc for angle θ is (θ/360°) × 2πr.",
+          "Simplifying gives s = πrθ/180."
+        ]
+      },
+      "condition": {
+        "bn": "θ ডিগ্রিতে মাপা হতে হবে; রেডিয়ানে দিলে s = rθ।",
+        "en": "θ must be in degrees; in radians the formula is s = rθ."
+      },
+      "example": {
+        "bn": "r = ৭ সে.মি., θ = ৯০° হলে চাপ = (২২/৭ × ৭ × ৯০)/১৮০ = ১১ সে.মি.।",
+        "en": "With r = 7 cm and θ = 90° the arc is (22/7 × 7 × 90)/180 = 11 cm."
+      },
+      "pitfall": {
+        "bn": "θ-কে ডিগ্রি ধরে ২πr-এর সঙ্গে সরাসরি গুণ করা।",
+        "en": "Multiplying 2πr by θ without converting the degree ratio."
+      }
+    },
+    {
+      "id": "CH16-L009",
+      "page": 313,
+      "topic": "CH16-T05",
+      "title": {
+        "bn": "বৃত্তকলা ও বৃত্তাংশের ক্ষেত্রফল",
+        "en": "Area of a sector and a segment"
+      },
+      "statement": {
+        "bn": "বৃত্তকলার ক্ষেত্রফল বৃত্তের ক্ষেত্রফলের কোণ-অনুপাত, আর বৃত্তাংশের ক্ষেত্রফল বৃত্তকলা থেকে ত্রিভুজক্ষেত্র বাদ দিলে পাওয়া যায়।",
+        "en": "A sector takes the same fraction of the circle as its angle, and a segment is the sector minus the triangle."
+      },
+      "expr": "sector A = (θ/360°)πr² ;   segment A = sector A − triangle A",
+      "why": {
+        "bn": [
+          "সম্পূর্ণ বৃত্তের ক্ষেত্রফল πr², কেন্দ্রে কোণ ৩৬০°।",
+          "θ কোণের বৃত্তকলা = (θ/৩৬০°)πr²।",
+          "বৃত্তকলা থেকে জ্যা ও দুই ব্যাসার্ধের ত্রিভুজ বাদ দিলে বৃত্তাংশ থাকে।"
+        ],
+        "en": [
+          "The whole circle has area πr² for a central angle of 360°.",
+          "A sector of angle θ has area (θ/360°)πr².",
+          "Subtracting the triangle formed by the chord and two radii leaves the segment."
+        ]
+      },
+      "condition": {
+        "bn": "θ ডিগ্রিতে; বৃত্তাংশের ক্ষেত্রে ত্রিভুজক্ষেত্রের ক্ষেত্রফল সঠিকভাবে বাদ দিতে হবে।",
+        "en": "θ in degrees; the triangle's area must be subtracted correctly for a segment."
+      },
+      "example": {
+        "bn": "r = ১৪ সে.মি., θ = ৯০° হলে বৃত্তকলা = (১/৪) × (২২/৭) × ১৯৬ = ১৫৪ বর্গ সে.মি.।",
+        "en": "With r = 14 cm and θ = 90° the sector is (1/4) × (22/7) × 196 = 154 cm²."
+      },
+      "pitfall": {
+        "bn": "বৃত্তাংশ ও বৃত্তকলাকে এক ভাবা; বৃত্তাংশ ছোট।",
+        "en": "Treating a segment and a sector as the same; the segment is smaller."
+      }
+    },
+    {
+      "id": "CH16-L010",
+      "page": 319,
+      "topic": "CH16-T06",
+      "title": {
+        "bn": "আয়তঘনকের কর্ণ, পৃষ্ঠতল ও আয়তন",
+        "en": "Diagonal, surface and volume of a cuboid"
+      },
+      "statement": {
+        "bn": "আয়তঘনকের কর্ণ তিন বাহুর বর্গের সমষ্টির বর্গমূল, পৃষ্ঠতল ছয়টি আয়তের সমষ্টি এবং আয়তন তিন বাহুর গুণফল।",
+        "en": "The diagonal of a cuboid is the square root of the sum of the three squared edges, its surface is six rectangles, and its volume the product of the edges."
+      },
+      "expr": "d = √(a² + b² + c²) ;   S = 2(ab + bc + ca) ;   V = abc",
+      "why": {
+        "bn": [
+          "ভূমির কর্ণ √(a² + b²), যা দিয়ে উচ্চতা c-এর সঙ্গে আরেকটি সমকোণী ত্রিভুজ হয়।",
+          "পিথাগোরাসে কর্ণ² = a² + b² + c²।",
+          "ছয়টি তল জোড়ায় সমান, তাই পৃষ্ঠতল ২(ab + bc + ca); আয়তন ভূমির ক্ষেত্রফল × উচ্চতা = abc।"
+        ],
+        "en": [
+          "The base diagonal is √(a² + b²), which forms another right triangle with the height c.",
+          "Pythagoras gives diagonal² = a² + b² + c².",
+          "The six faces come in three equal pairs, so the surface is 2(ab + bc + ca); the volume is base area × height = abc."
+        ]
+      },
+      "condition": {
+        "bn": "তিন বাহুর একক একই হতে হবে; আয়তন ঘন এককে, পৃষ্ঠতল বর্গ এককে।",
+        "en": "All edges share one unit; volume is in cubic units and surface in square units."
+      },
+      "example": {
+        "bn": "a = ৩, b = ৪, c = ১২ হলে কর্ণ ১৩, আয়তন ১৪৪ ঘন একক।",
+        "en": "With a = 3, b = 4 and c = 12 the diagonal is 13 and the volume 144 cubic units."
+      },
+      "pitfall": {
+        "bn": "পৃষ্ঠতলে শুধু তিনটি তল গুনে অর্ধেক উত্তর লেখা।",
+        "en": "Counting only three faces and halving the surface area."
+      }
+    },
+    {
+      "id": "CH16-L011",
+      "page": 320,
+      "topic": "CH16-T06",
+      "title": {
+        "bn": "সিলিন্ডারের বক্রতল, পৃষ্ঠতল ও আয়তন",
+        "en": "Curved surface, surface and volume of a cylinder"
+      },
+      "statement": {
+        "bn": "সিলিন্ডারের বক্রতল খুলে দেখলে একটি আয়ত পাওয়া যায়, তাই তার ক্ষেত্রফল ২πrh এবং আয়তন ভূমির ক্ষেত্রফল × উচ্চতা।",
+        "en": "Unrolling a cylinder gives a rectangle, so the curved surface is 2πrh and the volume is base area × height."
+      },
+      "expr": "curved S = 2πrh ;   total S = 2πr(r + h) ;   V = πr²h",
+      "why": {
+        "bn": [
+          "বক্রতল খুললে প্রস্থ পরিধি ২πr এবং উচ্চতা h — তাই ক্ষেত্রফল ২πrh।",
+          "সম্পূর্ণ পৃষ্ঠতলে দুইটি বৃত্তাকার ভূমিও যোগ হয়: ২πrh + ২πr²।",
+          "আয়তন = ভূমির ক্ষেত্রফল πr² × উচ্চতা h।"
+        ],
+        "en": [
+          "Unrolling the curved surface gives a rectangle of width 2πr and height h, so its area is 2πrh.",
+          "The total surface adds the two circular ends: 2πrh + 2πr².",
+          "Volume = base area πr² × height h."
+        ]
+      },
+      "condition": {
+        "bn": "সিলিন্ডার লম্ব বৃত্তাকার হতে হবে; r ও h একই এককে।",
+        "en": "The cylinder must be right circular, with r and h in the same unit."
+      },
+      "example": {
+        "bn": "r = ৭ সে.মি., h = ১০ সে.মি. হলে আয়তন = (২২/৭) × ৪৯ × ১০ = ১৫৪০ ঘন সে.মি.।",
+        "en": "With r = 7 cm and h = 10 cm the volume is (22/7) × 49 × 10 = 1540 cm³."
+      },
+      "pitfall": {
+        "bn": "বক্রতল ও সম্পূর্ণ পৃষ্ঠতল গুলিয়ে ফেলা; সম্পূর্ণে ভূমি দুইটিও থাকে।",
+        "en": "Confusing the curved surface with the total surface, which includes both ends."
+      }
+    }
+  ]
+}

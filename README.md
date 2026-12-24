@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 2,100 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
+records 17 chapters, 34 decks and 2,378 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
 16 and 17 have complete page coverage; the other eight chapters are partial.
 
 Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
@@ -22,6 +22,18 @@ confirmed as the official SSC 2027 edition.
 | 03 বীজগাণিতিক রাশি / Algebraic Expressions | [Chapter-03-Bangla.pptx](PPTX/Bangla/Chapter-03-Bangla.pptx) | [Chapter-03-English.pptx](PPTX/English/Chapter-03-English.pptx) |
 | 04 সূচক ও লগারিদম / Exponents and Logarithms | [Chapter-04-Bangla.pptx](PPTX/Bangla/Chapter-04-Bangla.pptx) | [Chapter-04-English.pptx](PPTX/English/Chapter-04-English.pptx) |
 | 05 এক চলকবিশিষ্ট সমীকরণ / Equations in One Variable | [Chapter-05-Bangla.pptx](PPTX/Bangla/Chapter-05-Bangla.pptx) | [Chapter-05-English.pptx](PPTX/English/Chapter-05-English.pptx) |
+| 06 রেখা, কোণ ও ত্রিভুজ / Lines, Angles and Triangles | [Chapter-06-Bangla.pptx](PPTX/Bangla/Chapter-06-Bangla.pptx) | [Chapter-06-English.pptx](PPTX/English/Chapter-06-English.pptx) |
+| 07 ব্যবহারিক জ্যামিতি / Practical Geometry | [Chapter-07-Bangla.pptx](PPTX/Bangla/Chapter-07-Bangla.pptx) | [Chapter-07-English.pptx](PPTX/English/Chapter-07-English.pptx) |
+| 08 বৃত্ত / Circle | [Chapter-08-Bangla.pptx](PPTX/Bangla/Chapter-08-Bangla.pptx) | [Chapter-08-English.pptx](PPTX/English/Chapter-08-English.pptx) |
+| 09 ত্রিকোণমিতিক অনুপাত / Trigonometric Ratios | [Chapter-09-Bangla.pptx](PPTX/Bangla/Chapter-09-Bangla.pptx) | [Chapter-09-English.pptx](PPTX/English/Chapter-09-English.pptx) |
+| 10 দূরত্ব ও উচ্চতা / Distance and Elevation | [Chapter-10-Bangla.pptx](PPTX/Bangla/Chapter-10-Bangla.pptx) | [Chapter-10-English.pptx](PPTX/English/Chapter-10-English.pptx) |
+| 11 বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion | [Chapter-11-Bangla.pptx](PPTX/Bangla/Chapter-11-Bangla.pptx) | [Chapter-11-English.pptx](PPTX/English/Chapter-11-English.pptx) |
+| 12 দুই চলকবিশিষ্ট সরল সহসমীকরণ / Simple Simultaneous Equations in Two Variables | [Chapter-12-Bangla.pptx](PPTX/Bangla/Chapter-12-Bangla.pptx) | [Chapter-12-English.pptx](PPTX/English/Chapter-12-English.pptx) |
+| 13 সসীম ধারা / Finite Series | [Chapter-13-Bangla.pptx](PPTX/Bangla/Chapter-13-Bangla.pptx) | [Chapter-13-English.pptx](PPTX/English/Chapter-13-English.pptx) |
+| 14 অনুপাত, সদৃশতা ও প্রতিসমতা / Ratio, Similarity and Symmetry | [Chapter-14-Bangla.pptx](PPTX/Bangla/Chapter-14-Bangla.pptx) | [Chapter-14-English.pptx](PPTX/English/Chapter-14-English.pptx) |
+| 15 ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and Constructions | [Chapter-15-Bangla.pptx](PPTX/Bangla/Chapter-15-Bangla.pptx) | [Chapter-15-English.pptx](PPTX/English/Chapter-15-English.pptx) |
+| 16 পরিমিতি / Mensuration | [Chapter-16-Bangla.pptx](PPTX/Bangla/Chapter-16-Bangla.pptx) | [Chapter-16-English.pptx](PPTX/English/Chapter-16-English.pptx) |
+| 17 পরিসংখ্যান / Statistics | [Chapter-17-Bangla.pptx](PPTX/Bangla/Chapter-17-Bangla.pptx) | [Chapter-17-English.pptx](PPTX/English/Chapter-17-English.pptx) |
 
 ## Textbook
 
@@ -55,11 +67,38 @@ teaching order, in this order, for every topic:
 3. concept slides: one slide per textbook concept, each carrying
    `CHnn-CONnnn`, its textbook page, and the textbook wording
 4. formulas / theorems, with the conditions under which they apply
+4b. a **laws and reasoning** block: an "at a glance" table, then one slide per
+   law carrying the statement, the formula, the step-by-step reason it is true,
+   when it applies, a numeric check and the usual mistake
 5. worked textbook examples, step by step
 6. common mistakes and misconceptions
 7. concept-check questions with answers
 8. practice questions → full solution → alternative solution
 9. summary, references, and a self-documenting system slide
+
+### The laws and reasoning layer
+
+A formula list is not teaching. Every chapter therefore carries a separate
+derivation layer in `Data/laws/chNN.json` — 115 laws in total — and each law
+gets its own slide in both editions, laid out in the same six parts:
+
+| Part | What it holds |
+|------|---------------|
+| What the law says | the rule in one sentence, in the textbook's own terminology |
+| Formula | the expression, language-neutral (`A = ½ × b × h`, `aᵐ × aⁿ = aᵐ⁺ⁿ`) |
+| Why it is true | the derivation in 3–5 numbered steps, not a restatement |
+| When it applies | the conditions, exclusions and degenerate cases |
+| Checked with numbers | one numeric substitution that can be verified by hand |
+| Watch out | the mistake students actually make |
+
+The reasoning is written for this deck and is labelled as such on the "at a
+glance" slide; the page badge on each law slide is the textbook page that states
+the result. Nothing in the layer claims to be quoted textbook wording.
+
+Example, chapter 8: `CH08-L003` states *the central angle is twice the inscribed
+angle*, proves it by splitting `∠BOC` with the radius through the vertex and
+using the isosceles triangle and its exterior angle, then checks 35° → 70° and
+warns that the relation is not the other way round.
 
 Navigation is real: every slide carries `« Prev`, `Next »` and `Index`
 hyperlinks to specific slides, the header language badge jumps to the same
@@ -105,6 +144,7 @@ python Scripts/validation/render_preview.py PPTX/Bangla/Chapter-01-Bangla.pptx 1
 | Path | Role |
 |------|------|
 | `Data/chapters/chNN.json` | the single source of truth for a chapter, in both languages |
+| `Data/laws/chNN.json` | the derivation layer: laws with statement, formula, reasoning, conditions, numeric check and pitfall |
 | `Scripts/lib/theme.py` | colours, geometry, fonts |
 | `Scripts/lib/deck.py` | slide primitives, two-pass navigation, hyperlink resolution |
 | `Scripts/generation/chapter_builder.py` | chapter JSON → slide sequence |
@@ -130,7 +170,7 @@ something to rely on:
 
 | Run content | Font | Why |
 |-------------|------|-----|
-| Bengali script | Nirmala UI | the Bangla body face |
+| Bengali script, in either edition | Nirmala UI | the Bangla body face; an English deck still carries Bengali runs (the `বাংলা` switch badge, Bengali terms inside a formula) |
 | Latin letters, digits, ordinary punctuation in a Bangla deck | Calibri | keeps `x`, `12` and `(` visually separate from Bengali |
 | Mathematical notation (`∅ ∈ ∉ ∪ ∩ ⊂ ⊆ ∴ → √ ≠ ≤ ≥ ± ✓ ⟹ ⟺`) | Cambria Math | the Bangla face has no glyph for U+2205, U+222A, U+27F9 and friends |
 | Everything in an English deck | Calibri (Cambria Math for the notation above) | |
@@ -159,19 +199,26 @@ Honest status, as of the last commit.
 * The earlier project audit records the official textbook as acquired, identified,
   hashed and page-mapped (362 pp); the PDF is not committed here.
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* All 17 chapters built in both editions: 65 topics, 177 concepts, 87 formulas,
-  23 theorems, 54 worked examples and 77 questions — every question with a full
-  default solution and one alternative solution (77 alternatives in total);
-  these are recorded items, not evidence that all textbook material is covered.
-* 34 canonical decks and 2,100 slides are recorded in the current corpus
+* All 17 chapters built in both editions: 72 topics, 228 concepts, 122 formulas,
+  28 theorems, 94 worked examples and 114 questions — every question with a full
+  default solution and, where a second method exists, an alternative solution
+  (57 alternatives); these are recorded items, not evidence that all textbook
+  material is covered.
+* 115 laws with full reasoning across the 17 chapters (`Data/laws/chNN.json`),
+  each rendered as its own slide in both decks, plus one "at a glance" table per
+  chapter. This is the derivation layer: statement → formula → why it is true →
+  when it applies → numeric check → the mistake students make.
+* 34 canonical decks and 2,378 slides are recorded in the current corpus
   manifest. `check_layout.py`, `validate_decks.py`, `audit_links.py` and
   `audit_text.py` all pass on this set.
 * Corpus, lexical index, symbolic index, per-deck hashes.
-* Per-item traceability: 846 rows in `Data/traceability.csv` — concepts,
-  formulas, theorems, examples and questions, each mapped to a slide in both decks.
+* Per-item traceability: 1,418 rows in `Data/traceability.csv` — concepts,
+  formulas, laws, theorems, examples and questions, each mapped to a slide in
+  both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
-  a chapter when an item lacks a page, a bilingual text, a slide in either deck,
-  or real explanation text on that slide.
+  a chapter when an item — concept, formula, law, theorem, example or question —
+  lacks a page, a bilingual text, a slide in either deck, or real explanation
+  text on that slide.
 * Symbolic verification: `python Tests/test_math.py` reports 16/16 checks
   passing on the current data.
 * Historical LibreOffice render evidence is retained in

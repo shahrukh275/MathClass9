@@ -1,0 +1,113 @@
+{
+  "chapter": 13,
+  "laws": [
+    {
+      "id": "CH13-L001",
+      "page": 251,
+      "topic": "CH13-T02",
+      "title": {"bn": "সমান্তর ধারার n তম পদ", "en": "The nth term of an arithmetic series"},
+      "statement": {"bn": "সমান্তর ধারার প্রতিটি পদ আগের পদের সঙ্গে নির্দিষ্ট সাধারণ অন্তর যোগ করে পাওয়া যায়; তাই n তম পদে প্রথম পদ ও (n − ১)টি অন্তর থাকে।", "en": "Each term of an arithmetic series adds the common difference to the term before, so the nth term holds the first term plus n − 1 differences."},
+      "expr": "aₙ = a + (n − ১)d",
+      "why": {"bn": ["প্রথম পদ a, দ্বিতীয় পদ a + d, তৃতীয় পদ a + ২d — প্রতিবারে একটি করে d যোগ হয়।", "n তম পদে প্রথম পদ থেকে (n − ১) ধাপ এগোনো হয়।", "তাই aₙ = a + (n − ১)d, আর d = (aₙ − a)/(n − ১)।"], "en": ["The first term is a, the second a + d, the third a + 2d; one d is added at each step.", "Reaching the nth term from the first takes n − 1 steps.", "So aₙ = a + (n − 1)d, and d = (aₙ − a)/(n − 1)."]},
+      "condition": {"bn": "ধারাটি সমান্তর হতে হবে, অর্থাৎ পরপর দুই পদের অন্তর সর্বদা একই।", "en": "The series must be arithmetic, so consecutive differences are all equal."},
+      "example": {"bn": "৩, ৭, ১১, … ধারার ১০ম পদ = ৩ + ৯ × ৪ = ৩৯।", "en": "For 3, 7, 11, … the 10th term is 3 + 9 × 4 = 39."},
+      "pitfall": {"bn": "(n − ১)-এর বদলে n বসানো; প্রথম পদ থেকেই গণনা শুরু করতে হয়।", "en": "Using n instead of n − 1; the count starts from the first term."}
+    },
+    {
+      "id": "CH13-L002",
+      "page": 252,
+      "topic": "CH13-T02",
+      "title": {"bn": "যোগফলের সূত্র: জোড়া মেলানোর যুক্তি", "en": "The sum formula by pairing terms"},
+      "statement": {"bn": "সমান্তর ধারার প্রথম ও শেষ পদ, দ্বিতীয় ও শেষের আগের পদ — এভাবে জোড়া মিলালে প্রতিটি জোড়ার যোগফল একই হয়।", "en": "Pairing the first term with the last, the second with the second last, and so on gives the same total for every pair."},
+      "expr": "Sₙ = n/২ × (a + p),   p = শেষ পদ",
+      "why": {"bn": ["প্রথম ও শেষ পদের যোগফল a + p; দ্বিতীয় ও শেষের আগের পদের যোগফলও a + d + p − d = a + p।", "মোট nটি পদ থাকলে এমন জোড়া হয় n/২টি।", "তাই Sₙ = n/২ × (a + p)।"], "en": ["The first and last terms add to a + p, and the second and second-last also add to a + d + p − d = a + p.", "With n terms there are n/2 such pairs.", "Therefore Sₙ = n/2 × (a + p)."]},
+      "condition": {"bn": "ধারাটি সমান্তর হতে হবে; n জোড় হলে ঠিক n/২ জোড়া, n বিজোড় হলে মাঝের পদটি একা থাকে।", "en": "The series must be arithmetic; for odd n the middle term stays unpaired, which the formula still handles."},
+      "example": {"bn": "১ + ২ + … + ১০০ = ১০০/২ × (১ + ১০০) = ৫০৫০।", "en": "1 + 2 + … + 100 = 100/2 × (1 + 100) = 5050."},
+      "pitfall": {"bn": "শেষ পদ p-এর জায়গায় সাধারণ অন্তর d বসানো।", "en": "Putting the common difference d where the last term p belongs."}
+    },
+    {
+      "id": "CH13-L003",
+      "page": 252,
+      "topic": "CH13-T02",
+      "title": {"bn": "অন্তরের সাহায্যে যোগফল", "en": "The sum formula from the first term and difference"},
+      "statement": {"bn": "শেষ পদ না জানা থাকলেও প্রথম পদ ও সাধারণ অন্তর দিয়ে সমান্তর ধারার যোগফল বের করা যায়।", "en": "Even without the last term, the first term and the common difference give the sum of an arithmetic series."},
+      "expr": "Sₙ = n/২ {২a + (n − ১)d}",
+      "why": {"bn": ["Sₙ = n/২ × (a + p) সূত্রে p = a + (n − ১)d বসানো হয়।", "তাহলে a + p = ২a + (n − ১)d।", "সুতরাং Sₙ = n/২ {২a + (n − ১)d}।"], "en": ["Put p = a + (n − 1)d into Sₙ = n/2 × (a + p).", "Then a + p = 2a + (n − 1)d.", "Hence Sₙ = n/2 {2a + (n − 1)d}."]},
+      "condition": {"bn": "n পদের যোগফল চাইলে এবং a, d জানা থাকলে সরাসরি ব্যবহার করা যায়।", "en": "Use it when a and d are known and the sum of n terms is wanted."},
+      "example": {"bn": "a = ২, d = ৩, n = ১০ হলে S₁₀ = ৫{৪ + ২৭} = ১৫৫।", "en": "For a = 2, d = 3 and n = 10, S₁₀ = 5{4 + 27} = 155."},
+      "pitfall": {"bn": "বন্ধনীর ভেতরে (n − ১)d-এর বদলে nd লেখা।", "en": "Writing nd instead of (n − 1)d inside the bracket."}
+    },
+    {
+      "id": "CH13-L004",
+      "page": 253,
+      "topic": "CH13-T03",
+      "title": {"bn": "প্রথম n স্বাভাবিক সংখ্যার যোগফল", "en": "Sum of the first n natural numbers"},
+      "statement": {"bn": "১ থেকে n পর্যন্ত স্বাভাবিক সংখ্যার যোগফল n(n + ১)/২।", "en": "The sum of the natural numbers from 1 to n is n(n + 1)/2."},
+      "expr": "১ + ২ + … + n = n(n + ১)/২",
+      "why": {"bn": ["ধারাটি সমান্তর, a = ১, d = ১, শেষ পদ p = n।", "Sₙ = n/২ × (১ + n) সূত্রে সরাসরি বসালেই ফল পাওয়া যায়।", "এই যোগফলই পরবর্তী বর্গ ও ঘনফলের সূত্রের ভিত্তি।"], "en": ["The series is arithmetic with a = 1, d = 1 and last term p = n.", "Putting these into Sₙ = n/2 × (1 + n) gives the result at once.", "This sum is the base of the later square and cube formulas."]},
+      "condition": {"bn": "যোগফল ১ থেকে শুরু হয়ে পরপর স্বাভাবিক সংখ্যায় চলতে হবে।", "en": "The sum must run over consecutive natural numbers starting at 1."},
+      "example": {"bn": "১ + ২ + … + ৫০ = ৫০ × ৫১/২ = ১২৭৫।", "en": "1 + 2 + … + 50 = 50 × 51/2 = 1275."},
+      "pitfall": {"bn": "১ ছাড়া অন্য সংখ্যা থেকে শুরু হলে সূত্রটি সরাসরি খাটে না; বাদ পড়া অংশ বিয়োগ করতে হয়।", "en": "If the series starts above 1, subtract the missing initial part instead of using the formula directly."}
+    },
+    {
+      "id": "CH13-L005",
+      "page": 257,
+      "topic": "CH13-T03",
+      "title": {"bn": "প্রথম n বর্গের যোগফল", "en": "Sum of the squares of the first n numbers"},
+      "statement": {"bn": "১² থেকে n² পর্যন্ত যোগফল n(n + ১)(২n + ১)/৬।", "en": "The sum of the squares from 1² to n² is n(n + 1)(2n + 1)/6."},
+      "expr": "১² + ২² + … + n² = n(n + ১)(২n + ১)/৬",
+      "why": {"bn": ["(k + ১)³ − k³ = ৩k² + ৩k + ১ পরিচয় থেকে শুরু করা হয়।", "k = ১ থেকে n পর্যন্ত যোগ করলে বাম পাশে দূরকম যোগফল দাঁড়ায় এবং মাঝের পদগুলো কেটে যায়।", "প্রাপ্ত সমীকরণে প্রথম n স্বাভাবিক সংখ্যার যোগফল বসালে বর্গের যোগফলের সূত্র পাওয়া যায়।"], "en": ["Start from the identity (k + 1)³ − k³ = 3k² + 3k + 1.", "Summing for k = 1 to n telescopes the left side and leaves the middle terms to be collected.", "Substituting the sum of the first n natural numbers then yields the square-sum formula."]},
+      "condition": {"bn": "যোগফল পরপর ১², ২², … n²-এর জন্য; শুরু অন্য সংখ্যা হলে সমন্বয় করতে হবে।", "en": "For consecutive squares starting at 1²; a different starting point needs adjustment."},
+      "example": {"bn": "১² + ২² + … + ১০² = ১০ × ১১ × ২১/৬ = ৩৮৫।", "en": "1² + 2² + … + 10² = 10 × 11 × 21/6 = 385."},
+      "pitfall": {"bn": "হরে ২ বা ৩ বসানো; বর্গের যোগফলের হর ৬।", "en": "The denominator is 6 for squares; using 2 or 3 gives a wrong total."}
+    },
+    {
+      "id": "CH13-L006",
+      "page": 258,
+      "topic": "CH13-T03",
+      "title": {"bn": "প্রথম n ঘনের যোগফল", "en": "Sum of the cubes of the first n numbers"},
+      "statement": {"bn": "১³ থেকে n³ পর্যন্ত যোগফল প্রথম n স্বাভাবিক সংখ্যার যোগফলের বর্গ।", "en": "The sum of the cubes from 1³ to n³ is the square of the sum of the first n natural numbers."},
+      "expr": "১³ + ২³ + … + n³ = {n(n + ১)/২}²",
+      "why": {"bn": ["প্রথম n স্বাভাবিক সংখ্যার যোগফল S = n(n + ১)/২।", "গাণিতিক আরোহ ও বীজগাণিতিক সূত্র থেকে দেখা যায় ঘনের যোগফল S²।", "যেমন n = ৩ হলে ১ + ৮ + ২৭ = ৩৬ = ৬²।"], "en": ["The sum of the first n natural numbers is S = n(n + 1)/2.", "The cube sum equals S², which follows by induction on the algebraic identity.", "For example with n = 3, 1 + 8 + 27 = 36 = 6²."]},
+      "condition": {"bn": "যোগফল ১³ থেকে n³ পর্যন্ত; n ধনাত্মক পূর্ণসংখ্যা।", "en": "The sum runs from 1³ to n³ with n a positive integer."},
+      "example": {"bn": "১³ + … + ৫³ = (১৫)² = ২২৫।", "en": "1³ + … + 5³ = 15² = 225."},
+      "pitfall": {"bn": "ঘনের যোগফলকে যোগফলের ঘন ভাবা; এটি যোগফলের বর্গ।", "en": "It is the square of the sum, not the cube of the sum."}
+    },
+    {
+      "id": "CH13-L007",
+      "page": 260,
+      "topic": "CH13-T04",
+      "title": {"bn": "গুণোত্তর ধারার n তম পদ", "en": "The nth term of a geometric series"},
+      "statement": {"bn": "গুণোত্তর ধারায় প্রতিটি পদ আগের পদকে সাধারণ অনুপাত দিয়ে গুণ করে পাওয়া যায়, তাই n তম পদে (n − ১)টি গুণ থাকে।", "en": "In a geometric series each term multiplies the previous one by the common ratio, so the nth term holds n − 1 multiplications."},
+      "expr": "aₙ = ar^(n − ১)",
+      "why": {"bn": ["প্রথম পদ a, দ্বিতীয় পদ ar, তৃতীয় পদ ar² — প্রতিবারে একটি করে r গুণ হয়।", "n তম পদ পর্যন্ত (n − ১) বার গুণ করা হয়।", "তাই aₙ = ar^(n − ১), এবং r = (aₙ/a)^(১/(n − ১))।"], "en": ["The first term is a, the second ar, the third ar²; one factor r is added each time.", "Reaching the nth term takes n − 1 multiplications.", "So aₙ = ar^(n − 1), and r = (aₙ/a)^(1/(n − 1))."]},
+      "condition": {"bn": "পরপর দুই পদের অনুপাত সর্বদা একই হতে হবে; r = ০ হলে ধারাটি শূন্য হয়ে যায়।", "en": "Consecutive ratios must be equal; with r = 0 the series collapses to zero."},
+      "example": {"bn": "২, ৬, ১৮, … ধারার ৫ম পদ = ২ × ৩⁴ = ১৬২।", "en": "For 2, 6, 18, … the 5th term is 2 × 3⁴ = 162."},
+      "pitfall": {"bn": "সমান্তর ধারার মতো (n − ১)d যোগ করা — গুণোত্তরে গুণ হয়।", "en": "Adding (n − 1)d as in an arithmetic series; here the ratio multiplies."}
+    },
+    {
+      "id": "CH13-L008",
+      "page": 261,
+      "topic": "CH13-T04",
+      "title": {"bn": "গুণোত্তর ধারার যোগফল", "en": "Sum of a geometric series"},
+      "statement": {"bn": "সাধারণ অনুপাত ১ না হলে n পদের যোগফল প্রথম পদ, অনুপাত ও পদসংখ্যা দিয়ে সরাসরি পাওয়া যায়।", "en": "When the common ratio is not 1 the sum of n terms follows directly from the first term, the ratio and n."},
+      "expr": "Sₙ = a(১ − rⁿ)/(১ − r),  r < ১ ;   Sₙ = a(rⁿ − ১)/(r − ১),  r > ১",
+      "why": {"bn": ["Sₙ = a + ar + … + ar^(n−১) লিখে r দিয়ে গুণ করলে rSₙ = ar + ar² + … + arⁿ।", "দুই সমীকরণ বিয়োগ করলে মাঝের সব পদ কেটে যায়: Sₙ(১ − r) = a(১ − rⁿ)।", "১ − r ≠ 0 হলে ভাগ করে সূত্রটি পাওয়া যায়; r > ১ হলে দুই পাশে −১ গুণ করা সুবিধাজনক।"], "en": ["Write Sₙ = a + ar + … + ar^(n−1) and multiply by r to get rSₙ = ar + ar² + … + arⁿ.", "Subtracting cancels every middle term and leaves Sₙ(1 − r) = a(1 − rⁿ).", "Dividing by 1 − r ≠ 0 gives the formula; for r > 1 the sign is flipped on both sides."]},
+      "condition": {"bn": "r ≠ ১; r = ১ হলে সব পদ সমান এবং Sₙ = an।", "en": "r ≠ 1; when r = 1 every term equals a and Sₙ = an."},
+      "example": {"bn": "২ + ৬ + ১৮ + ৫৪ (n = ৪, r = ৩) = ২(৮১ − ১)/২ = ৮০।", "en": "2 + 6 + 18 + 54 with n = 4 and r = 3 gives 2(81 − 1)/2 = 80."},
+      "pitfall": {"bn": "r = ১ হলে সূত্রে বসিয়ে হর শূন্য করা; তখন Sₙ = an ব্যবহার করতে হয়।", "en": "Putting r = 1 into the formula makes the denominator zero; use Sₙ = an instead."}
+    },
+    {
+      "id": "CH13-L009",
+      "page": 261,
+      "topic": "CH13-T04",
+      "title": {"bn": "r = ১ হলে বিশেষ ক্ষেত্র", "en": "The special case r = 1"},
+      "statement": {"bn": "গুণোত্তর ধারায় সাধারণ অনুপাত ১ হলে প্রতিটি পদ প্রথম পদের সমান এবং যোগফল পদসংখ্যা × প্রথম পদ।", "en": "When the common ratio is 1 every term equals the first, so the sum is the number of terms times the first term."},
+      "expr": "r = ১ ⟹ Sₙ = an",
+      "why": {"bn": ["r = ১ হলে a, ar, ar², … সবই a-এর সমান।", "nটি পদ যোগ করলে n × a পাওয়া যায়।", "এ কারণেই সাধারণ সূত্রে r = ১ বসানো যায় না — হর শূন্য হয়ে যায়।"], "en": ["With r = 1 the terms a, ar, ar², … are all equal to a.", "Adding n of them gives n × a.", "That is why r = 1 cannot be substituted into the general formula; its denominator vanishes."]},
+      "condition": {"bn": "কেবল r = ১ হলে; r অতি ক্ষুদ্র বা ১-এর কাছাকাছি হলে সাধারণ সূত্রই ব্যবহার করতে হয়।", "en": "Only when r = 1 exactly; for r close to but not equal to 1 the general formula applies."},
+      "example": {"bn": "৫ + ৫ + ৫ + ৫ (n = ৪, r = ১) = ৪ × ৫ = ২০।", "en": "5 + 5 + 5 + 5 with n = 4 and r = 1 gives 4 × 5 = 20."},
+      "pitfall": {"bn": "r = ১ চেক না করে সাধারণ সূত্রে ০/০ তৈরি করা।", "en": "Producing 0/0 by ignoring the r = 1 check."}
+    }
+  ]
+}

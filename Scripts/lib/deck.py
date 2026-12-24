@@ -171,6 +171,10 @@ def write(tf, text, size=16, color=T.DARK, bold=False, italic=False, font=None,
             run.font.color.rgb = color
             if script == "math":
                 _apply_font(run, T.FONT_MATH)
+            elif script == "bn":
+                # Bengali glyphs live only in the Bengali face; an English deck
+                # still carries a few Bengali runs (the language switch badge).
+                _apply_font(run, T.FONT_BN)
             elif base == T.FONT_BN and script == "lat":
                 _apply_font(run, T.FONT_EN)
             else:
