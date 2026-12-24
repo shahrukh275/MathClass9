@@ -1,0 +1,978 @@
+{
+ "chapter": 14,
+ "title": {
+  "bn": "অনুপাত, সদৃশতা ও প্রতিসমতা",
+  "en": "Ratio, Similarity and Symmetry"
+ },
+ "book_pages": [
+  266,
+  284
+ ],
+ "pages_inspected": [
+  266,
+  267,
+  268,
+  269
+ ],
+ "coverage": {
+  "pages_total": 19,
+  "inspected": 4,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH14-T01",
+   "bn": "অনুপাত ও সমানুপাতের ধর্ম",
+   "en": "Properties of ratio and proportion",
+   "pages": [
+    266,
+    266
+   ]
+  },
+  {
+   "id": "CH14-T02",
+   "bn": "জ্যামিতিক সমানুপাত",
+   "en": "Geometric proportions",
+   "pages": [
+    267,
+    267
+   ]
+  },
+  {
+   "id": "CH14-T03",
+   "bn": "সমান্তরাল রেখা ও সমানুপাতিক ভাগ",
+   "en": "Parallel lines and proportional division",
+   "pages": [
+    268,
+    269
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "জ্যামিতিক অনুপাত সম্পর্কে ব্যাখ্যা করতে পারবে।",
+   "রেখাংশের অন্তর্ভিভাজন ব্যাখ্যা করতে পারবে।",
+   "অনুপাত সম্পর্কিত উপপাদ্যগুলো যাচাই ও প্রমাণ করতে পারবে।",
+   "সদৃশতার অনুপাত সংক্রান্ত উপপাদ্যগুলো যাচাই ও প্রমাণ করতে পারবে।",
+   "প্রতিসমতার ধারণা ব্যাখ্যা করতে পারবে।",
+   "হাতে-কলমে বাস্তব উপকরণের সাহায্যে রেখা ও ঘূর্ণন প্রতিসমতা যাচাই করতে পারবে।"
+  ],
+  "en": [
+   "Explain geometric ratio.",
+   "Explain the internal division of a segment.",
+   "Verify and prove theorems about ratio.",
+   "Verify and prove theorems about the ratio of similarity.",
+   "Explain symmetry.",
+   "Check line and rotational symmetry with real objects."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "অনুপাত ও সমানুপাতের প্রাথমিক ধারণা ও সরল সমীকরণ।",
+   "ত্রিভুজের ক্ষেত্রফল = ½ × ভূমি × উচ্চতা (অধ্যায় ১৫)।",
+   "একই ভূমি ও একই সমান্তরালে ত্রিভুজের ক্ষেত্রফল সমান (উপপাদ্য ৩৬)।"
+  ],
+  "en": [
+   "Basic ratio and proportion, and simple equations.",
+   "Area of a triangle = ½ × base × height (Chapter 15).",
+   "Triangles on the same base between the same parallels are equal in area (Theorem 36)."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH14-CON001",
+   "kind": "note",
+   "page": 266,
+   "title": {
+    "bn": "অনুপাত ও সমানুপাতের সাতটি ধর্ম",
+    "en": "The seven properties of ratio and proportion"
+   },
+   "body": {
+    "bn": "দুইটি রাশির তুলনা করার জন্য এদের অনুপাত বিবেচনা করা হয়। অনুপাত নির্ণয়ের জন্য রাশি দুইটি একই এককে পরিমাপ করতে হয়। পাঠ্যবইয়ে প্রদত্ত ধর্মগুলো: (i) a : b = x : y এবং c : d = x : y হলে, a : b = c : d; (ii) a : b = b : a হলে, a = b; (iii) a : b = x : y হলে, b : a = y : x (বাস্তবকরণ); (iv) a : b = x : y হলে, a : x = b : y (একান্তরকরণ); (v) a : b = c : d হলে, ad = bc (আড়গুণন); (vi) a : b = x : y হলে, a + b : b = x + y : y (যোগকরণ) এবং a − b : b = x − y : y (বিয়োজন); (vii) a ⁄ b = c ⁄ d হলে, (a + b) ⁄ (a − b) = (c + d) ⁄ (c − d) (যোগ ও বিয়োজন)।",
+    "en": "Two quantities are compared through their ratio, which requires them in the same unit. The book lists: (i) a : b = x : y and c : d = x : y give a : b = c : d; (ii) a : b = b : a gives a = b; (iii) a : b = x : y gives b : a = y : x (invertendo); (iv) a : b = x : y gives a : x = b : y (alternendo); (v) a : b = c : d gives ad = bc (cross multiplication); (vi) a : b = x : y gives a + b : b = x + y : y (componendo) and a − b : b = x − y : y (dividendo); (vii) a ⁄ b = c ⁄ d gives (a + b) ⁄ (a − b) = (c + d) ⁄ (c − d) (componendo and dividendo)."
+   }
+  },
+  {
+   "id": "CH14-CON002",
+   "kind": "note",
+   "page": 267,
+   "title": {
+    "bn": "জ্যামিতিক সমানুপাত ১: সমান উচ্চতা",
+    "en": "Geometric proportion 1: equal heights"
+   },
+   "body": {
+    "bn": "আমরা ত্রিভুজের ক্ষেত্রফল নির্ণয় করতে শিখেছি। এ থেকে দুইটি প্রয়োজনীয় অনুপাতের ধারণা তৈরি করা যায়। ১. দুইটি ত্রিভুজক্ষেত্রের উচ্চতা সমান হলে, এদের ক্ষেত্রফল ও ভূমি সমানুপাতিক। মনে করি, ত্রিভুজক্ষেত্র ABC ও DEF এর ভূমি যথাক্রমে BC = a, EF = d এবং উভয় ক্ষেত্রের উচ্চতা h। সুতরাং ABC এর ক্ষেত্রফল = ½ × a × h, DEF এর ক্ষেত্রফল = ½ × d × h। অতএব, ABC এর ক্ষেত্রফল : DEF এর ক্ষেত্রফল = ½ × a × h : ½ × d × h = a : d = BC : EF।",
+    "en": "If two triangles have equal heights, their areas are proportional to their bases. With BC = a, EF = d and common height h: area ABC = ½ × a × h and area DEF = ½ × d × h, so area ABC : area DEF = a : d = BC : EF."
+   }
+  },
+  {
+   "id": "CH14-CON003",
+   "kind": "note",
+   "page": 267,
+   "title": {
+    "bn": "জ্যামিতিক সমানুপাত ২: সমান ভূমি",
+    "en": "Geometric proportion 2: equal bases"
+   },
+   "body": {
+    "bn": "২. দুইটি ত্রিভুজক্ষেত্রের ভূমি সমান হলে, এদের ক্ষেত্রফল ও উচ্চতা সমানুপাতিক। মনে করি, ত্রিভুজক্ষেত্র ABC ও DEF এর উচ্চতা যথাক্রমে AP = h, DQ = k এবং উভয় ক্ষেত্রের ভূমি b। সুতরাং ABC এর ক্ষেত্রফল = ½ × b × h, DEF এর ক্ষেত্রফল = ½ × b × k। অতএব, ABC এর ক্ষেত্রফল : DEF এর ক্ষেত্রফল = ½ × b × h : ½ × b × k = h : k = AP : DQ।",
+    "en": "If two triangles have equal bases, their areas are proportional to their heights. With heights AP = h, DQ = k and common base b: area ABC = ½ × b × h and area DEF = ½ × b × k, so the areas are as h : k = AP : DQ."
+   }
+  },
+  {
+   "id": "CH14-CON004",
+   "kind": "note",
+   "page": 268,
+   "title": {
+    "bn": "উপপাদ্য ২৮-এর অনুসিদ্ধান্ত দুইটি",
+    "en": "The two corollaries of Theorem 28"
+   },
+   "body": {
+    "bn": "অনুসিদ্ধান্ত ১: ABC ত্রিভুজের BC বাহুর সমান্তরাল কোনো রেখা যদি AB ও AC বাহুকে যথাক্রমে D ও E বিন্দুতে ছেদ করে, তবে AB ⁄ AD = AC ⁄ AE এবং AB ⁄ BD = AC ⁄ CE হবে। অনুসিদ্ধান্ত ২: ত্রিভুজের কোনো বাহুর মধ্যবিন্দু দিয়ে অঙ্কিত অপর এক বাহুর সমান্তরাল রেখা তৃতীয় বাহুকে সমদ্বিখণ্ডিত করে।",
+    "en": "Corollary 1: if a line parallel to BC meets AB and AC at D and E, then AB ⁄ AD = AC ⁄ AE and AB ⁄ BD = AC ⁄ CE. Corollary 2: the line through the midpoint of one side parallel to another side bisects the third side."
+   }
+  },
+  {
+   "id": "CH14-CON005",
+   "kind": "note",
+   "page": 269,
+   "title": {
+    "bn": "উপপাদ্য ৩০: কোণ সমদ্বিখণ্ডক",
+    "en": "Theorem 30: the angle bisector"
+   },
+   "body": {
+    "bn": "উপপাদ্য ৩০. ত্রিভুজের যেকোনো কোণের অন্তঃসমদ্বিখণ্ডক বিপরীত বাহুকে উক্ত কোণ সংলগ্ন বাহুদের অনুপাতে অন্তর্ভিভক্ত করে। অর্থাৎ AD রেখাংশ △ABC এর অন্তঃস্থ ∠A কোণকে সমদ্বিখণ্ডিত করে BC বাহুকে D বিন্দুতে ছেদ করলে BD : DC = BA : AC। (এই উপপাদ্যের প্রমাণ এই ডেকে সংযোজিত হয়নি।)",
+    "en": "Theorem 30: the internal bisector of any angle of a triangle divides the opposite side in the ratio of the sides containing that angle — if AD bisects ∠A and meets BC at D, then BD : DC = BA : AC. (The proof is not included in this deck.)"
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH14-TH001",
+   "page": 268,
+   "number": {
+    "bn": "উপপাদ্য ২৮",
+    "en": "Theorem 28"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের যেকোনো বাহুর সমান্তরাল সরলরেখা ঐ ত্রিভুজের অপর বাহুদ্বয়কে বা এদের বর্ধিতাংশদ্বয়কে সমান অনুপাতে বিভক্ত করে।",
+    "en": "A line parallel to one side of a triangle divides the other two sides, or their extensions, in the same ratio."
+   },
+   "given": {
+    "bn": "ABC ত্রিভুজের BC বাহুর সমান্তরাল DE রেখাংশ AB ও AC বাহুদ্বয়ে (চিত্র ১) অথবা এদের বর্ধিতাংশদ্বয়ে (চিত্র ২) যথাক্রমে D ও E বিন্দুতে ছেদ করে। প্রমাণ করতে হবে যে, AD : DB = AE : EC।",
+    "en": "DE ∥ BC meets AB and AC (Figure 1), or their extensions (Figure 2), at D and E. To prove: AD : DB = AE : EC."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: B, E এবং C, D যোগ করি।",
+     "ধাপ ১: △ADE এবং △BDE একই উচ্চতাবিশিষ্ট; ∴ △ADE ⁄ △BDE = AD ⁄ DB [একই উচ্চতাবিশিষ্ট ত্রিভুজসমূহের ক্ষেত্রফল ভূমির সমানুপাতিক]।",
+     "ধাপ ২: △ADE এবং △DEC একই উচ্চতাবিশিষ্ট; ∴ △ADE ⁄ △DEC = AE ⁄ EC [একই কারণে]।",
+     "ধাপ ৩: কিন্তু △BDE = △DEC [একই ভূমি DE ও একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত]।",
+     "ধাপ ৪: অতএব △ADE ⁄ △BDE = △ADE ⁄ △DEC, অর্থাৎ AD ⁄ DB = AE ⁄ EC, বা AD : DB = AE : EC। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: join B, E and C, D.",
+     "Step 1: △ADE and △BDE have the same height, so △ADE ⁄ △BDE = AD ⁄ DB [areas of triangles of equal height are proportional to their bases].",
+     "Step 2: △ADE and △DEC have the same height, so △ADE ⁄ △DEC = AE ⁄ EC [same reason].",
+     "Step 3: but △BDE = △DEC [they lie on the same base DE between the same parallels].",
+     "Step 4: therefore △ADE ⁄ △BDE = △ADE ⁄ △DEC, that is AD ⁄ DB = AE ⁄ EC, or AD : DB = AE : EC. (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র ১: DE ∥ BC; B, E এবং C, D যোগ করা হয়েছে (পৃষ্ঠা ২৬৮)",
+     "en": "Figure 1: DE ∥ BC with B, E and C, D joined (page 268)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.5,
+       0.14,
+       0.16,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.5,
+       0.14,
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.16,
+       0.86,
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.347,
+       0.464,
+       0.653,
+       0.464
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.16,
+       0.86,
+       0.653,
+       0.464
+      ],
+      "w": 1.0
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.84,
+       0.86,
+       0.347,
+       0.464
+      ],
+      "w": 1.0
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.14
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.16,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.347,
+       0.464
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.653,
+       0.464
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.14
+      ],
+      "text": "A",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.86
+      ],
+      "text": "B",
+      "dx": -0.06,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.84,
+       0.86
+      ],
+      "text": "C",
+      "dx": 0.05,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.347,
+       0.464
+      ],
+      "text": "D",
+      "dx": -0.08,
+      "dy": 0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.653,
+       0.464
+      ],
+      "text": "E",
+      "dx": 0.07,
+      "dy": 0.02
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH14-TH002",
+   "page": 269,
+   "number": {
+    "bn": "উপপাদ্য ২৯",
+    "en": "Theorem 29"
+   },
+   "statement": {
+    "bn": "কোনো সরলরেখা একটি ত্রিভুজের দুই বাহুকে অথবা তাদের বর্ধিতাংশদ্বয়ে সমান অনুপাতে বিভক্ত করলে উক্ত সরলরেখা ত্রিভুজটির তৃতীয় বাহুর সমান্তরাল।",
+    "en": "If a line divides two sides of a triangle, or their extensions, in the same ratio, that line is parallel to the third side."
+   },
+   "given": {
+    "bn": "DE রেখাংশ ABC ত্রিভুজের AB ও AC বাহুদ্বয়ে অথবা এদের বর্ধিতাংশদ্বয়ে সমান অনুপাতে বিভক্ত করেছে; অর্থাৎ AD : DB = AE : EC। প্রমাণ করতে হবে যে, DE এবং BC সমান্তরাল।",
+    "en": "DE divides AB and AC (or their extensions) so that AD : DB = AE : EC. To prove: DE ∥ BC."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: B, E এবং C, D যোগ করি।",
+     "ধাপ ১: △ADE ⁄ △BDE = AD ⁄ DB এবং △ADE ⁄ △DEC = AE ⁄ EC [ত্রিভুজ দুইটি একই উচ্চতাবিশিষ্ট]।",
+     "ধাপ ২: কিন্তু AD ⁄ DB = AE ⁄ EC [স্বীকার]।",
+     "ধাপ ৩: অতএব △ADE ⁄ △BDE = △ADE ⁄ △DEC [(১) এবং (২) থেকে]; ∴ △BDE = △DEC।",
+     "ধাপ ৪: কিন্তু △BDE এবং △DEC একই ভূমি DE এর একই পাশে অবস্থিত; সুতরাং তারা একই সমান্তরাল যুগলের মধ্যে অবস্থিত; ∴ BC ও DE সমান্তরাল। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: join B, E and C, D.",
+     "Step 1: △ADE ⁄ △BDE = AD ⁄ DB and △ADE ⁄ △DEC = AE ⁄ EC [the pairs have equal heights].",
+     "Step 2: but AD ⁄ DB = AE ⁄ EC [given].",
+     "Step 3: therefore △ADE ⁄ △BDE = △ADE ⁄ △DEC, so △BDE = △DEC.",
+     "Step 4: △BDE and △DEC stand on the same base DE on the same side, so they lie between the same parallels; ∴ BC ∥ DE. (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: AD : DB = AE : EC হলে DE ∥ BC প্রমাণে ব্যবহৃত চিত্র (পৃষ্ঠা ২৬৯)",
+     "en": "Figure for the converse: if AD : DB = AE : EC then DE ∥ BC (page 269)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.5,
+       0.14,
+       0.16,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.5,
+       0.14,
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.16,
+       0.86,
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.29600000000000004,
+       0.5720000000000001,
+       0.704,
+       0.5720000000000001
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.16,
+       0.86,
+       0.704,
+       0.5720000000000001
+      ],
+      "w": 1.0
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.84,
+       0.86,
+       0.29600000000000004,
+       0.5720000000000001
+      ],
+      "w": 1.0
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.14
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.16,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.84,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.29600000000000004,
+       0.5720000000000001
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.704,
+       0.5720000000000001
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.14
+      ],
+      "text": "A",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.86
+      ],
+      "text": "B",
+      "dx": -0.07,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.84,
+       0.86
+      ],
+      "text": "C",
+      "dx": 0.05,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.29600000000000004,
+       0.5720000000000001
+      ],
+      "text": "D",
+      "dx": -0.08,
+      "dy": 0.01
+     },
+     {
+      "t": "label",
+      "at": [
+       0.704,
+       0.5720000000000001
+      ],
+      "text": "E",
+      "dx": 0.07,
+      "dy": 0.01
+     }
+    ]
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH14-F001",
+   "page": 266,
+   "label": {
+    "bn": "আড়গুণন",
+    "en": "Cross multiplication"
+   },
+   "expr": "a : b = c : d ⇒ ad = bc",
+   "note": {
+    "bn": "ধর্ম (v), পৃষ্ঠা ২৬৬।",
+    "en": "Property (v), page 266."
+   }
+  },
+  {
+   "id": "CH14-F002",
+   "page": 266,
+   "label": {
+    "bn": "যোগ ও বিয়োজন",
+    "en": "Componendo and dividendo"
+   },
+   "expr": "a ⁄ b = c ⁄ d ⇒ (a + b) ⁄ (a − b) = (c + d) ⁄ (c − d)",
+   "note": {
+    "bn": "ধর্ম (vii), পৃষ্ঠা ২৬৬।",
+    "en": "Property (vii), page 266."
+   }
+  },
+  {
+   "id": "CH14-F003",
+   "page": 267,
+   "label": {
+    "bn": "সমান উচ্চতায় ক্ষেত্রফলের অনুপাত",
+    "en": "Areas with equal heights"
+   },
+   "expr": "△ABC : △DEF = BC : EF",
+   "note": {
+    "bn": "জ্যামিতিক সমানুপাত ১ (পৃষ্ঠা ২৬৭)।",
+    "en": "Geometric proportion 1 (page 267)."
+   }
+  },
+  {
+   "id": "CH14-F004",
+   "page": 268,
+   "label": {
+    "bn": "সমান্তরাল রেখার অনুপাত",
+    "en": "Ratio cut by a parallel"
+   },
+   "expr": "AD : DB = AE : EC",
+   "note": {
+    "bn": "উপপাদ্য ২৮ (পৃষ্ঠা ২৬৮)।",
+    "en": "Theorem 28 (page 268)."
+   }
+  },
+  {
+   "id": "CH14-F005",
+   "page": 268,
+   "label": {
+    "bn": "অনুসিদ্ধান্ত ১",
+    "en": "Corollary 1"
+   },
+   "expr": "AB ⁄ AD = AC ⁄ AE, AB ⁄ BD = AC ⁄ CE",
+   "note": {
+    "bn": "পৃষ্ঠা ২৬৮।",
+    "en": "Page 268."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH14-EX001",
+   "page": 267,
+   "source": {
+    "bn": "জ্যামিতিক সমানুপাত ১ (পৃষ্ঠা ২৬৭)",
+    "en": "Geometric proportion 1 (page 267)"
+   },
+   "problem": {
+    "bn": "দুইটি ত্রিভুজক্ষেত্রের উচ্চতা সমান হলে দেখাও যে, এদের ক্ষেত্রফল ও ভূমি সমানুপাতিক।",
+    "en": "Show that triangles of equal height have areas proportional to their bases."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি, ABC ও DEF এর ভূমি BC = a, EF = d এবং উভয়ের উচ্চতা h।",
+     "ABC এর ক্ষেত্রফল = ½ × a × h এবং DEF এর ক্ষেত্রফল = ½ × d × h।",
+     "∴ ABC : DEF = ½ah : ½dh = a : d = BC : EF।"
+    ],
+    "en": [
+     "Let BC = a, EF = d and both heights be h.",
+     "Area ABC = ½ × a × h and area DEF = ½ × d × h.",
+     "∴ ABC : DEF = ½ah : ½dh = a : d = BC : EF."
+    ]
+   },
+   "answer": {
+    "bn": "ক্ষেত্রফলের অনুপাত = ভূমির অনুপাত BC : EF",
+    "en": "areas are as the bases, BC : EF"
+   }
+  },
+  {
+   "id": "CH14-EX002",
+   "page": 267,
+   "source": {
+    "bn": "জ্যামিতিক সমানুপাত ২ (পৃষ্ঠা ২৬৭)",
+    "en": "Geometric proportion 2 (page 267)"
+   },
+   "problem": {
+    "bn": "দুইটি ত্রিভুজক্ষেত্রের ভূমি সমান হলে দেখাও যে, এদের ক্ষেত্রফল ও উচ্চতা সমানুপাতিক।",
+    "en": "Show that triangles of equal base have areas proportional to their heights."
+   },
+   "steps": {
+    "bn": [
+     "উচ্চতা AP = h, DQ = k এবং উভয়ের ভূমি b ধরি।",
+     "ABC এর ক্ষেত্রফল = ½ × b × h, DEF এর ক্ষেত্রফল = ½ × b × k।",
+     "∴ ABC : DEF = ½bh : ½bk = h : k = AP : DQ।"
+    ],
+    "en": [
+     "Let the heights be AP = h, DQ = k and both bases be b.",
+     "Area ABC = ½ × b × h, area DEF = ½ × b × k.",
+     "∴ ABC : DEF = ½bh : ½bk = h : k = AP : DQ."
+    ]
+   },
+   "answer": {
+    "bn": "ক্ষেত্রফলের অনুপাত = উচ্চতার অনুপাত AP : DQ",
+    "en": "areas are as the heights, AP : DQ"
+   }
+  },
+  {
+   "id": "CH14-EX003",
+   "page": 268,
+   "source": {
+    "bn": "সংযোজিত প্রয়োগ — উপপাদ্য ২৮ থেকে (পাঠ্যবইয়ের কাজ নয়)",
+    "en": "Supplementary application of Theorem 28 (not a textbook example)"
+   },
+   "problem": {
+    "bn": "ABC ত্রিভুজে DE ∥ BC, AD = ৬ সেমি, DB = ৪ সেমি এবং AE = ৯ সেমি হলে EC নির্ণয় কর।",
+    "en": "In △ABC, DE ∥ BC, AD = 6 cm, DB = 4 cm and AE = 9 cm. Find EC."
+   },
+   "steps": {
+    "bn": [
+     "উপপাদ্য ২৮: AD : DB = AE : EC।",
+     "৬ : ৪ = ৯ : EC ⇒ ৬ × EC = ৪ × ৯ = ৩৬।",
+     "∴ EC = ৬ সেমি।"
+    ],
+    "en": [
+     "Theorem 28: AD : DB = AE : EC.",
+     "6 : 4 = 9 : EC ⇒ 6 × EC = 36.",
+     "∴ EC = 6 cm."
+    ]
+   },
+   "answer": {
+    "bn": "EC = ৬ সেমি",
+    "en": "EC = 6 cm"
+   }
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "a : b = c : d থেকে কী পাওয়া যায়?",
+    "en": "What follows from a : b = c : d?"
+   },
+   "a": {
+    "bn": "আড়গুণনে ad = bc।",
+    "en": "By cross multiplication, ad = bc."
+   }
+  },
+  {
+   "q": {
+    "bn": "ত্রিভুজের দুই বাহুর মধ্যবিন্দু যোগ করলে যে রেখা পাওয়া যায় তা তৃতীয় বাহুর সাথে কেমন?",
+    "en": "What is the line joining the midpoints of two sides to the third side?"
+   },
+   "a": {
+    "bn": "তৃতীয় বাহুর সমান্তরাল এবং অর্ধেক দৈর্ঘ্যের (অনুসিদ্ধান্ত ২)।",
+    "en": "Parallel to the third side and half its length (Corollary 2)."
+   }
+  },
+  {
+   "q": {
+    "bn": "সমান উচ্চতাবিশিষ্ট দুই ত্রিভুজের ক্ষেত্রফলের অনুপাত কীসের অনুপাতের সমান?",
+    "en": "For equal heights, the ratio of areas equals the ratio of what?"
+   },
+   "a": {
+    "bn": "ভূমির অনুপাতের সমান।",
+    "en": "The ratio of the bases."
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "AD : DB এর জায়গায় AD : AB লিখে ফেলা — উপপাদ্য ২৮-এ অনুপাতটি সম্পূর্ণ বাহুর সাথে নয়, দুই খণ্ডের মধ্যে।",
+   "উপপাদ্য ২৮ ও ২৯ গুলিয়ে ফেলা: একটি সমান্তরাল থেকে অনুপাত, অন্যটি অনুপাত থেকে সমান্তরাল।",
+   "ক্ষেত্রফলের অনুপাত লেখার সময় ½ বাদ দিতে ভুলে যাওয়া — তবে উভয় পক্ষে ½ থাকায় তা কেটে যায়।",
+   "বর্ধিতাংশের ক্ষেত্রে D ও E বাহুর বাইরে থাকে, চিহ্ন ও দিক খেয়াল না করা।"
+  ],
+  "en": [
+   "Writing AD : AB instead of AD : DB — Theorem 28 compares the two parts, not a part with the whole side.",
+   "Confusing Theorems 28 and 29: one goes from parallel to ratio, the other from ratio to parallel.",
+   "Forgetting that the ½ in both area expressions cancels — it must still be written before cancelling.",
+   "In the extension figure D and E lie outside the sides; the direction of the segments matters."
+  ]
+ },
+ "questions": [
+  {
+   "id": "CH14-Q0001",
+   "marks": 4,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "উপপাদ্য ২৮ (পৃষ্ঠা ২৬৮)",
+     "en": "Theorem 28 (page 268)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON002",
+    "CH14-TH001"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, ত্রিভুজের যেকোনো বাহুর সমান্তরাল সরলরেখা ঐ ত্রিভুজের অপর বাহুদ্বয়কে সমান অনুপাতে বিভক্ত করে।",
+    "en": "Prove that a line parallel to one side of a triangle divides the other two sides in the same ratio."
+   },
+   "solution": {
+    "given": {
+     "bn": "△ABC-এ DE ∥ BC, D ও E যথাক্রমে AB ও AC-এর উপর",
+     "en": "In △ABC, DE ∥ BC with D on AB and E on AC"
+    },
+    "required": {
+     "bn": "AD : DB = AE : EC প্রমাণ",
+     "en": "prove AD : DB = AE : EC"
+    },
+    "concept": {
+     "bn": "সমান উচ্চতাবিশিষ্ট ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক; একই ভূমি ও সমান্তরালে ত্রিভুজের ক্ষেত্রফল সমান।",
+     "en": "Triangles of equal height have areas as their bases; triangles on the same base between the same parallels are equal in area."
+    },
+    "formula": {
+     "bn": "△ADE ⁄ △BDE = AD ⁄ DB",
+     "en": "△ADE ⁄ △BDE = AD ⁄ DB"
+    },
+    "steps": {
+     "bn": [
+      "B, E এবং C, D যোগ করি।",
+      "△ADE ও △BDE একই উচ্চতাবিশিষ্ট, ∴ △ADE ⁄ △BDE = AD ⁄ DB।",
+      "△ADE ও △DEC একই উচ্চতাবিশিষ্ট, ∴ △ADE ⁄ △DEC = AE ⁄ EC।",
+      "DE ∥ BC বলে △BDE = △DEC (একই ভূমি DE, একই সমান্তরাল)।",
+      "∴ AD ⁄ DB = AE ⁄ EC, অর্থাৎ AD : DB = AE : EC।"
+     ],
+     "en": [
+      "Join B, E and C, D.",
+      "△ADE and △BDE have equal height, so △ADE ⁄ △BDE = AD ⁄ DB.",
+      "△ADE and △DEC have equal height, so △ADE ⁄ △DEC = AE ⁄ EC.",
+      "Since DE ∥ BC, △BDE = △DEC (same base DE, same parallels).",
+      "∴ AD ⁄ DB = AE ⁄ EC, that is AD : DB = AE : EC."
+     ]
+    },
+    "answer": {
+     "bn": "AD : DB = AE : EC (প্রমাণিত)",
+     "en": "AD : DB = AE : EC (proved)"
+    },
+    "check": {
+     "bn": "D, E যদি মধ্যবিন্দু হয় তবে ১ : ১ = ১ : ১ — অনুসিদ্ধান্ত ২ এর সাথে মেলে ✓",
+     "en": "If D and E are midpoints, 1 : 1 = 1 : 1, agreeing with Corollary 2 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সদৃশ ত্রিভুজ ব্যবহার",
+      "en": "Alternative: use similar triangles"
+     },
+     "steps": {
+      "bn": [
+       "DE ∥ BC বলে ∠ADE = ∠ABC এবং ∠AED = ∠ACB (অনুরূপ কোণ)",
+       "∴ △ADE ∼ △ABC, ফলে AD ⁄ AB = AE ⁄ AC; দুই পক্ষ থেকে ১ বিয়োগ করে AD ⁄ DB = AE ⁄ EC"
+      ],
+      "en": [
+       "DE ∥ BC gives ∠ADE = ∠ABC and ∠AED = ∠ACB (corresponding angles).",
+       "∴ △ADE ∼ △ABC, so AD ⁄ AB = AE ⁄ AC; subtracting 1 from both sides gives AD ⁄ DB = AE ⁄ EC."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল, সদৃশতার মাধ্যমে",
+      "en": "the same result, via similarity"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "উপপাদ্য ২৯ (পৃষ্ঠা ২৬৯)",
+     "en": "Theorem 29 (page 269)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-TH002"
+   ],
+   "text": {
+    "bn": "প্রমাণ কর যে, কোনো সরলরেখা একটি ত্রিভুজের দুই বাহুকে সমান অনুপাতে বিভক্ত করলে উক্ত সরলরেখা তৃতীয় বাহুর সমান্তরাল।",
+    "en": "Prove that if a line divides two sides of a triangle in the same ratio, it is parallel to the third side."
+   },
+   "solution": {
+    "given": {
+     "bn": "△ABC-এ AD : DB = AE : EC",
+     "en": "In △ABC, AD : DB = AE : EC"
+    },
+    "required": {
+     "bn": "DE ∥ BC প্রমাণ",
+     "en": "prove DE ∥ BC"
+    },
+    "concept": {
+     "bn": "সমান ক্ষেত্রফলের ত্রিভুজ একই ভূমির একই পাশে থাকলে একই সমান্তরালে থাকে (উপপাদ্য ৩৬-এর অনুসিদ্ধান্ত ১)।",
+     "en": "Equal-area triangles on the same base and same side lie between the same parallels (Corollary 1 of Theorem 36)."
+    },
+    "formula": {
+     "bn": "△ADE ⁄ △BDE = △ADE ⁄ △DEC",
+     "en": "△ADE ⁄ △BDE = △ADE ⁄ △DEC"
+    },
+    "steps": {
+     "bn": [
+      "△ADE ⁄ △BDE = AD ⁄ DB এবং △ADE ⁄ △DEC = AE ⁄ EC [একই উচ্চতা]।",
+      "কিন্তু AD ⁄ DB = AE ⁄ EC [স্বীকার]।",
+      "∴ △ADE ⁄ △BDE = △ADE ⁄ △DEC, ফলে △BDE = △DEC।",
+      "△BDE ও △DEC একই ভূমি DE-এর একই পাশে এবং ক্ষেত্রফল সমান, ∴ এরা একই সমান্তরাল যুগলে; ∴ DE ∥ BC।"
+     ],
+     "en": [
+      "△ADE ⁄ △BDE = AD ⁄ DB and △ADE ⁄ △DEC = AE ⁄ EC [equal heights].",
+      "But AD ⁄ DB = AE ⁄ EC [given].",
+      "∴ △ADE ⁄ △BDE = △ADE ⁄ △DEC, so △BDE = △DEC.",
+      "△BDE and △DEC stand on the same base DE on the same side with equal area, so they lie between the same parallels; ∴ DE ∥ BC."
+     ]
+    },
+    "answer": {
+     "bn": "DE ∥ BC (প্রমাণিত)",
+     "en": "DE ∥ BC (proved)"
+    },
+    "check": {
+     "bn": "এটি উপপাদ্য ২৮-এর বিপরীত প্রতিজ্ঞা — উভয় দিক একসাথে ব্যবহার করলে ত্রিভুজের সমান্তরাল বিভাজন সম্পূর্ণ বোঝা যায়।",
+     "en": "This is the converse of Theorem 28; together the two directions describe proportional division completely."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সদৃশতার বিপরীত যুক্তি",
+      "en": "Alternative: the converse similarity argument"
+     },
+     "steps": {
+      "bn": [
+       "AD ⁄ AB = AE ⁄ AC এবং ∠A সাধারণ — কিন্তু সদৃশতার শর্ত হিসেবে এটি যথেষ্ট নয়; তাই ক্ষেত্রফলের পথই নিরাপদ",
+       "উপপাদ্য ২৯-এর ক্ষেত্রফলভিত্তিক প্রমাণটি এখানে সবচেয়ে ছোট বৈধ পথ"
+      ],
+      "en": [
+       "AD ⁄ AB = AE ⁄ AC with ∠A common is not by itself enough for similarity.",
+       "The area route of Theorem 29 is the shortest fully valid route here."
+      ]
+     },
+     "answer": {
+      "bn": "ক্ষেত্রফলের পথেই প্রমাণ",
+      "en": "the area route remains the proof"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "supplementary",
+    "ref": {
+     "bn": "সংযোজিত — উপপাদ্য ২৮-এর প্রয়োগ",
+     "en": "Supplementary — application of Theorem 28"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH14-TH001",
+    "CH14-F004"
+   ],
+   "text": {
+    "bn": "ABC ত্রিভুজে DE ∥ BC। AD = ৪ সেমি, DB = ৬ সেমি এবং AC = ১৫ সেমি হলে AE ও EC নির্ণয় কর।",
+    "en": "In △ABC, DE ∥ BC with AD = 4 cm, DB = 6 cm and AC = 15 cm. Find AE and EC."
+   },
+   "solution": {
+    "given": {
+     "bn": "AD = ৪, DB = ৬, AC = ১৫, DE ∥ BC",
+     "en": "AD = 4, DB = 6, AC = 15, DE ∥ BC"
+    },
+    "required": {
+     "bn": "AE ও EC",
+     "en": "AE and EC"
+    },
+    "concept": {
+     "bn": "উপপাদ্য ২৮: AD : DB = AE : EC।",
+     "en": "Theorem 28: AD : DB = AE : EC."
+    },
+    "formula": {
+     "bn": "৪ : ৬ = AE : EC",
+     "en": "4 : 6 = AE : EC"
+    },
+    "steps": {
+     "bn": [
+      "AD : DB = ৪ : ৬ = ২ : ৩, ∴ AE : EC = ২ : ৩।",
+      "AE + EC = AC = ১৫ সেমি; অনুপাতের যোগফল ২ + ৩ = ৫।",
+      "∴ AE = (২ ⁄ ৫) × ১৫ = ৬ সেমি এবং EC = (৩ ⁄ ৫) × ১৫ = ৯ সেমি।"
+     ],
+     "en": [
+      "AD : DB = 4 : 6 = 2 : 3, so AE : EC = 2 : 3.",
+      "AE + EC = AC = 15 cm, and 2 + 3 = 5 parts.",
+      "∴ AE = (2 ⁄ 5) × 15 = 6 cm and EC = (3 ⁄ 5) × 15 = 9 cm."
+     ]
+    },
+    "answer": {
+     "bn": "AE = ৬ সেমি, EC = ৯ সেমি",
+     "en": "AE = 6 cm, EC = 9 cm"
+    },
+    "check": {
+     "bn": "AE : EC = ৬ : ৯ = ২ : ৩ = AD : DB ✓ এবং ৬ + ৯ = ১৫ ✓",
+     "en": "AE : EC = 6 : 9 = 2 : 3 = AD : DB ✓ and 6 + 9 = 15 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুসিদ্ধান্ত ১ ব্যবহার",
+      "en": "Alternative: use Corollary 1"
+     },
+     "steps": {
+      "bn": [
+       "AB = ৪ + ৬ = ১০; AB ⁄ AD = AC ⁄ AE ⇒ ১০ ⁄ ৪ = ১৫ ⁄ AE ⇒ AE = ৬",
+       "∴ EC = ১৫ − ৬ = ৯ সেমি"
+      ],
+      "en": [
+       "AB = 4 + 6 = 10; AB ⁄ AD = AC ⁄ AE ⇒ 10 ⁄ 4 = 15 ⁄ AE ⇒ AE = 6.",
+       "∴ EC = 15 − 6 = 9 cm."
+      ]
+     },
+     "answer": {
+      "bn": "AE = ৬, EC = ৯ — একই ফল",
+      "en": "AE = 6, EC = 9 — the same result"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "অনুপাতের জন্য দুই রাশি একই এককে হতে হবে; সমানুপাতে আড়গুণন ad = bc।",
+   "ধর্ম (iii)–(vii): বাস্তবকরণ, একান্তরকরণ, আড়গুণন, যোগ-বিয়োজন ও যোগ-বিয়োজন ভগ্নাংশ।",
+   "সমান উচ্চতায় ক্ষেত্রফল ভূমির সমানুপাতিক; সমান ভূমিতে ক্ষেত্রফল উচ্চতার সমানুপাতিক।",
+   "উপপাদ্য ২৮: ত্রিভুজের এক বাহুর সমান্তরাল রেখা অপর দুই বাহুকে সমান অনুপাতে ভাগ করে।",
+   "উপপাদ্য ২৯: দুই বাহুকে সমান অনুপাতে ভাগ করলে রেখাটি তৃতীয় বাহুর সমান্তরাল।",
+   "অনুসিদ্ধান্ত ২: এক বাহুর মধ্যবিন্দু দিয়ে অপর বাহুর সমান্তরাল রেখা তৃতীয় বাহুকে সমদ্বিখণ্ডিত করে।"
+  ],
+  "en": [
+   "Ratios need both quantities in the same unit; in a proportion ad = bc.",
+   "Properties (iii)–(vii): invertendo, alternendo, cross multiplication, componendo/dividendo and its fractional form.",
+   "Equal heights give areas proportional to bases; equal bases give areas proportional to heights.",
+   "Theorem 28: a line parallel to one side divides the other two sides in the same ratio.",
+   "Theorem 29: a line dividing two sides in the same ratio is parallel to the third side.",
+   "Corollary 2: the line through a midpoint parallel to another side bisects the third side."
+  ]
+ },
+ "exercises": {
+  "bn": "অনুশীলনী ১৪ (পৃষ্ঠা ২৮১–২৮৪) — এই ডেকে এখনো যুক্ত হয়নি। এছাড়া উপপাদ্য ৩০ (কোণ সমদ্বিখণ্ডক, পৃষ্ঠা ২৬৯–২৭০) এর প্রমাণ, সদৃশতার অনুপাত সংক্রান্ত উপপাদ্য এবং প্রতিসমতা (পৃষ্ঠা ২৭১–২৮০) এখনো যুক্ত হয়নি; এই ডেক ২৬৬–২৬৯ পৃষ্ঠা কভার করে।",
+  "en": "Exercise 14 (pages 281–284) is not included yet, and neither is the proof of Theorem 30 (angle bisector, pages 269–270), the similarity-ratio theorems, or symmetry (pages 271–280); this deck covers pages 266–269."
+ }
+}

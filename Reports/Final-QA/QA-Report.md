@@ -341,3 +341,27 @@ common denominator. The suite is at 16/16.
 Coverage caveat in the deck: the values for 30°, 45° and 60° (p. 179), the ratios at
 0° and 90° (p. 181), the identity work on pp. 182–187 and Exercise 9 (pp. 188–196)
 are not included yet.
+
+
+## Ninth build wave — chapter 14 (ratio, similarity and symmetry)
+
+Chapter 14, *অনুপাত, সদৃশতা ও প্রতিসমতা / Ratio, Similarity and Symmetry*, built in
+both editions: 38 slides each, parity PASS. Pages read: 266, 267, 268, 269 (4 of 19).
+Content: the book's seven properties of ratio and proportion verbatim, including the
+Bangla names for invertendo, alternendo, componendo and dividendo; the two geometric
+proportions on pages 267 (equal heights give areas as bases, equal bases give areas as
+heights); Theorem 28 with its full area proof and both corollaries; and Theorem 29,
+the converse, with its proof. Theorem 30 (the angle bisector) is stated as a concept
+with its result but its proof is explicitly marked as not yet in the deck.
+
+The figure for Theorem 28 reproduces the book's Figure 1 — triangle ABC, DE ∥ BC, and
+the two crossing joins BE and CD that the area argument needs. Without them the proof
+on the slide would refer to triangles that are not drawn.
+
+The new foreign-script audit caught a second real bug here: a Devanagari "ख" in the
+word "খণ্ডের" (it had been typed into a Bangla sentence). The validator now also scans
+the Devanagari block, excluding U+0964/U+0965 — the danda is the ordinary Bangla full
+stop and must stay allowed. After the fix: 0 hits across 16 chapter files.
+
+Coverage caveat in the deck: the proof of Theorem 30 (pp. 269–270), the similarity
+ratio theorems, symmetry (pp. 271–280) and Exercise 14 (pp. 281–284) are not included.
