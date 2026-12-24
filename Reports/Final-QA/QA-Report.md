@@ -445,3 +445,32 @@ Two real errors were caught by looking at the render rather than trusting the co
 An over-long text label added to that figure also pushed one frame past its box
 (47.6pt needed against 17.3pt available); the label was removed and the decks are back
 to 0 overflowing frames.
+
+
+## Thirteenth build wave — chapter 15 completed; two chapters now pass the audit
+
+Chapter 15 went from 6 to 9 of 9 pages (291, 292 read, plus the exercise pages) and from
+43 to 78 slides per edition. Its concept audit now PASSES, so chapters 10 and 15 are the
+only two of seventeen that clear it.
+
+New content: Construction 15 (the parallelogram of given angle equal in area to a
+quadrilateral, with the AF-midpoint step and its proof), the extended Pythagoras pair
+from the exercise (acute: AB² = AC² + BC² − 2BC·CD; obtuse: + 2BC·CD), the trapezium
+area formula, and Exercise 15 questions 1, 2, 3, 6, 8, 10, 13 plus model questions 1
+and 2 — each with a default solution, a verification, and one alternative.
+
+Question 11 of the exercise ("PB² + PC² = 2PA²" in an equilateral triangle) was left
+out. The statement as read does not hold at the midpoint of BC, so either the figure or
+my reading of it is wrong, and the honest move was to skip it rather than publish a
+"proof" of something false. The deck's exercise slide says so.
+
+Two things went wrong in the tooling and are worth recording:
+- A heredoc that was supposed to write a 200-line patch script silently wrote nothing
+  and returned exit code 0. No data was changed, but the lesson is that a heredoc
+  writing a large file needs verifying before the following command chain is trusted;
+  the patches were rewritten with the file editor and applied in three stages.
+- A text label added inside the Pythagoras figure overflowed its frame (47.6pt needed,
+  17.3pt available). It was removed, and check_layout is back to 0 overflowing frames.
+
+Coverage after this wave: 104 of 344 pages (30%), printed from the chapter JSON files.
+Chapter 10 is 8/8 and chapter 15 is 9/9; chapter 16 is 2/32.
