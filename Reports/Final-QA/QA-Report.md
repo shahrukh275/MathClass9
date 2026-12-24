@@ -385,3 +385,33 @@ Chapter-by-chapter coverage after this wave (pages inspected / chapter pages):
 1 (2/20), 2 (2/22), 3 (4/32), 4 (2/18), 5 (6/18), 6 (8/25), 7 (6/16), 8 (4/22),
 9 (5/23), 10 (4/8), 11 (4/19), 12 (5/25), 13 (6/17), 14 (4/19), 15 (4/9), 16 (2/32),
 17 (5/19). Total 83 page readings out of 344 textbook pages.
+
+
+## Eleventh build wave — chapter 10 completed (first chapter to PASS the audit)
+
+Chapter 10 now covers all 8 pages: 197, 198, 199, 200, 201, 202, 203 and 204. It grew
+from 36 to 72 slides per edition and is the **first chapter whose concept audit PASSES**
+— 8/8 pages, 100%, traceability PASS, completeness PASS.
+
+What the four new pages added:
+- p. 198 — the book's own drawing rule, which is easy to skim past and matters a lot:
+  a 30° diagram must have base > perpendicular, 45° base = perpendicular, 60° base <
+  perpendicular. Also the worked statement of Example 1.
+- p. 200 — Example 3 (the 18 m ladder, sin 45°, h = 12.728 m), Example 8 (the kite
+  post: 7 m up, depression 30°, so the post is 14 m — the step that turns a depression
+  angle into an angle of the triangle is ∠ACB = ∠DBC, alternate angles), and the
+  three-part activity where ∠CAE = 60°, ∠ADB = 30°, AC = 36 m give AB = 18√3 m,
+  AD = 36√3 m and CD = 72 m.
+- pp. 203–204 — the whole exercise, now listed question by question.
+
+Seven new questions were authored with full solutions and one alternative each:
+Exercise 8 (house, 20√3/3 ≈ 11.55 m), 9 (pillar, 25√3/2 ≈ 21.65 m), 10 (minar,
+30(3+√3) ≈ 141.96 m), 11 (tower and river, 16√3 ≈ 27.71 m and 16 m), 14 (∠CAD = 30°,
+BC = 48 m, perimeter 192 + 96√3 ≈ 358.28 m), creative 5(b) (ladder lowered
+15 − 8√3 ≈ 1.14 m) and model MCQs 3–4 (BC = 4 m, AB = 4√3 m).
+
+Each answer was cross-checked a second way: the minar by substituting back into
+tan 30°, the triangle 14 case by the cosine rule (AD = 96√3), the ladder by
+Pythagoras. Exercise question 2 is figure-dependent — the printed figure cannot be
+reconstructed reliably from the page image, so it is listed but left unsolved rather
+than guessed.

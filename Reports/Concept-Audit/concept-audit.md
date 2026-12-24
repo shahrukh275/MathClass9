@@ -151,19 +151,21 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 10 — দূরত্ব ও উচ্চতা / Distance and Elevation
 
-* Textbook pages: 197–204 (8 pages), pages actually read: 4 (50%)
+* Textbook pages: 197–204 (8 pages), pages actually read: 8 (100%)
 
-* Items: 5 concepts, 4 formulas, 0 theorems, 4 worked examples, 3 questions
+* Items: 7 concepts, 5 formulas, 0 theorems, 7 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH10-T01 (ভূমিরেখা, উল্লম্বতল, উন্নতি ও অবনতি কোণ) has no concept carrying its own id prefix
 * note: CH10-T02 (ত্রিকোণমিতিক অনুপাতের প্রয়োগ) has no concept carrying its own id prefix
 * note: CH10-T03 (অনুশীলনী ১০) has no concept carrying its own id prefix
+* note: CH10-T04 (চিত্র অঙ্কনের নিয়ম) has no concept carrying its own id prefix
+* note: CH10-T05 (নমুনা ও সৃজনশীল প্রশ্ন) has no concept carrying its own id prefix
 
 ### Chapter 11 — বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion
 

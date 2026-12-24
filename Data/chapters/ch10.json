@@ -10,14 +10,18 @@
  ],
  "pages_inspected": [
   197,
+  198,
   199,
+  200,
   201,
-  202
+  202,
+  203,
+  204
  ],
  "coverage": {
   "pages_total": 8,
-  "inspected": 4,
-  "status": "PARTIAL"
+  "inspected": 8,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -44,6 +48,24 @@
    "en": "Exercise 10",
    "pages": [
     202,
+    204
+   ]
+  },
+  {
+   "id": "CH10-T04",
+   "bn": "চিত্র অঙ্কনের নিয়ম",
+   "en": "How to draw the diagram",
+   "pages": [
+    198,
+    198
+   ]
+  },
+  {
+   "id": "CH10-T05",
+   "bn": "নমুনা ও সৃজনশীল প্রশ্ন",
+   "en": "Model and creative questions",
+   "pages": [
+    203,
     204
    ]
   }
@@ -135,6 +157,32 @@
     "bn": "প্রতিটি সমস্যায় বস্তুটির উচ্চতা, ভূমি-রেখা ও দৃষ্টিরেখা মিলে একটি সমকোণী ত্রিভুজ আঁকা হয়; এরপর উন্নতি বা অবনতি কোণটি ঐ ত্রিভুজের একটি কোণ হিসেবে বসিয়ে tan (বা প্রয়োজনমতো sin, cos) অনুপাত লেখা হয়। যেমন tan∠ACB = AB ⁄ BC — এখানে AB লম্ব (বস্তুর উচ্চতা) এবং BC ভূমি-রেখা (দূরত্ব)। দুই অবস্থানের প্রশ্নে দুইটি সমকোণী ত্রিভুজ হয় এবং উচ্চতা সাধারণ ধরে সমীকরণ মেলানো হয়।",
     "en": "Each problem becomes a right triangle built from the object's height, the horizontal line and the sight line; the elevation or depression angle is one angle of that triangle, and the ratio tan (or sin, cos when needed) is written — tan∠ACB = AB ⁄ BC, with AB the height and BC the horizontal distance. When two positions are given, two right triangles share the height and the equations are combined."
    }
+  },
+  {
+   "id": "CH10-CON006",
+   "kind": "note",
+   "page": 198,
+   "title": {
+    "bn": "বিশেষ দ্রষ্টব্য: ৩০°, ৪৫°, ৬০° চিত্রের অনুপাত",
+    "en": "Note: proportions for 30°, 45°, 60° diagrams"
+   },
+   "body": {
+    "bn": "এ অধ্যায়ে সমস্যা সমাধানের ক্ষেত্রে আনুমানিক সঠিক চিত্র আবশ্যক। চিত্র অঙ্কনের সময় নিচের কৌশল অবলম্বন করা দরকার: ১. ৩০° কোণ অঙ্কনের ক্ষেত্রে ভূমি > লম্ব হবে; ২. ৪৫° কোণ অঙ্কনের ক্ষেত্রে ভূমি = লম্ব হবে; ৩. ৬০° কোণ অঙ্কনের ক্ষেত্রে ভূমি < লম্ব হবে।",
+    "en": "A roughly correct diagram is required in this chapter. When drawing: for 30° the base is longer than the perpendicular; for 45° they are equal; for 60° the base is shorter than the perpendicular."
+   }
+  },
+  {
+   "id": "CH10-CON007",
+   "kind": "note",
+   "page": 200,
+   "title": {
+    "bn": "অবনতি কোণ ও একান্তর কোণ",
+    "en": "Depression angles and alternate angles"
+   },
+   "body": {
+    "bn": "উঁচু স্থান থেকে নিচের বস্তুর অবনতি কোণ দেওয়া থাকলে ভূমি-রেখার সমান্তরাল রেখা টেনে ত্রিভুজের ভিতরে কাজ করতে হয়। পৃষ্ঠা ২০০-এর উদাহরণে ∠DBC = ৩০° অবনতি কোণ থেকে ∠ACB = ∠DBC = ৩০° লেখা হয়েছে [একান্তর কোণ বলে]। এই রূপান্তরটিই অবনতি কোণের সমস্যার মূল ধাপ।",
+    "en": "When a depression angle from a high point is given, draw a line parallel to the ground and work inside the triangle: in the example on page 200, ∠ACB = ∠DBC = 30° because they are alternate angles. That conversion is the key step."
+   }
   }
  ],
  "theorems": [],
@@ -189,6 +237,19 @@
    "note": {
     "bn": "উদাহরণ ৬-এ ব্যবহৃত (পৃষ্ঠা ২০১)।",
     "en": "Used in Example 6 (page 201)."
+   }
+  },
+  {
+   "id": "CH10-F005",
+   "page": 200,
+   "label": {
+    "bn": "অবনতি থেকে উন্নতি",
+    "en": "Depression to elevation"
+   },
+   "expr": "∠ACB = ∠DBC",
+   "note": {
+    "bn": "একান্তর কোণ (পৃষ্ঠা ২০০)।",
+    "en": "Alternate angles (page 200)."
    }
   }
  ],
@@ -307,6 +368,94 @@
    "answer": {
     "bn": "খুঁটির দৈর্ঘ্য ৩৭.৩২ মিটার (প্রায়)",
     "en": "length ≈ 37.32 m"
+   }
+  },
+  {
+   "id": "CH10-EX005",
+   "page": 200,
+   "source": {
+    "bn": "উদাহরণ ৩ (পৃষ্ঠা ২০০)",
+    "en": "Example 3 (page 200)"
+   },
+   "problem": {
+    "bn": "১৮ মিটার দীর্ঘ একটি মই ভূমির সাথে ৪৫° কোণ উৎপন্ন করে দেয়ালের ছাদ স্পর্শ করে। দেয়ালটির উচ্চতা নির্ণয় কর।",
+    "en": "An 18 m ladder makes 45° with the ground and touches the top of a wall. Find the wall's height."
+   },
+   "steps": {
+    "bn": [
+     "উচ্চতা AB = h, মই AC = ১৮ মিটার, ∠ACB = ৪৫°।",
+     "sin∠ACB = AB ⁄ AC ⇒ sin ৪৫° = h ⁄ ১৮।",
+     "১ ⁄ √২ = h ⁄ ১৮ ⇒ √২h = ১৮ ⇒ h = ১৮ ⁄ √২ = ৯√২ ≈ ১২.৭২৮।"
+    ],
+    "en": [
+     "Height AB = h, ladder AC = 18, ∠ACB = 45°.",
+     "sin 45° = h ⁄ 18.",
+     "1 ⁄ √2 = h ⁄ 18 ⇒ h = 18 ⁄ √2 = 9√2 ≈ 12.728."
+    ]
+   },
+   "answer": {
+    "bn": "দেয়ালের উচ্চতা ১২.৭৩ মিটার (প্রায়)",
+    "en": "height ≈ 12.73 m"
+   }
+  },
+  {
+   "id": "CH10-EX006",
+   "page": 200,
+   "source": {
+    "bn": "উদাহরণ ৮ (পৃষ্ঠা ২০০)",
+    "en": "Example 8 (page 200)"
+   },
+   "problem": {
+    "bn": "ঝড়ে একটি গাছ হেলে পড়লে গাছের গোড়া থেকে ৭ মিটার উচ্চতায় একটি খুঁটি দিয়ে গাছটিকে সোজা করা হলো। মাটিতে খুঁটির স্পর্শ বিন্দুর অবনতি কোণ ৩০° হলে খুঁটির দৈর্ঘ্য নির্ণয় কর।",
+    "en": "A storm tilted a tree; it was straightened with a post tied 7 m above the foot. The depression angle of the post's ground end is 30°. Find the post's length."
+   },
+   "steps": {
+    "bn": [
+     "খুঁটির দৈর্ঘ্য BC = x, AB = ৭ মিটার, অবনতি ∠DBC = ৩০°।",
+     "∠ACB = ∠DBC = ৩০° [একান্তর কোণ বলে]।",
+     "sin∠ACB = AB ⁄ BC ⇒ ১ ⁄ ২ = ৭ ⁄ x ⇒ x = ১৪।"
+    ],
+    "en": [
+     "Let the post be BC = x, AB = 7 m, depression ∠DBC = 30°.",
+     "∠ACB = ∠DBC = 30° [alternate angles].",
+     "sin 30° = 7 ⁄ x ⇒ 1 ⁄ 2 = 7 ⁄ x ⇒ x = 14."
+    ]
+   },
+   "answer": {
+    "bn": "খুঁটির দৈর্ঘ্য ১৪ মিটার",
+    "en": "post length 14 m"
+   }
+  },
+  {
+   "id": "CH10-EX007",
+   "page": 200,
+   "source": {
+    "bn": "কাজ (পৃষ্ঠা ২০০)",
+    "en": "Activity (page 200)"
+   },
+   "problem": {
+    "bn": "চিত্রে অবনতি ∠CAE = ৬০°, উন্নতি ∠ADB = ৩০°, AC = ৩৬ মিটার, AB ⊥ DC এবং D, B, C একই সরলরেখায় অবস্থিত হলে AB, AD ও CD নির্ণয় কর।",
+    "en": "In the figure ∠CAE = 60° (depression), ∠ADB = 30° (elevation), AC = 36 m, AB ⊥ DC with D, B, C collinear. Find AB, AD and CD."
+   },
+   "steps": {
+    "bn": [
+     "∠CAE = ৬০° অবনতি বলে ∠ACB = ৬০° [একান্তর কোণ]।",
+     "AB = AC sin ৬০° = ৩৬ × √৩ ⁄ ২ = ১৮√৩ ≈ ৩১.১৮ মিটার।",
+     "BC = AC cos ৬০° = ১৮ মিটার।",
+     "tan ৩০° = AB ⁄ DB ⇒ DB = AB ⁄ tan ৩০° = ১৮√৩ × √৩ = ৫৪ মিটার।",
+     "∴ CD = ৫৪ + ১৮ = ৭২ মিটার, AD = AB ⁄ sin ৩০° = ৩৬√৩ ≈ ৬২.৩৫ মিটার।"
+    ],
+    "en": [
+     "∠CAE = 60° depression gives ∠ACB = 60° [alternate angles].",
+     "AB = AC sin 60° = 36 × √3 ⁄ 2 = 18√3 ≈ 31.18 m.",
+     "BC = AC cos 60° = 18 m.",
+     "tan 30° = AB ⁄ DB ⇒ DB = 18√3 × √3 = 54 m.",
+     "∴ CD = 72 m and AD = AB ⁄ sin 30° = 36√3 ≈ 62.35 m."
+    ]
+   },
+   "answer": {
+    "bn": "AB = ১৮√৩ মিটার, AD = ৩৬√৩ মিটার, CD = ৭২ মিটার",
+    "en": "AB = 18√3 m, AD = 36√3 m, CD = 72 m"
    }
   }
  ],
@@ -588,6 +737,560 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH10-Q0004",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ৮ (পৃষ্ঠা ২০৩)",
+     "en": "Exercise 10, question 8 (page 203)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON004",
+    "CH10-CON007"
+   ],
+   "text": {
+    "bn": "একটি ঘরের ছাদের কোনো বিন্দু থেকে ২০ মিটার দূরের ভূতলস্থ একটি বিন্দুর অবনতি কোণ ৩০° হলে ঘরটির উচ্চতা নির্ণয় কর।",
+    "en": "From a point on a roof the depression angle of a point on the ground 20 m away is 30°. Find the height of the house."
+   },
+   "solution": {
+    "given": {
+     "bn": "অবনতি কোণ ৩০°, ভূতলস্থ দূরত্ব ২০ মিটার",
+     "en": "depression 30°, ground distance 20 m"
+    },
+    "required": {
+     "bn": "ঘরের উচ্চতা h",
+     "en": "the height h"
+    },
+    "concept": {
+     "bn": "অবনতি কোণ একান্তর ভূমি-কোণের সমান, তাই tan প্রয়োগ করা যায়।",
+     "en": "The depression angle equals the alternate base angle, so tan applies."
+    },
+    "formula": {
+     "bn": "tan ৩০° = h ⁄ ২০",
+     "en": "tan 30° = h ⁄ 20"
+    },
+    "steps": {
+     "bn": [
+      "১ ⁄ √৩ = h ⁄ ২০ ⇒ h = ২০ ⁄ √৩ = ২০√৩ ⁄ ৩ ≈ ১১.৫৫।"
+     ],
+     "en": [
+      "1 ⁄ √3 = h ⁄ 20 ⇒ h = 20 ⁄ √3 = 20√3 ⁄ 3 ≈ 11.55."
+     ]
+    },
+    "answer": {
+     "bn": "উচ্চতা ২০√৩ ⁄ ৩ ≈ ১১.৫৫ মিটার",
+     "en": "height ≈ 11.55 m"
+    },
+    "check": {
+     "bn": "১১.৫৫ × √৩ ≈ ২০ ✓ — tan ৩০° মিলে যায়",
+     "en": "11.55 × √3 ≈ 20 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: cot ব্যবহার",
+      "en": "Alternative: use cot"
+     },
+     "steps": {
+      "bn": [
+       "h = ২০ × cot ৩০° = ২০ × √৩ ⁄ ৩ ≈ ১১.৫৫ মিটার।"
+      ],
+      "en": [
+       "h = 20 × cot 30° = 20√3 ⁄ 3 ≈ 11.55 m."
+      ]
+     },
+     "answer": {
+      "bn": "১১.৫৫ মিটার",
+      "en": "11.55 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0005",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ৯ (পৃষ্ঠা ২০৩)",
+     "en": "Exercise 10, question 9 (page 203)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-CON005"
+   ],
+   "text": {
+    "bn": "ভূতলে কোনো স্থানে একটি স্তম্ভের শীর্ষের উন্নতি ৬০°। ঐ স্থান থেকে ২৫ মিটার পিছিয়ে গেলে স্তম্ভের উন্নতি ৩০° হয়। স্তম্ভটির উচ্চতা নির্ণয় কর।",
+    "en": "The elevation of a pillar's top from a point is 60°; from 25 m further back it is 30°. Find the height."
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম দূরত্ব x, পরে x + ২৫",
+     "en": "first distance x, later x + 25"
+    },
+    "required": {
+     "bn": "উচ্চতা h",
+     "en": "the height h"
+    },
+    "concept": {
+     "bn": "দুই অবস্থানে উচ্চতা একই; দুই সমকোণী ত্রিভুজের সমীকরণ মিলিয়ে সমাধান করতে হয়।",
+     "en": "Both positions share one height; combine the two right-triangle equations."
+    },
+    "formula": {
+     "bn": "x = h ⁄ √৩ এবং tan ৩০° = h ⁄ (x + ২৫)",
+     "en": "x = h ⁄ √3 and tan 30° = h ⁄ (x + 25)"
+    },
+    "steps": {
+     "bn": [
+      "প্রথম: tan ৬০° = h ⁄ x ⇒ x = h ⁄ √৩।",
+      "দ্বিতীয়: ১ ⁄ √৩ = h ⁄ (h ⁄ √৩ + ২৫) ⇒ h ⁄ √৩ + ২৫ = √৩h।",
+      "⇒ √৩h − h ⁄ √৩ = ২৫ ⇒ ২h ⁄ √৩ = ২৫।",
+      "∴ h = ২৫√৩ ⁄ ২ ≈ ২১.৬৫।"
+     ],
+     "en": [
+      "First: tan 60° = h ⁄ x ⇒ x = h ⁄ √3.",
+      "Second: 1 ⁄ √3 = h ⁄ (h ⁄ √3 + 25) ⇒ h ⁄ √3 + 25 = √3h.",
+      "⇒ 2h ⁄ √3 = 25.",
+      "∴ h = 25√3 ⁄ 2 ≈ 21.65."
+     ]
+    },
+    "answer": {
+     "bn": "উচ্চতা ২৫√৩ ⁄ ২ ≈ ২১.৬৫ মিটার",
+     "en": "height ≈ 21.65 m"
+    },
+    "check": {
+     "bn": "x = ১২.৫; ২১.৬৫ ⁄ ৩৭.৫ ≈ ০.৫৭৭ = ১ ⁄ √৩ ✓",
+     "en": "x = 12.5; 21.65 ⁄ 37.5 ≈ 0.577 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই সমীকরণে x বাদ দেওয়া",
+      "en": "Alternative: eliminate x"
+     },
+     "steps": {
+      "bn": [
+       "h = x√৩ এবং h = (x + ২৫) ⁄ √৩ ⇒ ৩x = x + ২৫ ⇒ x = ১২.৫।",
+       "∴ h = ১২.৫√৩ ≈ ২১.৬৫ মিটার।"
+      ],
+      "en": [
+       "h = x√3 and h = (x + 25) ⁄ √3 ⇒ 3x = x + 25 ⇒ x = 12.5.",
+       "∴ h = 12.5√3 ≈ 21.65 m."
+      ]
+     },
+     "answer": {
+      "bn": "২১.৬৫ মিটার",
+      "en": "21.65 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0006",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ১০ (পৃষ্ঠা ২০৩)",
+     "en": "Exercise 10, question 10 (page 203)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-CON005"
+   ],
+   "text": {
+    "bn": "কোনো স্থান থেকে একটি মিনারের দিকে ৬০ মিটার এগিয়ে আসলে মিনারটির শীর্ষ বিন্দুর উন্নতি ৪৫° থেকে ৬০° হয়। মিনারটির উচ্চতা নির্ণয় কর।",
+    "en": "Walking 60 m towards a minar changes the elevation of its top from 45° to 60°. Find the height."
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম দূরত্ব d, পরে d − ৬০",
+     "en": "first distance d, later d − 60"
+    },
+    "required": {
+     "bn": "উচ্চতা h",
+     "en": "the height h"
+    },
+    "concept": {
+     "bn": "এগিয়ে আসায় দূরত্ব কমে কিন্তু উচ্চতা অপরিবর্তিত থাকে।",
+     "en": "Coming closer reduces the distance; the height stays the same."
+    },
+    "formula": {
+     "bn": "h = d tan ৪৫° = d",
+     "en": "h = d tan 45° = d"
+    },
+    "steps": {
+     "bn": [
+      "h = d tan ৪৫° = d …… (১)",
+      "h = (d − ৬০) tan ৬০° = (d − ৬০)√৩ …… (২)",
+      "(১) = (২): d = √৩d − ৬০√৩ ⇒ d(√৩ − ১) = ৬০√৩।",
+      "∴ d = ৬০√৩ ⁄ (√৩ − ১) = ৩০(৩ + √৩) ≈ ১৪১.৯৬ = h।"
+     ],
+     "en": [
+      "h = d tan 45° = d …… (1)",
+      "h = (d − 60)√3 …… (2)",
+      "d = √3d − 60√3 ⇒ d(√3 − 1) = 60√3.",
+      "∴ d = 30(3 + √3) ≈ 141.96 = h."
+     ]
+    },
+    "answer": {
+     "bn": "উচ্চতা ৩০(৩ + √৩) ≈ ১৪১.৯৬ মিটার",
+     "en": "height = 30(3 + √3) ≈ 141.96 m"
+    },
+    "check": {
+     "bn": "(১৪১.৯৬ − ৬০) × √৩ ≈ ১৪১.৯৬ ✓",
+     "en": "(141.96 − 60) × √3 ≈ 141.96 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দূরত্বের অনুপাত",
+      "en": "Alternative: ratio of distances"
+     },
+     "steps": {
+      "bn": [
+       "d ⁄ (d − ৬০) = tan ৬০° ⁄ tan ৪৫° = √৩ ⇒ d = ৬০√৩ ⁄ (√৩ − ১)।",
+       "∴ h = d ≈ ১৪১.৯৬ মিটার।"
+      ],
+      "en": [
+       "d ⁄ (d − 60) = √3 ⇒ d = 60√3 ⁄ (√3 − 1).",
+       "∴ h = d ≈ 141.96 m."
+      ]
+     },
+     "answer": {
+      "bn": "১৪১.৯৬ মিটার",
+      "en": "141.96 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0007",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ১১ (পৃষ্ঠা ২০৩)",
+     "en": "Exercise 10, question 11 (page 203)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-CON005"
+   ],
+   "text": {
+    "bn": "একটি নদীর তীরে দাঁড়িয়ে এক ব্যক্তি ঠিক সোজাসুজি অপর তীরে একটি টাওয়ারের উন্নতি কোণ ৬০° দেখলেন। ঐ স্থান থেকে ৩২ মিটার পিছিয়ে গেলে উন্নতি কোণ ৩০° হয়। টাওয়ারের উচ্চতা ও নদীর বিস্তার নির্ণয় কর।",
+    "en": "From one bank a tower opposite is seen at 60°; 32 m back it is 30°. Find the tower's height and the river's width."
+   },
+   "solution": {
+    "given": {
+     "bn": "নদীর বিস্তার x, পরে x + ৩২",
+     "en": "river width x, later x + 32"
+    },
+    "required": {
+     "bn": "উচ্চতা h ও বিস্তার x",
+     "en": "height h and width x"
+    },
+    "concept": {
+     "bn": "নদীর বিস্তারই নিকট তীর থেকে টাওয়ারের দূরত্ব।",
+     "en": "The river's width is the distance from the near bank to the tower."
+    },
+    "formula": {
+     "bn": "x = h ⁄ √৩, tan ৩০° = h ⁄ (x + ৩২)",
+     "en": "x = h ⁄ √3, tan 30° = h ⁄ (x + 32)"
+    },
+    "steps": {
+     "bn": [
+      "tan ৬০° = h ⁄ x ⇒ x = h ⁄ √৩।",
+      "১ ⁄ √৩ = h ⁄ (h ⁄ √৩ + ৩২) ⇒ ২h ⁄ √৩ = ৩২।",
+      "∴ h = ১৬√৩ ≈ ২৭.৭১ মিটার এবং x = ১৬ মিটার।"
+     ],
+     "en": [
+      "tan 60° = h ⁄ x ⇒ x = h ⁄ √3.",
+      "1 ⁄ √3 = h ⁄ (h ⁄ √3 + 32) ⇒ 2h ⁄ √3 = 32.",
+      "∴ h = 16√3 ≈ 27.71 m and x = 16 m."
+     ]
+    },
+    "answer": {
+     "bn": "উচ্চতা ১৬√৩ ≈ ২৭.৭১ মিটার, বিস্তার ১৬ মিটার",
+     "en": "height 16√3 ≈ 27.71 m, width 16 m"
+    },
+    "check": {
+     "bn": "২৭.৭১ ⁄ ৪৮ ≈ ০.৫৭৭ ✓",
+     "en": "27.71 ⁄ 48 ≈ 0.577 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: tan ৬০° = ৩ tan ৩০°",
+      "en": "Alternative: tan 60° = 3 tan 30°"
+     },
+     "steps": {
+      "bn": [
+       "tan ৬০° = ৩ tan ৩০° হওয়ায় পিছিয়ে যাওয়া দূরত্ব ৩২ = ২x।",
+       "∴ x = ১৬ মিটার, h = ১৬√৩ মিটার।"
+      ],
+      "en": [
+       "Since tan 60° = 3 tan 30°, the 32 m step back equals 2x.",
+       "∴ x = 16 m and h = 16√3 m."
+      ]
+     },
+     "answer": {
+      "bn": "x = ১৬ মিটার, h = ১৬√৩ মিটার",
+      "en": "x = 16 m, h = 16√3 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0008",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ১৪ (পৃষ্ঠা ২০৩)",
+     "en": "Exercise 10, question 14 (page 203)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-CON007"
+   ],
+   "text": {
+    "bn": "চিত্রে CD = ৯৬ মিটার, ∠ACB = ৬০° এবং ∠ADB = ৩০° হলে (ক) ∠CAD এর ডিগ্রি পরিমাপ, (খ) BC এর দৈর্ঘ্য এবং (গ) △ACD এর পরিসীমা নির্ণয় কর।",
+    "en": "In the figure CD = 96 m, ∠ACB = 60° and ∠ADB = 30°. Find (a) ∠CAD, (b) BC, (c) the perimeter of △ACD."
+   },
+   "solution": {
+    "given": {
+     "bn": "B, C, D সমরেখ, AB ⊥ BD, ∠ACB = ৬০°, ∠ADB = ৩০°, CD = ৯৬ মিটার",
+     "en": "B, C, D collinear, AB ⊥ BD, ∠ACB = 60°, ∠ADB = 30°, CD = 96 m"
+    },
+    "required": {
+     "bn": "∠CAD, BC এবং △ACD এর পরিসীমা",
+     "en": "∠CAD, BC and the perimeter of △ACD"
+    },
+    "concept": {
+     "bn": "B, C, D একই রেখায় বলে ∠ACD = ১৮০° − ∠ACB; ত্রিভুজের তিন কোণের সমষ্টি ১৮০°।",
+     "en": "Since B, C, D are collinear, ∠ACD = 180° − ∠ACB, and the angles of a triangle sum to 180°."
+    },
+    "formula": {
+     "bn": "∠ACD = ১৮০° − ৬০° = ১২০°",
+     "en": "∠ACD = 180° − 60° = 120°"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ∠ACD = ১২০°, ∠ADC = ৩০° ∴ ∠CAD = ১৮০° − ১২০° − ৩০° = ৩০°।",
+      "∠CAD = ∠ADC বলে △ACD সমদ্বিবাহু, ∴ AC = CD = ৯৬ মিটার।",
+      "(খ) BC = AC cos ৬০° = ৯৬ × ১ ⁄ ২ = ৪৮ মিটার।",
+      "AB = AC sin ৬০° = ৪৮√৩; AD = AB ⁄ sin ৩০° = ৯৬√৩ ≈ ১৬৬.২৮ মিটার।",
+      "(গ) পরিসীমা = ৯৬ + ৯৬ + ৯৬√৩ = ১৯২ + ৯৬√৩ ≈ ৩৫৮.২৮ মিটার।"
+     ],
+     "en": [
+      "(a) ∠ACD = 120° and ∠ADC = 30°, so ∠CAD = 30°.",
+      "∠CAD = ∠ADC makes △ACD isosceles, so AC = CD = 96 m.",
+      "(b) BC = AC cos 60° = 48 m.",
+      "AB = AC sin 60° = 48√3 and AD = AB ⁄ sin 30° = 96√3 ≈ 166.28 m.",
+      "(c) Perimeter = 192 + 96√3 ≈ 358.28 m."
+     ]
+    },
+    "answer": {
+     "bn": "∠CAD = ৩০°, BC = ৪৮ মিটার, পরিসীমা ≈ ৩৫৮.২৮ মিটার",
+     "en": "∠CAD = 30°, BC = 48 m, perimeter ≈ 358.28 m"
+    },
+    "check": {
+     "bn": "AD² = ৯৬² + ৯৬² − ২·৯৬²cos ১২০° = ২৭৬৪৮ ⇒ AD = ৯৬√৩ ✓",
+     "en": "AD² = 96² + 96² − 2·96²cos 120° = 27648 ⇒ AD = 96√3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: △ACD-এ কোসাইন সূত্র (ঐচ্ছিক)",
+      "en": "Alternative: cosine rule in △ACD (optional)"
+     },
+     "steps": {
+      "bn": [
+       "AC = CD = ৯৬ এবং ∠ACD = ১২০° হলে AD² = ৯৬² + ৯৬² − ২(৯৬)(৯৬)cos ১২০° ⇒ AD = ৯৬√৩।"
+      ],
+      "en": [
+       "With AC = CD = 96 and ∠ACD = 120°, AD = 96√3."
+      ]
+     },
+     "answer": {
+      "bn": "একই AD = ৯৬√৩; SSC-তে প্রথম পথই প্রত্যাশিত",
+      "en": "the same AD = 96√3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0009",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "সৃজনশীল প্রশ্ন ৫(খ) (পৃষ্ঠা ২০৪)",
+     "en": "Creative question 5(b) (page 204)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-F001"
+   ],
+   "text": {
+    "bn": "১৬ মিটার দীর্ঘ একটি মই লম্বভাবে দণ্ডায়মান ১৫ মিটার উঁচু দেয়ালের শীর্ষবিন্দু থেকে কিছুটা নিচে ঠেস দিয়ে রাখা হলো; মইটি ভূমির সাথে ৬০° কোণ উৎপন্ন করে। মইটি শীর্ষ থেকে কত মিটার নিচে ঠেস দেওয়া হয়েছিল?",
+    "en": "A 16 m ladder rests against a 15 m wall, some distance below its top, making 60° with the ground. How far below the top does it rest?"
+   },
+   "solution": {
+    "given": {
+     "bn": "মই ১৬ মিটার, দেয়াল ১৫ মিটার, ভূমি-কোণ ৬০°",
+     "en": "ladder 16 m, wall 15 m, angle with the ground 60°"
+    },
+    "required": {
+     "bn": "শীর্ষ থেকে নিচের দূরত্ব",
+     "en": "the distance below the top"
+    },
+    "concept": {
+     "bn": "মই অতিভুজ; দেয়ালে স্পর্শবিন্দুর উচ্চতা = ১৬ sin ৬০°।",
+     "en": "The ladder is the hypotenuse; the touching height is 16 sin 60°."
+    },
+    "formula": {
+     "bn": "উচ্চতা = ১৬ sin ৬০°",
+     "en": "height = 16 sin 60°"
+    },
+    "steps": {
+     "bn": [
+      "উচ্চতা = ১৬ × √৩ ⁄ ২ = ৮√৩ ≈ ১৩.৮৬ মিটার।",
+      "নিচের দূরত্ব = ১৫ − ৮√৩ ≈ ১.১৪ মিটার।"
+     ],
+     "en": [
+      "Height = 16 × √3 ⁄ 2 = 8√3 ≈ 13.86 m.",
+      "Distance below the top = 15 − 8√3 ≈ 1.14 m."
+     ]
+    },
+    "answer": {
+     "bn": "১৫ − ৮√৩ ≈ ১.১৪ মিটার নিচে",
+     "en": "15 − 8√3 ≈ 1.14 m below the top"
+    },
+    "check": {
+     "bn": "৮√৩ ≈ ১৩.৮৬ < ১৫ ✓ — মই শীর্ষের নিচে আছে",
+     "en": "8√3 ≈ 13.86 < 15 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভূমি বের করে পিথাগোরাস",
+      "en": "Alternative: base then Pythagoras"
+     },
+     "steps": {
+      "bn": [
+       "ভূমি = ১৬ cos ৬০° = ৮ মিটার; উচ্চতা = √(১৬² − ৮²) = ৮√৩ ≈ ১৩.৮৬।",
+       "∴ একই ফল ১.১৪ মিটার।"
+      ],
+      "en": [
+       "Base = 16 cos 60° = 8 m; height = √(16² − 8²) = 8√3.",
+       "∴ the same 1.14 m."
+      ]
+     },
+     "answer": {
+      "bn": "১.১৪ মিটার",
+      "en": "1.14 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0010",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩ ও ৪ (পৃষ্ঠা ২০৪)",
+     "en": "Model questions, MCQ 3 and 4 (page 204)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-F001"
+   ],
+   "text": {
+    "bn": "চিত্রে AC = ৮ মিটার, ∠ACB = ৬০° এবং ∠ABC = ৯০° হলে BC ও AB এর দৈর্ঘ্য কত?",
+    "en": "In the figure AC = 8 m, ∠ACB = 60° and ∠ABC = 90°. Find BC and AB."
+   },
+   "solution": {
+    "given": {
+     "bn": "অতিভুজ AC = ৮ মিটার, ∠ACB = ৬০°",
+     "en": "hypotenuse AC = 8 m, ∠ACB = 60°"
+    },
+    "required": {
+     "bn": "BC ও AB",
+     "en": "BC and AB"
+    },
+    "concept": {
+     "bn": "∠ACB এর সন্নিহিত বাহু BC, বিপরীত বাহু AB।",
+     "en": "For ∠ACB, BC is adjacent and AB opposite."
+    },
+    "formula": {
+     "bn": "cos ৬০° = BC ⁄ AC, sin ৬০° = AB ⁄ AC",
+     "en": "cos 60° = BC ⁄ AC, sin 60° = AB ⁄ AC"
+    },
+    "steps": {
+     "bn": [
+      "BC = ৮ cos ৬০° = ৪ মিটার।",
+      "AB = ৮ sin ৬০° = ৪√৩ ≈ ৬.৯৩ মিটার।"
+     ],
+     "en": [
+      "BC = 8 cos 60° = 4 m.",
+      "AB = 8 sin 60° = 4√3 ≈ 6.93 m."
+     ]
+    },
+    "answer": {
+     "bn": "BC = ৪ মিটার (খ), AB = ৪√৩ মিটার (ঘ)",
+     "en": "BC = 4 m (b), AB = 4√3 m (d)"
+    },
+    "check": {
+     "bn": "৪² + (৪√৩)² = ৬৪ = ৮² ✓",
+     "en": "4² + (4√3)² = 64 = 8² ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৩০°-৬০°-৯০° অনুপাত",
+      "en": "Alternative: the 30-60-90 ratio"
+     },
+     "steps": {
+      "bn": [
+       "বাহুর অনুপাত ১ : √৩ : ২; অতিভুজ ৮ হলে বাহু ৪ ও ৪√৩।"
+      ],
+      "en": [
+       "Sides are as 1 : √3 : 2; with hypotenuse 8 they are 4 and 4√3."
+      ]
+     },
+     "answer": {
+      "bn": "৪ মিটার ও ৪√৩ মিটার",
+      "en": "4 m and 4√3 m"
+     }
+    }
+   ]
   }
  ],
  "summary": {
@@ -597,7 +1300,9 @@
    "প্রতিটি সমস্যায় উচ্চতা, দূরত্ব ও দৃষ্টিরেখা দিয়ে সমকোণী ত্রিভুজ আঁকতে হয়।",
    "tan θ = লম্ব ⁄ ভূমি — উচ্চতা ও দূরত্বের প্রশ্নে এটিই প্রধান অনুপাত।",
    "দুই অবস্থানের সমস্যায় একই উচ্চতা ব্যবহার করে দুইটি সমীকরণ মেলাতে হয়।",
-   "ভাঙা বাঁশ/খুঁটির সমস্যায় tan ও sin দুইটিই লাগে, কারণ ভাঙা অংশ অতিভুজ।"
+   "ভাঙা বাঁশ/খুঁটির সমস্যায় tan ও sin দুইটিই লাগে, কারণ ভাঙা অংশ অতিভুজ।",
+   "৩০° চিত্রে ভূমি > লম্ব, ৪৫°-এ ভূমি = লম্ব, ৬০°-এ ভূমি < লম্ব।",
+   "অবনতি কোণকে একান্তর কোণের মাধ্যমে ত্রিভুজের ভিতরে উন্নতি কোণে রূপান্তর করা যায়।"
   ],
   "en": [
    "A horizontal line lies in the ground plane and a vertical line is perpendicular to it; together they fix the vertical plane.",
@@ -605,11 +1310,13 @@
    "Each problem becomes a right triangle from the height, the distance and the sight line.",
    "tan θ = opposite ⁄ adjacent is the main ratio for height and distance.",
    "Two-position problems use the same height to set up two equations.",
-   "The broken pole problem needs both tan and sin, because the broken part is the hypotenuse."
+   "The broken pole problem needs both tan and sin, because the broken part is the hypotenuse.",
+   "In a diagram: 30° means base > perpendicular, 45° means they are equal, 60° means base < perpendicular.",
+   "A depression angle converts to an angle inside the triangle through alternate angles."
   ]
  },
  "exercises": {
-  "bn": "অনুশীলনী ১০ (পৃষ্ঠা ২০২–২০৪): ১. ছায়া ও উন্নতি কোণ; ২. চিত্র থেকে x এর মান; ৩. উন্নতি কোণের শনাক্তকরণ; ৪. বহুনির্বাচনি ধারণামূলক প্রশ্ন; ৫. মিনারের দূরত্ব; ৬. গাছের উচ্চতা; ৭. মই ও দেয়াল। — এই ডেকে ১৯৭, ১৯৯, ২০১ ও ২০২ পৃষ্ঠা ব্যবহৃত; উদাহরণ ৩ ও ৪ এবং অনুশীলনীর ৯–১৪ নম্বর প্রশ্ন এখনো যুক্ত হয়নি।",
-  "en": "Exercise 10 (pages 202–204): 1. shadow and elevation; 2. find x from the figure; 3. identifying an elevation angle; 4. conceptual multiple choice; 5. distance to a minar; 6. height of a tree; 7. ladder and wall. This deck uses pages 197, 199, 201 and 202; Examples 3 and 4 and questions 9–14 of the exercise are not included yet."
+  "bn": "অনুশীলনী ১০ (পৃষ্ঠা ২০২–২০৪) সম্পূর্ণ তালিকা: ১. দণ্ড ও ছায়া; ২. চিত্র থেকে x (চিত্রনির্ভর, সমাধান দেওয়া হয়নি); ৩. উন্নতি কোণের শনাক্তকরণ; ৪. মিনার ও ছায়া সমান হওয়ার কোণ; ৫. মিনারের দূরত্ব; ৬. গাছের উচ্চতা; ৭. মই ও দেয়াল; ৮. ঘরের উচ্চতা; ৯. স্তম্ভ; ১০. মিনার; ১১. টাওয়ার ও নদীর বিস্তার; ১২. ভাঙা খুঁটি; ১৩. ভাঙা গাছ; ১৪. ∠CAD, BC ও পরিসীমা। নমুনা প্রশ্নের বহুনির্বাচনি ১–৪, সৃজনশীল ৫, সংক্ষিপ্ত ৬। এই ডেকে সমাধানসহ: ১, ৫, ৬, ৭, ৮, ৯, ১০, ১১, ১৪ এবং নমুনা ৩–৪, সৃজনশীল ৫(খ)। বাকিগুলো এখনো যুক্ত হয়নি।",
+  "en": "Exercise 10 (pages 202–204) in full: 1 pole and shadow; 2 find x from a figure (figure-dependent, no solution); 3 identifying an elevation; 4 equal tower and shadow; 5 minar distance; 6 tree height; 7 ladder and wall; 8 house height; 9 pillar; 10 minar; 11 tower and river width; 12 broken pole; 13 broken tree; 14 ∠CAD, BC, perimeter. Model MCQs 1–4, creative 5, short 6. Solved here: 1, 5, 6, 7, 8, 9, 10, 11, 14 and model 3–4, creative 5(b). The rest are not included yet."
  }
 }
