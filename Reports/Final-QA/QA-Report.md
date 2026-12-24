@@ -246,3 +246,22 @@ The theorem slide now takes an optional `kicker`, so a construction is headed
 
 Coverage caveat recorded in the deck itself: pages 144–149 (trapezium and the
 remaining সম্পাদ্য) are not included yet.
+
+
+## Fifth build wave — chapter 15 (area theorems)
+
+Chapter 15, *ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and
+Constructions*, built in both editions: 32 slides each, parity PASS. Pages read:
+285, 286, 287, 289 (4 of 9). Content: 5 concepts (area and the unit square,
+rectangle and square formulas, congruent-equal-area vs the false converse,
+same base / same parallels, the two corollaries), Theorem 36 with its proof and
+corollaries, Theorem 37, and সম্পাদ্য ১৩ (a parallelogram equal in area to a
+triangle) with its proof.
+
+Two figures were corrected after rendering. Theorem 36 had F labelling the bottom
+corner instead of the foot of the perpendicular from C on AD, which is exactly the
+point the proof needs. Construction 13 had F inside the parallelogram instead of on
+the parallel through A. Both are now placed from the construction's own conditions.
+
+Coverage caveat in the deck: Theorems 38–40 (including Pythagoras, pp. 287–289),
+Constructions 12 and 14, and Exercise 15 are not included yet.

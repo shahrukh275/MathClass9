@@ -1,0 +1,1056 @@
+{
+ "chapter": 15,
+ "title": {
+  "bn": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য",
+  "en": "Area Related Theorems and Constructions"
+ },
+ "book_pages": [
+  285,
+  293
+ ],
+ "pages_inspected": [
+  285,
+  286,
+  287,
+  289
+ ],
+ "coverage": {
+  "pages_total": 9,
+  "inspected": 4,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH15-T01",
+   "bn": "সমতলক্ষেত্রের ক্ষেত্রফল",
+   "en": "Area of a plane region",
+   "pages": [
+    285,
+    286
+   ]
+  },
+  {
+   "id": "CH15-T02",
+   "bn": "একই ভূমি ও একই সমান্তরালে অবস্থিত চিত্র",
+   "en": "Figures on the same base between the same parallels",
+   "pages": [
+    286,
+    288
+   ]
+  },
+  {
+   "id": "CH15-T03",
+   "bn": "সম্পাদ্য ১৩",
+   "en": "Construction 13",
+   "pages": [
+    289,
+    289
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "বহুভুজক্ষেত্রের ক্ষেত্রফলের ধারণা ব্যাখ্যা করতে পারবে।",
+   "ক্ষেত্রফল সংক্রান্ত উপপাদ্য যাচাই ও প্রমাণ করতে পারবে।",
+   "প্রদত্ত উপাত্ত ব্যবহার করে বহুভুজক্ষেত্র অঙ্কন ও অঙ্কনের যাথার্থ্য যাচাই করতে পারবে।",
+   "ত্রিভুজক্ষেত্রের ক্ষেত্রফলের সমান চতুর্ভুজক্ষেত্র অঙ্কন করতে পারবে।",
+   "চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সমান ত্রিভুজক্ষেত্র অঙ্কন করতে পারবে।"
+  ],
+  "en": [
+   "Explain the idea of the area of a polygonal region.",
+   "Verify and prove area-related theorems.",
+   "Construct polygonal regions from given data and check the construction.",
+   "Construct a quadrilateral equal in area to a triangle.",
+   "Construct a triangle equal in area to a quadrilateral."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "ত্রিভুজ ও চতুর্ভুজের সর্বসমতার শর্ত (সপ্তম–নবম শ্রেণি)।",
+   "সামান্তরিক, আয়তক্ষেত্র ও বর্গক্ষেত্রের ধর্ম।",
+   "লম্ব ও সমান্তরাল রেখা আঁকা।"
+  ],
+  "en": [
+   "Congruence conditions for triangles and quadrilaterals (Classes 7–9).",
+   "Properties of parallelograms, rectangles and squares.",
+   "Drawing perpendiculars and parallels."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH15-CON001",
+   "kind": "definition",
+   "page": 285,
+   "title": {
+    "bn": "ক্ষেত্রফল ও একক বর্গ",
+    "en": "Area and the unit square"
+   },
+   "body": {
+    "bn": "আমরা জানি, সীমাবদ্ধ সমতলক্ষেত্রের আকৃতি বিভিন্ন রকম হতে পারে। এইসব সীমাবদ্ধ সমতলক্ষেত্রের নির্দিষ্ট পরিমাপ আছে যাকে ক্ষেত্রফল বলে অভিহিত করা হয়। এই সকল ক্ষেত্রফল পরিমাপের জন্য সাধারণত একক বহুভুজবিশিষ্ট বর্গক্ষেত্রের ক্ষেত্রফল ব্যবহার করা হয় এবং এদের ক্ষেত্রফলকে বর্গ একক হিসাবে লেখা হয়। যেমন, বাংলাদেশের ক্ষেত্রফল ১,৪৭ হাজার বর্গ কিলোমিটার (প্রায়)। যে বর্গক্ষেত্রের এক বাহুর দৈর্ঘ্য এক সেন্টিমিটার তার ক্ষেত্রফল হবে এক বর্গ সেন্টিমিটার।",
+    "en": "A bounded plane region has a definite measure called its area. Areas are measured against the area of a unit square and written in square units — for example the area of Bangladesh is about 147 thousand square kilometres. A square of side one centimetre has area one square centimetre."
+   }
+  },
+  {
+   "id": "CH15-CON002",
+   "kind": "formula",
+   "page": 286,
+   "title": {
+    "bn": "আয়ত ও বর্গক্ষেত্রের ক্ষেত্রফল",
+    "en": "Area of a rectangle and a square"
+   },
+   "body": {
+    "bn": "ABCD আয়তক্ষেত্রের দৈর্ঘ্য AB = a একক এবং প্রস্থ BC = b একক হলে, ABCD আয়তক্ষেত্রের ক্ষেত্রফল = ab বর্গ একক। ABCD বর্গক্ষেত্রের বাহুর দৈর্ঘ্য = a একক হলে, ABCD বর্গক্ষেত্রের ক্ষেত্রফল = a² বর্গ একক।",
+    "en": "If rectangle ABCD has length AB = a units and breadth BC = b units, its area is ab square units. If square ABCD has side a units, its area is a² square units."
+   }
+  },
+  {
+   "id": "CH15-CON003",
+   "kind": "note",
+   "page": 286,
+   "title": {
+    "bn": "সর্বসমতা থেকে ক্ষেত্রফলের সমতা, কিন্তু উল্টোটা নয়",
+    "en": "Congruence gives equal area, not the converse"
+   },
+   "body": {
+    "bn": "উল্লেখ্য যে, △ABC ও △DEF সর্বসম হলে, △ABC ≅ △DEF লেখা হয়; এ ক্ষেত্রে অবশ্যই △ABC এর ক্ষেত্রফল = △DEF এর ক্ষেত্রফল। কিন্তু দুইটি ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান হলেই ত্রিভুজ দুইটি সর্বসম হয় না। যেমন, চিত্রে △ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল, কিন্তু △ABC ও △DBC সর্বসম নয়।",
+    "en": "If △ABC and △DEF are congruent, written △ABC ≅ △DEF, then their areas are certainly equal. But equal areas do not make triangles congruent: in the figure the area of △ABC equals the area of △DBC, yet the two triangles are not congruent."
+   }
+  },
+  {
+   "id": "CH15-CON004",
+   "kind": "definition",
+   "page": 286,
+   "title": {
+    "bn": "একই ভূমি, একই সমান্তরাল",
+    "en": "Same base, same parallels"
+   },
+   "body": {
+    "bn": "দুইটি চিত্রের ভূমি একই রেখাংশ হলে তাদের ‘একই ভূমির উপর’ অবস্থিত বলা হয়; আর তাদের শীর্ষবিন্দুগুলো ভূমির সমান্তরাল একই রেখার উপর থাকলে চিত্র দুটি ‘একই সমান্তরাল রেখাযুগলের মধ্যে’ অবস্থিত। উপপাদ্য ৩৬-এ △ABC ও △DBC একই ভূমি BC-এর উপর এবং একই সমান্তরাল রেখাযুগল BC ও AD-এর মধ্যে অবস্থিত।",
+    "en": "Two figures have 'the same base' when they share one segment as base, and lie 'between the same parallels' when their vertices are on one line parallel to the base. In Theorem 36, △ABC and △DBC stand on the same base BC between the same parallels BC and AD."
+   }
+  },
+  {
+   "id": "CH15-CON005",
+   "kind": "note",
+   "page": 287,
+   "title": {
+    "bn": "সমান ক্ষেত্রফল থেকে সমান্তরাল",
+    "en": "Equal areas imply parallels"
+   },
+   "body": {
+    "bn": "অনুসিদ্ধান্ত ১: একই ভূমির একই পাশে অবস্থিত সকল ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান হলে, এরা একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হবে। অনুসিদ্ধান্ত ২: কোনো ত্রিভুজ ও সামান্তরিক একই ভূমি ও একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হলে, ত্রিভুজের ক্ষেত্রফল সামান্তরিকের ক্ষেত্রফলের অর্ধেক। যেমন ABCD সামান্তরিকের AC কর্ণ হলে △ABC ≅ △ADC, ∴ △ABC = ½ সামান্তরিক ABCD।",
+    "en": "Corollary 1: triangles on the same base and on the same side with equal area lie between the same parallels. Corollary 2: a triangle and a parallelogram on the same base between the same parallels have the area of the triangle equal to half that of the parallelogram — in parallelogram ABCD with diagonal AC, △ABC ≅ △ADC, so △ABC = ½ABCD."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH15-TH001",
+   "page": 286,
+   "number": {
+    "bn": "উপপাদ্য ৩৬",
+    "en": "Theorem 36"
+   },
+   "statement": {
+    "bn": "একই ভূমির উপর এবং একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত সকল ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান।",
+    "en": "All triangles standing on the same base and between the same parallels are equal in area."
+   },
+   "given": {
+    "bn": "△ABC ও △DBC একই ভূমি BC-এর উপর এবং একই সমান্তরাল রেখাযুগল BC ও AD-এর মধ্যে অবস্থিত। প্রমাণ করতে হবে যে, △ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল।",
+    "en": "△ABC and △DBC stand on the same base BC between the same parallels BC and AD. To prove: area of △ABC = area of △DBC."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: BC রেখাংশের B ও C বিন্দুতে যথাক্রমে BE ও CF লম্ব আঁকি, যা DA এর বর্ধিতাংশে E বিন্দুতে এবং AD রেখাকে F বিন্দুতে ছেদ করে। ফলে EBCF একটি আয়তক্ষেত্র তৈরি হয়।",
+     "△ABC এর ভূমি BC এবং উচ্চতা BE, ∴ △ABC এর ক্ষেত্রফল = ½ × BC × BE …… (i)",
+     "আবার, △DBC এর ভূমি BC এবং উচ্চতা CF, ∴ △DBC এর ক্ষেত্রফল = ½ × BC × CF = ½ × BC × BE …… (ii) [EBCF আয়তক্ষেত্র]",
+     "(i) ও (ii) নং তুলনা করে পাই, △ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: draw BE and CF perpendicular to BC at B and C; they meet the extension of DA at E and the line AD at F, so EBCF is a rectangle.",
+     "△ABC has base BC and height BE, ∴ area of △ABC = ½ × BC × BE …… (i)",
+     "△DBC has base BC and height CF, ∴ area of △DBC = ½ × BC × CF = ½ × BC × BE …… (ii) [EBCF is a rectangle]",
+     "Comparing (i) and (ii), area of △ABC = area of △DBC. (Proved)"
+    ]
+   },
+   "corollaries": {
+    "bn": [
+     "অনুসিদ্ধান্ত ১: একই ভূমির একই পাশে অবস্থিত সকল ত্রিভুজক্ষেত্রের ক্ষেত্রফল সমান হলে, এরা একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হবে।",
+     "অনুসিদ্ধান্ত ২: কোনো ত্রিভুজ ও সামান্তরিক একই ভূমি ও একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত হলে, ত্রিভুজের ক্ষেত্রফল সামান্তরিকের ক্ষেত্রফলের অর্ধেক।"
+    ],
+    "en": [
+     "Corollary 1: triangles of equal area on the same base and on the same side lie between the same parallels.",
+     "Corollary 2: a triangle on the same base and between the same parallels as a parallelogram has half the area of the parallelogram."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: একই ভূমি BC ও একই সমান্তরালে △ABC ও △DBC; লম্ব BE, CF (পৃষ্ঠা ২৮৬)",
+     "en": "Figure: △ABC and △DBC on base BC between the same parallels, with perpendiculars BE and CF (page 286)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.04,
+       0.84,
+       0.96,
+       0.84
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.04,
+       0.2,
+       0.96,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.22,
+       0.84,
+       0.38,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.22,
+       0.84,
+       0.74,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.58,
+       0.84,
+       0.74,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.58,
+       0.84,
+       0.38,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.22,
+       0.84,
+       0.22,
+       0.2
+      ],
+      "dash": true
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.58,
+       0.84,
+       0.58,
+       0.2
+      ],
+      "dash": true
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.22,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.58,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.38,
+       0.2
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.74,
+       0.2
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.22,
+       0.84
+      ],
+      "text": "B",
+      "dx": -0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.58,
+       0.84
+      ],
+      "text": "C",
+      "dx": 0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.38,
+       0.2
+      ],
+      "text": "A",
+      "dx": -0.02,
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.74,
+       0.2
+      ],
+      "text": "D",
+      "dx": 0.03,
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.22,
+       0.2
+      ],
+      "text": "E",
+      "dx": -0.07,
+      "dy": -0.02
+     },
+     {
+      "t": "label",
+      "at": [
+       0.58,
+       0.2
+      ],
+      "text": "F",
+      "dx": 0.05,
+      "dy": -0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH15-TH002",
+   "page": 287,
+   "number": {
+    "bn": "উপপাদ্য ৩৭",
+    "en": "Theorem 37"
+   },
+   "statement": {
+    "bn": "একই ভূমির উপর এবং একই সমান্তরাল রেখাযুগলের মধ্যে অবস্থিত সামান্তরিকক্ষেত্রসমূহের ক্ষেত্রফল সমান।",
+    "en": "Parallelograms on the same base and between the same parallels are equal in area."
+   },
+   "given": {
+    "bn": "চিত্রে ABCD ও ABEF সামান্তরিকক্ষেত্র দুইটি একই ভূমি AB এর উপর এবং একই সমান্তরাল রেখাযুগল AB ও FC এর মধ্যে অবস্থিত। প্রমাণ করতে হবে যে, ABCD সামান্তরিকের ক্ষেত্রফল = ABEF সামান্তরিকের ক্ষেত্রফল।",
+    "en": "Parallelograms ABCD and ABEF stand on the same base AB between the same parallels AB and FC. To prove: area of ABCD = area of ABEF."
+   },
+   "proof": {
+    "bn": [
+     "উভয় সামান্তরিকের ভূমি AB একই এবং উচ্চতা দুইটি AB ও FC সমান্তরালের মধ্যবর্তী দূরত্ব, যা সমান।",
+     "সামান্তরিকের ক্ষেত্রফল = ভূমি × উচ্চতা; ভূমি ও উচ্চতা উভয়ই সমান হওয়ায় দুই সামান্তরিকের ক্ষেত্রফল সমান। (প্রমাণিত)"
+    ],
+    "en": [
+     "Both parallelograms have the same base AB, and their heights are the distance between the parallels AB and FC, which is the same.",
+     "Area of a parallelogram = base × height; since both base and height agree, the areas are equal. (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: একই ভূমি AB ও একই সমান্তরালে সামান্তরিক ABCD ও ABEF (পৃষ্ঠা ২৮৭)",
+     "en": "Figure: parallelograms ABCD and ABEF on base AB between the same parallels (page 287)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.06,
+       0.85,
+       0.94,
+       0.85
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.06,
+       0.16,
+       0.94,
+       0.16
+      ]
+     },
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.16,
+        0.85
+       ],
+       [
+        0.62,
+        0.85
+       ],
+       [
+        0.78,
+        0.16
+       ],
+       [
+        0.32,
+        0.16
+       ]
+      ]
+     },
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.16,
+        0.85
+       ],
+       [
+        0.52,
+        0.85
+       ],
+       [
+        0.36,
+        0.16
+       ],
+       [
+        0.06,
+        0.16
+       ]
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.16,
+       0.85,
+       0.16,
+       0.16
+      ],
+      "dash": true
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.16,
+       0.85
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.62,
+       0.85
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.32,
+       0.16
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.78,
+       0.16
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.85
+      ],
+      "text": "A",
+      "dx": -0.06,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.85
+      ],
+      "text": "B",
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.32,
+       0.16
+      ],
+      "text": "D",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.78,
+       0.16
+      ],
+      "text": "C",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.06,
+       0.16
+      ],
+      "text": "F",
+      "dx": -0.05,
+      "dy": -0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.52,
+       0.85
+      ],
+      "text": "E",
+      "dx": 0.04,
+      "dy": 0.13
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH15-TH003",
+   "page": 289,
+   "number": {
+    "bn": "সম্পাদ্য ১৩",
+    "en": "Construction 13"
+   },
+   "kicker": {
+    "bn": "অঙ্কন ও প্রমাণ",
+    "en": "Construction and proof"
+   },
+   "statement": {
+    "bn": "এমন একটি সামান্তরিক আঁকতে হবে, যার একটি কোণ একটি নির্দিষ্ট কোণের সমান এবং যা দ্বারা সীমাবদ্ধ ক্ষেত্র একটি ত্রিভুজক্ষেত্রের ক্ষেত্রফলের সমান।",
+    "en": "Construct a parallelogram with one angle equal to a given angle and with area equal to a given triangle."
+   },
+   "given": {
+    "bn": "ABC একটি নির্দিষ্ট ত্রিভুজক্ষেত্র এবং ∠x একটি নির্দিষ্ট কোণ।",
+    "en": "ABC is a given triangle and ∠x a given angle."
+   },
+   "proof": {
+    "bn": [
+     "BC বাহুকে E বিন্দুতে সমদ্বিখণ্ডিত করি। EC রেখাংশের E বিন্দুতে ∠x এর সমান ∠CEF আঁকি।",
+     "A বিন্দু দিয়ে BC বাহুর সমান্তরাল AG রশি টানি এবং মনে করি তা EF রশিকে F বিন্দুতে ছেদ করে।",
+     "C বিন্দু দিয়ে EF রেখাংশের সমান্তরাল CG রশি টানি এবং মনে করি তা AG রশিকে G বিন্দুতে ছেদ করে। তাহলে ECGF ই উদ্দিষ্ট সামান্তরিক।",
+     "প্রমাণ: A, E যোগ করি। △ABE এর ক্ষেত্রফল = △AEC এর ক্ষেত্রফল [যেহেতু ভূমি BE = ভূমি EC এবং উভয়েরই একই উচ্চতা]; ∴ △ABC এর ক্ষেত্রফল = 2 △AEC এর ক্ষেত্রফল।",
+     "আবার, সামান্তরিক ECGF এর ক্ষেত্রফল = 2 △AEC এর ক্ষেত্রফল [যেহেতু উভয়ে একই ভূমি EC এর উপর অবস্থিত এবং EC ∥ AG]; ∴ সামান্তরিক ECGF এর ক্ষেত্রফল = △ABC এর ক্ষেত্রফল। আবার ∠CEF = ∠x [যেহেতু EF ∥ CG]; ∴ ECGF ই নির্ণেয় সামান্তরিক।"
+    ],
+    "en": [
+     "Bisect BC at E. At E on EC draw ∠CEF equal to ∠x.",
+     "Through A draw AG parallel to BC, meeting ray EF at F.",
+     "Through C draw CG parallel to EF, meeting ray AG at G. ECGF is the required parallelogram.",
+     "Proof: join A, E. Area of △ABE = area of △AEC [BE = EC and both have the same height]; ∴ area of △ABC = 2 × area of △AEC.",
+     "Also area of parallelogram ECGF = 2 × area of △AEC [they stand on the same base EC and EC ∥ AG]; ∴ area of ECGF = area of △ABC. And ∠CEF = ∠x [EF ∥ CG]; ∴ ECGF is the required parallelogram."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: △ABC এর ক্ষেত্রফলের সমান সামান্তরিক ECGF, যেখানে ∠CEF = ∠x (পৃষ্ঠা ২৮৯)",
+     "en": "Figure: parallelogram ECGF equal in area to △ABC, with ∠CEF = ∠x (page 289)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.02,
+       0.8,
+       0.9,
+       0.8
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.02,
+       0.2,
+       0.94,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.22,
+       0.2,
+       0.06,
+       0.8
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.22,
+       0.2,
+       0.54,
+       0.8
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.3,
+       0.8,
+       0.58,
+       0.2
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.54,
+       0.8,
+       0.82,
+       0.2
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.06,
+       0.8
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.54,
+       0.8
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.3,
+       0.8
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.22,
+       0.2
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.58,
+       0.2
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.82,
+       0.2
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.06,
+       0.8
+      ],
+      "text": "B",
+      "dx": -0.06,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.54,
+       0.8
+      ],
+      "text": "C",
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3,
+       0.8
+      ],
+      "text": "E",
+      "dx": -0.02,
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.22,
+       0.2
+      ],
+      "text": "A",
+      "dx": -0.06,
+      "dy": -0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.58,
+       0.2
+      ],
+      "text": "F",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.82,
+       0.2
+      ],
+      "text": "G",
+      "dx": 0.06,
+      "dy": -0.1
+     }
+    ]
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH15-F001",
+   "page": 286,
+   "label": {
+    "bn": "আয়তক্ষেত্রের ক্ষেত্রফল",
+    "en": "Area of a rectangle"
+   },
+   "expr": "ক্ষেত্রফল = ab",
+   "note": {
+    "bn": "দৈর্ঘ্য a, প্রস্থ b (পৃষ্ঠা ২৮৬)।",
+    "en": "length a, breadth b (page 286)."
+   }
+  },
+  {
+   "id": "CH15-F002",
+   "page": 286,
+   "label": {
+    "bn": "বর্গক্ষেত্রের ক্ষেত্রফল",
+    "en": "Area of a square"
+   },
+   "expr": "ক্ষেত্রফল = a²",
+   "note": {
+    "bn": "বাহু a (পৃষ্ঠা ২৮৬)।",
+    "en": "side a (page 286)."
+   }
+  },
+  {
+   "id": "CH15-F003",
+   "page": 287,
+   "label": {
+    "bn": "ত্রিভুজের ক্ষেত্রফল",
+    "en": "Area of a triangle"
+   },
+   "expr": "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা",
+   "note": {
+    "bn": "উপপাদ্য ৩৬-এর প্রমাণে ব্যবহৃত (পৃষ্ঠা ২৮৭)।",
+    "en": "Used in the proof of Theorem 36 (page 287)."
+   }
+  },
+  {
+   "id": "CH15-F004",
+   "page": 287,
+   "label": {
+    "bn": "ত্রিভুজ ও সামান্তরিকের সম্পর্ক",
+    "en": "Triangle and parallelogram"
+   },
+   "expr": "△ABC = ½ সামান্তরিক ABCD",
+   "note": {
+    "bn": "একই ভূমি ও একই সমান্তরালে (পৃষ্ঠা ২৮৭)।",
+    "en": "Same base, same parallels (page 287)."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH15-EX001",
+   "page": 287,
+   "source": {
+    "bn": "অনুসিদ্ধান্ত ২ (পৃষ্ঠা ২৮৭)",
+    "en": "Corollary 2 (page 287)"
+   },
+   "problem": {
+    "bn": "ABCD সামান্তরিকের AC একটি কর্ণ। দেখাও যে, △ABC এর ক্ষেত্রফল সামান্তরিক ABCD এর ক্ষেত্রফলের অর্ধেক।",
+    "en": "AC is a diagonal of parallelogram ABCD. Show that the area of △ABC is half the area of ABCD."
+   },
+   "steps": {
+    "bn": [
+     "ABCD সামান্তরিক, তাই AB ∥ DC এবং AD ∥ BC।",
+     "△ABC ও △ADC-এ AB = DC (সামান্তরিকের বিপরীত বাহু), BC = AD এবং AC সাধারণ বাহু।",
+     "∴ △ABC ≅ △ADC [বাহু-বাহু-বাহু] এবং ক্ষেত্রফলও সমান।",
+     "△ABC + △ADC = সামান্তরিক ABCD, ∴ △ABC = ½ সামান্তরিক ABCD।"
+    ],
+    "en": [
+     "ABCD is a parallelogram, so AB ∥ DC and AD ∥ BC.",
+     "In △ABC and △ADC, AB = DC (opposite sides), BC = AD and AC is common.",
+     "∴ △ABC ≅ △ADC [SSS], so their areas are equal.",
+     "△ABC + △ADC = parallelogram ABCD, ∴ △ABC = ½ ABCD."
+    ]
+   },
+   "answer": {
+    "bn": "△ABC = ½ সামান্তরিক ABCD",
+    "en": "area △ABC = ½ area ABCD"
+   }
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "ক্ষেত্রফল সমান হলেই ত্রিভুজ দুইটি সর্বসম হয় — কথাটি কি সত্য?",
+    "en": "Does equal area mean the triangles are congruent?"
+   },
+   "a": {
+    "bn": "না। একই ভূমি ও একই সমান্তরালে অবস্থিত ভিন্ন ত্রিভুজের ক্ষেত্রফল সমান হলেও তারা সর্বসম নয়।",
+    "en": "No. Triangles on the same base between the same parallels have equal area but need not be congruent."
+   }
+  },
+  {
+   "q": {
+    "bn": "একই ভূমি ও একই সমান্তরালে ত্রিভুজ ও সামান্তরিকের ক্ষেত্রফলের সম্পর্ক কী?",
+    "en": "What relates a triangle and a parallelogram on the same base between the same parallels?"
+   },
+   "a": {
+    "bn": "ত্রিভুজের ক্ষেত্রফল = ½ × সামান্তরিকের ক্ষেত্রফল।",
+    "en": "Area of the triangle = ½ × area of the parallelogram."
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "CH15-Q0001",
+   "marks": 4,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "উপপাদ্য ৩৬ (পৃষ্ঠা ২৮৬)",
+     "en": "Theorem 36 (page 286)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-CON004",
+    "CH15-TH001"
+   ],
+   "text": {
+    "bn": "△ABC ও △DBC একই ভূমি BC-এর উপর এবং একই সমান্তরাল রেখাযুগল BC ও AD-এর মধ্যে অবস্থিত। প্রমাণ কর যে, △ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল।",
+    "en": "△ABC and △DBC stand on the same base BC between the same parallels BC and AD. Prove that area of △ABC = area of △DBC."
+   },
+   "solution": {
+    "given": {
+     "bn": "একই ভূমি BC; শীর্ষবিন্দু A ও D একই সমান্তরাল AD-এর উপর",
+     "en": "same base BC; vertices A and D on the same parallel AD"
+    },
+    "required": {
+     "bn": "△ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল প্রমাণ",
+     "en": "prove area △ABC = area △DBC"
+    },
+    "concept": {
+     "bn": "উচ্চতা = দুই সমান্তরালের মধ্যবর্তী দূরত্ব, যা সর্বত্র সমান।",
+     "en": "The height is the distance between the parallels, which is constant."
+    },
+    "formula": {
+     "bn": "△ = ½ × ভূমি × উচ্চতা",
+     "en": "area = ½ × base × height"
+    },
+    "steps": {
+     "bn": [
+      "B ও C বিন্দুতে BE ⊥ BC এবং CF ⊥ BC আঁকি; এরা AD ও তার বর্ধিতাংশে E ও F বিন্দুতে মিলিত হয়।",
+      "△ABC = ½ × BC × BE …… (i)",
+      "△DBC = ½ × BC × CF = ½ × BC × BE …… (ii), কারণ EBCF আয়তক্ষেত্র বলে BE = CF।",
+      "∴ (i) = (ii): △ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল।"
+     ],
+     "en": [
+      "Draw BE ⊥ BC and CF ⊥ BC at B and C, meeting AD and its extension at E and F.",
+      "area △ABC = ½ × BC × BE …… (i)",
+      "area △DBC = ½ × BC × CF = ½ × BC × BE …… (ii), since BE = CF in rectangle EBCF.",
+      "∴ (i) = (ii): area of △ABC = area of △DBC."
+     ]
+    },
+    "answer": {
+     "bn": "△ABC এর ক্ষেত্রফল = △DBC এর ক্ষেত্রফল (প্রমাণিত)",
+     "en": "area of △ABC = area of △DBC (proved)"
+    },
+    "check": {
+     "bn": "উভয় ত্রিভুজের ভূমি BC একই এবং উচ্চতা দুইটিই সমান্তরালদ্বয়ের দূরত্ব — তাই ফল অবশ্যই সমান।",
+     "en": "Both share base BC and both heights are the distance between the parallels — the result must hold."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সামান্তরিকের মাধ্যমে",
+      "en": "Alternative: through parallelograms"
+     },
+     "steps": {
+      "bn": [
+       "A ও D দিয়ে BC-এর সমান্তরাল এঁকে ABCD-জাতীয় সামান্তরিক গঠন করি",
+       "উপপাদ্য ৩৭ অনুযায়ী একই ভূমি ও একই সমান্তরালের সামান্তরিকের ক্ষেত্রফল সমান",
+       "প্রতিটি ত্রিভুজ তার সামান্তরিকের অর্ধেক, তাই ত্রিভুজ দুইটির ক্ষেত্রফলও সমান"
+      ],
+      "en": [
+       "Draw parallels to BC through A and D to form parallelograms.",
+       "By Theorem 37, parallelograms on the same base between the same parallels are equal in area.",
+       "Each triangle is half of its parallelogram, so the two triangle areas are equal."
+      ]
+     },
+     "answer": {
+      "bn": "একই ফল, উপপাদ্য ৩৭-এর উপর ভিত্তি করে",
+      "en": "the same result, resting on Theorem 37"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH15-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "সম্পাদ্য ১৩ (পৃষ্ঠা ২৮৯)",
+     "en": "Construction 13 (page 289)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH15-TH003"
+   ],
+   "text": {
+    "bn": "ABC ত্রিভুজক্ষেত্রের ক্ষেত্রফলের সমান এবং ∠x এর সমান একটি কোণবিশিষ্ট সামান্তরিক আঁক।",
+    "en": "Construct a parallelogram equal in area to triangle ABC with an angle equal to ∠x."
+   },
+   "solution": {
+    "given": {
+     "bn": "ত্রিভুজ ABC এবং কোণ ∠x",
+     "en": "triangle ABC and angle ∠x"
+    },
+    "required": {
+     "bn": "সামান্তরিক ECGF, যার ∠CEF = ∠x এবং ক্ষেত্রফল = △ABC",
+     "en": "parallelogram ECGF with ∠CEF = ∠x and area = area △ABC"
+    },
+    "concept": {
+     "bn": "একই ভূমি ও একই সমান্তরালে সামান্তরিকের ক্ষেত্রফল = 2 × ত্রিভুজের ক্ষেত্রফল।",
+     "en": "On the same base between the same parallels, a parallelogram has twice the area of the triangle."
+    },
+    "formula": {
+     "bn": "সামান্তরিক ECGF = 2 △AEC = △ABC",
+     "en": "parallelogram ECGF = 2 △AEC = △ABC"
+    },
+    "steps": {
+     "bn": [
+      "BC-এর মধ্যবিন্দু E নিই; E-তে ∠CEF = ∠x আঁকি।",
+      "A দিয়ে BC-এর সমান্তরাল AG টানি, যা EF-কে F-তে ছেদ করে।",
+      "C দিয়ে EF-এর সমান্তরাল CG টানি, যা AG-কে G-তে ছেদ করে। ECGF-ই উদ্দিষ্ট সামান্তরিক।",
+      "প্রমাণ: △ABE = △AEC (BE = EC, একই উচ্চতা), তাই △ABC = 2 △AEC = সামান্তরিক ECGF।"
+     ],
+     "en": [
+      "Take E the midpoint of BC; draw ∠CEF = ∠x at E.",
+      "Through A draw AG ∥ BC, meeting EF at F.",
+      "Through C draw CG ∥ EF, meeting AG at G. ECGF is the required parallelogram.",
+      "Proof: △ABE = △AEC (BE = EC, same height), so △ABC = 2 △AEC = parallelogram ECGF."
+     ]
+    },
+    "answer": {
+     "bn": "সামান্তরিক ECGF, ∠CEF = ∠x এবং ক্ষেত্রফল △ABC এর সমান",
+     "en": "parallelogram ECGF with ∠CEF = ∠x and area equal to △ABC"
+    },
+    "check": {
+     "bn": "E মধ্যবিন্দু বলে △ABC = 2 △AEC, আর ECGF-ও 2 △AEC — দুইটি সমান ✓",
+     "en": "E is the midpoint so △ABC = 2 △AEC, and ECGF = 2 △AEC as well ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রথমে ত্রিভুজকে সমান ক্ষেত্রফলের অন্য ত্রিভুজে বদলানো",
+      "en": "Alternative: first replace the triangle by an equal-area one"
+     },
+     "steps": {
+      "bn": [
+       "BC-এর উপর এমন D নিই যাতে AD ∥ BC না হয়; উপপাদ্য ৩৬ অনুযায়ী ক্ষেত্রফল অপরিবর্তিত থাকে",
+       "এরপর ভূমিকে অর্ধেক করে সামান্তরিক গঠন করি — একই ফল"
+      ],
+      "en": [
+       "Choose D on BC's parallel line so the area is unchanged by Theorem 36.",
+       "Then halve the base to form the parallelogram — the same result."
+      ]
+     },
+     "answer": {
+      "bn": "একই সামান্তরিক, বেশি ধাপে",
+      "en": "the same parallelogram, in more steps"
+     }
+    }
+   ]
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "ক্ষেত্রফল সমান বলেই ত্রিভুজ সর্বসম ধরে নেওয়া — এটি ভুল; সর্বসমতা থেকে ক্ষেত্রফলের সমতা আসে, উল্টোটা নয়।",
+   "‘একই ভূমি’ বলতে ভূমির দৈর্ঘ্য সমান বোঝানো — শর্ত হলো একই রেখাংশ ভূমি হিসেবে ব্যবহৃত হওয়া।",
+   "উচ্চতা আঁকার সময় লম্ব না এঁকে তির্যক রেখা ব্যবহার করা, ফলে ½ × ভূমি × উচ্চতার হিসাব ভুল হয়।",
+   "সম্পাদ্য ১৩-এ E-কে যেকোনো বিন্দু ধরা — E অবশ্যই BC-এর মধ্যবিন্দু হতে হবে।"
+  ],
+  "en": [
+   "Assuming equal area means congruent triangles — false; congruence gives equal area, not the reverse.",
+   "'Same base' means the same segment is used, not merely the same length.",
+   "Using a slant line instead of a perpendicular as the height, which breaks ½ × base × height.",
+   "In Construction 13, taking E anywhere on BC — E must be the midpoint."
+  ]
+ },
+ "summary": {
+  "bn": [
+   "ক্ষেত্রফল একক বর্গের সাপেক্ষে মাপা হয়; আয়তক্ষেত্রের ক্ষেত্রফল ab, বর্গক্ষেত্রের a²।",
+   "△ = ½ × ভূমি × উচ্চতা; উচ্চতা হলো ভূমি ও শীর্ষের মধ্যবর্তী লম্ব দূরত্ব।",
+   "একই ভূমি ও একই সমান্তরালে অবস্থিত ত্রিভুজগুলোর ক্ষেত্রফল সমান (উপপাদ্য ৩৬)।",
+   "একই ভূমি ও একই সমান্তরালে সামান্তরিকগুলোর ক্ষেত্রফল সমান (উপপাদ্য ৩৭)।",
+   "ত্রিভুজ ও সামান্তরিক একই ভূমি ও সমান্তরালে থাকলে ত্রিভুজের ক্ষেত্রফল সামান্তরিকের অর্ধেক।",
+   "সম্পাদ্য ১৩: ভূমির মধ্যবিন্দু নিয়ে ∠x এর সমান কোণে সামান্তরিক আঁকলে তা ত্রিভুজের সমান ক্ষেত্রফলবিশিষ্ট হয়।"
+  ],
+  "en": [
+   "Area is measured against a unit square; rectangle ab, square a².",
+   "△ = ½ × base × height, the height being the perpendicular distance.",
+   "Triangles on the same base between the same parallels have equal area (Theorem 36).",
+   "Parallelograms on the same base between the same parallels have equal area (Theorem 37).",
+   "A triangle on the same base and parallels as a parallelogram has half its area.",
+   "Construction 13: taking the midpoint of the base and the angle ∠x gives a parallelogram equal in area to the triangle."
+  ]
+ },
+ "exercises": {
+  "bn": "অনুশীলনী ১৫ (পৃষ্ঠা ২৯০–২৯৩) — এই ডেকে এখনো যুক্ত হয়নি। এছাড়া উপপাদ্য ৩৮, ৩৯ ও ৪০ (পিথাগোরাসের উপপাদ্য, পৃষ্ঠা ২৮৭–২৮৯) এবং সম্পাদ্য ১২, ১৪ এখনো যুক্ত হয়নি।",
+  "en": "Exercise 15 (pages 290–293) is not yet included, and neither are Theorems 38, 39 and 40 (Pythagoras, pages 287–289) or Constructions 12 and 14."
+ }
+}

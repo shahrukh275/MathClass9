@@ -1,6 +1,6 @@
 # Concept completeness audit
 
-Chapters audited: 11. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
+Chapters audited: 12. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
 
 `Concept completeness` is only PASS when every page of the chapter has been read. A chapter can pass traceability while failing completeness, and that distinction is the point of this report.
 
@@ -163,6 +163,22 @@ Chapters audited: 11. Rules checked: page reference inside the chapter extent; b
 * note: CH13-T02 (সমান্তর ধারা) has no concept carrying its own id prefix
 * note: CH13-T03 (স্বাভাবিক সংখ্যার সমষ্টি, বর্গ ও ঘন) has no concept carrying its own id prefix
 * note: CH13-T04 (গুণোত্তর ধারা) has no concept carrying its own id prefix
+
+### Chapter 15 — ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and Constructions
+
+* Textbook pages: 285–293 (9 pages), pages actually read: 4 (44%)
+
+* Items: 5 concepts, 4 formulas, 3 theorems, 1 worked examples, 2 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH15-T01 (সমতলক্ষেত্রের ক্ষেত্রফল) has no concept carrying its own id prefix
+* note: CH15-T02 (একই ভূমি ও একই সমান্তরালে অবস্থিত চিত্র) has no concept carrying its own id prefix
+* note: CH15-T03 (সম্পাদ্য ১৩) has no concept carrying its own id prefix
 
 ### Chapter 17 — পরিসংখ্যান / Statistics
 
