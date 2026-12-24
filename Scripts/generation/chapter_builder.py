@@ -72,7 +72,10 @@ LBL = {
            "start": "শুরু করি", "page": "পৃষ্ঠা", "verified": "যাচাইকৃত",
            "pattern": "বোর্ড-ধাঁচ", "method": "পদ্ধতি", "statement": "বিবৃতি",
            "proof": "প্রমাণ", "formulas": "সূত্রসমূহ", "chapter": "অধ্যায়",
-           "contd": "(চলবে)"},
+           "contd": "(চলবে)", "detail": "বিস্তারিত ব্যাখ্যা",
+           "why_step": "কেন ও কীভাবে — ধাপে ধাপে", "eg": "উদাহরণ",
+           "try": "নিজে করো", "uses": "কোথায় কাজে লাগে",
+           "detail_note": "এই ব্যাখ্যা ও অনুশীলনটি পাঠ্যপুস্তকের ধারণাটি বোঝার জন্য অতিরিক্ত সহায়তা; মূল কথা উপরের স্লাইডে পাঠ্যপুস্তকের ভাষায় দেওয়া আছে।"},
     "en": {"given": "Given", "required": "To find", "concept": "Concept used",
            "formula": "Formula / rule used", "steps": "Step-by-step solution", "answer": "Answer",
            "check": "Check", "mistakes": "Common mistakes and cautions", "check_q": "Concept check",
@@ -86,7 +89,10 @@ LBL = {
            "start": "Start", "page": "Page", "verified": "verified",
            "pattern": "board pattern", "method": "Method", "statement": "Statement",
            "proof": "Proof", "formulas": "Formulas", "chapter": "Chapter",
-           "contd": "(continued)"},
+           "contd": "(continued)", "detail": "In detail",
+           "why_step": "Why and how, step by step", "eg": "Example",
+           "try": "Your turn", "uses": "Where it is used",
+           "detail_note": "This explanation and practice are added support for the textbook idea above; the textbook wording is on the previous slide."},
 }
 
 
@@ -144,6 +150,47 @@ def concept_topic_map(ch):
                 break
         out[c["id"]] = assigned or ch["topics"][0]["id"]
     return out
+
+
+def detail_block(d, c, lang, t, slide_map, topic_name):
+    """Plain-language walkthrough, worked micro-example and a task per concept."""
+    ex = c.get("explain")
+    if not ex:
+        return
+    L_ = lambda o: L(o, lang) if isinstance(o, dict) else o
+    s = d.blank()
+    slide_map.setdefault("details", {})[c["id"]] = d.n
+    d.header(s, topic_name, L(c["title"], lang) + " · " + LBL[lang]["detail"], accent=T.NAVY)
+    d.page_badge(s, c["page"])
+
+    d.card(s, 0.6, 1.3, 7.55, 4.25, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+    tf = textbox(s, 0.85, 1.4, 7.05, 0.28)
+    write(tf, LBL[lang]["why_step"], size=10, color=T.TEAL, bold=True, font=T.FONT_BN if lang == "bn" else T.FONT_EN, first=True, space_after=0)
+    steps = ex[lang]
+    tf = textbox(s, 0.85, 1.72, 7.05, 3.7)
+    for i, st in enumerate(steps, 1):
+        write(tf, f"{i}. {st}", size=11.5, color=T.DARK,
+              font=T.FONT_BN if lang == "bn" else T.FONT_EN,
+              first=(i == 1), space_after=5, line_spacing=1.12)
+
+    f = T.FONT_BN if lang == "bn" else T.FONT_EN
+    d.card(s, 8.35, 1.62, 4.4, 1.9, fill=T.TEAL_LIGHT, line=T.TEAL)
+    tf = textbox(s, 8.55, 1.7, 4.0, 0.26)
+    write(tf, LBL[lang]["eg"], size=9.5, color=T.TEAL, bold=True, font=f, first=True, space_after=0)
+    tf = textbox(s, 8.55, 1.96, 4.0, 1.48)
+    write(tf, L(c["example"], lang), size=10.5, color=T.DARK, font=f, first=True,
+          line_spacing=1.1)
+
+    d.card(s, 8.35, 3.65, 4.4, 1.9, fill=T.AMBER_LIGHT, line=T.AMBER)
+    tf = textbox(s, 8.55, 3.73, 4.0, 0.26)
+    write(tf, LBL[lang]["try"], size=9.5, color=T.AMBER, bold=True, font=f, first=True, space_after=0)
+    tf = textbox(s, 8.55, 3.99, 4.0, 1.48)
+    write(tf, L(c["check"], lang), size=10.5, color=T.DARK, font=f, first=True,
+          line_spacing=1.1)
+
+    tf = textbox(s, 0.6, 5.72, 12.15, 0.4)
+    write(tf, LBL[lang]["detail_note"], size=9, color=T.GRAY, italic=True, font=f, first=True)
+    d.footer(s)
 
 
 def law_block(d, ch, lang, t, slide_map, topic_name):
@@ -229,7 +276,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     title = ch["title"][lang]
     d = Deck(prs, lang, ch["chapter"], title, other_deck, total_chapters)
     f = d.font
-    slide_map = {"concepts": {}, "questions": {}, "sections": {}, "laws": {}}
+    slide_map = {"concepts": {}, "questions": {}, "sections": {}, "laws": {},
+                 "details": {}}
     c2t = concept_topic_map(ch)
     topic_name = {tp["id"]: tp[lang] for tp in ch["topics"]}
 
@@ -415,6 +463,8 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                     write(tf, chunk, size=size, color=T.DARK, font=f, first=True,
                           line_spacing=1.18)
                 d.footer(s)
+
+            detail_block(d, c, lang, t, slide_map, topic_name.get(c2t[c["id"]], ""))
 
     # ---------------------------------------------------------------- formulas
     if ch["formulas"]:

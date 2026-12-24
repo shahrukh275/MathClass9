@@ -95,7 +95,7 @@ def textbox(slide, x, y, w, h, anchor=MSO_ANCHOR.TOP):
 
 
 BN_CHAR = re.compile(r"[\u0980-\u09FF]")
-MATH_ONLY = set("±²³¹′→∅∈∉∓√∩∪∴≈≠≤≥⊂⊆✓⟹⟺")
+MATH_ONLY = set("±²³¹′→∅∈∉∓√∩∪∴≈≠≤≥⊂⊆✓⟹⟺½¼⅓⅔∠△≅Σθπ")
 
 
 def split_script(text):

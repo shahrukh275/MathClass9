@@ -1,0 +1,83 @@
+{
+  "chapter": 13,
+  "details": [
+    {
+      "id": "CH13-CON001",
+      "explain": {"bn": ["কোনো নিয়ম অনুসারে সাজানো সংখ্যাগুলোর ধারাবাহিক তালিকাই অনুক্রম।", "প্রতিটি সংখ্যাকে পদ বলা হয়, আর নিয়মটি জানা থাকলে পরের পদ আগেই বলা যায়।"], "en": ["A sequence is a list of numbers arranged by some rule.", "Each number is a term, and knowing the rule predicts the next term."]},
+      "example": {"bn": "২, ৪, ৬, ৮, … অনুক্রমে প্রতিটি পদ আগেরটির চেয়ে ২ বেশি।", "en": "In 2, 4, 6, 8, … each term is 2 more than the one before."},
+      "check": {"bn": "৩, ৬, ৯, ১২, … এর পরের পদ কত? উত্তর: ১৫।", "en": "Next term of 3, 6, 9, 12, …? Answer: 15."}
+    },
+    {
+      "id": "CH13-CON002",
+      "explain": {"bn": ["n তম পদকে aₙ লিখে প্রকাশ করা হয়, আর n-এর জায়গায় সংখ্যা বসালেই সেই পদ পাওয়া যায়।", "সাধারণ পদ জানা থাকলে যেকোনো পদ বের করা যায়, তাই পুরো তালিকা লিখতে হয় না।"], "en": ["The nth term is written aₙ, and putting a number in place of n gives that term.", "With a general term known, any term can be found without listing them all."]},
+      "example": {"bn": "aₙ = ৩n + ১ হলে a₅ = ১৬।", "en": "If aₙ = 3n + 1 then a₅ = 16."},
+      "check": {"bn": "aₙ = ২n − ১ হলে a₇ কত? উত্তর: ১৩।", "en": "If aₙ = 2n − 1, what is a₇? Answer: 13."}
+    },
+    {
+      "id": "CH13-CON003",
+      "explain": {"bn": ["অনুক্রমের পদগুলো যোগ করলে ধারা পাওয়া যায়; যোগফলকে Sₙ দিয়ে বোঝানো হয়।", "শেষ পদ থাকলে ধারাটি সসীম, না থাকলে অসীম — সসীম ধারারই যোগফল সরাসরি বের করা যায়।"], "en": ["Adding the terms of a sequence gives a series, and the sum is written Sₙ.", "A last term makes the series finite; otherwise it is infinite, and only finite sums are computed directly."]},
+      "example": {"bn": "১ + ৩ + ৫ + ৭ একটি সসীম ধারা, যার যোগফল ১৬।", "en": "1 + 3 + 5 + 7 is a finite series with sum 16."},
+      "check": {"bn": "২ + ৪ + ৬ + ৮-এর যোগফল কত? উত্তর: ২০।", "en": "Sum of 2 + 4 + 6 + 8? Answer: 20."}
+    },
+    {
+      "id": "CH13-CON004",
+      "explain": {"bn": ["পরপর দুই পদের অন্তর সর্বদা একই হলে ধারাটি সমান্তর, আর সেই অন্তরটিই সাধারণ অন্তর d।", "d ধনাত্মক হলে ধারা বাড়ে, ঋণাত্মক হলে কমে, শূন্য হলে সব পদ সমান।"], "en": ["If consecutive differences are constant the series is arithmetic, and that difference is d.", "A positive d grows the series, a negative one shrinks it, and d = 0 makes every term equal."]},
+      "example": {"bn": "৭, ১১, ১৫, ১৯-এ d = ৪।", "en": "In 7, 11, 15, 19 the common difference is 4."},
+      "check": {"bn": "২০, ১৭, ১৪, … ধারার d কত? উত্তর: −৩।", "en": "Find d for 20, 17, 14, … Answer: −3."}
+    },
+    {
+      "id": "CH13-CON005",
+      "explain": {"bn": ["প্রথম পদ a থেকে শুরু করে n তম পদে পৌঁছাতে (n − ১) বার d যোগ হয়।", "তাই aₙ = a + (n − ১)d; যেকোনো দুই তথ্য জানা থাকলে বাকিটি বের হয়।"], "en": ["Reaching the nth term from a takes n − 1 additions of d.", "So aₙ = a + (n − 1)d, and any two of the quantities determine the third."]},
+      "example": {"bn": "a = ৫, d = ৩ হলে a₁₂ = ৫ + ১১ × ৩ = ৩৮।", "en": "With a = 5 and d = 3, a₁₂ = 5 + 11 × 3 = 38."},
+      "check": {"bn": "a = ২, d = ৫ হলে ১০ম পদ কত? উত্তর: ৪৭।", "en": "With a = 2 and d = 5, the 10th term is? Answer: 47."}
+    },
+    {
+      "id": "CH13-CON006",
+      "explain": {"bn": ["প্রথম ও শেষ পদ জোড়া মিলালে প্রতিটি জোড়ার যোগফল সমান হয়।", "n পদে এমন জোড়া n/২টি, তাই Sₙ = n/২ (a + p)।"], "en": ["Pairing the first term with the last makes every pair sum the same.", "There are n/2 such pairs, so Sₙ = n/2 (a + p)."]},
+      "example": {"bn": "১ + ২ + … + ১০০ = ১০০/২ × ১০১ = ৫০৫০।", "en": "1 + 2 + … + 100 = 100/2 × 101 = 5050."},
+      "check": {"bn": "১ + ৩ + … + ১৯-এর যোগফল কত? উত্তর: ১০/২ × ২০ = ১০০।", "en": "Sum of 1 + 3 + … + 19? Answer: 10/2 × 20 = 100."}
+    },
+    {
+      "id": "CH13-CON007",
+      "explain": {"bn": ["১ থেকে n পর্যন্ত স্বাভাবিক সংখ্যার ধারা সমান্তর, যেখানে a = ১ ও শেষ পদ n।", "যোগফলের সূত্রে বসালেই n(n + ১)/২ পাওয়া যায়।"], "en": ["The naturals from 1 to n form an arithmetic series with a = 1 and last term n.", "Putting these into the sum formula gives n(n + 1)/2."]},
+      "example": {"bn": "১ + ২ + … + ২০ = ২০ × ২১/২ = ২১০।", "en": "1 + 2 + … + 20 = 20 × 21/2 = 210."},
+      "check": {"bn": "১ + ২ + … + ১০ = কত? উত্তর: ৫৫।", "en": "1 + 2 + … + 10 = ? Answer: 55."}
+    },
+    {
+      "id": "CH13-CON008",
+      "explain": {"bn": ["বর্গের যোগফলের সূত্রটি (k + ১)³ − k³ পরিচয় থেকে দূরকম যোগফল মিলিয়ে পাওয়া যায়।", "ফলে তিনটি গুণনীয়ক আসে, আর হর হয় ৬ — তাই বর্গের যোগফল ঘনের চেয়ে ধীরে বাড়ে।"], "en": ["The square-sum formula comes from telescoping (k + 1)³ − k³.", "It has three factors over 6, which is why squares grow more slowly than cubes."]},
+      "example": {"bn": "১² + ২² + ৩² + ৪² = ৪ × ৫ × ৯/৬ = ৩০।", "en": "1² + 2² + 3² + 4² = 4 × 5 × 9/6 = 30."},
+      "check": {"bn": "১² + ২² + … + ৫² কত? উত্তর: ৫৫।", "en": "1² + 2² + … + 5² = ? Answer: 55."}
+    },
+    {
+      "id": "CH13-CON009",
+      "explain": {"bn": ["ঘনের যোগফল প্রথম n স্বাভাবিক সংখ্যার যোগফলের বর্গ — এই সুন্দর সম্পর্কটিই সূত্রের মূল।", "তাই যোগফল S = n(n + ১)/২ বের করে তার বর্গ নিলেই উত্তর পাওয়া যায়।"], "en": ["The cube sum is the square of the sum of the first n naturals, and that is the heart of the formula.", "So find S = n(n + 1)/2 and square it."]},
+      "example": {"bn": "১³ + ২³ + ৩³ = (৬)² = ৩৬।", "en": "1³ + 2³ + 3³ = 6² = 36."},
+      "check": {"bn": "১³ + ২³ + … + ৪³ কত? উত্তর: ১০² = ১০০।", "en": "1³ + 2³ + … + 4³ = ? Answer: 10² = 100."}
+    },
+    {
+      "id": "CH13-CON010",
+      "explain": {"bn": ["পরপর দুই পদের অনুপাত সর্বদা একই হলে ধারাটি গুণোত্তর, আর সেই অনুপাতটিই সাধারণ অনুপাত r।", "r > ১ হলে পদ দ্রুত বাড়ে, ০ < r < ১ হলে কমে — তাই গুণোত্তর ধারা দ্রুত পরিবর্তন বোঝায়।"], "en": ["If consecutive ratios are constant the series is geometric, and that ratio is r.", "r > 1 grows fast and 0 < r < 1 decays, so geometric series model rapid change."]},
+      "example": {"bn": "৩, ৯, ২৭, ৮১-এ r = ৩।", "en": "In 3, 9, 27, 81 the common ratio is 3."},
+      "check": {"bn": "১৬, ৮, ৪, … ধারার r কত? উত্তর: ১/২।", "en": "Find r for 16, 8, 4, … Answer: 1/2."}
+    },
+    {
+      "id": "CH13-CON011",
+      "explain": {"bn": ["প্রথম পদ a থেকে n তম পদ পর্যন্ত (n − ১) বার r দিয়ে গুণ হয়।", "তাই aₙ = ar^(n − ১); সমান্তরের মতো যোগ নয়, এখানে গুণ।"], "en": ["From the first term to the nth there are n − 1 multiplications by r.", "So aₙ = ar^(n − 1): here the ratio multiplies rather than adds."]},
+      "example": {"bn": "a = ২, r = ৩ হলে a₄ = ২ × ২৭ = ৫৪।", "en": "With a = 2 and r = 3, a₄ = 2 × 27 = 54."},
+      "check": {"bn": "a = ৫, r = ২ হলে ৪র্থ পদ কত? উত্তর: ৪০।", "en": "With a = 5 and r = 2, the 4th term is? Answer: 40."}
+    },
+    {
+      "id": "CH13-CON012",
+      "explain": {"bn": ["Sₙ থেকে rSₙ বিয়োগ করলে মাঝের সব পদ কেটে যায়, ফলে একটিমাত্র সমীকরণ থাকে।", "তাই Sₙ(১ − r) = a(১ − rⁿ), আর r ≠ ১ হলে ভাগ করে সূত্র পাওয়া যায়।"], "en": ["Subtracting rSₙ from Sₙ cancels every middle term, leaving one equation.", "So Sₙ(1 − r) = a(1 − rⁿ), and dividing by 1 − r gives the formula."]},
+      "example": {"bn": "১ + ২ + ৪ + ৮ + ১৬ (r = ২, n = ৫) = ১(৩২ − ১)/১ = ৩১।", "en": "1 + 2 + 4 + 8 + 16 with r = 2 and n = 5 gives (32 − 1)/1 = 31."},
+      "check": {"bn": "৩ + ৯ + ২৭-এর যোগফল কত? উত্তর: ৩(২৭ − ১)/২ = ৩৯।", "en": "Sum of 3 + 9 + 27? Answer: 3(27 − 1)/2 = 39."}
+    },
+    {
+      "id": "CH13-CON013",
+      "explain": {"bn": ["r = ১ হলে প্রতিটি পদ a-এর সমান, তাই যোগফল n × a।", "এই কারণেই সাধারণ সূত্রে r = ১ বসানো যায় না — হর শূন্য হয়ে যায়।"], "en": ["With r = 1 every term equals a, so the sum is n × a.", "That is why r = 1 cannot go into the general formula: the denominator becomes zero."]},
+      "example": {"bn": "৭ + ৭ + ৭ + ৭ = ৪ × ৭ = ২৮।", "en": "7 + 7 + 7 + 7 = 4 × 7 = 28."},
+      "check": {"bn": "r = ১ ও n = ১০, a = ৩ হলে যোগফল কত? উত্তর: ৩০।", "en": "With r = 1, n = 10 and a = 3, the sum is? Answer: 30."}
+    }
+  ]
+}

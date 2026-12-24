@@ -1,0 +1,77 @@
+{
+  "chapter": 7,
+  "details": [
+    {
+      "id": "CH07-CON001",
+      "explain": {"bn": ["অঙ্কনে সামান্য হেরফের হলে প্রমাণের চিত্রটি ভুল বোঝায়, তাই নির্ভুল অঙ্কন শেখা দরকার।", "অঙ্কনের ক্রম মুখস্থ নয় — কোন তথ্য আগে বসালে বাকিগুলো সহজ হয়, সেটিই মূল দক্ষতা।"], "en": ["A sloppy figure misleads the proof, which is why accurate construction matters.", "The order is the real skill: which given to place first so the rest follows easily."]},
+      "example": {"bn": "ত্রিভুজের তিন বাহু জানা থাকলে আগে ভূমি এঁকে তারপর দুই প্রান্ত থেকে বৃত্তচাপ দেওয়া হয়।", "en": "With three sides given, draw the base first, then cut arcs from its two ends."},
+      "check": {"bn": "অঙ্কনে প্রথমে কী আঁকা সুবিধাজনক? উত্তর: ভূমি বা যে বাহু/কোণটি সবচেয়ে বেশি তথ্য নির্ধারণ করে।", "en": "What is drawn first in a construction? Answer: the base, or whichever part fixes the most given data."}
+    },
+    {
+      "id": "CH07-CON002",
+      "explain": {"bn": ["ত্রিভুজের ছয়টি অংশের সবগুলো জানা লাগে না; নির্দিষ্ট ছয়টি সমাবেশ ত্রিভুজকে এককভাবে নির্ধারণ করে।", "কোনো সমাবেশে ত্রিভুজ না-ও পাওয়া যেতে পারে, তাই অসমতার শর্ত মিলিয়ে নিতে হয়।"], "en": ["Not all six parts are needed; six particular combinations determine a triangle uniquely.", "Some combinations give no triangle at all, so the inequality conditions must be checked."]},
+      "example": {"bn": "দুই বাহু ও অন্তর্ভুক্ত কোণ জানা থাকলে ত্রিভুজটি এককভাবে নির্ধারিত হয়।", "en": "Two sides and the included angle determine the triangle uniquely."},
+      "check": {"bn": "দুই বাহু ও একটি অনন্তর্ভুক্ত কোণ জানা থাকলে ত্রিভুজ কি একক? উত্তর: না, দুইটি ভিন্ন ত্রিভুজ হতে পারে।", "en": "Do two sides and a non-included angle fix the triangle? Answer: no, two different triangles may fit."}
+    },
+    {
+      "id": "CH07-CON003",
+      "explain": {"bn": ["সমষ্টি s জানা থাকলে ভূমির এক প্রান্তে s দূরত্বে বিন্দু নিয়ে বড় বাহুটি নির্দেশ করা যায়।", "তারপর লম্ব সমদ্বিখণ্ডক আঁকলে তৃতীয় শীর্ষবিন্দু পাওয়া যায়, কারণ সেটি দুই প্রান্ত থেকে সমদূরত্বে।"], "en": ["With the sum s known, marking s along the base angle's arm represents the longer side.", "The perpendicular bisector then locates the third vertex, which is equidistant from both ends."]},
+      "example": {"bn": "ভূমি ৫ সে.মি., ∠B = ৬০° ও দুই বাহুর সমষ্টি ৯ সে.মি. হলে ত্রিভুজটি আঁকা যায়।", "en": "Base 5 cm, ∠B = 60° and side sum 9 cm give a constructible triangle."},
+      "check": {"bn": "সমষ্টি জানা থাকলে কোন বিন্দুটি আগে বসাতে হয়? উত্তর: ভূমির প্রান্ত থেকে সমষ্টির দূরত্বে বিন্দু।", "en": "With a sum given, which point is marked first? Answer: the point at the sum's distance from the base end."}
+    },
+    {
+      "id": "CH07-CON004",
+      "explain": {"bn": ["একই তথ্য দিয়ে একাধিক বৈধ পথ থাকে; লম্ব সমদ্বিখণ্ডকের বদলে কোণ কেটে বিন্দু নির্ণয় করা যায়।", "দুই পদ্ধতিতেই একই ত্রিভুজ পাওয়া যায়, তাই উত্তরে যেকোনো একটি পদ্ধতি দেখানোই যথেষ্ট।"], "en": ["The same data allow more than one valid route; instead of the bisector, an angle can be cut to locate the point.", "Both routes give the same triangle, so one method in the answer is enough."]},
+      "example": {"bn": "সমষ্টির বিন্দু থেকে ভূমির প্রান্ত পর্যন্ত দূরত্ব নিয়ে কোণ কেটে তৃতীয় শীর্ষ পাওয়া যায়।", "en": "Cutting an arc of the base-end distance from the sum point gives the third vertex."},
+      "check": {"bn": "দুই পদ্ধতিতে একই ত্রিভুজ পাওয়া যায় কেন? উত্তর: তথ্যগুলো ত্রিভুজটিকে এককভাবে নির্ধারণ করে।", "en": "Why do both methods give the same triangle? Answer: the given data determine the triangle uniquely."}
+    },
+    {
+      "id": "CH07-CON005",
+      "explain": {"bn": ["অন্তর d মানে বড় বাহু ছোটটির চেয়ে d বেশি, তাই ভূমির বাইরে d দূরত্বে সহায়ক বিন্দু নেওয়া হয়।", "সহায়ক বিন্দু থেকে ভূমির প্রান্ত পর্যন্ত দূরত্ব নিয়ে লম্ব সমদ্বিখণ্ডক আঁকলে শীর্ষবিন্দু মেলে।"], "en": ["A difference d means the longer side exceeds the shorter by d, so an auxiliary point is placed d beyond the base.", "The perpendicular bisector of the auxiliary segment then gives the vertex."]},
+      "example": {"bn": "ভূমি ৬ সে.মি., ∠C = ৫০° ও AB − AC = ২ সে.মি. হলে অঙ্কন সম্পন্ন হয়।", "en": "Base 6 cm, ∠C = 50° and AB − AC = 2 cm complete the construction."},
+      "check": {"bn": "অন্তর ভূমির চেয়ে বড় হলে ত্রিভুজ হবে কি? উত্তর: না।", "en": "If the difference exceeds the base, is a triangle possible? Answer: no."}
+    },
+    {
+      "id": "CH07-CON006",
+      "explain": {"bn": ["পরিসীমা p জানা থাকলে ভূমির সমান দুই অংশ বাদ দিয়ে বাকি দুই বাহুর সমষ্টি পাওয়া যায়।", "সেই সমষ্টি নিয়ে দুই প্রান্ত কোণ বসিয়ে ত্রিভুজ আঁকা হয়, তারপর দুই বাহুকে সমান করে কাটা হয়।"], "en": ["With perimeter p, subtracting twice the base leaves the sum of the other two sides.", "That sum with the two base angles gives the triangle, then the two sides are equalised."]},
+      "example": {"bn": "পরিসীমা ১২, ভূমি ৪ ও কোণ ৫০°, ৬০° হলে বাকি দুই বাহুর সমষ্টি ৮।", "en": "Perimeter 12, base 4 and angles 50°, 60° leave 8 for the other two sides."},
+      "check": {"bn": "পরিসীমা ১৫ ও ভূমি ৫ হলে বাকি দুই বাহুর সমষ্টি কত? উত্তর: ১০।", "en": "Perimeter 15 with base 5 leaves what for the other two sides? Answer: 10."}
+    },
+    {
+      "id": "CH07-CON007",
+      "explain": {"bn": ["চার বাহু জানা থাকলেও চতুর্ভুজের আকৃতি বদলে যায়, কারণ কোণগুলো নির্ধারিত থাকে না।", "তাই চতুর্ভুজ নির্ধারণে পাঁচটি তথ্য লাগে, যার মধ্যে অন্তত একটি কোণ বা কর্ণ থাকে।"], "en": ["Four sides alone do not fix a quadrilateral, because the angles can change.", "So five data are needed, at least one of them an angle or a diagonal."]},
+      "example": {"bn": "চার বাহু ও একটি কোণ জানা থাকলে চতুর্ভুজটি এককভাবে আঁকা যায়।", "en": "Four sides and one angle determine the quadrilateral."},
+      "check": {"bn": "চতুর্ভুজ নির্ধারণে কতটি তথ্য লাগে? উত্তর: পাঁচটি।", "en": "How many data fix a quadrilateral? Answer: five."}
+    },
+    {
+      "id": "CH07-CON008",
+      "explain": {"bn": ["সামান্তরিকের কর্ণ দুইটি পরস্পরকে সমদ্বিখণ্ডিত করে, তাই কর্ণের দৈর্ঘ্য ও কোণ জানলেই আকৃতি ঠিক হয়।", "একটি কর্ণ এঁকে তার মধ্যবিন্দু থেকে অন্য কর্ণটি নির্দিষ্ট কোণে বসালে চার শীর্ষবিন্দু মেলে।"], "en": ["The diagonals of a parallelogram bisect each other, so their lengths and the angle between them fix the shape.", "Drawing one diagonal and placing the other through its midpoint at the given angle gives the four vertices."]},
+      "example": {"bn": "কর্ণ ৬ ও ৮ সে.মি. এবং কোণ ৬০° হলে সামান্তরিকটি আঁকা যায়।", "en": "Diagonals 6 and 8 cm with a 60° angle give a constructible parallelogram."},
+      "check": {"bn": "সামান্তরিকের কর্ণ দুইটি পরস্পরকে কী করে? উত্তর: সমদ্বিখণ্ডিত করে।", "en": "What do the diagonals of a parallelogram do to each other? Answer: they bisect each other."}
+    },
+    {
+      "id": "CH07-CON009",
+      "explain": {"bn": ["দুই কর্ণ ও এক বাহু জানা থাকলে কর্ণের মধ্যবিন্দু ও বাহুর দৈর্ঘ্য দিয়ে শীর্ষবিন্দুগুলো পাওয়া যায়।", "মধ্যবিন্দু থেকে অর্ধ-কর্ণ দূরত্বে বৃত্তচাপ কেটে প্রতিটি শীর্ষ নির্ধারিত হয়।"], "en": ["Two diagonals and a side are enough, using the midpoint of the diagonals and the side length.", "Arcs of half-diagonal radius from the midpoint fix each vertex."]},
+      "example": {"bn": "কর্ণ ৮ ও ১০ সে.মি. এবং বাহু ৫ সে.মি. হলে সামান্তরিক আঁকা যায়।", "en": "Diagonals 8 and 10 cm with a side 5 cm give a parallelogram."},
+      "check": {"bn": "অর্ধ-কর্ণের দৈর্ঘ্য কীভাবে পাওয়া যায়? উত্তর: কর্ণকে দুই ভাগ করে।", "en": "How is a half-diagonal obtained? Answer: by bisecting the diagonal."}
+    },
+    {
+      "id": "CH07-CON010",
+      "explain": {"bn": ["ট্রাপিজিয়ামে দুই সমান্তরাল বাহুর অন্তর নিয়ে সহায়ক ত্রিভুজ আঁকা হয়, তারপর সমান্তরাল রেখা টানা হয়।", "ছোট বাহুর সমান অংশ বড় বাহু থেকে কেটে ফেললে বাকি অংশই অন্তর, যা দিয়ে শীর্ষবিন্দু পাওয়া যায়।"], "en": ["In a trapezium the difference of the parallel sides is used to build an auxiliary triangle, then the parallel is drawn.", "Cutting the smaller side's length off the larger leaves the difference, which locates the vertex."]},
+      "example": {"bn": "সমান্তরাল বাহু ৭ ও ৪ সে.মি. এবং দুই কোণ ৬০°, ৪৫° হলে ট্রাপিজিয়াম আঁকা যায়।", "en": "Parallel sides 7 and 4 cm with angles 60° and 45° give a constructible trapezium."},
+      "check": {"bn": "সমান্তরাল বাহুর অন্তর কত হলে সহায়ক ত্রিভুজ পাওয়া যায়? উত্তর: বড় ও ছোট বাহুর বিয়োগফল।", "en": "What is used to build the auxiliary triangle? Answer: the difference of the parallel sides."}
+    },
+    {
+      "id": "CH07-CON011",
+      "explain": {"bn": ["রম্বসের চার বাহু সমান, তাই এক বাহু ও এক কোণ জানলেই আকৃতি নির্ধারিত হয়।", "পরিসীমা জানা থাকলে এক বাহু = পরিসীমা ÷ ৪, তারপর কোণ বসিয়ে বাহুগুলো কেটে নেওয়া হয়।"], "en": ["A rhombus has four equal sides, so one side and one angle fix it.", "Given the perimeter, one side is perimeter ÷ 4, then the angle and that radius cut the sides."]},
+      "example": {"bn": "পরিসীমা ২০ হলে বাহু ৫; কোণ ৬০° হলে রম্বসটি নির্দিষ্ট।", "en": "Perimeter 20 gives side 5; with a 60° angle the rhombus is fixed."},
+      "check": {"bn": "রম্বসের পরিসীমা ২৪ হলে এক বাহু কত? উত্তর: ৬।", "en": "A rhombus with perimeter 24 has side? Answer: 6."}
+    },
+    {
+      "id": "CH07-CON012",
+      "explain": {"bn": ["অঙ্কনের উত্তর শুধু চিত্র নয়: দেওয়া তথ্য, অঙ্কনের ধাপ, যুক্তি ও চিত্র — চারটিই লাগে।", "শেষে যাচাই ধাপে মাপ বা যুক্তি দিয়ে দেখানো হয় যে চিত্রটি সব শর্ত মানে।"], "en": ["A construction answer needs the data, the steps, the reasoning and the figure, not just a drawing.", "A final check shows by measurement or argument that every condition is met."]},
+      "example": {"bn": "প্রতিটি ধাপে ‘কেন এই বৃত্তচাপ’ লিখলে উত্তরটি পূর্ণাঙ্গ হয়।", "en": "Writing why each arc is drawn makes the answer complete."},
+      "check": {"bn": "অঙ্কনের উত্তরে কয়টি অংশ থাকে? উত্তর: তথ্য, ধাপ, যুক্তি ও চিত্র — চারটি।", "en": "How many parts does a construction answer have? Answer: data, steps, reasoning and figure."}
+    }
+  ]
+}

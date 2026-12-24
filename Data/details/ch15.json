@@ -1,0 +1,59 @@
+{
+  "chapter": 15,
+  "details": [
+    {
+      "id": "CH15-CON001",
+      "explain": {"bn": ["ক্ষেত্রফল মাপা হয় একক বর্গ দিয়ে: কোনো আকৃতির ভেতরে কতটি একক বর্গ বসে, সেটিই তার ক্ষেত্রফল।", "তাই ক্ষেত্রফলের একক সর্বদা বর্গ একক, আর বাহুর এককই তার ভিত্তি।"], "en": ["Area is measured with unit squares: how many fit inside the shape is its area.", "So the unit of area is always square units, built on the unit of length."]},
+      "example": {"bn": "৩ × ৪ একক আয়তের ভেতরে ১২টি একক বর্গ বসে, ক্ষেত্রফল ১২ বর্গ একক।", "en": "A 3 by 4 rectangle holds 12 unit squares, so its area is 12 square units."},
+      "check": {"bn": "ক্ষেত্রফলের একক কী? উত্তর: বর্গ একক।", "en": "What is the unit of area? Answer: square units."}
+    },
+    {
+      "id": "CH15-CON002",
+      "explain": {"bn": ["আয়তের দৈর্ঘ্য ও প্রস্থ গুণ করলে একক বর্গের সংখ্যা পাওয়া যায়; বর্গের ক্ষেত্রে দুই বাহু সমান।", "তাই আয়তের ক্ষেত্রফল ab এবং বর্গের a²।"], "en": ["Multiplying a rectangle's length by its width counts the unit squares; for a square the sides are equal.", "So a rectangle has area ab and a square a²."]},
+      "example": {"bn": "৫ সে.মি. বাহুর বর্গের ক্ষেত্রফল ২৫ বর্গ সে.মি.।", "en": "A square of side 5 cm has area 25 cm²."},
+      "check": {"bn": "৭ × ৩ আয়তের ক্ষেত্রফল কত? উত্তর: ২১ বর্গ একক।", "en": "Area of a 7 by 3 rectangle? Answer: 21 square units."}
+    },
+    {
+      "id": "CH15-CON003",
+      "explain": {"bn": ["দুই ত্রিভুজ সর্বসম হলে তাদের ক্ষেত্রফল অবশ্যই সমান, কারণ আকৃতি ও মাপ হুবহু মেলে।", "কিন্তু ক্ষেত্রফল সমান হলে সর্বসম হওয়া জরুরি নয় — একই ভূমি ও উচ্চতার ভিন্ন আকৃতিও সমান ক্ষেত্রফল দেয়।"], "en": ["Congruent triangles always have equal area, since shape and size match exactly.", "Equal areas do not imply congruence: different shapes with the same base and height share an area."]},
+      "example": {"bn": "একই ভূমি ও উচ্চতার দুইটি ভিন্ন ত্রিভুজের ক্ষেত্রফল সমান, কিন্তু তারা সর্বসম নয়।", "en": "Two different triangles on the same base and height have equal areas without being congruent."},
+      "check": {"bn": "সমান ক্ষেত্রফল থাকলেই ত্রিভুজ দুইটি সর্বসম? উত্তর: না।", "en": "Do equal areas guarantee congruence? Answer: no."}
+    },
+    {
+      "id": "CH15-CON004",
+      "explain": {"bn": ["একই ভূমি ও একই সমান্তরাল রেখা-জোড়ার মধ্যে থাকলে উচ্চতা দুইটিই এক, কারণ সমান্তরাল রেখার মধ্যবর্তী লম্ব দূরত্ব সর্বদা সমান।", "তাই এমন ত্রিভুজগুলোর ক্ষেত্রফল সমান, আর সামান্তরিকের ক্ষেত্রফল তাদের দ্বিগুণ।"], "en": ["Between the same parallels the perpendicular distance is constant, so both heights are equal.", "So such triangles have equal area, and a parallelogram on the same base has twice that."]},
+      "example": {"bn": "একই ভূমি ৮ ও উচ্চতা ৫ হলে প্রতিটি ত্রিভুজের ক্ষেত্রফল ২০, সামান্তরিকের ৪০।", "en": "With base 8 and height 5 each triangle has area 20 and the parallelogram 40."},
+      "check": {"bn": "একই ভূমি ও সমান্তরালে দুই ত্রিভুজের ক্ষেত্রফল কেমন? উত্তর: সমান।", "en": "Two triangles on the same base between the same parallels have what areas? Answer: equal."}
+    },
+    {
+      "id": "CH15-CON005",
+      "explain": {"bn": ["দুই ত্রিভুজের ভূমি একই এবং ক্ষেত্রফল সমান হলে উচ্চতাও সমান হতে বাধ্য।", "সমান উচ্চতার বিন্দুগুলো একই সমান্তরাল রেখার ওপর থাকে, তাই ভূমি ও শীর্ষবিন্দু যোগ করলে সমান্তরাল পাওয়া যায়।"], "en": ["With a common base, equal areas force equal heights.", "Points at the same height lie on one parallel, so joining the base to the vertex gives the parallels."]},
+      "example": {"bn": "একই ভূমিতে সমান ক্ষেত্রফলের ত্রিভুজের শীর্ষবিন্দু একই সরলরেখায় থাকে।", "en": "Vertices of equal-area triangles on one base lie on a single line."},
+      "check": {"bn": "ভূমি একই ও ক্ষেত্রফল সমান হলে উচ্চতা সম্পর্কে কী বলা যায়? উত্তর: উচ্চতাও সমান।", "en": "Same base and equal areas imply what about the heights? Answer: they are equal."}
+    },
+    {
+      "id": "CH15-CON006",
+      "explain": {"bn": ["উপপাদনে সামান্তরিকের দুই অংশের ক্ষেত্রফল সমান দেখাতে হয়, তাই CL = EK প্রমাণ করা হয়।", "সমান ভূমি ও একই সমান্তরালের মধ্যে থাকা ত্রিভুজদ্বয় সর্বসম — এখান থেকেই সমতা আসে।"], "en": ["The proof needs the two halves of the parallelogram to be equal, so CL = EK is shown first.", "The equality comes from triangles on equal bases between the same parallels being congruent."]},
+      "example": {"bn": "CL = EK প্রমাণিত হলে △CLE ও △EKC-এর ক্ষেত্রফল সমান হয়।", "en": "Once CL = EK, triangles CLE and EKC have equal area."},
+      "check": {"bn": "CL = EK কেন দেখানো হয়? উত্তর: সমান ভূমি পেয়ে ত্রিভুজের ক্ষেত্রফল সমান দেখাতে।", "en": "Why prove CL = EK? Answer: to get equal bases and hence equal triangle areas."}
+    },
+    {
+      "id": "CH15-CON007",
+      "explain": {"bn": ["সম্পাদ্য ১৫-এ একটি ত্রিভুজকে সমান ক্ষেত্রফলের অন্য আকৃতিতে রূপান্তর করতে হয়।", "প্রথম ধারণা: একই ভূমি ও সমান্তরাল ব্যবহার; দ্বিতীয় ধারণা: কর্ণ টেনে ত্রিভুজকে দুই ভাগে ভেঙে সাজানো।"], "en": ["Construction 15 converts a triangle into another shape of the same area.", "First idea: keep the base and use parallels; second: cut along a diagonal and rearrange."]},
+      "example": {"bn": "ত্রিভুজের শীর্ষবিন্দু ভূমির সমান্তরালে সরালে ক্ষেত্রফল অপরিবর্তিত থাকে।", "en": "Sliding the vertex along a line parallel to the base keeps the area unchanged."},
+      "check": {"bn": "শীর্ষবিন্দু সমান্তরালে সরালে ক্ষেত্রফল বদলায় কি? উত্তর: না, অপরিবর্তিত থাকে।", "en": "Does moving the vertex along a parallel change the area? Answer: no."}
+    },
+    {
+      "id": "CH15-CON008",
+      "explain": {"bn": ["প্রতিটি ধাপে আগের আকৃতিটির সমান ক্ষেত্রফল বজায় রেখে নতুন আকৃতি তৈরি হয়।", "শেষ ধাপে প্রাপ্ত আকৃতির ক্ষেত্রফল মূল ত্রিভুজের সমান — এটিই সম্পাদ্যের যুক্তি।"], "en": ["Each step builds a new shape with the same area as the previous one.", "The final shape therefore has the area of the original triangle, which is the logic of the construction."]},
+      "example": {"bn": "ধাপে ধাপে ত্রিভুজ → সামান্তরিক → আয়ত — প্রতিবার ক্ষেত্রফল সমান।", "en": "Step by step triangle → parallelogram → rectangle, each with the same area."},
+      "check": {"bn": "সম্পাদ্যে ক্ষেত্রফল কেন অপরিবর্তিত থাকে? উত্তর: প্রতিটি ধাপ সমান ক্ষেত্রফলের রূপান্তর।", "en": "Why is the area preserved? Answer: each step is an equal-area transformation."}
+    },
+    {
+      "id": "CH15-CON009",
+      "explain": {"bn": ["সমকোণ ছাড়া অন্য ত্রিভুজে পিথাগোরাস সরাসরি খাটে না, তাই সংশোধনী পদ যোগ বা বিয়োগ করতে হয়।", "সূক্ষ্মকোণে লম্বপাদ ভেতরে পড়ে তাই বিয়োগ, স্থূলকোণে বাইরে পড়ে তাই যোগ।"], "en": ["Pythagoras does not apply directly outside right triangles, so a correction term appears.", "In an acute triangle the foot falls inside (minus), in an obtuse one outside (plus)."]},
+      "example": {"bn": "সূক্ষ্মকোণী ত্রিভুজে AB² = AC² + BC² − ২BC·CD।", "en": "For an acute triangle AB² = AC² + BC² − 2 BC·CD."},
+      "check": {"bn": "স্থূলকোণী ত্রিভুজে সংশোধনী পদটি যোগ না বিয়োগ? উত্তর: যোগ।", "en": "In an obtuse triangle is the correction added or subtracted? Answer: added."}
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "chapter": 14,
+  "details": [
+    {"id": "CH14-CON001",
+     "explain": {"bn": ["অনুপাত ও সমানুপাতের সাতটি ধর্ম ইনভারটেন্ডো, অল্টারনেন্ডো, কম্পোনেন্ডো, ডিভিডেন্ডো ইত্যাদি থেকে আসে।", "প্রতিটি ধর্মই মূল সমতার দুই পাশে একই কাজ করার ফল, তাই আলাদা মুখস্থের দরকার নেই।"], "en": ["The seven properties come from invertendo, alternendo, componendo, dividendo and their combinations.", "Each is the result of doing the same thing to both sides of the original equality."]},
+     "example": {"bn": "a : b = c : d হলে (a + b) : (a − b) = (c + d) : (c − d)।", "en": "If a : b = c : d then (a + b) : (a − b) = (c + d) : (c − d)."},
+     "check": {"bn": "কম্পোনেন্ডো ধর্মে কী করা হয়? উত্তর: অনুপাতের দুই পাশে উত্তরপদ যোগ।", "en": "What does componendo do? Answer: adds the consequent to each ratio."}},
+    {"id": "CH14-CON002",
+     "explain": {"bn": ["উচ্চতা একই থাকলে ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক — এটি প্রথম জ্যামিতিক সমানুপাত।", "একই শীর্ষবিন্দু ও একই ভূমিরেখা হলে উচ্চতা স্বাভাবিকভাবেই সমান।"], "en": ["Equal heights make triangle areas proportional to their bases: the first geometric proportion.", "With a common vertex and a common base line the heights are automatically equal."]},
+     "example": {"bn": "উচ্চতা সমান ও ভূমি ২ : ৩ হলে ক্ষেত্রফলের অনুপাত ২ : ৩।", "en": "Equal heights with bases 2 : 3 give areas 2 : 3."},
+     "check": {"bn": "উচ্চতা সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: ভূমির।", "en": "Equal heights: areas are proportional to? Answer: the bases."}},
+    {"id": "CH14-CON003",
+     "explain": {"bn": ["ভূমি একই থাকলে ত্রিভুজের ক্ষেত্রফল উচ্চতার সমানুপাতিক — এটি দ্বিতীয় জ্যামিতিক সমানুপাত।", "প্রথম ও দ্বিতীয় ধর্ম মিলিয়ে যেকোনো দুই ত্রিভুজের ক্ষেত্রফলের অনুপাত পাওয়া যায়।"], "en": ["Equal bases make triangle areas proportional to their heights: the second geometric proportion.", "Together the two give the area ratio of any two triangles."]},
+     "example": {"bn": "ভূমি সমান ও উচ্চতা ৪ : ৫ হলে ক্ষেত্রফলের অনুপাত ৪ : ৫।", "en": "Equal bases with heights 4 : 5 give areas 4 : 5."},
+     "check": {"bn": "ভূমি সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: উচ্চতার।", "en": "Equal bases: areas are proportional to? Answer: the heights."}},
+    {"id": "CH14-CON004",
+     "explain": {"bn": ["উপপাদ্য ২৮-এর প্রথম অনুসিদ্ধান্ত বলে ত্রিভুজের মধ্যমা ক্ষেত্রফলকে সমান দুই ভাগে ভাগ করে।", "দ্বিতীয় অনুসিদ্ধান্ত বলে একই ভূমি ও সমান্তরালের মধ্যে থাকা ত্রিভুজের ক্ষেত্রফল সমান।"], "en": ["The first corollary says a median halves a triangle's area.", "The second says triangles on the same base between the same parallels have equal area."]},
+     "example": {"bn": "ক্ষেত্রফল ২৪ হলে মধ্যমা প্রতিটি অংশ ১২ করে ভাগ করে।", "en": "An area of 24 is split into 12 and 12 by a median."},
+     "check": {"bn": "মধ্যমা ত্রিভুজকে কীভাবে ভাগ করে? উত্তর: সমান ক্ষেত্রফলে।", "en": "How does a median divide a triangle? Answer: into equal areas."}},
+    {"id": "CH14-CON005",
+     "explain": {"bn": ["কোণের সমদ্বিখণ্ডক বিপরীত বাহুকে সন্নিহিত বাহুগুলোর অনুপাতে ভাগ করে।", "তাই BD : DC = AB : AC — এই ফলটিই উপপাদ্য ৩০-এর মূল কথা।"], "en": ["The angle bisector divides the opposite side in the ratio of the adjacent sides.", "So BD : DC = AB : AC, which is Theorem 30."]},
+     "example": {"bn": "AB = ৬, AC = ৯ হলে BD : DC = ২ : ৩।", "en": "With AB = 6 and AC = 9, BD : DC = 2 : 3."},
+     "check": {"bn": "AB = ৪, AC = ৬ হলে BD : DC কত? উত্তর: ২ : ৩।", "en": "If AB = 4 and AC = 6, what is BD : DC? Answer: 2 : 3."}}
+  ]
+}

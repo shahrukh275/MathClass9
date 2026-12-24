@@ -1,0 +1,33 @@
+{
+  "chapter": 9,
+  "details": [
+    {"id": "CH09-CON001",
+     "explain": {"bn": ["সমকোণের বিপরীত বাহুই অতিভুজ, যা ত্রিভুজের বৃহত্তম বাহু।", "যে কোণটি নিচ্ছি তার বিপরীত বাহু ‘বিপরীত’, আর তার সঙ্গে লাগোয়া বাহু ‘সন্নিহিত’।"], "en": ["The side opposite the right angle is the hypotenuse, the longest side.", "For a chosen angle, the side across from it is opposite and the touching side is adjacent."]},
+     "example": {"bn": "∠A-এর জন্য BC বিপরীত, AB সন্নিহিত, AC অতিভুজ।", "en": "For ∠A, BC is opposite, AB adjacent and AC the hypotenuse."},
+     "check": {"bn": "কোন বাহুটি সর্বদা বৃহত্তম? উত্তর: অতিভুজ।", "en": "Which side is always the longest? Answer: the hypotenuse."}},
+    {"id": "CH09-CON002",
+     "explain": {"bn": ["কোণ বোঝাতে গ্রিক অক্ষর θ, α, β ব্যবহার করা হয়, যা অজানা কোণের প্রতীক।", "একই অক্ষর একই কোণ বোঝায়, তাই হিসাবে বিভ্রান্তি কমে।"], "en": ["Greek letters θ, α, β stand for unknown angles.", "One letter always means one angle, which keeps the work unambiguous."]},
+     "example": {"bn": "sin θ মানে θ কোণের সাইন।", "en": "sin θ means the sine of angle θ."},
+     "check": {"bn": "θ সাধারণত কী বোঝায়? উত্তর: একটি কোণ।", "en": "What does θ usually denote? Answer: an angle."}},
+    {"id": "CH09-CON003",
+     "explain": {"bn": ["সদৃশ সমকোণী ত্রিভুজে বাহুগুলোর অনুপাত সমান থাকে, তাই কোণ ঠিক থাকলে অনুপাতও ঠিক থাকে।", "এই স্থিরতাই ত্রিকোণমিতিক অনুপাতকে কেবল কোণের ফাংশন করে তোলে।"], "en": ["Similar right triangles keep the same side ratios, so a fixed angle fixes every ratio.", "That constancy makes the trigonometric ratios functions of the angle alone."]},
+     "example": {"bn": "৩-৪-৫ ও ৬-৮-১০ ত্রিভুজে লম্ব/অতিভুজ দুইটিতেই ৩/৫।", "en": "In 3-4-5 and 6-8-10 triangles the ratio opposite/hypotenuse is 3/5 in both."},
+     "check": {"bn": "কোণ একই থাকলে অনুপাত বদলায় কি? উত্তর: না।", "en": "Does the ratio change if the angle is unchanged? Answer: no."}},
+    {"id": "CH09-CON004",
+     "explain": {"bn": ["sin θ = বিপরীত বাহু ÷ অতিভুজ এবং cos θ = সন্নিহিত বাহু ÷ অতিভুজ।", "sin সর্বদা বিপরীত বাহু নেয়, cos সন্নিহিত — এই পার্থক্যটাই মুখস্থ করার মূল কথা।"], "en": ["sin θ = opposite ÷ hypotenuse and cos θ = adjacent ÷ hypotenuse.", "Sine takes the opposite side and cosine the adjacent, which is the key distinction."]},
+     "example": {"bn": "৩-৪-৫ ত্রিভুজে ছোট কোণের জন্য sin θ = ৩/৫, cos θ = ৪/৫।", "en": "In a 3-4-5 triangle, for the smaller angle sin θ = 3/5 and cos θ = 4/5."},
+     "check": {"bn": "cos θ-এ কোন বাহু থাকে? উত্তর: সন্নিহিত বাহু ও অতিভুজ।", "en": "Which sides form cos θ? Answer: adjacent and hypotenuse."}},
+    {"id": "CH09-CON005",
+     "explain": {"bn": ["tan θ = বিপরীত ÷ সন্নিহিত; এর উল্টো অনুপাতগুলো cosec, sec ও cot।", "লম্ব ও ভূমি জানা থাকলে tan সবচেয়ে সরাসরি কাজে লাগে, কারণ অতিভুজ লাগে না।"], "en": ["tan θ = opposite ÷ adjacent, and the reciprocals are cosec, sec and cot.", "With both legs known, tan is most direct because no hypotenuse is needed."]},
+     "example": {"bn": "৩-৪-৫ ত্রিভুজে tan θ = ৩/৪ এবং cot θ = ৪/৩।", "en": "In a 3-4-5 triangle tan θ = 3/4 and cot θ = 4/3."},
+     "check": {"bn": "tan θ = ৩/৪ হলে cot θ কত? উত্তর: ৪/৩।", "en": "If tan θ = 3/4, what is cot θ? Answer: 4/3."}},
+    {"id": "CH09-CON006",
+     "explain": {"bn": ["sin θ/cos θ = (বিপরীত/অতিভুজ) ÷ (সন্নিহিত/অতিভুজ) = বিপরীত/সন্নিহিত = tan θ।", "অতিভুজ কেটে যায়, তাই অনুপাতটি কেবল দুই বাহুর ওপর নির্ভর করে।"], "en": ["sin θ/cos θ = (opposite/hypotenuse) ÷ (adjacent/hypotenuse) = opposite/adjacent = tan θ.", "The hypotenuse cancels, so the ratio depends only on the two legs."]},
+     "example": {"bn": "θ = ৪৫° হলে sin = cos = ১/√২, তাই tan = ১।", "en": "At 45°, sin = cos = 1/√2, so tan = 1."},
+     "check": {"bn": "sin θ = ৩/৫, cos θ = ৪/৫ হলে tan θ কত? উত্তর: ৩/৪।", "en": "If sin θ = 3/5 and cos θ = 4/5, find tan θ. Answer: 3/4."}},
+    {"id": "CH09-CON007",
+     "explain": {"bn": ["sin²θ + cos²θ = ১ পিথাগোরাসের সূত্র থেকেই আসে, কারণ দুই বাহুর বর্গের যোগফল অতিভুজের বর্গ।", "এই অভেদ থেকে sec²θ − tan²θ = ১ ও cosec²θ − cot²θ = ১ পাওয়া যায়।"], "en": ["sin²θ + cos²θ = 1 comes from Pythagoras: the squares of the legs give the hypotenuse squared.", "From it follow sec²θ − tan²θ = 1 and cosec²θ − cot²θ = 1."]},
+     "example": {"bn": "sin θ = ৩/৫ হলে cos θ = ৪/৫, কারণ ৯/২৫ + ১৬/২৫ = ১।", "en": "With sin θ = 3/5, cos θ = 4/5 since 9/25 + 16/25 = 1."},
+     "check": {"bn": "cos θ = ৫/১৩ হলে sin θ কত? উত্তর: ১২/১৩।", "en": "If cos θ = 5/13, find sin θ. Answer: 12/13."}}
+  ]
+}

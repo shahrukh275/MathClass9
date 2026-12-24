@@ -1,0 +1,113 @@
+{
+  "chapter": 8,
+  "details": [
+    {
+      "id": "CH08-CON001",
+      "explain": {"bn": ["বৃত্তের প্রতিটি বিন্দু কেন্দ্র থেকে সমান দূরত্বে, এই এক শর্তেই পুরো আকৃতি নির্ধারিত হয়।", "ব্যাসার্ধ, ব্যাস, জ্যা, চাপ — সবই সেই এক কেন্দ্র-দূরত্ব থেকে বেরিয়ে আসে।"], "en": ["Every point of a circle is the same distance from the centre, and that single condition fixes the shape.", "Radius, diameter, chord and arc all follow from that one distance."]},
+      "example": {"bn": "ব্যাসার্ধ ৫ সে.মি. হলে ব্যাস ১০ সে.মি.।", "en": "A radius of 5 cm gives a diameter of 10 cm."},
+      "check": {"bn": "কেন্দ্র থেকে ৭ সে.মি. দূরত্বে বৃত্ত আঁকলে ব্যাস কত? উত্তর: ১৪ সে.মি.।", "en": "A circle drawn at radius 7 cm has what diameter? Answer: 14 cm."}
+    },
+    {
+      "id": "CH08-CON002",
+      "explain": {"bn": ["একই বৃত্তের ওপর অবস্থিত বিন্দুগুলো সমবৃত্তীয়; তিনটি অসমরেখ বিন্দু দিয়ে ঠিক একটি বৃত্ত যায়।", "এই কারণেই ত্রিভুজের পরিবৃত্ত আঁকা সম্ভব — তিন শীর্ষবিন্দুই এক বৃত্তে পড়ে।"], "en": ["Points on the same circle are concyclic, and three non-collinear points determine exactly one circle.", "That is why a triangle has a circumcircle: its three vertices lie on one circle."]},
+      "example": {"bn": "ত্রিভুজের তিন শীর্ষবিন্দু দিয়ে আঁকা বৃত্তটিই পরিবৃত্ত।", "en": "The circle through a triangle's three vertices is its circumcircle."},
+      "check": {"bn": "কতটি অসমরেখ বিন্দু একটি বৃত্ত নির্ধারণ করে? উত্তর: তিনটি।", "en": "How many non-collinear points determine a circle? Answer: three."}
+    },
+    {
+      "id": "CH08-CON003",
+      "explain": {"bn": ["কেন্দ্র থেকে দূরত্ব ব্যাসার্ধের সমান, কম বা বেশি — এই তিন অবস্থাতেই বিন্দুটি পরিধিতে, ভেতরে বা বাইরে।", "এই শ্রেণিবিভাগই পরে স্পর্শক ও ছেদকের পার্থক্য বোঝায়।"], "en": ["Distance equal to, less than or greater than the radius puts a point on, inside or outside the circle.", "That classification is what later separates a tangent from a secant."]},
+      "example": {"bn": "ব্যাসার্ধ ৬ হলে কেন্দ্র থেকে ৪ একক দূরের বিন্দু ভেতরে, ৯ একক দূরের বিন্দু বাইরে।", "en": "With radius 6, a point 4 units from the centre is inside and one 9 units away is outside."},
+      "check": {"bn": "ব্যাসার্ধ ৫ হলে কেন্দ্র থেকে ৫ একক দূরের বিন্দু কোথায়? উত্তর: পরিধিতে।", "en": "With radius 5, where is a point 5 units from the centre? Answer: on the circle."}
+    },
+    {
+      "id": "CH08-CON004",
+      "explain": {"bn": ["কেন্দ্র থেকে জ্যার দুই প্রান্তে যোগ করলে দুইটি সমান ব্যাসার্ধ পাওয়া যায়।", "তাই লম্বটি জ্যাকে দুই সমান ভাগে ভাগ করে — এটি সর্বসমতার ফল, নিয়ম নয়।"], "en": ["Joining the centre to both ends of a chord gives two equal radii.", "So the perpendicular bisects the chord; it is a consequence of congruence, not a rule to memorise."]},
+      "example": {"bn": "জ্যা ১২ হলে কেন্দ্র থেকে লম্ব প্রতিটি অংশ ৬ করে ভাগ করে।", "en": "A chord of 12 is split into 6 and 6 by the perpendicular from the centre."},
+      "check": {"bn": "জ্যা ১৮ হলে লম্বিত অংশ কত? উত্তর: ৯।", "en": "A chord of 18 is halved into what? Answer: 9."}
+    },
+    {
+      "id": "CH08-CON005",
+      "explain": {"bn": ["বৃত্তের দুই বিন্দুর মধ্যে দুইটি পথ থাকে: ছোটটি চাপ, বড়টি বৃহৎ চাপ।", "দুই চাপ মিলে সম্পূর্ণ পরিধি, তাই কেন্দ্রস্থ কোণ দুইটির সমষ্টি ৩৬০°।"], "en": ["Two points split the circle into a minor and a major arc.", "The two arcs make the whole circumference, so their central angles add to 360°."]},
+      "example": {"bn": "একটি চাপের কেন্দ্রস্থ কোণ ১০০° হলে অন্যটির ২৬০°।", "en": "If one arc has central angle 100° the other has 260°."},
+      "check": {"bn": "কেন্দ্রস্থ কোণ ২১০° হলে অপর চাপের কোণ কত? উত্তর: ১৫০°।", "en": "If one central angle is 210°, the other arc has? Answer: 150°."}
+    },
+    {
+      "id": "CH08-CON006",
+      "explain": {"bn": ["কোণের দুই বাহু বৃত্তকে চারটি বিন্দুতে কাটলে দুই বিন্দুর মধ্যবর্তী অংশই কোণ দ্বারা কর্তিত চাপ।", "কোণটি চাপের ওপর ‘দাঁড়ায়’ — এই ভাষাতেই বৃত্তস্থ ও কেন্দ্রস্থ কোণের সম্পর্ক লেখা হয়।"], "en": ["When an angle's arms cut the circle at four points, the arc between two of them is the intercepted arc.", "The angle stands on that arc, which is the language used for inscribed and central angles."]},
+      "example": {"bn": "∠BAC যদি B ও C-তে বৃত্ত কাটে, তবে কোণটি BC চাপের ওপর দাঁড়ায়।", "en": "If ∠BAC meets the circle at B and C, the angle stands on arc BC."},
+      "check": {"bn": "∠BAC কোন চাপের ওপর দাঁড়ায়? উত্তর: BC চাপের ওপর।", "en": "Which arc does ∠BAC stand on? Answer: arc BC."}
+    },
+    {
+      "id": "CH08-CON007",
+      "explain": {"bn": ["দুই জ্যা পরিধির একটি বিন্দুতে মিললে যে কোণ হয় সেটি বৃত্তস্থ কোণ; শীর্ষবিন্দু বৃত্তের ওপর।", "একই চাপের ওপর দাঁড়ানো সব বৃত্তস্থ কোণ সমান — এই কারণেই একই বৃত্তে অনেক কোণ একই মান পায়।"], "en": ["Two chords meeting at a point of the circle form an inscribed angle, with its vertex on the circle.", "All inscribed angles on the same arc are equal, which is why many angles in one circle share a value."]},
+      "example": {"bn": "একই চাপে দাঁড়ানো দুই বৃত্তস্থ কোণ ৪০° হলে দুটোই ৪০°।", "en": "Two inscribed angles on the same arc are both 40°."},
+      "check": {"bn": "একই চাপে ৩৫° ও অপর বৃত্তস্থ কোণ কত? উত্তর: ৩৫°।", "en": "One inscribed angle on an arc is 35°; another on the same arc is? Answer: 35°."}
+    },
+    {
+      "id": "CH08-CON008",
+      "explain": {"bn": ["শীর্ষবিন্দু কেন্দ্রে হলে কোণটি কেন্দ্রস্থ; এটি সংশ্লিষ্ট চাপের সমান কোণ নির্দেশ করে।", "কেন্দ্রস্থ কোণ বৃত্তস্থ কোণের দ্বিগুণ — এই সম্পর্কই বৃত্তের অনেক উপপাদ্যের ভিত্তি।"], "en": ["An angle with its vertex at the centre is a central angle and equals the measure of its arc.", "It is twice any inscribed angle on the same arc, and that relation underlies most circle theorems."]},
+      "example": {"bn": "চাপের কোণ ৮০° হলে কেন্দ্রস্থ কোণ ৮০°, বৃত্তস্থ কোণ ৪০°।", "en": "An arc of 80° gives a central angle of 80° and an inscribed angle of 40°."},
+      "check": {"bn": "কেন্দ্রস্থ কোণ ১২০° হলে একই চাপে বৃত্তস্থ কোণ কত? উত্তর: ৬০°।", "en": "A central angle of 120° gives what inscribed angle on the same arc? Answer: 60°."}
+    },
+    {
+      "id": "CH08-CON009",
+      "explain": {"bn": ["কেন্দ্র থেকে জ্যার প্রান্তে দুইটি ব্যাসার্ধ যোগ করলে ত্রিভুজ অসমতা বলে জ্যাটি ২r-এর বেশি হতে পারে না।", "কেন্দ্র জ্যার ওপর পড়লে জ্যাটি ব্যাস এবং তখনই সমতা হয়, তাই ব্যাসই বৃহত্তম।"], "en": ["Joining the centre to a chord's ends gives the triangle inequality, so a chord cannot exceed 2r.", "Equality holds exactly when the centre lies on the chord, making it a diameter."]},
+      "example": {"bn": "ব্যাসার্ধ ৯ হলে দীর্ঘতম জ্যা ১৮।", "en": "With radius 9 the longest chord is 18."},
+      "check": {"bn": "ব্যাস ২২ হলে দীর্ঘতম জ্যা কত? উত্তর: ২২।", "en": "With diameter 22 the longest chord is? Answer: 22."}
+    },
+    {
+      "id": "CH08-CON010",
+      "explain": {"bn": ["যে চতুর্ভুজের চার শীর্ষবিন্দু এক বৃত্তে থাকে সেটি বৃত্তস্থ; এর বিপরীত কোণ দুইটি সম্পূরক।", "বিপরীত কোণের সমষ্টি ১৮০° হওয়াই বৃত্তস্থ হওয়ার শর্ত হিসেবেও ব্যবহার করা যায়।"], "en": ["A quadrilateral with all four vertices on one circle is cyclic, and its opposite angles are supplementary.", "Opposite angles adding to 180° can also be used as the test for being cyclic."]},
+      "example": {"bn": "বৃত্তস্থ চতুর্ভুজের এক কোণ ৭৫° হলে বিপরীত কোণ ১০৫°।", "en": "In a cyclic quadrilateral an angle of 75° has an opposite angle of 105°."},
+      "check": {"bn": "বৃত্তস্থ চতুর্ভুজের এক কোণ ৯০° হলে বিপরীত কোণ কত? উত্তর: ৯০°।", "en": "A cyclic quadrilateral has an angle of 90°; its opposite is? Answer: 90°."}
+    },
+    {
+      "id": "CH08-CON011",
+      "explain": {"bn": ["রেখা ও বৃত্তের সাধারণ বিন্দুর সংখ্যা তিন রকম: শূন্য, একটি বা দুইটি।", "একটি সাধারণ বিন্দু হলে রেখাটি স্পর্শক, দুইটি হলে ছেদক — স্পর্শবিন্দুতে ব্যাসার্ধ লম্ব।"], "en": ["A line and a circle share zero, one or two points.", "One common point makes a tangent, two make a secant, and the radius is perpendicular at the point of contact."]},
+      "example": {"bn": "কেন্দ্র থেকে ৫ একক দূরের রেখা, ব্যাসার্ধ ৫ হলে সেটি স্পর্শক।", "en": "A line 5 units from the centre is a tangent when the radius is 5."},
+      "check": {"bn": "ব্যাসার্ধ ৭ ও কেন্দ্র-দূরত্ব ৪ হলে রেখাটি কী? উত্তর: ছেদক।", "en": "Radius 7 with centre distance 4 makes the line? Answer: a secant."}
+    },
+    {
+      "id": "CH08-CON012",
+      "explain": {"bn": ["দুই বৃত্তের সাধারণ স্পর্শক দুই রকম: বাহ্যিক ও অন্তঃস্থ, স্পর্শবিন্দুর অবস্থান অনুযায়ী।", "বৃত্ত দুইটি অন্তঃস্পর্শ বা বহিঃস্পর্শ হলে সাধারণ স্পর্শকের সংখ্যা বদলে যায়।"], "en": ["Common tangents are external or internal depending on where the points of contact lie.", "The count changes when the circles touch internally or externally."]},
+      "example": {"bn": "ছেদহীন দুই বৃত্তের দুইটি বাহ্যিক ও দুইটি অন্তঃস্থ সাধারণ স্পর্শক থাকে।", "en": "Two disjoint circles have two external and two internal common tangents."},
+      "check": {"bn": "বহিঃস্পর্শী দুই বৃত্তের সাধারণ স্পর্শক কতটি? উত্তর: তিনটি।", "en": "Two externally touching circles have how many common tangents? Answer: three."}
+    },
+    {
+      "id": "CH08-CON013",
+      "explain": {"bn": ["স্পর্শক বৃত্তকে কেবল স্পর্শবিন্দুতে ছোঁয়, তাই কেন্দ্র থেকে তার সবচেয়ে কাছের বিন্দু স্পর্শবিন্দুই।", "সবচেয়ে কম দূরত্ব সর্বদা লম্ব দূরত্ব, তাই ব্যাসার্ধ স্পর্শকের ওপর লম্ব।"], "en": ["A tangent meets the circle only at the point of contact, which is therefore the nearest point to the centre.", "The shortest distance is perpendicular, so the radius is perpendicular to the tangent."]},
+      "example": {"bn": "স্পর্শবিন্দু P-তে ∠OPT = ৯০°।", "en": "At the point of contact P, ∠OPT = 90°."},
+      "check": {"bn": "স্পর্শবিন্দুতে ব্যাসার্ধ ও স্পর্শকের কোণ কত? উত্তর: ৯০°।", "en": "What angle do the radius and tangent make at the point of contact? Answer: 90°."}
+    },
+    {
+      "id": "CH08-CON014",
+      "explain": {"bn": ["বৃত্তের যেকোনো দুই জ্যার লম্ব সমদ্বিখণ্ডক কেন্দ্র দিয়েই যায়, তাই দুইটির ছেদবিন্দুই কেন্দ্র।", "তাই অজানা বৃত্ত বা চাপের কেন্দ্র পেতে তিনটি বিন্দু নিয়ে দুই জ্যার সমদ্বিখণ্ডক আঁকাই যথেষ্ট।"], "en": ["The perpendicular bisector of any chord passes through the centre, so two of them meet at the centre.", "So three points and two bisectors locate the centre of an unknown circle or arc."]},
+      "example": {"bn": "A, B, C নিয়ে AB ও BC-এর সমদ্বিখণ্ডক মিললে কেন্দ্র O পাওয়া যায়।", "en": "With A, B, C, the bisectors of AB and BC meet at the centre O."},
+      "check": {"bn": "কেন্দ্র পেতে কতটি জ্যার সমদ্বিখণ্ডক লাগে? উত্তর: দুইটি।", "en": "How many chord bisectors locate the centre? Answer: two."}
+    },
+    {
+      "id": "CH08-CON015",
+      "explain": {"bn": ["বৃত্তের ওপরের বিন্দুতে স্পর্শক আঁকতে স্পর্শবিন্দুতে ব্যাসার্ধের ওপর লম্ব আঁকা হয়।", "বাইরের বিন্দু থেকে স্পর্শক আঁকতে OP ব্যাসের ওপর অর্ধবৃত্ত এঁকে স্পর্শবিন্দু পাওয়া হয়।"], "en": ["A tangent at a point of the circle is drawn perpendicular to the radius there.", "From an external point, a semicircle on OP locates the points of contact."]},
+      "example": {"bn": "বাইরের বিন্দু P থেকে দুইটি স্পর্শক আঁকা যায় এবং তাদের দৈর্ঘ্য সমান।", "en": "Two tangents can be drawn from an external P, and they are equal in length."},
+      "check": {"bn": "বাইরের বিন্দু থেকে কতটি স্পর্শক আঁকা যায়? উত্তর: দুইটি।", "en": "How many tangents pass through an external point? Answer: two."}
+    },
+    {
+      "id": "CH08-CON016",
+      "explain": {"bn": ["ত্রিভুজের বাহুর লম্ব সমদ্বিখণ্ডকগুলো এক বিন্দুতে মেলে, যা পরিবৃত্তের কেন্দ্র।", "সেই কেন্দ্র থেকে শীর্ষবিন্দুর দূরত্বই পরিব্যাসার্ধ, তাই তিন শীর্ষই বৃত্তে পড়ে।"], "en": ["The perpendicular bisectors of a triangle's sides meet at the circumcentre.", "The distance from it to any vertex is the circumradius, so all three vertices lie on the circle."]},
+      "example": {"bn": "সমকোণী ত্রিভুজে পরিবৃত্তের কেন্দ্র অতিভুজের মধ্যবিন্দু।", "en": "In a right triangle the circumcentre is the midpoint of the hypotenuse."},
+      "check": {"bn": "পরিবৃত্তের কেন্দ্র কোন রেখাগুলোর ছেদবিন্দু? উত্তর: বাহুর লম্ব সমদ্বিখণ্ডকগুলো।", "en": "The circumcentre is the meeting point of which lines? Answer: the perpendicular bisectors of the sides."}
+    },
+    {
+      "id": "CH08-CON017",
+      "explain": {"bn": ["অন্তঃবৃত্তের কেন্দ্র কোণের সমদ্বিখণ্ডকগুলোর ছেদবিন্দু, কারণ কেন্দ্র থেকে তিন বাহুর দূরত্ব সমান।", "সেই কেন্দ্র থেকে বাহুর ওপর লম্ব নামালে যে দূরত্ব পাওয়া যায় সেটিই অন্তঃব্যাসার্ধ।"], "en": ["The incentre is where the angle bisectors meet, because it is equidistant from all three sides.", "The perpendicular distance from it to a side is the inradius."]},
+      "example": {"bn": "অন্তঃকেন্দ্র থেকে প্রতিটি বাহুর লম্ব দূরত্ব সমান।", "en": "The incentre is the same perpendicular distance from every side."},
+      "check": {"bn": "অন্তঃবৃত্তের কেন্দ্র কীভাবে পাওয়া যায়? উত্তর: কোণের সমদ্বিখণ্ডকগুলোর ছেদবিন্দুতে।", "en": "How is the incentre found? Answer: at the intersection of the angle bisectors."}
+    },
+    {
+      "id": "CH08-CON018",
+      "explain": {"bn": ["বহিঃবৃত্তের কেন্দ্র একটি অন্তঃকোণ ও দুই বহিঃকোণের সমদ্বিখণ্ডকের ছেদবিন্দু।", "কেন্দ্রটি ত্রিভুজের বাইরে পড়ে এবং তিন বাহুর বর্ধিত রেখা থেকে সমদূরত্বে থাকে।"], "en": ["An excircle's centre is where one internal and two external angle bisectors meet.", "It lies outside the triangle and is equidistant from the three extended sides."]},
+      "example": {"bn": "একটি ত্রিভুজের তিনটি বহিঃবৃত্ত আঁকা যায়।", "en": "A triangle has three excircles."},
+      "check": {"bn": "একটি ত্রিভুজে কতটি বহিঃবৃত্ত থাকে? উত্তর: তিনটি।", "en": "How many excircles does a triangle have? Answer: three."}
+    }
+  ]
+}

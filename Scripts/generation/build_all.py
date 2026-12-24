@@ -52,6 +52,27 @@ def attach_laws(ch):
     return ch
 
 
+def attach_details(ch):
+    """Merge Data/details/chNN.json into each concept record.
+
+    A concept slide carries the textbook wording; the detail slide carries the
+    plain-language walkthrough, a worked micro-example and a task. Kept in its
+    own file so the textbook wording is never edited while adding support.
+    """
+    path = os.path.join(ROOT, "Data", "details", f"ch{ch['chapter']:02d}.json")
+    if not os.path.exists(path):
+        return ch
+    with open(path, encoding="utf-8") as fh:
+        by_id = {rec["id"]: rec for rec in json.load(fh)["details"]}
+    for c in ch["concepts"]:
+        rec = by_id.get(c["id"])
+        if rec:
+            for key in ("explain", "example", "check", "uses"):
+                if key in rec:
+                    c[key] = rec[key]
+    return ch
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chapters", default="", help="comma separated chapter numbers")
@@ -66,7 +87,7 @@ def main():
         with open(path, encoding="utf-8") as fh:
             ch = json.load(fh)
         n = ch["chapter"]
-        attach_laws(ch)
+        attach_details(attach_laws(ch))
         if wanted and n not in wanted:
             continue
         for lang in langs:
@@ -94,6 +115,10 @@ def main():
                 for idx in smap["concepts"].get(c["id"], []):
                     rows.append([f"CH{n:02d}", f"CH{n:02d}-CON{c['id'][-3:]}",
                                  c["kind"], c["page"],
+                                 os.path.basename(out), idx, lang, "OK"])
+                idx = smap["details"].get(c["id"])
+                if idx:
+                    rows.append([f"CH{n:02d}", c["id"], "concept-detail", c["page"],
                                  os.path.basename(out), idx, lang, "OK"])
             for kind, key, items in (("formula", "formulas", ch.get("formulas", [])),
                                      ("law", "laws", ch.get("laws", [])),

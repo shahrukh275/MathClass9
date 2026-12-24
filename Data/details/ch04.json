@@ -1,0 +1,101 @@
+{
+  "chapter": 4,
+  "details": [
+    {
+      "id": "CH04-CON001",
+      "explain": {"bn": ["খুব বড় বা খুব ছোট সংখ্যা বারবার লিখলে ভুল হয়, তাই একই গুণকে সূচকে ছোট করে লেখা হয়।", "সূচক লেখা পড়া সহজ করে এবং হিসাবের নিয়মগুলোও সহজ করে দেয়; লগারিদম সেই সূচককেই উল্টো দিক থেকে বের করে।"], "en": ["Very large or very small numbers are error-prone to write out, so repeated multiplication is compressed into an index.", "Index form is easier to read, and it is the reason a log is just the reverse question: which index produced this number?"]},
+      "example": {"bn": "১০০০০০০ = ১০⁶, আর ০.০০০০১ = ১০⁻⁵।", "en": "1,000,000 = 10⁶ and 0.00001 = 10⁻⁵."},
+      "check": {"bn": "৫ × ৫ × ৫ × ৫-কে সূচকে লেখো। উত্তর: ৫⁴।", "en": "Write 5 × 5 × 5 × 5 with an index. Answer: 5⁴."}
+    },
+    {
+      "id": "CH04-CON002",
+      "explain": {"bn": ["যে সংখ্যাটি বারবার গুণ হয় সেটি ভিত্তি, আর কতবার গুণ হয়েছে সেটি সূচক।", "aⁿ-এ a হলো ভিত্তি, n হলো সূচক; পুরো রাশিটিকে বলে a-এর n-তম ঘাত।"], "en": ["The number being multiplied repeatedly is the base; how many times it is used is the index.", "In aⁿ the base is a and the index is n; the whole expression is the nth power of a."]},
+      "example": {"bn": "২⁵-এ ভিত্তি ২, সূচক ৫, মান ৩২।", "en": "In 2⁵ the base is 2, the index is 5, and the value is 32."},
+      "check": {"bn": "৭⁴-এ ভিত্তি ও সূচক কোনটি? উত্তর: ভিত্তি ৭, সূচক ৪।", "en": "Name the base and index in 7⁴. Answer: base 7, index 4."}
+    },
+    {
+      "id": "CH04-CON003",
+      "explain": {"bn": ["গুণে সূচক যোগ হয়, কারণ মোট গুণনীয়কের সংখ্যা দুই অংশের যোগফল।", "ভাগে সূচক বিয়োগ হয়, কারণ লবের প্রতিটি গুণনীয়ক হরের একটি করে কেটে দেয়।"], "en": ["Multiplication adds indices because the total number of factors is the sum of the two groups.", "Division subtracts indices because each factor in the denominator cancels one in the numerator."]},
+      "example": {"bn": "২³ × ২⁴ = ২⁷ = ১২৮, এবং ৩⁵ ÷ ৩² = ৩³ = ২৭।", "en": "2³ × 2⁴ = 2⁷ = 128, and 3⁵ ÷ 3² = 3³ = 27."},
+      "check": {"bn": "৫⁶ × ৫⁻² সরল করো। উত্তর: ৫⁴ = ৬২৫।", "en": "Simplify 5⁶ × 5⁻². Answer: 5⁴ = 625."}
+    },
+    {
+      "id": "CH04-CON004",
+      "explain": {"bn": ["(ab)ⁿ মানে ab বারবার n বার গুণ, তাই প্রতিটি গুণনীয়ক আলাদাভাবে n ঘাতে ওঠে।", "ভগ্নাংশের ঘাত লব ও হর দুটোতেই খাটে, আর ঘাতের ঘাতে সূচকগুলো গুণ হয়।"], "en": ["(ab)ⁿ means ab used n times, so each factor takes the index n separately.", "A fraction's power applies to numerator and denominator, and a power of a power multiplies the indices."]},
+      "example": {"bn": "(২x)³ = ৮x³, (৩/৪)² = ৯/১৬, (x²)⁵ = x¹⁰।", "en": "(2x)³ = 8x³, (3/4)² = 9/16, and (x²)⁵ = x¹⁰."},
+      "check": {"bn": "(২a²b)³ সরল করো। উত্তর: ৮a⁶b³।", "en": "Simplify (2a²b)³. Answer: 8a⁶b³."}
+    },
+    {
+      "id": "CH04-CON005",
+      "explain": {"bn": ["একই সংখ্যাকে নিজ দিয়ে ভাগ করলে ফল ১, আর সূচক বিয়োগে n − n = ০; তাই a⁰ = ১।", "a⁻ⁿ মানে ১ ÷ aⁿ, অর্থাৎ ঋণাত্মক সূচক রাশিটিকে উল্টে দেয়।"], "en": ["A number divided by itself is 1, and the index difference is n − n = 0, so a⁰ = 1.", "a⁻ⁿ means 1 ÷ aⁿ, so a negative index turns the expression upside down."]},
+      "example": {"bn": "৭⁰ = ১ এবং ২⁻³ = ১/৮।", "en": "7⁰ = 1 and 2⁻³ = 1/8."},
+      "check": {"bn": "(৩/৫)⁻²-এর মান কত? উত্তর: ২৫/৯।", "en": "Evaluate (3/5)⁻². Answer: 25/9."}
+    },
+    {
+      "id": "CH04-CON006",
+      "explain": {"bn": ["যে সংখ্যার বর্গ a, সেটিই a-এর বর্গমূল; তাই a^(১/২) = √a।", "একইভাবে n-তম মূলকে ১/n ঘাতে লেখা হয়, ফলে মূল ও ঘাত একই নিয়মে চলে।"], "en": ["The number whose square is a is the square root, so a^(1/2) = √a.", "An nth root becomes the index 1/n, which lets roots obey the same rules as powers."]},
+      "example": {"bn": "২৭^(১/৩) = ৩, কারণ ৩³ = ২৭।", "en": "27^(1/3) = 3 because 3³ = 27."},
+      "check": {"bn": "১৬^(৩/৪) নির্ণয় করো। উত্তর: (১৬^(১/৪))³ = ২³ = ৮।", "en": "Evaluate 16^(3/4). Answer: (16^(1/4))³ = 2³ = 8."}
+    },
+    {
+      "id": "CH04-CON007",
+      "explain": {"bn": ["ভিত্তি একই এবং ১ নয় হলে ঘাতগুলো এক-এক, তাই সমান ঘাত মানে সমান সূচক।", "এই নিয়মেই সূচকীয় সমীকরণ সমাধান হয়: দুই পাশকে একই ভিত্তিতে এনে সূচক সমান করা হয়।"], "en": ["With the same base other than 1 the powers are one-to-one, so equal values force equal indices.", "That is how exponential equations are solved: bring both sides to one base, then equate the indices."]},
+      "example": {"bn": "২^(x+১) = ২⁵ হলে x + ১ = ৫, তাই x = ৪।", "en": "If 2^(x+1) = 2⁵ then x + 1 = 5, so x = 4."},
+      "check": {"bn": "৩^(২x) = ৮১ হলে x কত? উত্তর: ৩^(২x) = ৩⁴, তাই x = ২।", "en": "If 3^(2x) = 81, find x. Answer: 3^(2x) = 3⁴, so x = 2."}
+    },
+    {
+      "id": "CH04-CON008",
+      "explain": {"bn": ["aˣ = N-এ x-ই হলো N-এর লগারিদম, ভিত্তি a সাপেক্ষে; অর্থাৎ লগ হলো সূচকের প্রশ্ন।", "লগ ও সূচক পরস্পরের বিপরীত কাজ, তাই একটি রূপ থেকে অন্যটিতে লেখা যায়।"], "en": ["In aˣ = N the index x is the logarithm of N to base a; a log is the index question.", "Log and exponent are inverse operations, so one form converts into the other."]},
+      "example": {"bn": "২⁵ = ৩২ ⟺ log₂ ৩২ = ৫।", "en": "2⁵ = 32 ⟺ log₂ 32 = 5."},
+      "check": {"bn": "১০³ = ১০০০-কে লগ আকারে লেখো। উত্তর: log₁₀ ১০০০ = ৩।", "en": "Write 10³ = 1000 in log form. Answer: log₁₀ 1000 = 3."}
+    },
+    {
+      "id": "CH04-CON009",
+      "explain": {"bn": ["ভিত্তি ১ হলে ১-এর যেকোনো ঘাত ১, তাই কোন সূচকটি উত্তর তা ঠিক করা যায় না — সে কারণেই ১ বাদ।", "শূন্য বা ঋণাত্মক সংখ্যার লগ বাস্তব সংখ্যায় সংজ্ঞায়িত নয়, তাই N > ০ শর্ত।"], "en": ["With base 1 every power is 1, so no index is determined, which is why base 1 is excluded.", "Logs of zero or negative numbers are not defined over the reals, hence N > 0."]},
+      "example": {"bn": "log₂ ৮ বৈধ, কিন্তু log₂ (−৮) বা log₁ ৫ সংজ্ঞায়িত নয়।", "en": "log₂ 8 is valid, but log₂ (−8) and log₁ 5 are undefined."},
+      "check": {"bn": "log₀ ৫ সংজ্ঞায়িত কেন নয়? উত্তর: ০-এর ধনাত্মক ঘাত সর্বদা ০, তাই ভিত্তি শূন্য হতে পারে না।", "en": "Why is log₀ 5 undefined? Answer: every positive power of 0 is 0, so the base cannot be zero."}
+    },
+    {
+      "id": "CH04-CON010",
+      "explain": {"bn": ["a⁰ = ১ থেকেই log_a ১ = ০, আর a¹ = a থেকেই log_a a = ১।", "এই দুই মান সূচক থেকেই বের হয়, তাই মুখস্থ না করে প্রতিবার যাচাই করা ভালো।"], "en": ["a⁰ = 1 gives log_a 1 = 0, and a¹ = a gives log_a a = 1.", "Both follow from the index rules, so derive them instead of memorising."]},
+      "example": {"bn": "log₇ ১ = ০ এবং log₇ ৭ = ১।", "en": "log₇ 1 = 0 and log₇ 7 = 1."},
+      "check": {"bn": "log₁₀ ১ + log₁₀ ১০ = কত? উত্তর: ০ + ১ = ১।", "en": "log₁₀ 1 + log₁₀ 10 = ? Answer: 0 + 1 = 1."}
+    },
+    {
+      "id": "CH04-CON011",
+      "explain": {"bn": ["গুণে সূচক যোগ হয়, আর লগ হলো সূচক — তাই গুণের লগ যোগফল হয়।", "একই যুক্তিতে ভাগের লগ বিয়োগফল এবং ঘাতের লগ গুণফল হয়।"], "en": ["Multiplication adds indices and a log is an index, so the log of a product is a sum.", "The same reasoning makes the log of a quotient a difference and the log of a power a product."]},
+      "example": {"bn": "log₂(৮ × ৪) = ৩ + ২ = ৫, কারণ ৮ × ৪ = ৩২ = ২⁵।", "en": "log₂(8 × 4) = 3 + 2 = 5, since 8 × 4 = 32 = 2⁵."},
+      "check": {"bn": "log₃ ৫৪ − log₃ ২ সরল করো। উত্তর: log₃ ২৭ = ৩।", "en": "Simplify log₃ 54 − log₃ 2. Answer: log₃ 27 = 3."}
+    },
+    {
+      "id": "CH04-CON012",
+      "explain": {"bn": ["একই মানকে দুই ভিত্তিতে লিখলে ভিত্তি বদলের সম্পর্ক পাওয়া যায়: log_b M = log_a M ÷ log_a b।", "এতে যেকোনো ভিত্তির লগকে ১০ বা e ভিত্তিতে এনে সারণি ও ক্যালকুলেটর দিয়ে হিসাব করা যায়।"], "en": ["Writing one value in two bases gives the change-of-base relation: log_b M = log_a M ÷ log_a b.", "It converts any base to 10 or e, which is what tables and calculators use."]},
+      "example": {"bn": "log₂ ৫ = log₁₀ ৫ ÷ log₁₀ ২ ≈ ০.৬৯৯ ÷ ০.৩০১ ≈ ২.৩২।", "en": "log₂ 5 = log₁₀ 5 ÷ log₁₀ 2 ≈ 0.699 ÷ 0.301 ≈ 2.32."},
+      "check": {"bn": "log_a b × log_b a-এর মান কত? উত্তর: ১।", "en": "What is log_a b × log_b a? Answer: 1."}
+    },
+    {
+      "id": "CH04-CON013",
+      "explain": {"bn": ["বৈজ্ঞানিক রূপে প্রথম অংশ ১ থেকে ১০-এর মধ্যে রাখা হয়, তাই প্রতিটি সংখ্যার রূপ একটাই।", "দশমিক বিন্দু বাঁয়ে সরলে সূচক বাড়ে, ডানে সরলে সূচক কমে।"], "en": ["Scientific form keeps the first factor between 1 and 10, so each number has one standard shape.", "Moving the point left increases the index; moving it right decreases it."]},
+      "example": {"bn": "৪৫০০০ = ৪.৫ × ১০⁴ এবং ০.০০০৭২ = ৭.২ × ১০⁻⁴।", "en": "45000 = 4.5 × 10⁴ and 0.00072 = 7.2 × 10⁻⁴."},
+      "check": {"bn": "০.০০৩৬-কে বৈজ্ঞানিক রূপে লেখো। উত্তর: ৩.৬ × ১০⁻³।", "en": "Write 0.0036 in scientific form. Answer: 3.6 × 10⁻³."}
+    },
+    {
+      "id": "CH04-CON014",
+      "explain": {"bn": ["নেপিয়ারের স্বাভাবিক লগের ভিত্তি e ≈ ২.৭১৮, আর ব্রিগসের সাধারণ লগের ভিত্তি ১০।", "সাধারণ লগে পূর্ণাংশ সরাসরি দেখা যায়, তাই স্কুলের হিসাবে এটি ব্যবহৃত হয়।"], "en": ["Napier's natural log uses base e ≈ 2.718; Briggs's common log uses base 10.", "The common log shows its integer part directly, which is why school work uses it."]},
+      "example": {"bn": "ln e = ১ এবং log₁₀ ১০০ = ২।", "en": "ln e = 1 and log₁₀ 100 = 2."},
+      "check": {"bn": "log₁₀ ১ ও ln ১ — দুটোর মানই কত? উত্তর: ০।", "en": "log₁₀ 1 and ln 1 are both what? Answer: 0."}
+    },
+    {
+      "id": "CH04-CON015",
+      "explain": {"bn": ["সংখ্যাটিকে a × ১০ⁿ আকারে লিখলে n-ই নির্ণায়ক, আর log a-ই ম্যান্টিসা।", "১ ≤ a < ১০ হওয়ায় ম্যান্টিসা সর্বদা ০ থেকে ১-এর মধ্যে; নির্ণায়ক ঋণাত্মকও হতে পারে।"], "en": ["Writing the number as a × 10ⁿ makes n the characteristic and log a the mantissa.", "Because 1 ≤ a < 10 the mantissa always lies between 0 and 1, while the characteristic may be negative."]},
+      "example": {"bn": "৪৫০ = ৪.৫ × ১০², তাই লগের নির্ণায়ক ২।", "en": "450 = 4.5 × 10², so the characteristic of its log is 2."},
+      "check": {"bn": "০.০৪৫-এর লগের নির্ণায়ক কত? উত্তর: −২।", "en": "Characteristic of log 0.045? Answer: −2."}
+    },
+    {
+      "id": "CH04-CON016",
+      "explain": {"bn": ["ম্যান্টিসা মূলত অমূলদ, তাই সারণি বা ক্যালকুলেটর থেকে দশমিক ভগ্নাংশ হিসেবে নেওয়া হয়।", "লগের মান = নির্ণায়ক + ম্যান্টিসা; ঋণাত্মক নির্ণায়কে মান লেখা হয় −২ + ০.৬৫৩২ আকারে।"], "en": ["The mantissa is generally irrational, so it is read as a decimal from a table or calculator.", "The log equals characteristic plus mantissa; with a negative characteristic it is written −2 + 0.6532."]},
+      "example": {"bn": "log ৪৫ ≈ ১.৬৫৩২, তাই log ৪৫০ ≈ ২.৬৫৩২।", "en": "log 45 ≈ 1.6532, so log 450 ≈ 2.6532."},
+      "check": {"bn": "log ০.০৪৫-এর মান কত? উত্তর: −২ + ০.৬৫৩২ = −১.৩৪৬৮।", "en": "What is log 0.045? Answer: −2 + 0.6532 = −1.3468."}
+    }
+  ]
+}

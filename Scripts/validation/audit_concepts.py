@@ -87,6 +87,31 @@ def audit_chapter(n, ch, trace, corpus):
                 problems.append(f"{iid}: slide {r['pptx_file']}#{r['slide_number']} has only "
                                 f"{len(rec['text'])} chars")
 
+    # 4b. the detail layer: plain-language walkthrough, worked example, task
+    for c in ch["concepts"]:
+        if not c.get("explain"):
+            continue
+        counts["detail"] += 1
+        if not (isinstance(c["explain"], dict) and all(
+                isinstance(c["explain"].get(lang), list) and c["explain"][lang]
+                and all(str(x).strip() for x in c["explain"][lang])
+                for lang in ("bn", "en"))):
+            problems.append(f"{c['id']}: explain missing or empty in one language")
+        for field in ("example", "check"):
+            if not has_both_languages(c.get(field, {})):
+                problems.append(f"{c['id']}: detail {field} missing in one language")
+        detail_rows = [r for r in trace.get(c["id"], []) if r["type"] == "concept-detail"]
+        langs = {r["language"] for r in detail_rows}
+        if not {"bn", "en"} <= langs:
+            problems.append(f"{c['id']}: detail slide missing for "
+                            f"{sorted({'bn', 'en'} - langs)}")
+            continue
+        for r in detail_rows:
+            rec = corpus.get((r["pptx_file"], int(r["slide_number"])))
+            if rec and len(rec["text"]) < 200:
+                problems.append(f"{c['id']}: detail slide {r['pptx_file']}#"
+                                f"{r['slide_number']} has only {len(rec['text'])} chars")
+
     # 5. every topic has at least one concept
     for t in ch["topics"]:
         tagged = [c for c in ch["concepts"] if c["id"].startswith(t["id"].replace("-T", "-CON"))]
@@ -154,7 +179,8 @@ def main():
             "pages_inspected": len(ch["pages_inspected"]),
             "pages_total": cov["pages_total"],
             "page_coverage_pct": f"{ratio * 100:.0f}",
-            "concepts": counts["concept"], "formulas": counts["formula"],
+            "concepts": counts["concept"], "concept_details": counts["detail"],
+            "formulas": counts["formula"],
             "laws": counts["law"], "theorems": counts["theorem"], "examples": counts["example"],
             "questions": counts["question"],
             "traceability": traceability, "concept_completeness": completeness,
@@ -164,6 +190,8 @@ def main():
         report.append(f"* Textbook pages: {ch['book_pages'][0]}–{ch['book_pages'][1]} "
                       f"({cov['pages_total']} pages), pages actually read: "
                       f"{len(ch['pages_inspected'])} ({ratio * 100:.0f}%)\n")
+        report.append(f"* Concept detail slides: {counts['detail']} of "
+                      f"{counts['concept']} concepts\n")
         report.append(f"* Items: {counts['concept']} concepts, {counts['formula']} formulas, "
                       f"{counts['law']} laws with reasoning, {counts['theorem']} theorems, "
                       f"{counts['example']} worked examples, {counts['question']} questions\n")

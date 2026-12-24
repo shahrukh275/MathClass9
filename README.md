@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 2,378 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
+records 17 chapters, 34 decks and 2,834 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
 16 and 17 have complete page coverage; the other eight chapters are partial.
 
 Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
@@ -66,6 +66,9 @@ teaching order, in this order, for every topic:
 2. topic divider → concept map for the topic
 3. concept slides: one slide per textbook concept, each carrying
    `CHnn-CONnnn`, its textbook page, and the textbook wording
+3b. a **concept detail** slide directly after it: the same idea explained in
+   plain language in two numbered steps, one worked micro-example, one task for
+   the student, and a note that says which of the two slides is textbook wording
 4. formulas / theorems, with the conditions under which they apply
 4b. a **laws and reasoning** block: an "at a glance" table, then one slide per
    law carrying the statement, the formula, the step-by-step reason it is true,
@@ -75,6 +78,24 @@ teaching order, in this order, for every topic:
 7. concept-check questions with answers
 8. practice questions → full solution → alternative solution
 9. summary, references, and a self-documenting system slide
+
+### The concept detail layer
+
+A textbook sentence is a definition, not a lesson. Every one of the 228 concepts
+therefore has a second slide from `Data/details/chNN.json`, so each idea is met
+twice: first in the textbook's wording, then in teaching language.
+
+| Part | What it holds |
+|------|---------------|
+| Why and how, step by step | two numbered steps that explain *why* the statement is true, not what it says |
+| Example | one short numeric or geometric instance worked out |
+| Your turn | one task with its answer, so the student checks understanding immediately |
+
+The slide is labelled as added support: the textbook wording stays on the slide
+before it, untouched. `Scripts/validation/audit_concepts.py` fails a chapter when
+a detail slide is missing in either language, when `explain`/`example`/`check`
+lacks one language, or when the rendered detail slide carries fewer than 200
+characters of text.
 
 ### The laws and reasoning layer
 
@@ -208,7 +229,7 @@ Honest status, as of the last commit.
   each rendered as its own slide in both decks, plus one "at a glance" table per
   chapter. This is the derivation layer: statement → formula → why it is true →
   when it applies → numeric check → the mistake students make.
-* 34 canonical decks and 2,378 slides are recorded in the current corpus
+* 34 canonical decks and 2,834 slides are recorded in the current corpus
   manifest. `check_layout.py`, `validate_decks.py`, `audit_links.py` and
   `audit_text.py` all pass on this set.
 * Corpus, lexical index, symbolic index, per-deck hashes.

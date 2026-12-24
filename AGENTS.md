@@ -203,3 +203,25 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * LibreOffice is **not** installed in this checkout, so the render check could
   not be re-run; layout was verified with the font-metric engine and
   `render_preview.py` only. Say so rather than implying a fresh render pass.
+
+## Notes added after the concept-detail wave
+
+* **A concept needs two slides, not one.** `Data/details/chNN.json` holds one
+  record per concept (`explain`, `example`, `check`), merged into
+  `ch["concepts"]` by `attach_details()` in `build_all.py`. 228 records, so every
+  concept now has a textbook-wording slide and a teaching slide.
+* Detail schema: `id` (= the concept id), `explain` (`{"bn": [step, step],
+  "en": [step, step]}`, equal lengths), `example`, `check` (`{"bn","en"}`,
+  answers inside the `check` text). Optional `uses` is no longer rendered —
+  `detail_block()` draws four fixed blocks only.
+* `detail_block()` layout is fixed (steps card 0.6-8.15 × 1.30-5.55, example
+  8.35-12.75 × 1.62-3.52, task 3.65-5.55, note at 5.72). Do not put a card under
+  the page badge (badge centre y = 1.29) or `validate_decks.py` reports
+  "text spills out of card" for the badge.
+* Trace rows for detail slides use `type = "concept-detail"` and the concept id,
+  so `audit_concepts.py` can pair them. The gate fails when a detail slide is
+  missing in a language or carries < 200 characters.
+* **Hand-written JSON: watch the array close.** Writing `"...text."}` where
+  `"...text."]}` belongs is the most common error in these files and the parser
+  reports it at the *next* line. Load every new file with `json.load` before
+  building.

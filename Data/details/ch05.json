@@ -1,0 +1,89 @@
+{
+  "chapter": 5,
+  "details": [
+    {
+      "id": "CH05-CON001",
+      "explain": {"bn": ["যে অক্ষরটির মান আমরা খুঁজি সেটিই চলক; সমীকরণে তার একটি নির্দিষ্ট মান থাকে।", "একই অক্ষর একই সমীকরণে দুইবার এলে দুই জায়গায় একই মান বসাতে হয়।"], "en": ["The letter whose value we are looking for is the variable; in an equation it has one fixed value.", "When the same letter appears twice, it takes the same value in both places."]},
+      "example": {"bn": "x + ৩ = ৫-এ x = ২, কারণ ২ + ৩ = ৫।", "en": "In x + 3 = 5 the solution is x = 2, since 2 + 3 = 5."},
+      "check": {"bn": "৪y = ২০ হলে y কত? উত্তর: y = ৫।", "en": "If 4y = 20, what is y? Answer: y = 5."}
+    },
+    {
+      "id": "CH05-CON002",
+      "explain": {"bn": ["একটি অক্ষর ও তার ঘাত দিয়ে সমীকরণের মাত্রা ঠিক হয়; সর্বোচ্চ ঘাত ১ হলে সেটি সরল বা প্রথম মাত্রার সমীকরণ।", "মাত্রা জানলে সমাধানের পদ্ধতি আগেই ঠিক করা যায়: এক মাত্রায় সরল সমাধান, দুই মাত্রায় উৎপাদক।"], "en": ["The highest power of the variable fixes the degree; degree 1 means a simple linear equation.", "Knowing the degree tells you the method before you start: linear for degree 1, factorising for degree 2."]},
+      "example": {"bn": "৩x + ২ = ১১ প্রথম মাত্রার, আর x² − ৫x + ৬ = ০ দ্বিতীয় মাত্রার।", "en": "3x + 2 = 11 is first degree, while x² − 5x + 6 = 0 is second degree."},
+      "check": {"bn": "x³ − ১ = ০ সমীকরণের মাত্রা কত? উত্তর: ৩।", "en": "What is the degree of x³ − 1 = 0? Answer: 3."}
+    },
+    {
+      "id": "CH05-CON003",
+      "explain": {"bn": ["সমীকরণে দুই পাশ আলাদা রাশি, আর চলকের নির্দিষ্ট মানে দুই পাশ সমান হয়।", "সেই মানটিকেই সমাধান বা মূল বলা হয়; একাধিক মান থাকলে সবগুলোই মূল।"], "en": ["In an equation the two sides are separate expressions that become equal for particular values.", "Those values are the solutions or roots; a quadratic can have two of them."]},
+      "example": {"bn": "x² = ৯-এর মূল ৩ ও −৩, কারণ দুইটির বর্গই ৯।", "en": "The roots of x² = 9 are 3 and −3, since both square to 9."},
+      "check": {"bn": "x² = ১৬-এর মূল কত? উত্তর: ৪ ও −৪।", "en": "Roots of x² = 16? Answer: 4 and −4."}
+    },
+    {
+      "id": "CH05-CON004",
+      "explain": {"bn": ["অভেদ সব মানে সত্য, সমীকরণ কেবল নির্দিষ্ট মানে সত্য — এই পার্থক্যই মূল।", "অভেদ প্রমাণে দুই পাশকে সরল করে একই রূপে আনা হয়; সমীকরণে চলকের মান বের করা হয়।"], "en": ["An identity is true for every value, an equation only for particular values; that is the whole difference.", "To prove an identity you simplify both sides to the same form; to solve an equation you find the value."]},
+      "example": {"bn": "(x + ১)² = x² + ২x + ১ সব x-এর জন্য সত্য, তাই এটি অভেদ।", "en": "(x + 1)² = x² + 2x + 1 holds for every x, so it is an identity."},
+      "check": {"bn": "২x + ৩ = ৭ অভেদ না সমীকরণ? উত্তর: সমীকরণ, কারণ কেবল x = ২-তে সত্য।", "en": "Is 2x + 3 = 7 an identity or an equation? Answer: an equation, true only at x = 2."}
+    },
+    {
+      "id": "CH05-CON005",
+      "explain": {"bn": ["দুই পাশে একই কাজ করলে সমতা নষ্ট হয় না, তাই যোগ, বিয়োগ, গুণ, ভাগ — চারটিই বৈধ।", "গুণ বা ভাগের সময় শূন্য দিয়ে নয়, শূন্যেতর রাশি দিয়ে করতে হয়; নাহলে সমাধান হারায়।"], "en": ["Doing the same thing to both sides keeps the equality, so add, subtract, multiply or divide freely.", "Never multiply or divide by zero; a non-zero expression keeps the solution intact."]},
+      "example": {"bn": "৩x + ৪ = ১৯ থেকে দুই পাশে ৪ বিয়োগ: ৩x = ১৫, তারপর ৩ দিয়ে ভাগ: x = ৫।", "en": "From 3x + 4 = 19 subtract 4: 3x = 15, then divide by 3: x = 5."},
+      "check": {"bn": "৫x − ৭ = ২৮ সমাধান করো। উত্তর: ৫x = ৩৫, x = ৭।", "en": "Solve 5x − 7 = 28. Answer: 5x = 35, so x = 7."}
+    },
+    {
+      "id": "CH05-CON006",
+      "explain": {"bn": ["ভগ্নাংশ থাকলে প্রথমে হরগুলোর লসাগু দিয়ে দুই পাশ গুণ করে ভগ্নাংশ সরানো হয়।", "সরল করলে প্রথম মাত্রার সমীকরণ পাওয়া যায়, তারপর চার নিয়মে সমাধান।"], "en": ["With fractions, multiply both sides by the LCM of the denominators to clear them.", "What remains is a first-degree equation, solved by the four rules."]},
+      "example": {"bn": "x/২ + x/৩ = ৫-এ ৬ দিয়ে গুণ: ৩x + ২x = ৩০, তাই x = ৬।", "en": "For x/2 + x/3 = 5 multiply by 6: 3x + 2x = 30, so x = 6."},
+      "check": {"bn": "(x + ১)/২ = ৩ সমাধান করো। উত্তর: x + ১ = ৬, x = ৫।", "en": "Solve (x + 1)/2 = 3. Answer: x + 1 = 6, so x = 5."}
+    },
+    {
+      "id": "CH05-CON007",
+      "explain": {"bn": ["সরল করার পর দুই পাশ একই ভগ্নাংশ হলে লব সমান হলেও হর শূন্য হতে পারে না।", "হর শূন্য হলে সমীকরণটির কোনো সমাধান নেই, কারণ শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।"], "en": ["If simplifying leaves the same fraction on both sides, the numerators match but denominators must not vanish.", "A zero denominator means no solution, since division by zero is undefined."]},
+      "example": {"bn": "(x + ২)/(x − ১) = (x + ২)/(x − ১) সব x ≠ ১-এর জন্য সত্য, কিন্তু x = ১ চলবে না।", "en": "(x + 2)/(x − 1) = (x + 2)/(x − 1) holds for every x except 1."},
+      "check": {"bn": "x = ১ বসালে রাশিটি কেন অসংজ্ঞাত? উত্তর: হর শূন্য হয়ে যায়।", "en": "Why is the expression undefined at x = 1? Answer: the denominator becomes zero."}
+    },
+    {
+      "id": "CH05-CON008",
+      "explain": {"bn": ["বাস্তব সমস্যার কথাকে গাণিতিক ভাষায় অনুবাদ করলেই সমাধান করা যায়, তাই সমীকরণ শেখা দরকার।", "অনুবাদের ক্রম: অজানাকে x ধরা, শর্তগুলো লেখা, সমীকরণ গঠন, সমাধান, তারপর বাস্তবে যাচাই।"], "en": ["Real problems are solved by translating the words into mathematics, which is why equations matter.", "The order is: name the unknown x, write the conditions, form the equation, solve, then check in context."]},
+      "example": {"bn": "কোনো সংখ্যার দ্বিগুণের সঙ্গে ৫ যোগ করলে ২১ হয়: ২x + ৫ = ২১, তাই x = ৮।", "en": "Twice a number plus 5 is 21: 2x + 5 = 21, so the number is 8."},
+      "check": {"bn": "তিনটি ক্রমিক স্বাভাবিক সংখ্যার যোগফল ৩৬ হলে ছোটটি কত? উত্তর: x + (x+১) + (x+২) = ৩৬, x = ১১।", "en": "Three consecutive naturals sum to 36; find the smallest. Answer: x + (x+1) + (x+2) = 36, so x = 11."}
+    },
+    {
+      "id": "CH05-CON009",
+      "explain": {"bn": ["প্রতিটি বাক্যকে আলাদা করে গাণিতিক চিহ্নে লেখা হয়, তারপর সেগুলো এক সমীকরণে জোড়া হয়।", "সমাধানের পর প্রাপ্ত মানটি মূল শর্তে বসিয়ে দেখা হয়; বাস্তব সমস্যায় ঋণাত্মক বা ভগ্নাংশ মান বাদ পড়তে পারে।"], "en": ["Each sentence becomes a mathematical statement, then the statements are joined into one equation.", "The answer is put back into the original conditions; in real problems a negative or fractional value may be rejected."]},
+      "example": {"bn": "পিতার বয়স পুত্রের তিনগুণ ও অন্তর ৩০: ৩x − x = ৩০, তাই পুত্র ১৫, পিতা ৪৫।", "en": "A father is three times his son's age and 30 years older: 3x − x = 30, so the son is 15 and the father 45."},
+      "check": {"bn": "দুই সংখ্যার যোগফল ২০ ও অন্তর ৪ হলে বড়টি কত? উত্তর: x + (২০ − x) = ২০ ও x − (২০ − x) = ৪, বড়টি ১২।", "en": "Two numbers sum to 20 with difference 4; find the larger. Answer: 12."}
+    },
+    {
+      "id": "CH05-CON010",
+      "explain": {"bn": ["শতকরা মানে ‘প্রতি শতাংশে’, তাই r% = r/১০০; এতে শতকরা সমস্যা সরল সমীকরণে নামে।", "লাভ-ক্ষতির হিসাবেও একই নীতি: মোট টাকা দুই অংশে ভাগ করে প্রত্যেক অংশের সুদ আলাদা লেখা হয়।"], "en": ["Percent means per hundred, so r% = r/100, which turns percentage problems into linear equations.", "Profit and interest problems split a total into parts and write the interest on each part separately."]},
+      "example": {"bn": "৮০-এর ১৫% = ৮০ × ১৫/১০০ = ১২।", "en": "15% of 80 is 80 × 15/100 = 12."},
+      "check": {"bn": "৫৬০০০ টাকার দুই অংশে ১২% ও ১০% সুদে মোট বার্ষিক সুদ ৬৪০০ টাকা হলে ১২%-এর অংশ কত? উত্তর: x ধরে ০.১২x + ০.১০(৫৬০০০ − x) = ৬৪০০, x = ৪০০০০।", "en": "Of 56000 taka, part earns 12% and part 10%, total interest 6400; find the 12% part. Answer: x = 40000."}
+    },
+    {
+      "id": "CH05-CON011",
+      "explain": {"bn": ["দ্বিতীয় মাত্রার সমীকরণের রূপ ax² + bx + c = ০, যেখানে a ≠ ০; a = ০ হলে সেটি আর দ্বিতীয় মাত্রার থাকে না।", "সমাধান মানে এমন x যা বসালে বাম পাশ শূন্য হয় — এই শূন্যতার ধারণাই উৎপাদক পদ্ধতির ভিত্তি।"], "en": ["A quadratic has the form ax² + bx + c = 0 with a ≠ 0; if a = 0 it is no longer quadratic.", "Solving means finding x that makes the left side zero, and that zero idea is the basis of factorising."]},
+      "example": {"bn": "x² − ৫x + ৬ = ০-এ a = ১, b = −৫, c = ৬।", "en": "In x² − 5x + 6 = 0, a = 1, b = −5 and c = 6."},
+      "check": {"bn": "২x² − ৭x + ৩ = ০-এ a, b, c কত? উত্তর: a = ২, b = −৭, c = ৩।", "en": "In 2x² − 7x + 3 = 0, name a, b, c. Answer: 2, −7, 3."}
+    },
+    {
+      "id": "CH05-CON012",
+      "explain": {"bn": ["দুই রাশির গুণফল শূন্য হলে অন্তত একটি শূন্য হতে হবে — এই ধর্মই সমাধান দেয়।", "তাই সমীকরণকে উৎপাদকে ভেঙে প্রতিটি উৎপাদককে শূন্য ধরে আলাদা আলাদা মূল পাওয়া হয়।"], "en": ["If a product of two factors is zero, at least one factor is zero; that property gives the roots.", "So the equation is factorised and each factor is set to zero, giving the roots one by one."]},
+      "example": {"bn": "x² − ৫x + ৬ = (x − ২)(x − ৩) = ০, তাই x = ২ বা x = ৩।", "en": "x² − 5x + 6 = (x − 2)(x − 3) = 0, so x = 2 or x = 3."},
+      "check": {"bn": "x² − ৯ = ০ সমাধান করো। উত্তর: (x − ৩)(x + ৩) = ০, x = ৩ বা −৩।", "en": "Solve x² − 9 = 0. Answer: (x − 3)(x + 3) = 0, so x = 3 or −3."}
+    },
+    {
+      "id": "CH05-CON013",
+      "explain": {"bn": ["কোনো ব্লক বারবার এলে সেটিকে নতুন চলক ধরে সমীকরণকে সরল রূপে আনা হয়।", "নতুন চলকের মান বের করে শেষে মূল চলকে ফিরে যেতে হয়; নাহলে উত্তর অসম্পূর্ণ।"], "en": ["When a block repeats, naming it with a new variable simplifies the equation.", "Solve for the new variable, then return to the original one; stopping early leaves the answer incomplete."]},
+      "example": {"bn": "y = (x + ১)/(x − ১) ধরলে y + ১/y = ১০/৩ সরল হয়, তারপর y থেকে x পাওয়া যায়।", "en": "With y = (x + 1)/(x − 1), the equation y + 1/y = 10/3 becomes simple, and x follows from y."},
+      "check": {"bn": "z = x² ধরে x⁴ − ৫x² + ৪ = ০ সমাধান করো। উত্তর: z² − ৫z + ৪ = ০, z = ১ বা ৪, তাই x = ±১ বা ±২।", "en": "Solve x⁴ − 5x² + 4 = 0 with z = x². Answer: z = 1 or 4, so x = ±1 or ±2."}
+    },
+    {
+      "id": "CH05-CON014",
+      "explain": {"bn": ["প্রতিটি মূল মূল সমীকরণে বসিয়ে যাচাই করা হয়, কারণ উৎপাদক পদ্ধতিতে অতিরিক্ত মূল আসতে পারে।", "বাস্তব সমস্যায় ঋণাত্মক দৈর্ঘ্য বা ভগ্নাংশ লোকসংখ্যা অর্থহীন, তাই শর্ত মিলিয়ে উত্তরটি বেছে নিতে হয়।"], "en": ["Every root is checked in the original equation, since factorising can introduce extra roots.", "In a real problem a negative length or a fractional count is meaningless, so the conditions decide the answer."]},
+      "example": {"bn": "x² = x-এর মূল ০ ও ১; দুইটিই মূল সমীকরণে সত্য, তাই দুটোই গ্রহণযোগ্য।", "en": "The roots of x² = x are 0 and 1; both satisfy the original equation, so both are kept."},
+      "check": {"bn": "একটি বর্গের ক্ষেত্রফল ৪৯ বর্গ একক হলে বাহু কত? উত্তর: x² = ৪৯, x = ৭ (ঋণাত্মক বাদ)।", "en": "A square has area 49; find its side. Answer: x² = 49, so x = 7 (the negative root is rejected)."}
+    }
+  ]
+}
