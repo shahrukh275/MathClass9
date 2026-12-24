@@ -4,8 +4,8 @@ Classroom-ready PowerPoint decks for the NCTB **Class 9–10 General Mathematics
 textbook, one deck per chapter per language (Bangla and English), generated from a
 bilingual content database and checked by scripts that measure the real glyphs.
 
-**Status: 16 of 17 chapters built.** Chapters 1–5, 11, 12, 13 and 17 exist in both
-languages (32 decks, 924 text-bearing slides). Chapters 6–10 and 14–16 are not
+**Status: 17 of 17 chapters built.** Chapters 1–5, 11, 12, 13 and 17 exist in both
+languages (34 decks, 924 text-bearing slides). Chapters 6–10 and 14–16 are not
 built, and the built chapters are partial — see
 [What is and is not done](#what-is-and-is-not-done) before using this in class.
 
@@ -156,14 +156,14 @@ Honest status, as of the last commit.
 
 * Official textbook acquired, identified, hashed and page-mapped (362 pp).
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* Chapters 1–5, 11, 12, 13, 17: 60 topics, 167 concepts, 77 formulas, 21 theorems,
+* Chapters 1–5, 11, 12, 13, 17: 62 topics, 171 concepts, 82 formulas, 22 theorems,
   30 worked examples, 39 questions each with a full default solution and an
   alternative solution (39 alternatives in total) — every concept carrying its textbook page number.
-* 32 decks, 1464 slides, all passing `check_layout.py` (0 overflowing frames) and
+* 34 decks, 1524 slides, all passing `check_layout.py` (0 overflowing frames) and
   `validate_decks.py` (0 structural problems, 0 missing link targets, parity
   Bangla = English in every chapter).
 * Corpus, lexical index, symbolic index, per-deck hashes.
-* Per-item traceability: 748 rows in `Data/traceability.csv` — concepts,
+* Per-item traceability: 776 rows in `Data/traceability.csv` — concepts,
   formulas, theorems, examples and questions, each mapped to a slide in both decks.
 * Concept completeness audit (`Scripts/validation/audit_concepts.py`) that fails
   a chapter when an item lacks a page, a bilingual text, a slide in either deck,
@@ -195,7 +195,7 @@ the title. All four are fixed.
   on tooling — they are blocked on reading their pages.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
   pages listed in `pages_inspected`: 58 pages read closely enough to teach, out of
-  the 190 pages those sixteen chapters span (the whole book has 344 body pages). Known gaps are named inside each deck — for example Chapter 3
+  the 190 pages those seventeen chapters span (the whole book has 344 body pages). Known gaps are named inside each deck — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), Chapter 5 stops before the quadratic formula and the nature of
   roots (pp. 106–110), Chapter 12 stops before the graphical solutions and the

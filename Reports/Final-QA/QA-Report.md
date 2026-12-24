@@ -365,3 +365,23 @@ stop and must stay allowed. After the fix: 0 hits across 16 chapter files.
 
 Coverage caveat in the deck: the proof of Theorem 30 (pp. 269–270), the similarity
 ratio theorems, symmetry (pp. 271–280) and Exercise 14 (pp. 281–284) are not included.
+
+
+## Tenth build wave — chapter 16 (mensuration), and the chapter set is complete
+
+Chapter 16, *পরিমিতি / Mensuration*, built in both editions: 30 slides each, parity
+PASS. Pages read: 294 and 296 only — 2 of 32. This is by far the thinnest deck in the
+series and the deck says so on its own exercise slide. It covers the definition of
+measurement (measure = quantity ⁄ unit), the triangle area formula and its use for
+polygons, Heron's formula with the book's derivation result, and the equilateral
+triangle: the height (√3 ⁄ 2)a, the area (√3 ⁄ 4)a², the full derivation, two worked
+examples and two questions.
+
+With this, all 17 chapters of the textbook exist as decks in both languages. That is a
+structural milestone, not a coverage milestone: 13 of the 17 decks are partial and the
+concept audit fails all 17, which is the honest state.
+
+Chapter-by-chapter coverage after this wave (pages inspected / chapter pages):
+1 (2/20), 2 (2/22), 3 (4/32), 4 (2/18), 5 (6/18), 6 (8/25), 7 (6/16), 8 (4/22),
+9 (5/23), 10 (4/8), 11 (4/19), 12 (5/25), 13 (6/17), 14 (4/19), 15 (4/9), 16 (2/32),
+17 (5/19). Total 83 page readings out of 344 textbook pages.

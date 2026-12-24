@@ -1,0 +1,623 @@
+{
+ "chapter": 16,
+ "title": {
+  "bn": "পরিমিতি",
+  "en": "Mensuration"
+ },
+ "book_pages": [
+  294,
+  325
+ ],
+ "pages_inspected": [
+  294,
+  296
+ ],
+ "coverage": {
+  "pages_total": 32,
+  "inspected": 2,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH16-T01",
+   "bn": "পরিমাপের ধারণা",
+   "en": "The idea of measurement",
+   "pages": [
+    294,
+    294
+   ]
+  },
+  {
+   "id": "CH16-T02",
+   "bn": "ত্রিভুজক্ষেত্রের ক্ষেত্রফল",
+   "en": "Area of a triangle",
+   "pages": [
+    294,
+    296
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "ত্রিভুজক্ষেত্র ও চতুর্ভুজক্ষেত্রের ক্ষেত্রফলের সূত্র প্রয়োগ করে বহুভুজক্ষেত্রের ক্ষেত্রফল নির্ণয় এবং এতদসম্পর্কিত সমস্যা সমাধান করতে পারবে।",
+   "বৃত্তের পরিধি ও বৃত্তাংশের দৈর্ঘ্য নির্ণয় করতে পারবে।",
+   "বৃত্তের ক্ষেত্রফল নির্ণয় করতে পারবে।",
+   "বৃত্তক্ষেত্র ও তার অংশবিশেষের ক্ষেত্রফল নির্ণয় করে এতদসম্পর্কিত সমস্যা সমাধান করতে পারবে।",
+   "আয়তাকার ঘনবস্তু, ঘনক ও বেলনের ক্ষেত্রফল পরিমাপ করতে পারবে এবং এ সম্পর্কিত সমস্যা সমাধান করতে পারবে।",
+   "সুষম ও যৌগিক ঘনবস্তুর পৃষ্ঠতলের ক্ষেত্রফল পরিমাপ করতে পারবে।"
+  ],
+  "en": [
+   "Apply the area formulas for triangles and quadrilaterals to polygons and related problems.",
+   "Find the circumference of a circle and the length of an arc.",
+   "Find the area of a circle.",
+   "Find the areas of circles and their parts and solve related problems.",
+   "Measure the surface areas of cuboids, cubes and cylinders and solve related problems.",
+   "Measure the surface areas of regular and composite solids."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "ত্রিভুজ, সামান্তরিক ও আয়তক্ষেত্রের ক্ষেত্রফল (অধ্যায় ১৫)।",
+   "পিথাগোরাসের উপপাদ্য ও বর্গমূল।"
+  ],
+  "en": [
+   "Areas of triangles, parallelograms and rectangles (Chapter 15).",
+   "Pythagoras' theorem and square roots."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH16-CON001",
+   "kind": "definition",
+   "page": 294,
+   "title": {
+    "bn": "পরিমাপ কী",
+    "en": "What measurement is"
+   },
+   "body": {
+    "bn": "ব্যবহারিক প্রয়োজনীয় রেখার দৈর্ঘ্য, তলের ক্ষেত্রফল, ঘনবস্তুর আয়তন ইত্যাদি পরিমাপ করা হয়। এ রকম যে কোনো রাশি পরিমাপের ক্ষেত্রে একই জাতীয় নির্দিষ্ট পরিমাণের একটি রাশিকে একক হিসেবে গ্রহণ করা হয়। পরিমাপকৃত রাশি এবং এরূপ নির্ধারিত এককের অনুপাতই রাশিটির পরিমাপ নির্ধারণ করে। অর্থাৎ পরিমাপ = পরিমাপকৃত রাশি ⁄ একক রাশি। নির্ধারিত একক সম্পর্কে প্রত্যেক পরিমাপ একটি সংখ্যা যা পরিমাপকৃত রাশিটি এর একক রাশির কতগুণ তা নির্দেশ করে। যেমন, বেঞ্চটি ৫ মিটার লম্বা — এখানে মিটার একটি নির্দিষ্ট দৈর্ঘ্য যাকে একক হিসেবে ধরা হয়েছে এবং যার তুলনায় বেঞ্চটি ৫ গুণ লম্বা।",
+    "en": "Lengths, areas and volumes are measured by taking a fixed quantity of the same kind as the unit. The measure is the ratio of the quantity to that unit: measure = quantity ⁄ unit. Every measurement is a number saying how many times the unit fits — a bench 5 metres long is five times the metre taken as unit."
+   }
+  },
+  {
+   "id": "CH16-CON002",
+   "kind": "formula",
+   "page": 294,
+   "title": {
+    "bn": "ত্রিভুজক্ষেত্রের ক্ষেত্রফল",
+    "en": "Area of a triangle"
+   },
+   "body": {
+    "bn": "পূর্বের শ্রেণিতে আমরা জেনেছি, ত্রিভুজক্ষেত্রের ক্ষেত্রফল = ½ × ভূমি × উচ্চতা। এই সূত্রই এই অধ্যায়ের বহুভুজক্ষেত্রের ক্ষেত্রফল নির্ণয়ের ভিত্তি; বহুভুজকে কর্ণ টেনে ত্রিভুজে ভাগ করে প্রতিটির ক্ষেত্রফল যোগ করা হয়।",
+    "en": "From earlier classes, the area of a triangle = ½ × base × height. This is the basis for polygonal areas in this chapter: a polygon is split into triangles by diagonals and the parts are added."
+   }
+  },
+  {
+   "id": "CH16-CON003",
+   "kind": "formula",
+   "page": 296,
+   "title": {
+    "bn": "হেরনের সূত্র",
+    "en": "Heron's formula"
+   },
+   "body": {
+    "bn": "বাহুগুলোর দৈর্ঘ্য a, b, c জানা থাকলে উচ্চতা না জেনেও ত্রিভুজের ক্ষেত্রফল পাওয়া যায়: s = (a + b + c) ⁄ 2 হলে, △ABC এর ক্ষেত্রফল = √{s(s − a)(s − b)(s − c)}। পাঠ্যবইয়ে AD² = c² − x² থেকে ধাপে ধাপে AD = (2 ⁄ a)√{s(s − a)(s − b)(s − c)} বের করে শেষে ক্ষেত্রফল = ½ · BC · AD = √{s(s − a)(s − b)(s − c)} পাওয়া হয়েছে।",
+    "en": "When the sides a, b, c are known, the area follows without the height: with s = (a + b + c) ⁄ 2, area of △ABC = √{s(s − a)(s − b)(s − c)}. The book derives it from AD² = c² − x² step by step, reaching AD = (2 ⁄ a)√{s(s − a)(s − b)(s − c)} and then area = ½ · BC · AD."
+   }
+  },
+  {
+   "id": "CH16-CON004",
+   "kind": "formula",
+   "page": 296,
+   "title": {
+    "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল",
+    "en": "Area of an equilateral triangle"
+   },
+   "body": {
+    "bn": "সমবাহু ত্রিভুজের প্রত্যেক বাহুর দৈর্ঘ্য a হলে, AD ⊥ BC আঁকলে BD = CD = a ⁄ 2 হয় এবং △ABD সমকোণী বলে BD² + AD² = AB², বা AD² = a² − a² ⁄ 4 = 3a² ⁄ 4, ∴ AD = (√3 ⁄ 2)a। অতএব △ABC এর ক্ষেত্রফল = ½ · BC · AD = ½ · a · (√3 ⁄ 2)a = (√3 ⁄ 4)a²।",
+    "en": "For an equilateral triangle of side a, dropping AD ⊥ BC gives BD = CD = a ⁄ 2, and from right triangle ABD, AD² = a² − a² ⁄ 4 = 3a² ⁄ 4, so AD = (√3 ⁄ 2)a. Hence area = ½ · a · (√3 ⁄ 2)a = (√3 ⁄ 4)a²."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH16-TH001",
+   "page": 296,
+   "kicker": {
+    "bn": "সূত্রের প্রতিপাদন",
+    "en": "Derivation"
+   },
+   "number": {
+    "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল",
+    "en": "Area of an equilateral triangle"
+   },
+   "statement": {
+    "bn": "প্রত্যেক বাহুর দৈর্ঘ্য a হলে সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3 ⁄ 4)a²।",
+    "en": "An equilateral triangle of side a has area (√3 ⁄ 4)a²."
+   },
+   "given": {
+    "bn": "ABC সমবাহু ত্রিভুজ, প্রত্যেক বাহুর দৈর্ঘ্য a।",
+    "en": "ABC is equilateral with every side a."
+   },
+   "proof": {
+    "bn": [
+     "AD ⊥ BC আঁকি; সমবাহু বলে AD মধ্যমাও, ∴ BD = CD = a ⁄ 2।",
+     "△ABD সমকোণী: BD² + AD² = AB²।",
+     "∴ AD² = AB² − BD² = a² − (a ⁄ 2)² = a² − a² ⁄ 4 = 3a² ⁄ 4, ∴ AD = (√3 ⁄ 2)a।",
+     "△ABC এর ক্ষেত্রফল = ½ · BC · AD = ½ · a · (√3 ⁄ 2)a = (√3 ⁄ 4)a²। (প্রমাণিত)"
+    ],
+    "en": [
+     "Draw AD ⊥ BC; in an equilateral triangle AD is also a median, so BD = CD = a ⁄ 2.",
+     "△ABD is right-angled: BD² + AD² = AB².",
+     "∴ AD² = a² − (a ⁄ 2)² = 3a² ⁄ 4, so AD = (√3 ⁄ 2)a.",
+     "Area of △ABC = ½ · BC · AD = ½ · a · (√3 ⁄ 2)a = (√3 ⁄ 4)a². (Proved)"
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: সমবাহু △ABC-তে লম্ব AD, BD = CD = a ⁄ 2 (পৃষ্ঠা ২৯৬)",
+     "en": "Figure: equilateral △ABC with AD ⊥ BC and BD = CD = a ⁄ 2 (page 296)"
+    },
+    "prims": [
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.5,
+        0.16
+       ],
+       [
+        0.16,
+        0.84
+       ],
+       [
+        0.84,
+        0.84
+       ]
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.5,
+       0.16,
+       0.5,
+       0.84
+      ],
+      "dash": true
+     },
+     {
+      "t": "right",
+      "at": [
+       0.5,
+       0.84
+      ],
+      "s": 0.06
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.16
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.16,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.84,
+       0.84
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.84
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.16
+      ],
+      "text": "A",
+      "dy": -0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.84
+      ],
+      "text": "B",
+      "dx": -0.07,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.84,
+       0.84
+      ],
+      "text": "C",
+      "dx": 0.05,
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.84
+      ],
+      "text": "D",
+      "dy": 0.13
+     },
+     {
+      "t": "label",
+      "at": [
+       0.33,
+       0.5
+      ],
+      "text": "a",
+      "dx": -0.06,
+      "dy": 0.0
+     },
+     {
+      "t": "label",
+      "at": [
+       0.33,
+       0.86
+      ],
+      "text": "a⁄2",
+      "dy": 0.13
+     }
+    ]
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH16-F001",
+   "page": 294,
+   "label": {
+    "bn": "পরিমাপ",
+    "en": "Measure"
+   },
+   "expr": "পরিমাপ = পরিমাপকৃত রাশি ⁄ একক রাশি",
+   "note": {
+    "bn": "পৃষ্ঠা ২৯৪।",
+    "en": "Page 294."
+   }
+  },
+  {
+   "id": "CH16-F002",
+   "page": 294,
+   "label": {
+    "bn": "ত্রিভুজের ক্ষেত্রফল",
+    "en": "Area of a triangle"
+   },
+   "expr": "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা",
+   "note": {
+    "bn": "পৃষ্ঠা ২৯৪।",
+    "en": "Page 294."
+   }
+  },
+  {
+   "id": "CH16-F003",
+   "page": 296,
+   "label": {
+    "bn": "হেরনের সূত্র",
+    "en": "Heron's formula"
+   },
+   "expr": "ক্ষেত্রফল = √{s(s − a)(s − b)(s − c)}, s = (a + b + c) ⁄ 2",
+   "note": {
+    "bn": "পৃষ্ঠা ২৯৫–২৯৬ এর প্রতিপাদন।",
+    "en": "Derived on pages 295–296."
+   }
+  },
+  {
+   "id": "CH16-F004",
+   "page": 296,
+   "label": {
+    "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল",
+    "en": "Area of an equilateral triangle"
+   },
+   "expr": "ক্ষেত্রফল = (√3 ⁄ 4)a²",
+   "note": {
+    "bn": "পৃষ্ঠা ২৯৬।",
+    "en": "Page 296."
+   }
+  },
+  {
+   "id": "CH16-F005",
+   "page": 296,
+   "label": {
+    "bn": "সমবাহু ত্রিভুজের উচ্চতা",
+    "en": "Height of an equilateral triangle"
+   },
+   "expr": "উচ্চতা = (√3 ⁄ 2)a",
+   "note": {
+    "bn": "পৃষ্ঠা ২৯৬ এর প্রতিপাদনে।",
+    "en": "In the derivation on page 296."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH16-EX001",
+   "page": 296,
+   "source": {
+    "bn": "সংযোজিত প্রয়োগ — হেরনের সূত্র (পাঠ্যবইয়ের কাজ নয়)",
+    "en": "Supplementary application of Heron's formula (not a textbook example)"
+   },
+   "problem": {
+    "bn": "বাহু ১৩, ১৪ ও ১৫ সেমি বিশিষ্ট ত্রিভুজের ক্ষেত্রফল নির্ণয় কর।",
+    "en": "Find the area of a triangle with sides 13, 14 and 15 cm."
+   },
+   "steps": {
+    "bn": [
+     "s = (১৩ + ১৪ + ১৫) ⁄ ২ = ৪২ ⁄ ২ = ২১।",
+     "ক্ষেত্রফল = √{২১ × (২১ − ১৩) × (২১ − ১৪) × (২১ − ১৫)} = √{২১ × ৮ × ৭ × ৬}।",
+     "= √৭০৫৬ = ৮৪।"
+    ],
+    "en": [
+     "s = (13 + 14 + 15) ⁄ 2 = 21.",
+     "Area = √{21 × 8 × 7 × 6} = √7056.",
+     "= 84."
+    ]
+   },
+   "answer": {
+    "bn": "৮৪ বর্গ সেমি",
+    "en": "84 square centimetres"
+   }
+  },
+  {
+   "id": "CH16-EX002",
+   "page": 296,
+   "source": {
+    "bn": "সংযোজিত প্রয়োগ — সমবাহু ত্রিভুজের সূত্র (পাঠ্যবইয়ের কাজ নয়)",
+    "en": "Supplementary application of the equilateral formula (not a textbook example)"
+   },
+   "problem": {
+    "bn": "সমবাহু ত্রিভুজের বাহুর দৈর্ঘ্য ৬ সেমি হলে ক্ষেত্রফল ও উচ্চতা নির্ণয় কর।",
+    "en": "An equilateral triangle has side 6 cm. Find its area and height."
+   },
+   "steps": {
+    "bn": [
+     "উচ্চতা = (√3 ⁄ ২) × ৬ = ৩√৩ ≈ ৫.২০ সেমি।",
+     "ক্ষেত্রফল = (√3 ⁄ ৪) × ৬² = ৯√৩ ≈ ১৫.৫৯ বর্গ সেমি।"
+    ],
+    "en": [
+     "Height = (√3 ⁄ 2) × 6 = 3√3 ≈ 5.20 cm.",
+     "Area = (√3 ⁄ 4) × 36 = 9√3 ≈ 15.59 cm²."
+    ]
+   },
+   "answer": {
+    "bn": "উচ্চতা ৩√৩ সেমি, ক্ষেত্রফল ৯√৩ বর্গ সেমি",
+    "en": "height 3√3 cm, area 9√3 cm²"
+   }
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "হেরনের সূত্রে s কী?",
+    "en": "In Heron's formula, what is s?"
+   },
+   "a": {
+    "bn": "ত্রিভুজের পরিসীমার অর্ধেক: s = (a + b + c) ⁄ 2।",
+    "en": "Half the perimeter: s = (a + b + c) ⁄ 2."
+   }
+  },
+  {
+   "q": {
+    "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল কেবল বাহু জানলেই পাওয়া যায় কেন?",
+    "en": "Why does the side alone determine the area of an equilateral triangle?"
+   },
+   "a": {
+    "bn": "কারণ উচ্চতা বাহুর দ্বারা নির্ধারিত: (√3 ⁄ 2)a।",
+    "en": "Because the height is fixed by the side: (√3 ⁄ 2)a."
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "হেরনের সূত্রে s হিসাব না করে সরাসরি a + b + c বসিয়ে ফেলা — s সর্বদা অর্ধ-পরিসীমা।",
+   "একক লেখার সময় বর্গ একক না লেখা; ক্ষেত্রফলের একক সবসময় বর্গ একক।",
+   "সমবাহু ত্রিভুজের সূত্রে a² এর জায়গায় a বসানো — ক্ষেত্রফল (√3 ⁄ 4)a², a নয়।"
+  ],
+  "en": [
+   "Substituting a + b + c into Heron's formula instead of the semi-perimeter s.",
+   "Omitting the square unit — an area is always in square units.",
+   "Using a² instead of a in the equilateral formula, or forgetting the square: the area is (√3 ⁄ 4)a²."
+  ]
+ },
+ "questions": [
+  {
+   "id": "CH16-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "supplementary",
+    "ref": {
+     "bn": "সংযোজিত — হেরনের সূত্রের প্রয়োগ",
+     "en": "Supplementary — application of Heron's formula"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH16-CON003",
+    "CH16-F003"
+   ],
+   "text": {
+    "bn": "একটি ত্রিভুজের বাহুগুলো ৭, ৮ ও ৯ মিটার। হেরনের সূত্র ব্যবহার করে ক্ষেত্রফল নির্ণয় কর।",
+    "en": "The sides of a triangle are 7, 8 and 9 m. Use Heron's formula to find the area."
+   },
+   "solution": {
+    "given": {
+     "bn": "a = ৭, b = ৮, c = ৯ মিটার",
+     "en": "a = 7, b = 8, c = 9 m"
+    },
+    "required": {
+     "bn": "ক্ষেত্রফল",
+     "en": "the area"
+    },
+    "concept": {
+     "bn": "তিন বাহু জানা থাকলে উচ্চতা না জেনেই হেরনের সূত্রে ক্ষেত্রফল পাওয়া যায়।",
+     "en": "With three sides known, Heron's formula gives the area without the height."
+    },
+    "formula": {
+     "bn": "√{s(s − a)(s − b)(s − c)}",
+     "en": "√{s(s − a)(s − b)(s − c)}"
+    },
+    "steps": {
+     "bn": [
+      "s = (৭ + ৮ + ৯) ⁄ ২ = ১২।",
+      "ক্ষেত্রফল = √{১২ × ৫ × ৪ × ৩} = √৭২০ = ১২√৫ ≈ ২৬.৮৩।"
+     ],
+     "en": [
+      "s = (7 + 8 + 9) ⁄ 2 = 12.",
+      "Area = √{12 × 5 × 4 × 3} = √720 = 12√5 ≈ 26.83."
+     ]
+    },
+    "answer": {
+     "bn": "১২√৫ ≈ ২৬.৮৩ বর্গ মিটার",
+     "en": "12√5 ≈ 26.83 m²"
+    },
+    "check": {
+     "bn": "√৭২০ = √(১৪৪ × ৫) = ১২√৫ ✓",
+     "en": "√720 = √(144 × 5) = 12√5 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৭-৮-৯ ত্রিভুজের উচ্চতা বের করে",
+      "en": "Alternative: find the height"
+     },
+     "steps": {
+      "bn": [
+       "৯ ভূমির উপর উচ্চতা h, ভূমিকে x ও ৯ − x এ ভাগ করি",
+       "৭² − x² = ৮² − (৯ − x)² ⇒ ৪৯ − x² = ৬৪ − ৮১ + ১৮x − x² ⇒ ১৮x = ৬৬ ⇒ x = ১১ ⁄ ৩",
+       "h² = ৪৯ − ১২১ ⁄ ৯ = ৩২০ ⁄ ৯ ⇒ h = ৮√৫ ⁄ ৩, ক্ষেত্রফল = ½ × ৯ × ৮√৫ ⁄ ৩ = ১২√৫"
+      ],
+      "en": [
+       "Split the base 9 into x and 9 − x with height h.",
+       "7² − x² = 8² − (9 − x)² gives x = 11 ⁄ 3.",
+       "h² = 49 − 121 ⁄ 9 = 320 ⁄ 9, so h = 8√5 ⁄ 3 and area = ½ × 9 × 8√5 ⁄ 3 = 12√5."
+      ]
+     },
+     "answer": {
+      "bn": "১২√৫ — একই ফল, বেশি ধাপে",
+      "en": "12√5 — the same result, in more steps"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0002",
+   "marks": 3,
+   "source": {
+    "type": "supplementary",
+    "ref": {
+     "bn": "সংযোজিত — সমবাহু ত্রিভুজের সূত্র",
+     "en": "Supplementary — the equilateral formula"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH16-CON004",
+    "CH16-F004"
+   ],
+   "text": {
+    "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল ৩৬√৩ বর্গ সেমি হলে বাহুর দৈর্ঘ্য নির্ণয় কর।",
+    "en": "An equilateral triangle has area 36√3 cm². Find its side."
+   },
+   "solution": {
+    "given": {
+     "bn": "ক্ষেত্রফল = ৩৬√৩",
+     "en": "area = 36√3"
+    },
+    "required": {
+     "bn": "বাহু a",
+     "en": "the side a"
+    },
+    "concept": {
+     "bn": "সমবাহু ত্রিভুজের ক্ষেত্রফল = (√3 ⁄ ৪)a²।",
+     "en": "The area is (√3 ⁄ 4)a²."
+    },
+    "formula": {
+     "bn": "(√3 ⁄ ৪)a² = ৩৬√৩",
+     "en": "(√3 ⁄ 4)a² = 36√3"
+    },
+    "steps": {
+     "bn": [
+      "(√3 ⁄ ৪)a² = ৩৬√৩ ⇒ a² ⁄ ৪ = ৩৬ ⇒ a² = ১৪৪।",
+      "∴ a = ১২ সেমি।"
+     ],
+     "en": [
+      "(√3 ⁄ 4)a² = 36√3 ⇒ a² ⁄ 4 = 36 ⇒ a² = 144.",
+      "∴ a = 12 cm."
+     ]
+    },
+    "answer": {
+     "bn": "১২ সেমি",
+     "en": "12 cm"
+    },
+    "check": {
+     "bn": "(√3 ⁄ ৪) × ১৪৪ = ৩৬√৩ ✓",
+     "en": "(√3 ⁄ 4) × 144 = 36√3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উচ্চতা দিয়ে যাচাই",
+      "en": "Alternative: check through the height"
+     },
+     "steps": {
+      "bn": [
+       "a = ১২ হলে উচ্চতা = (√3 ⁄ ২) × ১২ = ৬√৩",
+       "ক্ষেত্রফল = ½ × ১২ × ৬√৩ = ৩৬√৩ ✓"
+      ],
+      "en": [
+       "With a = 12 the height is (√3 ⁄ 2) × 12 = 6√3.",
+       "Area = ½ × 12 × 6√3 = 36√3 ✓"
+      ]
+     },
+     "answer": {
+      "bn": "১২ সেমি",
+      "en": "12 cm"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "পরিমাপ = পরিমাপকৃত রাশি ⁄ একক রাশি; প্রত্যেক পরিমাপ একটি সংখ্যা।",
+   "ত্রিভুজের ক্ষেত্রফল = ½ × ভূমি × উচ্চতা — বহুভুজকে ত্রিভুজে ভাগ করে ক্ষেত্রফল বের করা হয়।",
+   "হেরনের সূত্র: s = (a + b + c) ⁄ 2 হলে ক্ষেত্রফল = √{s(s − a)(s − b)(s − c)}।",
+   "সমবাহু ত্রিভুজের উচ্চতা (√3 ⁄ ২)a এবং ক্ষেত্রফল (√3 ⁄ ৪)a²।",
+   "ক্ষেত্রফলের একক সর্বদা বর্গ একক।"
+  ],
+  "en": [
+   "Measure = quantity ⁄ unit; every measurement is a number.",
+   "Area of a triangle = ½ × base × height; polygons are split into triangles.",
+   "Heron's formula: with s = (a + b + c) ⁄ 2, area = √{s(s − a)(s − b)(s − c)}.",
+   "An equilateral triangle has height (√3 ⁄ 2)a and area (√3 ⁄ 4)a².",
+   "Areas are always in square units."
+  ]
+ },
+ "exercises": {
+  "bn": "এই ডেক অধ্যায় ১৬-এর কেবল ২৯৪ ও ২৯৬ পৃষ্ঠা কভার করে — ৩২ পৃষ্ঠার মধ্যে মাত্র ২ পৃষ্ঠা। ত্রিভুজ ও চতুর্ভুজক্ষেত্রের বাকি সূত্র, বৃত্তের পরিধি ও ক্ষেত্রফল, বৃত্তাংশ, ঘনবস্তু (আয়তাকার ঘনবস্তু, ঘনক, বেলন, সুষম ও যৌগিক ঘনবস্তু) এবং অনুশীলনী ১৬ (পৃষ্ঠা ৩০৫–৩২৫) এখনো যুক্ত হয়নি। এটি এই সিরিজের সবচেয়ে অসম্পূর্ণ ডেক।",
+  "en": "This deck covers only pages 294 and 296 of chapter 16 — 2 of 32 pages. The remaining triangle and quadrilateral formulas, the circumference and area of a circle, arcs, the solids (cuboid, cube, cylinder, regular and composite solids) and Exercise 16 (pages 305–325) are not included. It is the least complete deck in the series."
+ }
+}
