@@ -1,0 +1,1230 @@
+{
+ "chapter": 6,
+ "title": {
+  "bn": "রেখা, কোণ ও ত্রিভুজ",
+  "en": "Lines, Angles and Triangles"
+ },
+ "book_pages": [
+  111,
+  135
+ ],
+ "pages_inspected": [
+  111,
+  113,
+  115,
+  117,
+  119,
+  121,
+  123,
+  125
+ ],
+ "coverage": {
+  "pages_total": 25,
+  "inspected": 8,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH06-T01",
+   "bn": "জ্যামিতির ভিত্তি: বিন্দু, রেখা, স্বীকার্য ও প্রমাণ",
+   "en": "Foundations: point, line, postulate and proof",
+   "pages": [
+    111,
+    117
+   ]
+  },
+  {
+   "id": "CH06-T02",
+   "bn": "কোণের প্রকারভেদ",
+   "en": "Classification of angles",
+   "pages": [
+    119,
+    119
+   ]
+  },
+  {
+   "id": "CH06-T03",
+   "bn": "সমান্তরাল সরলরেখা ও ছেদক",
+   "en": "Parallel lines and a transversal",
+   "pages": [
+    121,
+    121
+   ]
+  },
+  {
+   "id": "CH06-T04",
+   "bn": "ত্রিভুজ, বহিঃস্থ কোণ ও সর্বসমতা",
+   "en": "Triangle, exterior angle and congruence",
+   "pages": [
+    123,
+    125
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "সমতলীয় জ্যামিতির মৌলিক স্বীকার্যগুলো বর্ণনা করতে পারবে।",
+   "ত্রিভুজ সংক্রান্ত উপপাদ্যগুলো প্রমাণ করতে পারবে।",
+   "ত্রিভুজ সংক্রান্ত উপপাদ্য ও অনুসিদ্ধান্তগুলো প্রয়োগ করে সমস্যা সমাধান করতে পারবে।"
+  ],
+  "en": [
+   "State the fundamental postulates of plane geometry.",
+   "Prove theorems about triangles.",
+   "Apply the theorems and corollaries about triangles to solve problems."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "কোণ, সরলরেখা ও রেখাংশের প্রাথমিক ধারণা (ষষ্ঠ–অষ্টম শ্রেণি)।",
+   "ত্রিভুজের বাহু, শীর্ষবিন্দু ও কোণের নাম।",
+   "সরল কোণ = ১৮০° এবং দুই সমকোণ ধারণা।"
+  ],
+  "en": [
+   "Basic ideas of an angle, a line and a segment (Classes 6–8).",
+   "Naming the sides, vertices and angles of a triangle.",
+   "A straight angle is 180°, i.e. two right angles."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH06-CON001",
+   "kind": "definition",
+   "page": 113,
+   "title": {
+    "bn": "বিন্দু ও রেখা",
+    "en": "Point and line"
+   },
+   "body": {
+    "bn": "দুইটি রেখা পরস্পর ছেদ করলে বিন্দুর উৎপত্তি হয়, অর্থাৎ দুইটি রেখা ছেদস্থান বিন্দু দ্বারা নির্দিষ্ট হয়। বাক্সের দুইটি ধার যেমন বাক্সের এক কোণায় একটি বিন্দুতে মিলিত হয়। বিন্দুর দৈর্ঘ্য, প্রস্থ ও উচ্চতা নেই, শুধু অবস্থান আছে। একটি রেখার দৈর্ঘ্য ক্রমশ হ্রাস পেলে অবশেষে একটি বিন্দুতে পরিসমাপ্ত হয়। বিন্দুকে শূন্য মাত্রার জ্যামিতিক উপাদান বলা হয়। রেখার প্রান্ত বিন্দু নেই; যার কেবল দৈর্ঘ্য আছে, কিন্তু প্রস্থ ও উচ্চতা নেই, তাই রেখা।",
+    "en": "Two lines that cross produce a point: the crossing place is fixed by a point, as two edges of a box meet at one corner. A point has no length, breadth or height, only position; a segment whose length shrinks ends at a point, so a point has zero dimension. A line has no end point: it has length but neither breadth nor height."
+   }
+  },
+  {
+   "id": "CH06-CON002",
+   "kind": "definition",
+   "page": 113,
+   "title": {
+    "bn": "ইউক্লিডের স্বীকার্য",
+    "en": "Euclid's postulates"
+   },
+   "body": {
+    "bn": "উপরে তল, রেখা ও বিন্দু সম্পর্কে যে ধারণা দেওয়া হলো, তা সংজ্ঞা নয় — বর্ণনা মাত্র। এই বর্ণনায় মাত্র বলতে দৈর্ঘ্য, প্রস্থ, উচ্চতা ইত্যাদি ধারণা ব্যবহার করা হয়েছে। ইউক্লিড তাঁর Elements-এর প্রথম ভাগে শুরুতে বিন্দু, রেখা ও তলের সংজ্ঞা উল্লেখ করেছেন; সেই বর্ণনাগুলোই স্বীকার্য হিসেবে গৃহীত হয়: (১) যার কোনো অংশ নেই, তাই বিন্দু। (২) রেখার প্রান্ত বিন্দু নেই। (৩) যার কেবল দৈর্ঘ্য আছে, কিন্তু প্রস্থ ও উচ্চতা নেই, তাই রেখা। (৪) যে রেখার উপরিস্থিত বিন্দুগুলো একই বিস্তারে থাকে, তাই সরলরেখা। (৫) যার কেবল দৈর্ঘ্য ও প্রস্থ আছে, তাই তল। (৬) তলের প্রান্ত হলে রেখা। (৭) যে তলের সরলরেখাগুলো তার ওপর সমভাবে থাকে, তাই সমতল।",
+    "en": "What Euclid wrote about a point, a line and a plane are descriptions rather than definitions, and they are accepted as postulates: (1) that which has no part is a point; (2) a line has no end point; (3) that which has length only, without breadth or height, is a line; (4) a line whose points keep the same extension is a straight line; (5) that which has length and breadth only is a surface; (6) the boundary of a surface is a line; (7) a surface on which straight lines lie evenly is a plane."
+   }
+  },
+  {
+   "id": "CH06-CON003",
+   "kind": "definition",
+   "page": 113,
+   "title": {
+    "bn": "স্বতঃসিদ্ধ (Axioms)",
+    "en": "Axioms"
+   },
+   "body": {
+    "bn": "বর্ণনায় দৈর্ঘ্য, প্রস্থ, সমভাব ইত্যাদি শব্দগুলো অসংজ্ঞায়িতভাবে গৃহীত হয়েছে; ধরে নেওয়া হয়েছে এগুলোর সম্পর্কে আমাদের প্রাথমিক ধারণা রয়েছে। এসব ধারণার ওপর ভিত্তি করে বিন্দু, সরলরেখা ও সমতলের ধারণা দেওয়া হয়েছে। বাস্তবিক পক্ষে যেকোনো গাণিতিক আলোচনায় এক বা একাধিক প্রাথমিক ধারণা স্বীকার করে নিতে হয়; ইউক্লিড এগুলোকে স্বতঃসিদ্ধ বলে অভিহিত করেন: (১) যে সকল বস্তু একই বস্তুর সমান, সেগুলো পরস্পর সমান। (২) সমান বস্তুর সাথে সমান বস্তু যোগ করলে যোগফল সমান। (৩) সমান বস্তু থেকে সমান বস্তু বিয়োগ করা হলে বিয়োগফল সমান। (৪) যা পরস্পরের সাথে মিলে যায়, তা পরস্পর সমান। (৫) পূর্ণ তার অংশের চেয়ে বড়।",
+    "en": "Any mathematical discussion must accept one or more primitive ideas. Euclid called them axioms: (1) things equal to the same thing are equal to one another; (2) equals added to equals give equal sums; (3) equals subtracted from equals give equal differences; (4) things that coincide with one another are equal; (5) the whole is greater than its part."
+   }
+  },
+  {
+   "id": "CH06-CON004",
+   "kind": "definition",
+   "page": 115,
+   "title": {
+    "bn": "আপাতন স্বীকার্য ও দূরত্বের স্বীকার্য",
+    "en": "Incidence and distance axioms"
+   },
+   "body": {
+    "bn": "স্বীকার্য ১ থেকে ৫ কে আপাতন স্বীকার্য (incidence axiom) বলা হয়: দুইটি ভিন্ন বিন্দুর জন্য একটি ও কেবল একটি সরলরেখা আছে; এই সরলরেখায় অবস্থিত নয় এমন তিনটি ভিন্ন বিন্দুর জন্য একটি ও কেবল একটি সমতল আছে; কোনো সমতলের দুইটি ভিন্ন বিন্দু দিয়ে যায় এমন সরলরেখা ঐ সমতলে অবস্থিত; জগতে একাধিক সমতল বিদ্যমান এবং প্রত্যেক সমতলে একাধিক সরলরেখা অবস্থিত। স্বীকার্য ৬ (দূরত্ব): P ও Q বিন্দুযুগল একটি অনন্য বাস্তব সংখ্যা নির্দিষ্ট করে, যাকে P থেকে Q বিন্দুর দূরত্ব বলা হয় এবং PQ দ্বারা সূচিত করা হয়; P ও Q ভিন্ন বিন্দু হলে PQ ধনাত্মক, অন্যথায় PQ = 0; এবং PQ = QP।",
+    "en": "Postulates 1–5 are the incidence axioms: two distinct points determine exactly one straight line; three non-collinear points determine exactly one plane; a line through two points of a plane lies in that plane; space contains more than one plane and every plane more than one line. Postulate 6 (distance): a pair of points P and Q determines a unique real number, the distance PQ; positive for distinct points, zero otherwise, and PQ = QP."
+   }
+  },
+  {
+   "id": "CH06-CON005",
+   "kind": "note",
+   "page": 115,
+   "title": {
+    "bn": "সংখ্যারেখা",
+    "en": "The number line"
+   },
+   "body": {
+    "bn": "স্বীকার্য ৭ অনুযায়ী প্রত্যেক সরলরেখার অবস্থিত বিন্দুসমূহের সেট ও বাস্তব সংখ্যার সেটের মধ্যে এমনভাবে এক-এক মিল স্থাপন করা যায়, যেন রেখাটির যেকোনো দুইটি বিন্দু P, Q এর জন্য PQ = |a − b| হয়, যেখানে P ও Q এর সঙ্গে যথাক্রমে a ও b বাস্তব সংখ্যা সংশ্লিষ্ট হয়। এই স্বীকার্য বর্ণিত মিলকরণ করা হলে রেখাটি একটি সংখ্যারেখায় পরিণত হয়েছে বলা হয়; সংখ্যারেখায় P বিন্দুর সঙ্গে a সংখ্যা সংশ্লিষ্ট হলে P কে a এর লেখবিন্দু এবং a কে P এর স্থানাঙ্ক বলা হয়।",
+    "en": "By postulate 7 the points of every line can be put in one-to-one correspondence with the real numbers so that PQ = |a − b| for the numbers a and b attached to P and Q. A line with such a correspondence is a number line; P is the graph point of a and a is the coordinate of P."
+   }
+  },
+  {
+   "id": "CH06-CON006",
+   "kind": "definition",
+   "page": 117,
+   "title": {
+    "bn": "বিরোধ পদ্ধতি ও জ্যামিতিক প্রমাণের ধাপ",
+    "en": "Proof by contradiction and the parts of a proof"
+   },
+   "body": {
+    "bn": "বিরোধ পদ্ধতিতে প্রমাণের ভিত্তি: (১) একই গুণকে একই সময় স্বীকার ও অস্বীকার করা যায় না। (২) একই জিনিসের দুইটি পরস্পরবিরোধী গুণ থাকতে পারে না। (৩) যা পরস্পরবিরোধী তা অচিন্তনীয়। (৪) কোনো বস্তু এক সময়ে যে গুণের অধিকারী হয়, সেই বস্তু সেই একই সময়ে সেই গুণের অনধিকারী হতে পারে না। জ্যামিতিক উপপাদ্যের প্রমাণে সাধারণত যে ধাপগুলো থাকে: (১) সাধারণ নির্বচন, (২) চিত্র ও বিশেষ নির্বচন, (৩) প্রয়োজনীয় অঙ্কনের বর্ণনা এবং (৪) প্রমাণের যৌক্তিক ধাপগুলোর বর্ণনা। কোনো প্রতিজ্ঞা সরাসরি একটি উপপাদ্যের সিদ্ধান্ত থেকে প্রমাণিত হলে তাকে ঐ উপপাদ্যের অনুসিদ্ধান্ত (corollary) বলা হয়; আর চিত্র অঙ্কনের প্রস্তাবনাকে সম্পাদ্য বলা হয়।",
+    "en": "Proof by contradiction rests on: (1) the same attribute cannot be affirmed and denied at once; (2) one thing cannot have two contrary attributes; (3) contraries cannot be thought together; (4) nothing can both have and not have an attribute at the same time. A geometric proof normally has (1) the general enunciation, (2) the figure and particular enunciation, (3) the construction, (4) the logical steps. A statement proved directly from a theorem's conclusion is its corollary; a proposal to draw a figure is a construction."
+   }
+  },
+  {
+   "id": "CH06-CON007",
+   "kind": "definition",
+   "page": 119,
+   "title": {
+    "bn": "সরল কোণ ও সন্নিহিত কোণ",
+    "en": "Straight angle and adjacent angles"
+   },
+   "body": {
+    "bn": "দুইটি পরস্পর বিপরীত রশ্মি এদের সাধারণ প্রান্তবিন্দুতে যে কোণ উৎপন্ন করে, তাকে সরল কোণ বলে; সরল কোণের পরিমাপ দুই সমকোণ বা ১৮০°। চিত্রে AB রশির প্রান্তবিন্দু A থেকে AB এর বিপরীত দিকে AC রশি আঁকা হয়েছে; ∠BAC কে সরল কোণ বলে। যদি সমতলে দুইটি কোণের একই শীর্ষবিন্দু হয় এবং এদের একটি সাধারণ রশ্মি থাকে এবং কোণদ্বয় সাধারণ রশ্মির বিপরীত পাশে অবস্থান করে, তবে ঐ কোণদ্বয়কে সন্নিহিত কোণ বলে। চিত্রে A বিন্দু ∠BAC ও ∠CAD এর শীর্ষবিন্দু; AC সাধারণ রশ্মি এবং ∠BAC ও ∠CAD পরস্পর সন্নিহিত কোণ।",
+    "en": "Two opposite rays through a common end point form a straight angle, whose measure is two right angles, 180°. If two angles in a plane have the same vertex, share one ray, and lie on opposite sides of that ray, they are adjacent angles."
+   }
+  },
+  {
+   "id": "CH06-CON008",
+   "kind": "definition",
+   "page": 119,
+   "title": {
+    "bn": "সমকোণ, সূক্ষ্মকোণ, স্থূলকোণ ও প্রবৃদ্ধ কোণ",
+    "en": "Right, acute, obtuse and reflex angles"
+   },
+   "body": {
+    "bn": "যদি একই রেখার উপর অবস্থিত দুইটি সন্নিহিত কোণ পরস্পর সমান হয়, তবে কোণ দুইটির প্রত্যেকটি সমকোণ বা ৯০°; সমকোণের বাহু দুইটি পরস্পরের উপর লম্ব। চিত্রে BD রেখার A বিন্দুতে AC রশি দ্বারা ∠BAC ও ∠DAC দুইটি কোণ উৎপন্ন হয়েছে; ∠BAC = ∠DAC হলে প্রত্যেকটি সমকোণ এবং AC ও BD পরস্পরের উপর লম্ব। এক সমকোণ থেকে ছোট কোণকে সূক্ষ্মকোণ এবং এক সমকোণ থেকে বড় কিন্তু দুই সমকোণ থেকে ছোট কোণকে স্থূলকোণ বলা হয়। দুই সমকোণ থেকে বড় কিন্তু চার সমকোণ থেকে ছোট কোণকে প্রবৃদ্ধ কোণ (reflex angle) বলা হয়।",
+    "en": "If two adjacent angles on the same line are equal, each is a right angle of 90°, and their arms are perpendicular. An angle smaller than one right angle is acute; larger than one right angle but smaller than two is obtuse; larger than two right angles but smaller than four is a reflex angle."
+   }
+  },
+  {
+   "id": "CH06-CON009",
+   "kind": "definition",
+   "page": 121,
+   "title": {
+    "bn": "সমান্তরাল সরলরেখা",
+    "en": "Parallel straight lines"
+   },
+   "body": {
+    "bn": "সমতলে দুইটি সরলরেখা পরস্পরকে ছেদ করতে পারে অথবা তারা সমান্তরাল। সরলরেখাদ্বয় পরস্পরছেদী হয়, যদি উভয়ের খায় অবস্থিত একটি সাধারণ বিন্দু থাকে। অন্যথায় সরলরেখা দুইটি সমান্তরাল। লক্ষণীয় যে, দুইটি ভিন্ন সরলরেখার সর্বাধিক একটি সাধারণ বিন্দু থাকতে পারে। সমান্তরালতা দুইভাবে সংজ্ঞায়িত: (ক) সরলরেখা দুইটি কখনো পরস্পরকে ছেদ করে না (দুই দিকে অসীম পর্যন্ত বর্ধিত করা হলেও)। (খ) একটি সরলরেখার প্রতিটি বিন্দু অপরটির থেকে সমান ন্যূনতম দূরত্বে অবস্থান করে।",
+    "en": "Two lines in a plane either cross or are parallel. They are intersecting if they share a point, otherwise parallel. Two distinct lines have at most one common point. Parallelism means: (a) the two lines never meet, however far extended; (b) every point of one line is at the same least distance from the other."
+   }
+  },
+  {
+   "id": "CH06-CON010",
+   "kind": "definition",
+   "page": 121,
+   "title": {
+    "bn": "অনুরূপ, একান্তর ও একই পাশের অন্তঃস্থ কোণ",
+    "en": "Corresponding, alternate and co-interior angles"
+   },
+   "body": {
+    "bn": "চিত্রে AB ও CD দুইটি সরলরেখা এবং EF সরলরেখা এদেরকে P ও Q বিন্দুতে ছেদ করেছে; ফলে আটটি কোণ তৈরি হয়। এর মধ্যে (ক) ∠1 ও ∠5, ∠2 ও ∠6, ∠3 ও ∠7, ∠4 ও ∠8 পরস্পর অনুরূপ কোণ; (খ) ∠3 ও ∠6, ∠4 ও ∠5 হলে পরস্পর একান্তর কোণ; (গ) ∠4, ∠6 ডানপাশের অন্তঃস্থ কোণ; (ঘ) ∠3, ∠5 বামপাশের অন্তঃস্থ কোণ।",
+    "en": "With lines AB and CD cut by transversal EF at P and Q, eight angles appear: (a) ∠1 and ∠5, ∠2 and ∠6, ∠3 and ∠7, ∠4 and ∠8 are corresponding angles; (b) ∠3 and ∠6, ∠4 and ∠5 are alternate angles; (c) ∠4 and ∠6 are the right-side co-interior angles; (d) ∠3 and ∠5 are the left-side co-interior angles."
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: AB ∥ CD এবং EF ছেদক — আটটি কোণ (পৃষ্ঠা ১২১)",
+     "en": "Figure: AB ∥ CD cut by EF, giving eight angles (page 121)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.06,
+       0.3,
+       0.94,
+       0.3
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.06,
+       0.7,
+       0.94,
+       0.7
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.35,
+       0.05,
+       0.65,
+       0.95
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.06,
+       0.3
+      ],
+      "text": "A",
+      "dx": -0.06,
+      "dy": -0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.94,
+       0.3
+      ],
+      "text": "B",
+      "dx": 0.06,
+      "dy": -0.1
+     },
+     {
+      "t": "label",
+      "at": [
+       0.06,
+       0.7
+      ],
+      "text": "C",
+      "dx": -0.06,
+      "dy": 0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.94,
+       0.7
+      ],
+      "text": "D",
+      "dx": 0.06,
+      "dy": 0.11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.35,
+       0.05
+      ],
+      "text": "E",
+      "dx": -0.05,
+      "dy": -0.06
+     },
+     {
+      "t": "label",
+      "at": [
+       0.65,
+       0.95
+      ],
+      "text": "F",
+      "dx": 0.06,
+      "dy": 0.05
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.4333,
+       0.3
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5667,
+       0.7
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3,
+       0.2
+      ],
+      "text": "1",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.62,
+       0.2
+      ],
+      "text": "2",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3,
+       0.42
+      ],
+      "text": "3",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.58,
+       0.42
+      ],
+      "text": "4",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.34,
+       0.56
+      ],
+      "text": "5",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.72,
+       0.56
+      ],
+      "text": "6",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3,
+       0.84
+      ],
+      "text": "7",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.66,
+       0.84
+      ],
+      "text": "8",
+      "size": 11
+     },
+     {
+      "t": "label",
+      "at": [
+       0.4333,
+       0.3
+      ],
+      "text": "P",
+      "dx": 0.075,
+      "dy": -0.1,
+      "size": 10
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5667,
+       0.7
+      ],
+      "text": "Q",
+      "dx": 0.075,
+      "dy": -0.1,
+      "size": 10
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH06-CON011",
+   "kind": "definition",
+   "page": 123,
+   "title": {
+    "bn": "ত্রিভুজ, পরিসীমা ও শ্রেণিবিভাগ",
+    "en": "Triangle, perimeter and classification"
+   },
+   "body": {
+    "bn": "তিনটি রেখাংশ দ্বারা আবদ্ধ চিত্র একটি ত্রিভুজ; রেখাংশগুলোকে ত্রিভুজের বাহু বলে। ত্রিভুজের যেকোনো দুইটি বাহুর সাধারণ বিন্দুকে শীর্ষবিন্দু বলা হয়। ত্রিভুজের যেকোনো দুইটি বাহু শীর্ষবিন্দুতে কোণ উৎপন্ন করে; ত্রিভুজের তিনটি বাহু ও তিনটি কোণ রয়েছে। বাহুভেদে ত্রিভুজ তিন প্রকার: সমবাহু, সমদ্বিবাহু ও বিষমবাহু; কোণভেদে ত্রিভুজ তিন প্রকার: সূক্ষ্মকোণী, স্থূলকোণী ও সমকোণী। ত্রিভুজের বাহু তিনটির দৈর্ঘ্যের সমষ্টিকে পরিসীমা বলে। ত্রিভুজের যেকোনো শীর্ষবিন্দু হতে বিপরীত বাহুর মধ্যবিন্দু পর্যন্ত অঙ্কিত রেখাংশকে মধ্যমা বলে; আর যেকোনো শীর্ষবিন্দু হতে বিপরীত বাহুর লম্ব-দূরত্বই ত্রিভুজের উচ্চতা।",
+    "en": "A figure bounded by three segments is a triangle; the segments are its sides, the common points of two sides are its vertices, and it has three sides and three angles. By sides: equilateral, isosceles, scalene. By angles: acute, obtuse, right. The sum of the three side lengths is the perimeter. A segment from a vertex to the midpoint of the opposite side is a median; the perpendicular distance from a vertex to the opposite side is an altitude."
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: ABC ত্রিভুজের শীর্ষবিন্দু A, B, C ও বাহু AB, BC, CA (পৃষ্ঠা ১২৩)",
+     "en": "Figure: triangle ABC with vertices A, B, C and sides AB, BC, CA (page 123)"
+    },
+    "prims": [
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.5,
+        0.14
+       ],
+       [
+        0.16,
+        0.86
+       ],
+       [
+        0.86,
+        0.86
+       ]
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.14
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.16,
+       0.86
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.86,
+       0.86
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.14
+      ],
+      "text": "A",
+      "dy": -0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.16,
+       0.86
+      ],
+      "text": "B",
+      "dx": -0.06,
+      "dy": 0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.86,
+       0.86
+      ],
+      "text": "C",
+      "dx": 0.06,
+      "dy": 0.08
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH06-CON012",
+   "kind": "definition",
+   "page": 125,
+   "title": {
+    "bn": "বহিঃস্থ কোণ",
+    "en": "Exterior angle"
+   },
+   "body": {
+    "bn": "চিত্রে △ABC এর BC বাহুকে D পর্যন্ত বর্ধিত করা হয়েছে। ∠ACD ত্রিভুজটির একটি বহিঃস্থ কোণ। ∠ABC, ∠BAC ও ∠ACB ত্রিভুজটির তিনটি অন্তঃস্থ কোণ। ∠ACB কে ∠ACD এর প্রেক্ষিতে সন্নিহিত অন্তঃস্থ কোণ বলা হয়। ∠ABC ও ∠BAC এর প্রত্যেককে ∠ACD এর বিপরীত অন্তঃস্থ কোণ বলা হয়।",
+    "en": "With side BC of △ABC extended to D, ∠ACD is an exterior angle of the triangle; ∠ABC, ∠BAC and ∠ACB are its interior angles. ∠ACB is the interior angle adjacent to ∠ACD, while ∠ABC and ∠BAC are the two interior opposite angles."
+   }
+  },
+  {
+   "id": "CH06-CON013",
+   "kind": "definition",
+   "page": 125,
+   "title": {
+    "bn": "রেখাংশ ও কোণের সর্বসমতা",
+    "en": "Congruence of segments and angles"
+   },
+   "body": {
+    "bn": "দুইটি রেখাংশের দৈর্ঘ্য সমান হলে রেখাংশ দুইটি সর্বসম; আবার বিপরীতভাবে, দুইটি রেখাংশ সর্বসম হলে এদের দৈর্ঘ্য সমান। দুইটি কোণের পরিমাণ সমান হলে কোণ দুইটি সর্বসম; আবার বিপরীতভাবে, দুইটি কোণ সর্বসম হলে এদের পরিমাপও সমান।",
+    "en": "Two segments are congruent when their lengths are equal, and equal in length when congruent. Two angles are congruent when their measures are equal, and equal in measure when congruent."
+   }
+  }
+ ],
+ "formulas": [
+  {
+   "id": "CH06-F001",
+   "page": 119,
+   "label": {
+    "bn": "সরল কোণ",
+    "en": "Straight angle"
+   },
+   "expr": "সরল কোণ = ২ সমকোণ = ১৮০°",
+   "note": {
+    "bn": "দুইটি পরস্পর বিপরীত রশ্মি দ্বারা উৎপন্ন।",
+    "en": "Formed by two opposite rays."
+   }
+  },
+  {
+   "id": "CH06-F002",
+   "page": 119,
+   "label": {
+    "bn": "সমকোণ",
+    "en": "Right angle"
+   },
+   "expr": "সমকোণ = ৯০°",
+   "note": {
+    "bn": "দুইটি সমান সন্নিহিত কোণের প্রত্যেকটি; বাহুগুলো পরস্পর লম্ব।",
+    "en": "Each of two equal adjacent angles; the arms are perpendicular."
+   }
+  },
+  {
+   "id": "CH06-F003",
+   "page": 125,
+   "label": {
+    "bn": "ত্রিভুজের কোণের সমষ্টি",
+    "en": "Angle sum of a triangle"
+   },
+   "expr": "∠A + ∠B + ∠C = ১৮০°",
+   "note": {
+    "bn": "উপপাদ্য ৮ (পৃষ্ঠা ১২৫)।",
+    "en": "Theorem 8 (page 125)."
+   }
+  },
+  {
+   "id": "CH06-F004",
+   "page": 125,
+   "label": {
+    "bn": "বহিঃস্থ কোণ",
+    "en": "Exterior angle"
+   },
+   "expr": "বহিঃস্থ ∠ACD = ∠ABC + ∠BAC",
+   "note": {
+    "bn": "অনুসিদ্ধান্ত ২ (পৃষ্ঠা ১২৫)।",
+    "en": "Corollary 2 (page 125)."
+   }
+  },
+  {
+   "id": "CH06-F005",
+   "page": 125,
+   "label": {
+    "bn": "পূরক কোণ",
+    "en": "Complementary angles"
+   },
+   "expr": "সমকোণী ত্রিভুজে সূক্ষ্মকোণদ্বয়ের সমষ্টি = ৯০°",
+   "note": {
+    "bn": "অনুসিদ্ধান্ত ৪ (পৃষ্ঠা ১২৫)।",
+    "en": "Corollary 4 (page 125)."
+   }
+  }
+ ],
+ "theorems": [
+  {
+   "id": "CH06-TH001",
+   "page": 121,
+   "number": {
+    "bn": "উপপাদ্য ২",
+    "en": "Theorem 2"
+   },
+   "statement": {
+    "bn": "দুইটি সরলরেখা পরস্পর ছেদ করলে, উৎপন্ন বিপ্রতীপ কোণগুলো পরস্পর সমান।",
+    "en": "If two straight lines intersect, the vertically opposite angles so formed are equal."
+   },
+   "given": {
+    "bn": "AB ও CD রেখাদ্বয় পরস্পর O বিন্দুতে ছেদ করেছে; ফলে O বিন্দুতে ∠AOC, ∠COB, ∠BOD, ∠AOD কোণ উৎপন্ন হয়েছে।",
+    "en": "Lines AB and CD intersect at O, forming ∠AOC, ∠COB, ∠BOD and ∠AOD at O."
+   },
+   "proof": {
+    "bn": [
+     "AOB সরলরেখার উপর OC দণ্ডায়মান, তাই ∠AOC + ∠COB = দুই সমকোণ।",
+     "আবার COD সরলরেখার উপর OB দণ্ডায়মান, তাই ∠COB + ∠BOD = দুই সমকোণ।",
+     "∴ ∠AOC + ∠COB = ∠COB + ∠BOD; উভয় পক্ষ থেকে ∠COB বিয়োগ করলে ∠AOC = ∠BOD।",
+     "অনুরূপভাবে ∠COB = ∠AOD প্রমাণিত হয়।"
+    ],
+    "en": [
+     "OC stands on the straight line AOB, so ∠AOC + ∠COB = two right angles.",
+     "OB stands on the straight line COD, so ∠COB + ∠BOD = two right angles.",
+     "∴ ∠AOC + ∠COB = ∠COB + ∠BOD; subtracting ∠COB gives ∠AOC = ∠BOD.",
+     "Similarly ∠COB = ∠AOD."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: O বিন্দুতে ছেদকারী AB ও CD; বিপ্রতীপ কোণ পরস্পর সমান (পৃষ্ঠা ১২১)",
+     "en": "Figure: AB and CD crossing at O; vertically opposite angles are equal (page 121)"
+    },
+    "prims": [
+     {
+      "t": "seg",
+      "p": [
+       0.12,
+       0.22,
+       0.88,
+       0.78
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.12,
+       0.78,
+       0.88,
+       0.22
+      ]
+     },
+     {
+      "t": "dot",
+      "at": [
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "t": "label",
+      "at": [
+       0.12,
+       0.22
+      ],
+      "text": "A",
+      "dx": -0.05,
+      "dy": -0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.88,
+       0.22
+      ],
+      "text": "D",
+      "dx": 0.05,
+      "dy": -0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.12,
+       0.78
+      ],
+      "text": "C",
+      "dx": -0.05,
+      "dy": 0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.88,
+       0.78
+      ],
+      "text": "B",
+      "dx": 0.05,
+      "dy": 0.08
+     },
+     {
+      "t": "label",
+      "at": [
+       0.5,
+       0.5
+      ],
+      "text": "O",
+      "dx": 0.05,
+      "dy": 0.1
+     }
+    ]
+   }
+  },
+  {
+   "id": "CH06-TH002",
+   "page": 125,
+   "number": {
+    "bn": "উপপাদ্য ৮",
+    "en": "Theorem 8"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের তিন কোণের সমষ্টি দুই সমকোণের সমান।",
+    "en": "The sum of the three angles of a triangle equals two right angles."
+   },
+   "given": {
+    "bn": "ABC একটি ত্রিভুজ; প্রমাণ করতে হবে ∠BAC + ∠ABC + ∠ACB = দুই সমকোণ।",
+    "en": "ABC is a triangle; prove ∠BAC + ∠ABC + ∠ACB = two right angles."
+   },
+   "proof": {
+    "bn": [
+     "C বিন্দু দিয়ে CE আঁকি যাতে BA ∥ CE হয়।",
+     "এবার ∠ABC = ∠ECD [অনুরূপ কোণ বলে]",
+     "এবং ∠BAC = ∠ACE [একান্তর কোণ বলে]",
+     "∴ ∠ABC + ∠BAC = ∠ECD + ∠ACE = ∠ACD",
+     "∠ABC + ∠BAC + ∠ACB = ∠ACD + ∠ACB = দুই সমকোণ।"
+    ],
+    "en": [
+     "Draw CE through C with BA ∥ CE.",
+     "Then ∠ABC = ∠ECD [corresponding angles]",
+     "and ∠BAC = ∠ACE [alternate angles]",
+     "∴ ∠ABC + ∠BAC = ∠ECD + ∠ACE = ∠ACD",
+     "∠ABC + ∠BAC + ∠ACB = ∠ACD + ∠ACB = two right angles."
+    ]
+   },
+   "corollaries": {
+    "bn": [
+     "অনুসিদ্ধান্ত ২: ত্রিভুজের একটি বাহুকে বর্ধিত করলে যে বহিঃস্থ কোণ উৎপন্ন হয়, তা এর অন্তঃস্থ বিপরীত কোণদ্বয়ের সমষ্টির সমান।",
+     "অনুসিদ্ধান্ত ৩: সেই বহিঃস্থ কোণ অন্তঃস্থ বিপরীত কোণ দুইটির প্রত্যেকটি অপেক্ষা বৃহত্তর।",
+     "অনুসিদ্ধান্ত ৪: সমকোণী ত্রিভুজের সূক্ষ্মকোণদ্বয় পরস্পর পূরক।"
+    ],
+    "en": [
+     "Corollary 2: an exterior angle of a triangle equals the sum of the two interior opposite angles.",
+     "Corollary 3: that exterior angle is greater than either interior opposite angle.",
+     "Corollary 4: the acute angles of a right triangle are complementary."
+    ]
+   },
+   "figure": {
+    "caption": {
+     "bn": "চিত্র: BC কে D পর্যন্ত বর্ধিত করে ∠ACD বহিঃস্থ কোণ; CE ∥ BA (পৃষ্ঠা ১২৫)",
+     "en": "Figure: BC extended to D giving exterior ∠ACD; CE ∥ BA (page 125)"
+    },
+    "prims": [
+     {
+      "t": "poly",
+      "p": [
+       [
+        0.3,
+        0.14
+       ],
+       [
+        0.1,
+        0.74
+       ],
+       [
+        0.66,
+        0.74
+       ]
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.66,
+       0.74,
+       0.92,
+       0.74
+      ]
+     },
+     {
+      "t": "seg",
+      "p": [
+       0.3,
+       0.14,
+       0.66,
+       0.3
+      ],
+      "dash": true
+     },
+     {
+      "t": "label",
+      "at": [
+       0.3,
+       0.14
+      ],
+      "text": "A",
+      "dy": -0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.1,
+       0.74
+      ],
+      "text": "B",
+      "dx": -0.06,
+      "dy": 0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.66,
+       0.74
+      ],
+      "text": "C",
+      "dy": 0.12
+     },
+     {
+      "t": "label",
+      "at": [
+       0.92,
+       0.74
+      ],
+      "text": "D",
+      "dx": 0.07,
+      "dy": 0.09
+     },
+     {
+      "t": "label",
+      "at": [
+       0.66,
+       0.3
+      ],
+      "text": "E",
+      "dx": 0.07,
+      "dy": -0.05
+     }
+    ]
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH06-EX001",
+   "page": 121,
+   "source": {
+    "bn": "উপপাদ্য ২-এর প্রয়োগ",
+    "en": "Application of Theorem 2"
+   },
+   "problem": {
+    "bn": "দুইটি সরলরেখা পরস্পর ছেদ করেছে; উৎপন্ন একটি কোণ ৪০° হলে বাকি তিনটি কোণ নির্ণয় করো।",
+    "en": "Two straight lines intersect and one angle formed is 40°. Find the other three."
+   },
+   "steps": {
+    "bn": [
+     "বিপ্রতীপ কোণ সমান, তাই বিপরীত কোণটিও ৪০°",
+     "সন্নিহিত কোণ দুইটি সরল কোণ তৈরি করে: ১৮০° − ৪০° = ১৪০°",
+     "বিপ্রতীপ নিয়মে চতুর্থ কোণটিও ১৪০°"
+    ],
+    "en": [
+     "Vertically opposite angles are equal, so the opposite angle is also 40°.",
+     "The adjacent pair forms a straight angle: 180° − 40° = 140°.",
+     "The fourth angle is 140° by the same rule."
+    ]
+   },
+   "answer": {
+    "bn": "৪০°, ১৪০°, ১৪০°",
+    "en": "40°, 140°, 140°"
+   }
+  },
+  {
+   "id": "CH06-EX002",
+   "page": 125,
+   "source": {
+    "bn": "উপপাদ্য ৮ ও অনুসিদ্ধান্ত ২-এর প্রয়োগ",
+    "en": "Theorem 8 with Corollary 2"
+   },
+   "problem": {
+    "bn": "△ABC-এ ∠A = ৫০° ও ∠B = ৬০° হলে C বিন্দুতে উৎপন্ন বহিঃস্থ কোণ নির্ণয় করো।",
+    "en": "In △ABC, ∠A = 50° and ∠B = 60°. Find the exterior angle at C."
+   },
+   "steps": {
+    "bn": [
+     "অনুসিদ্ধান্ত ২: বহিঃস্থ কোণ = অন্তঃস্থ বিপরীত কোণদ্বয়ের সমষ্টি",
+     "বহিঃস্থ ∠ACD = ৫০° + ৬০° = ১১০°"
+    ],
+    "en": [
+     "Corollary 2: the exterior angle equals the sum of the two interior opposite angles.",
+     "Exterior ∠ACD = 50° + 60° = 110°."
+    ]
+   },
+   "answer": {
+    "bn": "১১০°",
+    "en": "110°"
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "বিপ্রতীপ কোণ আর সন্নিহিত কোণ গুলিয়ে ফেলা — বিপ্রতীপ কোণ শীর্ষবিন্দুর বিপরীত দিকে, সন্নিহিত কোণ একই সরলরেখার উপর।",
+   "বহিঃস্থ কোণ = ১৮০° − সন্নিহিত অন্তঃস্থ কোণ — এভাবে লিখলে ত্রিভুজের কোণসমষ্টি ব্যবহার করতে হয়; সরাসরি অনুসিদ্ধান্ত ২ ব্যবহার করাই সহজ।",
+   "একান্তর ও অনুরূপ কোণ চেনার সময় ছেদকের সাপেক্ষে কোণটি কোন পাশে তা না দেখা।",
+   "মধ্যমা ও উচ্চতা একই বলে ধরে নেওয়া — সমদ্বিবাহু ত্রিভুজ ছাড়া এরা সাধারণত ভিন্ন রেখাংশ।"
+  ],
+  "en": [
+   "Confusing vertically opposite with adjacent angles — one lies across the vertex, the other on the same straight line.",
+   "Writing the exterior angle as 180° minus the adjacent interior angle forces use of the angle sum; Corollary 2 is the shorter route.",
+   "Mistaking alternate for corresponding angles by ignoring which side of the transversal the angle lies on.",
+   "Assuming the median and the altitude coincide — they generally do not except in special triangles."
+  ]
+ },
+ "concept_check": [
+  {
+   "q": {
+    "bn": "সরল কোণের পরিমাপ কত এবং কীভাবে উৎপন্ন হয়?",
+    "en": "What is the measure of a straight angle and how is it formed?"
+   },
+   "a": {
+    "bn": "দুই সমকোণ বা ১৮০°; দুইটি পরস্পর বিপরীত রশ্মি দ্বারা।",
+    "en": "Two right angles, 180°, formed by two opposite rays."
+   }
+  },
+  {
+   "q": {
+    "bn": "ত্রিভুজের তিন কোণের সমষ্টি কত?",
+    "en": "What is the sum of the three angles of a triangle?"
+   },
+   "a": {
+    "bn": "দুই সমকোণ = ১৮০° (উপপাদ্য ৮)।",
+    "en": "Two right angles = 180° (Theorem 8)."
+   }
+  },
+  {
+   "q": {
+    "bn": "বাহুভেদে ত্রিভুজ কত প্রকার?",
+    "en": "How many kinds of triangle are there by sides?"
+   },
+   "a": {
+    "bn": "তিন প্রকার: সমবাহু, সমদ্বিবাহু, বিষমবাহু।",
+    "en": "Three: equilateral, isosceles, scalene."
+   }
+  }
+ ],
+ "exercises": {
+  "bn": "অনুশীলনী ৬.২ (পৃষ্ঠা ১২৩): ১. কোণের অভ্যন্তর ও বহির্ভাগের সংজ্ঞা দাও। ২. একই সরলরেখায় অবস্থিত তিনটি ভিন্ন বিন্দু দিয়ে উৎপন্ন কোণগুলোর নামকরণ করো। ৩. সন্নিহিত কোণের সংজ্ঞা দাও এবং এর বাহুগুলো চিহ্নিত করো। ৪. চিত্রসহ সংজ্ঞা দাও: বিপ্রতীপ কোণ, পূরক কোণ, সম্পূরক কোণ, সমকোণ, সূক্ষ্মকোণ ও স্থূলকোণ। — এই ডেকে পাঠ্যপুস্তকের ১১১–১২৫ পৃষ্ঠা ব্যবহৃত হয়েছে; উপপাদ্য ৩–৭ এবং ত্রিভুজের সর্বসমতার সাধারণ মানদণ্ডগুলো এখনো যুক্ত হয়নি।",
+  "en": "Exercise 6.2 (page 123): 1. Define the interior and exterior of an angle. 2. Name the angles formed by three distinct points on a line. 3. Define adjacent angles and mark their arms. 4. Define with figures: vertically opposite, complementary, supplementary, right, acute and obtuse angles. This deck uses pages 111–125 of the textbook; Theorems 3–7 and the general congruence criteria for triangles are not yet included."
+ },
+ "summary": {
+  "bn": [
+   "বিন্দু শূন্য মাত্রার; রেখার কেবল দৈর্ঘ্য আছে; সরলরেখার প্রান্তবিন্দু নেই।",
+   "ইউক্লিডের সাতটি স্বীকার্য ও পাঁচটি স্বতঃসিদ্ধ জ্যামিতির ভিত্তি; আপাতন স্বীকার্য ১–৫, দূরত্ব স্বীকার্য ৬, সংখ্যারেখা স্বীকার্য ৭।",
+   "জ্যামিতিক প্রমাণের ধাপ: সাধারণ নির্বচন, চিত্র ও বিশেষ নির্বচন, অঙ্কন, যৌক্তিক ধাপ।",
+   "কোণ: সরল ১৮০°, সমকোণ ৯০°, সূক্ষ্ম < ৯০°, স্থূল ৯০°–১৮০°, প্রবৃদ্ধ ১৮০°–৩৬০°।",
+   "সমান্তরাল রেখায় অনুরূপ কোণ সমান, একান্তর কোণ সমান, একই পাশের অন্তঃস্থ কোণদ্বয় সম্পূরক।",
+   "উপপাদ্য ২: বিপ্রতীপ কোণ সমান। উপপাদ্য ৮: ত্রিভুজের কোণসমষ্টি ১৮০°; বহিঃস্থ কোণ = দুই অন্তঃস্থ বিপরীত কোণের সমষ্টি।"
+  ],
+  "en": [
+   "A point has zero dimension; a line has length only; a straight line has no end point.",
+   "Euclid's seven postulates and five axioms underlie geometry; incidence 1–5, distance 6, number-line 7.",
+   "A geometric proof has: general enunciation, figure and particular enunciation, construction, logical steps.",
+   "Angles: straight 180°, right 90°, acute < 90°, obtuse 90°–180°, reflex 180°–360°.",
+   "With parallel lines: corresponding angles equal, alternate angles equal, co-interior angles supplementary.",
+   "Theorem 2: vertically opposite angles are equal. Theorem 8: angle sum 180°, exterior angle = sum of the two interior opposite angles."
+  ]
+ },
+ "questions": [
+  {
+   "id": "CH06-Q0001",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ৬.২, প্রশ্ন ৪ (পৃষ্ঠা ১২৩)",
+     "en": "Exercise 6.2, question 4 (page 123)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH06-CON007",
+    "CH06-CON008",
+    "CH06-TH001"
+   ],
+   "text": {
+    "bn": "চিত্রসহ সংজ্ঞা দাও: বিপ্রতীপ কোণ, পূরক কোণ, সম্পূরক কোণ, সমকোণ, সূক্ষ্মকোণ ও স্থূলকোণ।",
+    "en": "Define with figures: vertically opposite angles, complementary angles, supplementary angles, right angle, acute angle and obtuse angle."
+   },
+   "solution": {
+    "given": {
+     "bn": "ছয়টি কোণ-সংজ্ঞা চাওয়া হয়েছে",
+     "en": "six angle definitions are asked for"
+    },
+    "required": {
+     "bn": "প্রত্যেকটির সংজ্ঞা ও চিত্র",
+     "en": "a definition and a figure for each"
+    },
+    "concept": {
+     "bn": "কোণের শ্রেণিবিভাগ পরিমাপ ও অবস্থানের ভিত্তিতে (পৃষ্ঠা ১১৯)।",
+     "en": "Angles are classified by measure and by position (page 119)."
+    },
+    "formula": {
+     "bn": "সমকোণ ৯০°, সরল কোণ ১৮০°",
+     "en": "right angle 90°, straight angle 180°"
+    },
+    "steps": {
+     "bn": [
+      "বিপ্রতীপ কোণ: দুইটি সরলরেখা ছেদ করলে শীর্ষবিন্দুর বিপরীত দিকে যে দুইটি কোণ উৎপন্ন হয়; এরা পরস্পর সমান।",
+      "পূরক কোণ: দুইটি কোণের সমষ্টি এক সমকোণ (৯০°) হলে তারা পরস্পর পূরক।",
+      "সম্পূরক কোণ: দুইটি কোণের সমষ্টি দুই সমকোণ (১৮০°) হলে তারা পরস্পর সম্পূরক।",
+      "সমকোণ: দুইটি সমান সন্নিহিত কোণের প্রত্যেকটি, পরিমাপ ৯০°; বাহু দুইটি পরস্পর লম্ব।",
+      "সূক্ষ্মকোণ: এক সমকোণ থেকে ছোট।",
+      "স্থূলকোণ: এক সমকোণ থেকে বড় কিন্তু দুই সমকোণ থেকে ছোট।"
+     ],
+     "en": [
+      "Vertically opposite: two lines cross and the angles on opposite sides of the vertex are equal.",
+      "Complementary: two angles whose sum is one right angle (90°).",
+      "Supplementary: two angles whose sum is two right angles (180°).",
+      "Right angle: each of two equal adjacent angles, 90°; the arms are perpendicular.",
+      "Acute: smaller than one right angle.",
+      "Obtuse: larger than one right angle but smaller than two."
+     ]
+    },
+    "answer": {
+     "bn": "উপরের ছয়টি সংজ্ঞা; প্রতিটির সঙ্গে চিত্র",
+     "en": "the six definitions above, each with its figure"
+    },
+    "check": {
+     "bn": "৪০° ও ৫০° পূরক; ৪০° ও ১৪০° সম্পূরক; ৪০° সূক্ষ্ম, ১৪০° স্থূল — সংজ্ঞার সঙ্গে মিলে ✓",
+     "en": "40° and 50° are complementary; 40° and 140° supplementary; 40° acute, 140° obtuse ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পরিমাপের সীমা দিয়ে মনে রাখা",
+      "en": "Alternative: remember by measure alone"
+     },
+     "steps": {
+      "bn": [
+       "০° < সূক্ষ্মকোণ < ৯০°",
+       "স্থূলকোণ: ৯০° < কোণ < ১৮০°",
+       "প্রবৃদ্ধকোণ: ১৮০° < কোণ < ৩৬০°",
+       "পূরক জোড়ার সমষ্টি ৯০°, সম্পূরক জোড়ার সমষ্টি ১৮০°"
+      ],
+      "en": [
+       "0° < acute < 90°",
+       "obtuse: 90° < angle < 180°",
+       "reflex: 180° < angle < 360°",
+       "a complementary pair sums to 90°, a supplementary pair to 180°"
+      ]
+     },
+     "answer": {
+      "bn": "একই শ্রেণিবিভাগ, শুধু সংখ্যার সীমানা দিয়ে",
+      "en": "the same classification, stated with numeric bounds"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0002",
+   "marks": 3,
+   "source": {
+    "type": "textbook_theorem",
+    "ref": {
+     "bn": "উপপাদ্য ৮ ও অনুসিদ্ধান্ত ২ (পৃষ্ঠা ১২৫)",
+     "en": "Theorem 8 with Corollary 2 (page 125)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH06-TH002",
+    "CH06-CON012"
+   ],
+   "text": {
+    "bn": "△ABC-এ ∠A = ৫০° ও ∠B = ৬০° হলে C বিন্দুতে উৎপন্ন বহিঃস্থ কোণ নির্ণয় করো।",
+    "en": "In △ABC, ∠A = 50° and ∠B = 60°. Find the exterior angle at C."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠A = ৫০°, ∠B = ৬০°",
+     "en": "∠A = 50°, ∠B = 60°"
+    },
+    "required": {
+     "bn": "C বিন্দুতে বহিঃস্থ কোণ ∠ACD",
+     "en": "the exterior angle ∠ACD at C"
+    },
+    "concept": {
+     "bn": "বহিঃস্থ কোণ তার অন্তঃস্থ বিপরীত কোণদ্বয়ের সমষ্টির সমান (অনুসিদ্ধান্ত ২)।",
+     "en": "An exterior angle equals the sum of the two interior opposite angles (Corollary 2)."
+    },
+    "formula": {
+     "bn": "∠ACD = ∠ABC + ∠BAC",
+     "en": "∠ACD = ∠ABC + ∠BAC"
+    },
+    "steps": {
+     "bn": [
+      "∠ACD = ∠ABC + ∠BAC = ৬০° + ৫০°",
+      "∴ ∠ACD = ১১০°"
+     ],
+     "en": [
+      "∠ACD = ∠ABC + ∠BAC = 60° + 50°",
+      "∴ ∠ACD = 110°"
+     ]
+    },
+    "answer": {
+     "bn": "বহিঃস্থ কোণ = ১১০°",
+     "en": "exterior angle = 110°"
+    },
+    "check": {
+     "bn": "অন্তঃস্থ ∠C = ১৮০° − ১১০° = ৭০°; ৭০° + ১১০° = ১৮০° ✓",
+     "en": "interior ∠C = 180° − 110° = 70°; 70° + 110° = 180° ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: আগে তৃতীয় কোণ বের করে",
+      "en": "Alternative: find the third angle first"
+     },
+     "steps": {
+      "bn": [
+       "ত্রিভুজের কোণসমষ্টি ১৮০° ⟹ ∠C = ১৮০° − ১১০° = ৭০°",
+       "সরল কোণ নিয়মে ∠ACD = ১৮০° − ৭০° = ১১০°"
+      ],
+      "en": [
+       "Angle sum: ∠C = 180° − 110° = 70°",
+       "Angles on a straight line: ∠ACD = 180° − 70° = 110°"
+      ]
+     },
+     "answer": {
+      "bn": "১১০° — প্রথম পদ্ধতির সঙ্গে মিলে",
+      "en": "110°, agreeing with the first method"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "সমান্তরাল রেখা ও ছেদকের কোণ (পৃষ্ঠা ১২১)",
+     "en": "Parallel lines and transversal angles (page 121)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON009",
+    "CH06-CON010"
+   ],
+   "text": {
+    "bn": "AB ∥ CD এবং EF ছেদক। ছেদবিন্দুতে একটি অনুরূপ কোণ ৬৫° হলে একান্তর কোণ ও ডানপাশের অন্তঃস্থ কোণ নির্ণয় করো।",
+    "en": "AB ∥ CD with transversal EF. If one corresponding angle is 65°, find the alternate angle and the right-side co-interior angle."
+   },
+   "solution": {
+    "given": {
+     "bn": "AB ∥ CD, EF ছেদক, একটি অনুরূপ কোণ ৬৫°",
+     "en": "AB ∥ CD, EF a transversal, one corresponding angle 65°"
+    },
+    "required": {
+     "bn": "একান্তর কোণ ও একই পাশের অন্তঃস্থ কোণ",
+     "en": "the alternate angle and the co-interior angle"
+    },
+    "concept": {
+     "bn": "সমান্তরাল রেখায় একান্তর কোণ সমান এবং একই পাশের অন্তঃস্থ কোণদ্বয়ের সমষ্টি ১৮০°।",
+     "en": "With parallel lines alternate angles are equal and co-interior angles sum to 180°."
+    },
+    "formula": {
+     "bn": "একান্তর = অনুরূপ = ৬৫°; অন্তঃস্থ = ১৮০° − ৬৫°",
+     "en": "alternate = corresponding = 65°; co-interior = 180° − 65°"
+    },
+    "steps": {
+     "bn": [
+      "অনুরূপ কোণ ৬৫° হলে একান্তর কোণও ৬৫°",
+      "একই পাশের অন্তঃস্থ কোণ = ১৮০° − ৬৫° = ১১৫°"
+     ],
+     "en": [
+      "The alternate angle equals the corresponding angle: 65°",
+      "The co-interior angle = 180° − 65° = 115°"
+     ]
+    },
+    "answer": {
+     "bn": "একান্তর ৬৫°, অন্তঃস্থ ১১৫°",
+     "en": "alternate 65°, co-interior 115°"
+    },
+    "check": {
+     "bn": "৬৫° + ১১৫° = ১৮০° ✓ — একই পাশের অন্তঃস্থ কোণদ্বয় সম্পূরক",
+     "en": "65° + 115° = 180° ✓, co-interior angles are supplementary"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বিপ্রতীপ কোণ হয়ে",
+      "en": "Alternative: via vertically opposite angles"
+     },
+     "steps": {
+      "bn": [
+       "প্রথম ছেদবিন্দুতে অনুরূপ কোণের বিপ্রতীপ কোণ = ৬৫°",
+       "সেই কোণটি অপর ছেদবিন্দুর একান্তর কোণের অনুরূপ ⟹ ৬৫°",
+       "অন্তঃস্থ কোণ সরল কোণের পরিপূরক ⟹ ১১৫°"
+      ],
+      "en": [
+       "The vertically opposite angle at the first crossing is 65°.",
+       "That angle corresponds to the alternate angle at the other crossing: 65°.",
+       "The co-interior angle is the supplement on a straight line: 115°"
+      ]
+     },
+     "answer": {
+      "bn": "৬৫° ও ১১৫°",
+      "en": "65° and 115°"
+     }
+    }
+   ]
+  }
+ ]
+}

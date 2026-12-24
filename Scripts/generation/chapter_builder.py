@@ -358,26 +358,47 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         s = d.blank()
         slide_map["sections"].setdefault("theorems", []).append(d.n)
         slide_map.setdefault("theorems", {})[th["id"]] = d.n
-        d.header(s, t["proof"], L(th["title"], lang), accent=T.AMBER)
+        head = L(th.get("title") or th.get("number") or {"bn": "", "en": ""}, lang)
+        d.header(s, f"{t['proof']} · {head}" if head else t["proof"], head or t["proof"],
+                 accent=T.AMBER)
         d.page_badge(s, th["page"])
-        d.card(s, 0.6, 1.52, 12.15, 1.15, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
-        tf = textbox(s, 0.85, 1.64, 11.6, 0.3)
-        write(tf, t["statement"], size=10.5, color=T.AMBER, bold=True, font=f, first=True,
+        d.card(s, 0.6, 1.52, 12.15, 1.02, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
+        tf = textbox(s, 0.85, 1.6, 11.6, 0.26)
+        write(tf, t["statement"], size=10, color=T.AMBER, bold=True, font=f, first=True,
               space_after=0)
-        tf = textbox(s, 0.85, 1.94, 11.6, 0.62)
-        write(tf, L(th["statement"], lang), size=16, color=T.NAVY, bold=True, font=f,
-              first=True, space_after=0)
-        tf = textbox(s, 0.6, 2.82, 6.0, 0.35)
-        write(tf, f"{t['method']}: {L(th['method'], lang)}", size=12, color=T.TEAL,
-              bold=True, font=f, first=True)
-        proof = next((c for c in ch["concepts"] if c["id"] == th.get("proof_ref")), None)
-        if proof:
-            body = L(proof["body"], lang)
-            d.card(s, 0.6, 3.22, 12.15, 3.4, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
-            tf = textbox(s, 0.85, 3.34, 11.6, 3.15)
-            write(tf, t["proof"], size=10.5, color=T.TEAL, bold=True, font=f, first=True,
-                  space_after=4)
-            write(tf, body, size=13, color=T.DARK, font=f, space_after=0, line_spacing=1.15)
+        tf = textbox(s, 0.85, 1.86, 11.6, 0.6)
+        st = fit_size(L(th["statement"], lang), 11.5, 0.58, base=15, minimum=11)
+        write(tf, L(th["statement"], lang), size=st, color=T.NAVY, bold=True, font=f,
+              first=True, space_after=0, line_spacing=1.05)
+
+        steps = th.get("proof") if isinstance(th.get("proof"), dict) else None
+        body_text = None
+        if steps is None:
+            ref = next((c for c in ch["concepts"] if c["id"] == th.get("proof_ref")), None)
+            body_text = L(ref["body"], lang) if ref else None
+
+        lines = []
+        if steps is not None:
+            if th.get("given"):
+                lines.append(f"{t['given']}: " + L(th["given"], lang))
+            lines += list(steps.get(lang, []))
+        elif body_text:
+            lines.append(body_text)
+        if th.get("corollaries"):
+            lines += [c for c in L(th["corollaries"], lang)]
+
+        has_fig = bool(th.get("figure"))
+        card_w = 6.55 if has_fig else 12.15
+        d.card(s, 0.6, 2.68, card_w, 3.85, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+        tf = textbox(s, 0.85, 2.78, card_w - 0.5, 3.65, anchor=MSO_ANCHOR.TOP)
+        joined = " ".join(lines)
+        size = 12.5 if len(joined) < 520 else (11.5 if len(joined) < 800 else 10.5)
+        for i, ln in enumerate(lines):
+            write(tf, ln, size=size, color=T.DARK, font=f, first=(i == 0),
+                  space_after=5, bullet=None if i == 0 else "•", line_spacing=1.1)
+        if has_fig:
+            figures.draw(s, th["figure"], (7.45, 2.62, 4.6, 3.9),
+                         caption=L(th["figure"].get("caption", {}), lang), lang=lang)
         d.footer(s)
 
     # ---------------------------------------------------------------- examples

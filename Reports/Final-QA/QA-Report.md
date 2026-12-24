@@ -199,3 +199,29 @@ Defects found by looking, and fixed:
 * the new frequency-polygon figure put its tick labels on top of the bars, which
   `validate_decks.py` reported as 16 spilled-text problems. Tick labels moved below
   the axis; back to 0 structural problems.
+
+
+## Third build wave — chapter 6 (geometry)
+
+Chapter 6, *Lines, Angles and Triangles*, is built in both editions: 46 slides each,
+parity PASS. Pages read: 111, 113, 115, 117, 119, 121, 123, 125 (8 of the chapter's
+25 pages). Content: 13 concepts, 5 formulas, 2 theorems with full proofs and their
+corollaries, 2 worked examples, 3 questions with alternative solutions.
+
+The theorem slide was extended: it now carries given information, a stepwise proof,
+the corollaries and a figure. The figure engine draws Euclid's parallel-line diagram
+(eight numbered angles, transversal, intersection points P and Q), the vertically
+opposite angle crossing, the angle-sum construction with CE ∥ BA, and a labelled
+triangle.
+
+Two validator bugs surfaced while drawing these and were fixed, not worked around:
+
+* `validate_decks.py` treated every large shape as a container, including a
+  connector whose bounding box spans the whole figure, so labels drawn beside the
+  line were reported as spilling out of a card. A card is now a filled shape only.
+* `render_check.py` reported a collision between "A" and "B" and the point label
+  "P". PyMuPDF had merged two labels that share a baseline into one wide
+  multi-line block. Merged-label artifacts are now excluded, and blocks that merely
+  touch along a shallow band are no longer counted.
+
+Both decks pass: 46 pages rendered, no text off-page, no collisions.

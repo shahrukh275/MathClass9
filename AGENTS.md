@@ -100,3 +100,15 @@ No office suite, so rendering is unverified. `pdf2image`/`pymupdf` are available
   Coordinates are normalised to the figure box. `circle.r` is a fraction of the
   *shorter* side, so put circle geometry in a square box. `build_freeform` needs
   `scale=1.0` when the coordinates are already EMU.
+
+## Adding a chapter (checklist that works)
+
+1. `pymupdf.open('.tmp/nctb_bn.pdf')`, page N is at index `N + 5 - 1` (5 front-matter
+   pages), render at 120 dpi, and read the page image before writing anything.
+2. Build the JSON with `.tmp/ch06_parts.py`-style scripts: **very long `cat` heredocs
+   silently fail in this environment** — write the record through `file_editor` in
+   chunks of a few concepts, or a builder script that appends to a dict.
+3. Theorem schema: `number`/`title`, `statement`, `given`, `proof` (per-language
+   list), `corollaries`, `figure`. Concept and theorem figures both use
+   `{"prims": [...], "caption": {...}}`.
+4. Rebuild only what changed: `python Scripts/generation/build_all.py --chapters 6`.

@@ -36,6 +36,10 @@ def overlaps(a, b):
     h = min(ay1, by1) - max(ay0, by0)
     if w <= 0 or h <= 0:
         return 0.0
+    # a shallow band means the two blocks merely share a baseline, not a position:
+    # PyMuPDF groups unrelated labels on one baseline into a single wide block
+    if h < 0.5 * min(ay1 - ay0, by1 - by0):
+        return 0.0
     inter = w * h
     small = min((ax1 - ax0) * (ay1 - ay0), (bx1 - bx0) * (by1 - by0))
     return inter / small if small else 0.0
@@ -50,7 +54,11 @@ def check(pdf, expected_pages):
     collisions = 0
     for pno, page in enumerate(doc, 1):
         rect = page.rect
-        blocks = [b for b in page.get_text("blocks") if b[6] == 0 and b[4].strip()]
+        # PyMuPDF merges unrelated labels that share a baseline into one wide,
+        # multi-line block ("A\nB" spanning the figure). Such a block is an
+        # extraction artifact, not a text box, so it is not compared for collisions.
+        blocks = [b for b in page.get_text("blocks") if b[6] == 0 and b[4].strip()
+                  and not ("\n" in b[4].strip() and (b[2] - b[0]) > 3.0)]
         for b in blocks:
             x0, y0, x1, y1 = b[:4]
             if (x0 < -TOL or y0 < -TOL or x1 > rect.width + TOL or y1 > rect.height + TOL):

@@ -1,6 +1,6 @@
 # Concept completeness audit
 
-Chapters audited: 9. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
+Chapters audited: 10. Rules checked: page reference inside the chapter extent; bilingual text present; a slide in both decks; real explanation text on that slide; complete default solution for every question.
 
 `Concept completeness` is only PASS when every page of the chapter has been read. A chapter can pass traceability while failing completeness, and that distinction is the point of this report.
 
@@ -83,6 +83,22 @@ Chapters audited: 9. Rules checked: page reference inside the chapter extent; bi
 * note: CH05-T02 (সমস্যা সমাধানে সরল সমীকরণ) has no concept carrying its own id prefix
 * note: CH05-T03 (এক চলকবিশিষ্ট দ্বিঘাত সমীকরণ ও সমাধান) has no concept carrying its own id prefix
 * note: CH05-T04 (দ্বিঘাত সমীকরণের ব্যবহার) has no concept carrying its own id prefix
+
+### Chapter 06 — রেখা, কোণ ও ত্রিভুজ / Lines, Angles and Triangles
+
+* Textbook pages: 111–135 (25 pages), pages actually read: 8 (32%)
+
+* Items: 13 concepts, 5 formulas, 2 theorems, 2 worked examples, 3 questions
+
+* Textbook traceability: **PASS**
+
+* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
+
+* Language parity: **PASS** (both decks generated from one bilingual record)
+
+* note: CH06-T02 (কোণের প্রকারভেদ) has no concept carrying its own id prefix
+* note: CH06-T03 (সমান্তরাল সরলরেখা ও ছেদক) has no concept carrying its own id prefix
+* note: CH06-T04 (ত্রিভুজ, বহিঃস্থ কোণ ও সর্বসমতা) has no concept carrying its own id prefix
 
 ### Chapter 11 — বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion
 

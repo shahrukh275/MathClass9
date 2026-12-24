@@ -63,12 +63,17 @@ def _seg(slide, box, x1, y1, x2, y2, dash=False, width=1.5, color=INK):
     return ln
 
 
-def _label(slide, box, at, text, dx=0.0, dy=0.0, size=13, color=INK, bold=True):
+def _label(slide, box, at, text, dx=0.0, dy=0.0, size=13, color=INK, bold=True,
+           outer=None):
     x, y, w, h = box
     tw, th = 0.5, 0.24
-    tb = slide.shapes.add_textbox(Inches(x + (at[0] + dx) * w - tw / 2),
-                                 Inches(y + (at[1] + dy) * h - th / 2),
-                                 Inches(tw), Inches(th))
+    left = x + (at[0] + dx) * w - tw / 2
+    top = y + (at[1] + dy) * h - th / 2
+    if outer:  # keep the label inside the figure frame, never straddling its border
+        ox, oy, ow, oh = outer
+        left = min(max(left, ox + 0.04), ox + ow - tw - 0.04)
+        top = min(max(top, oy + 0.03), oy + oh - th - 0.03)
+    tb = slide.shapes.add_textbox(Inches(left), Inches(top), Inches(tw), Inches(th))
     tf = tb.text_frame
     tf.word_wrap = False
     tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
@@ -156,7 +161,7 @@ def draw(slide, spec, box, caption=None, lang="bn"):
             _dot(slide, inner, pr["at"])
         elif t == "label":
             _label(slide, inner, pr["at"], pr["text"], pr.get("dx", 0.0), pr.get("dy", -0.09),
-                   size=pr.get("size", 13))
+                   size=pr.get("size", 13), outer=(x, y, w, h))
         elif t == "right":
             _right_angle(slide, inner, pr["at"], s=pr.get("s", 0.05),
                          flip_x=pr.get("fx", 1), flip_y=pr.get("fy", -1))

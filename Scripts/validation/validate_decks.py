@@ -38,6 +38,13 @@ def contains(outer, inner, tol=0.02):
             and inner[2] <= outer[2] + tol and inner[3] <= outer[3] + tol)
 
 
+def is_filled(shape):
+    try:
+        return shape.fill.type is not None and shape.fill.type == 1  # MSO_FILL.SOLID
+    except Exception:
+        return False
+
+
 def check_deck(path):
     prs = Presentation(path)
     W, H = prs.slide_width / EMU, prs.slide_height / EMU
@@ -48,8 +55,10 @@ def check_deck(path):
             b = bbox(s)
             if b[0] < -0.02 or b[1] < -0.02 or b[2] > W + 0.02 or b[3] > H + 0.02:
                 problems.append((si, "off-canvas", f"{s.shape_type} {b}"))
+        # a card is a filled shape; a connector's bbox spans the whole figure, so it
+        # must not be treated as a container for the labels drawn around it
         cards = [s for s in shapes if not (s.has_text_frame and s.text_frame.text.strip())
-                 and area(bbox(s)) > 0.4]
+                 and area(bbox(s)) > 0.4 and is_filled(s)]
         texts = [s for s in shapes if s.has_text_frame and s.text_frame.text.strip()]
         for t in texts:
             tb = bbox(t)
