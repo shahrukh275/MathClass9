@@ -287,3 +287,30 @@ supplementary applications (marked so in their source line), and Question 2 is m
 
 Coverage caveat in the deck: cyclic quadrilaterals, the tangent theorems,
 Constructions 12–16 and Exercise 8 (pp. 155–173) are not included yet.
+
+
+## Seventh build wave — chapter 10 (distance and elevation)
+
+Chapter 10, *দূরত্ব ও উচ্চতা / Distance and Elevation*, built in both editions: 36
+slides each, parity PASS. Pages read: 197, 199, 201, 202 (4 of 8). Content: the five
+concepts the book opens with (why the topic matters, horizontal line / vertical line /
+vertical plane, angle of elevation, angle of depression, and how a problem becomes a
+right triangle), four worked examples from the book with their full algebra — the
+75 m tower at 30°, the 105 m tree at 60°, the minar seen at 60° and then 45° after
+moving 42 m back, and the broken pole at 30° — and three exercise questions with
+alternatives (shadow and elevation, minar distance, ladder at 45°).
+
+A real content bug was caught here and fixed, and it is the reason a new validator
+exists. One Bangla sentence had picked up two Chinese characters ("水平") where the
+word should have been "দৃষ্টিরেখার". Nothing in the layout or render checks can see
+that: the glyphs simply do not appear in the Bengali font. `Scripts/validation/audit_text.py`
+now scans every chapter file for CJK and Hangul characters and reports the JSON path;
+it is part of the suite and currently reports 0 hits across all 14 chapters.
+
+Details worth noting: exercise question 1 is easy to misread. The Bangla says the
+square of the pole's length is one third of the square of the shadow's, not that the
+shadow is a third of the pole. Read correctly, s = √3·h and the answer is 30°, which
+matches option (খ).
+
+Coverage caveat in the deck: Examples 3 and 4 and exercise questions 9–14 on pages
+200–204 are not included yet.

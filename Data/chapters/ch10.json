@@ -1,0 +1,615 @@
+{
+ "chapter": 10,
+ "title": {
+  "bn": "দূরত্ব ও উচ্চতা",
+  "en": "Distance and Elevation"
+ },
+ "book_pages": [
+  197,
+  204
+ ],
+ "pages_inspected": [
+  197,
+  199,
+  201,
+  202
+ ],
+ "coverage": {
+  "pages_total": 8,
+  "inspected": 4,
+  "status": "PARTIAL"
+ },
+ "topics": [
+  {
+   "id": "CH10-T01",
+   "bn": "ভূমিরেখা, উল্লম্বতল, উন্নতি ও অবনতি কোণ",
+   "en": "Horizontal line, vertical plane, elevation and depression",
+   "pages": [
+    197,
+    197
+   ]
+  },
+  {
+   "id": "CH10-T02",
+   "bn": "ত্রিকোণমিতিক অনুপাতের প্রয়োগ",
+   "en": "Applying trigonometric ratios",
+   "pages": [
+    199,
+    201
+   ]
+  },
+  {
+   "id": "CH10-T03",
+   "bn": "অনুশীলনী ১০",
+   "en": "Exercise 10",
+   "pages": [
+    202,
+    204
+   ]
+  }
+ ],
+ "outcomes": {
+  "bn": [
+   "ভূমি-রেখা, উল্লম্ব রেখা, উল্লম্বতল, উন্নতি কোণ ও অবনতি কোণ ব্যাখ্যা করতে পারবে।",
+   "ত্রিকোণমিতিক সাহায্যে দূরত্ব ও উচ্চতা বিষয়ক গাণিতিক সমস্যা সমাধান করতে পারবে।",
+   "ত্রিকোণমিতিক সাহায্যে হাতে-কলমে দূরত্ব ও উচ্চতা বিষয়ক বিভিন্ন পরিমাপ করতে পারবে।"
+  ],
+  "en": [
+   "Explain horizontal line, vertical line, vertical plane, angle of elevation and depression.",
+   "Solve problems on distance and height with trigonometric ratios.",
+   "Measure distances and heights practically using trigonometry."
+  ]
+ },
+ "prerequisites": {
+  "bn": [
+   "সমকোণী ত্রিভুজের বাহু ও কোণের অনুপাত: sin θ = লম্ব ⁄ অতিভুজ, cos θ = ভূমি ⁄ অতিভুজ, tan θ = লম্ব ⁄ ভূমি (নবম শ্রেণি, অধ্যায় ৯)।",
+   "৩০°, ৪৫°, ৬০° কোণের ত্রিকোণমিতিক মান ও পিথাগোরাসের উপপাদ্য।"
+  ],
+  "en": [
+   "Ratios in a right triangle: sin θ = opposite ⁄ hypotenuse, cos θ = adjacent ⁄ hypotenuse, tan θ = opposite ⁄ adjacent (Class 9, Chapter 9).",
+   "The values for 30°, 45° and 60°, and Pythagoras' theorem."
+  ]
+ },
+ "concepts": [
+  {
+   "id": "CH10-CON001",
+   "kind": "note",
+   "page": 197,
+   "title": {
+    "bn": "দূরত্ব ও উচ্চতা কেন দরকার",
+    "en": "Why distance and height matter"
+   },
+   "body": {
+    "bn": "অতি প্রাচীন কাল থেকেই দূরবর্তী কোনো বস্তুর দূরত্ব ও উচ্চতা নির্ণয় করতে ত্রিকোণমিতিক অনুপাতের প্রয়োগ করা হয়। বর্তমান যুগে ত্রিকোণমিতিক অনুপাতের ব্যবহার বেড়ে যাওয়ায় এর গুরুত্ব অপরিসীম। যে সব পাহাড়, পর্বত, টাওয়ার, গাছের উচ্চতা এবং নদ-নদীর প্রস্থ সহজে মাপা যায় না সে সব ক্ষেত্রে উচ্চতা ও প্রস্থ ত্রিকোণমিতির সাহায্যে নির্ণয় করা যায়। এ ক্ষেত্রে সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাতের মান জেনে রাখা প্রয়োজন।",
+    "en": "From ancient times trigonometric ratios have been used to find the distance and height of distant objects. Heights of hills, towers and trees and the width of rivers cannot be measured directly; trigonometry gives them. This needs the values of the ratios for acute angles."
+   }
+  },
+  {
+   "id": "CH10-CON002",
+   "kind": "definition",
+   "page": 197,
+   "title": {
+    "bn": "ভূমি-রেখা, উল্লম্ব রেখা ও উল্লম্বতল",
+    "en": "Horizontal line, vertical line, vertical plane"
+   },
+   "body": {
+    "bn": "ভূমি-রেখা হচ্ছে ভূমি তলে অবস্থিত যে কোনো সরলরেখা। ভূমি-রেখাকে শায়িতরেখাও বলা হয়। উল্লম্ব রেখা হচ্ছে ভূমি তলের উপর লম্ব যে কোনো সরলরেখা। একে ঊর্ধ্বরেখাও বলা হয়। ভূমি তলের উপর লম্বভাবে অবস্থিত পরস্পরছেদী ভূমি-রেখা ও উল্লম্ব রেখা একটি তল নির্দিষ্ট করে; এ তলকে উল্লম্বতল বলে। চিত্রে ভূমি তলের কোনো স্থান C থেকে CB দূরত্বে AB উচ্চতা বিশিষ্ট একটি গাছ লম্বভাবে দণ্ডায়মান; এখানে CB রেখা হচ্ছে ভূমি-রেখা এবং BA রেখা হচ্ছে উল্লম্ব রেখা এবং ABC তলটি ভূমির উপর লম্ব যা উল্লম্বতল।",
+    "en": "A horizontal line is any line in the ground plane (also called a lying line); a vertical line is any line perpendicular to that plane (also called an upright line). A horizontal line and a vertical line meeting at a point determine a plane perpendicular to the ground — the vertical plane. In the figure a tree AB stands upright at height AB, a distance CB from the point C on the ground: CB is the horizontal line, BA the vertical line, and the plane ABC the vertical plane."
+   }
+  },
+  {
+   "id": "CH10-CON003",
+   "kind": "definition",
+   "page": 197,
+   "title": {
+    "bn": "উন্নতি কোণ",
+    "en": "Angle of elevation"
+   },
+   "body": {
+    "bn": "চিত্রটি লক্ষ করি, ভূমির সমান্তরাল AB একটি সরলরেখা। A, O, B, P, Q বিন্দুগুলো একই উল্লম্বতলে অবস্থিত। AB সরলরেখার উপরের P বিন্দুটি AB রেখার সাথে ∠POB উৎপন্ন করে। এখানে O বিন্দুর সাপেক্ষে P বিন্দুর উন্নতি কোণ ∠POB। অর্থাৎ দৃষ্টিরেখার উপরের বস্তুর ক্ষেত্রে যে কোণ উৎপন্ন হয় তা উন্নতি কোণ।",
+    "en": "In the figure AB is a line parallel to the ground and A, O, B, P, Q lie in one vertical plane. The point P above AB makes ∠POB with the horizontal line AB; ∠POB is the angle of elevation of P as seen from O — the elevation angle is the angle made with the horizontal when the object is above it."
+   }
+  },
+  {
+   "id": "CH10-CON004",
+   "kind": "definition",
+   "page": 197,
+   "title": {
+    "bn": "অবনতি কোণ",
+    "en": "Angle of depression"
+   },
+   "body": {
+    "bn": "একই চিত্রে AB রেখার নিচের Q বিন্দুটি AB রেখার সাথে যে কোণ উৎপন্ন করে তা O বিন্দুর সাপেক্ষে অবনতি কোণ। অবনতি কোণ সর্বদা ভূমি-রেখার নিচে পরিমাপ করা হয়। বাস্তবে উঁচু স্থান (যেমন মিনার, পাহাড়ের চূড়া) থেকে নিচের কোনো বস্তুর দিকে তাকালে অবনতি কোণ পাওয়া যায়।",
+    "en": "In the same figure the point Q below AB makes with AB the angle of depression of Q as seen from O; a depression angle is always measured below the horizontal. In practice it arises when looking down from a high place — a minar or a hilltop — at an object below."
+   }
+  },
+  {
+   "id": "CH10-CON005",
+   "kind": "note",
+   "page": 199,
+   "title": {
+    "bn": "সমস্যা সমাধানের নিয়ম",
+    "en": "How the problems are solved"
+   },
+   "body": {
+    "bn": "প্রতিটি সমস্যায় বস্তুটির উচ্চতা, ভূমি-রেখা ও দৃষ্টিরেখা মিলে একটি সমকোণী ত্রিভুজ আঁকা হয়; এরপর উন্নতি বা অবনতি কোণটি ঐ ত্রিভুজের একটি কোণ হিসেবে বসিয়ে tan (বা প্রয়োজনমতো sin, cos) অনুপাত লেখা হয়। যেমন tan∠ACB = AB ⁄ BC — এখানে AB লম্ব (বস্তুর উচ্চতা) এবং BC ভূমি-রেখা (দূরত্ব)। দুই অবস্থানের প্রশ্নে দুইটি সমকোণী ত্রিভুজ হয় এবং উচ্চতা সাধারণ ধরে সমীকরণ মেলানো হয়।",
+    "en": "Each problem becomes a right triangle built from the object's height, the horizontal line and the sight line; the elevation or depression angle is one angle of that triangle, and the ratio tan (or sin, cos when needed) is written — tan∠ACB = AB ⁄ BC, with AB the height and BC the horizontal distance. When two positions are given, two right triangles share the height and the equations are combined."
+   }
+  }
+ ],
+ "theorems": [],
+ "formulas": [
+  {
+   "id": "CH10-F001",
+   "page": 199,
+   "label": {
+    "bn": "উচ্চতা থেকে দূরত্ব",
+    "en": "Height from distance"
+   },
+   "expr": "tan∠ACB = AB ⁄ BC",
+   "note": {
+    "bn": "AB উচ্চতা, BC ভূমি-রেখা (পৃষ্ঠা ১৯৯)।",
+    "en": "AB the height, BC the horizontal line (page 199)."
+   }
+  },
+  {
+   "id": "CH10-F002",
+   "page": 199,
+   "label": {
+    "bn": "tan ৩০°",
+    "en": "tan 30°"
+   },
+   "expr": "tan 30° = 1 ⁄ √3",
+   "note": {
+    "bn": "উদাহরণ ১-এ ব্যবহৃত (পৃষ্ঠা ১৯৯)।",
+    "en": "Used in Example 1 (page 199)."
+   }
+  },
+  {
+   "id": "CH10-F003",
+   "page": 199,
+   "label": {
+    "bn": "tan ৪৫° ও tan ৬০°",
+    "en": "tan 45° and tan 60°"
+   },
+   "expr": "tan 45° = 1, tan 60° = √3",
+   "note": {
+    "bn": "উদাহরণ ২ ও ৫-এ ব্যবহৃত (পৃষ্ঠা ১৯৯, ২০১)।",
+    "en": "Used in Examples 2 and 5 (pages 199, 201)."
+   }
+  },
+  {
+   "id": "CH10-F004",
+   "page": 201,
+   "label": {
+    "bn": "ভাঙা বাঁশের সমস্যা",
+    "en": "The broken bamboo"
+   },
+   "expr": "sin∠BCD = BD ⁄ CD",
+   "note": {
+    "bn": "উদাহরণ ৬-এ ব্যবহৃত (পৃষ্ঠা ২০১)।",
+    "en": "Used in Example 6 (page 201)."
+   }
+  }
+ ],
+ "examples": [
+  {
+   "id": "CH10-EX001",
+   "page": 199,
+   "source": {
+    "bn": "উদাহরণ ১ (পৃষ্ঠা ১৯৯)",
+    "en": "Example 1 (page 199)"
+   },
+   "problem": {
+    "bn": "একটি টাওয়ার ভূমির সাথে লম্বভাবে দণ্ডায়মান। ভূমির একটি বিন্দু থেকে টাওয়ারের শীর্ষের উন্নতি কোণ ৩০° এবং বিন্দুটি টাওয়ারের গোড়া থেকে ৭৫ মিটার দূরে। টাওয়ারের উচ্চতা নির্ণয় কর।",
+    "en": "A tower stands upright. From a point on the ground 75 m from its foot the angle of elevation of the top is 30°. Find the height of the tower."
+   },
+   "steps": {
+    "bn": [
+     "ABC সমকোণী ত্রিভুজে ∠ACB = ৩০°, BC = ৭৫ মিটার, AB = h।",
+     "tan∠ACB = AB ⁄ BC, বা tan ৩০° = h ⁄ ৭৫।",
+     "১ ⁄ √৩ = h ⁄ ৭৫ ⇒ √৩h = ৭৫ ⇒ h = ৭৫ ⁄ √৩ = ২৫√৩ ≈ ৪৩.৩০।"
+    ],
+    "en": [
+     "In right triangle ABC, ∠ACB = 30°, BC = 75 m, AB = h.",
+     "tan∠ACB = AB ⁄ BC, so tan 30° = h ⁄ 75.",
+     "1 ⁄ √3 = h ⁄ 75 ⇒ √3h = 75 ⇒ h = 75 ⁄ √3 = 25√3 ≈ 43.30."
+    ]
+   },
+   "answer": {
+    "bn": "টাওয়ারের উচ্চতা ৪৩.৩০ মিটার (প্রায়)",
+    "en": "height ≈ 43.30 m"
+   }
+  },
+  {
+   "id": "CH10-EX002",
+   "page": 199,
+   "source": {
+    "bn": "উদাহরণ ২ (পৃষ্ঠা ১৯৯)",
+    "en": "Example 2 (page 199)"
+   },
+   "problem": {
+    "bn": "একটি গাছের উচ্চতা ১০৫ মিটার। গাছটির শীর্ষ থেকে ভূমির কোনো বিন্দুতে অবনতি কোণ ৬০° তৈরি করলে, গাছটির গোড়া থেকে ভূতলস্থ বিন্দুটির দূরত্ব নির্ণয় কর।",
+    "en": "A tree is 105 m tall. From its top the angle of depression of a point on the ground is 60°. Find the distance of that point from the foot of the tree."
+   },
+   "steps": {
+    "bn": [
+     "গোড়া থেকে দূরত্ব BC = x, উচ্চতা AB = ১০৫ মিটার, ∠ACB = ৬০°।",
+     "tan∠ACB = AB ⁄ BC ⇒ tan ৬০° = ১০৫ ⁄ x।",
+     "√৩ = ১০৫ ⁄ x ⇒ x = ১০৫ ⁄ √৩ = ৩৫√৩ ≈ ৬০.৬২।"
+    ],
+    "en": [
+     "Let BC = x, AB = 105 m and ∠ACB = 60°.",
+     "tan∠ACB = AB ⁄ BC ⇒ tan 60° = 105 ⁄ x.",
+     "√3 = 105 ⁄ x ⇒ x = 105 ⁄ √3 = 35√3 ≈ 60.62."
+    ]
+   },
+   "answer": {
+    "bn": "দূরত্ব ৬০.৬২ মিটার (প্রায়)",
+    "en": "distance ≈ 60.62 m"
+   }
+  },
+  {
+   "id": "CH10-EX003",
+   "page": 201,
+   "source": {
+    "bn": "উদাহরণ ৫ (পৃষ্ঠা ২০১)",
+    "en": "Example 5 (page 201)"
+   },
+   "problem": {
+    "bn": "একটি মিনারের শীর্ষের উন্নতি কোণ একটি স্থান থেকে ৬০°; স্থান থেকে ৪২ মিটার পিছিয়ে গেলে উন্নতি কোণ ৪৫° হয়। মিনারের উচ্চতা নির্ণয় কর।",
+    "en": "The elevation of a minar's top from a point is 60°; moving 42 m back it becomes 45°. Find the height of the minar."
+   },
+   "steps": {
+    "bn": [
+     "BC = x মিটার ধরি; BD = BC + CD = (x + ৪২) মিটার; AB = h।",
+     "△ABC থেকে: tan ৬০° = h ⁄ x ⇒ x = h ⁄ √৩ …… (১)",
+     "△ABD থেকে: tan ৪৫° = h ⁄ (x + ৪২) ⇒ ১ = h ⁄ (x + ৪২) ⇒ h = x + ৪২।",
+     "(১) থেকে x বসিয়ে: h = h ⁄ √৩ + ৪২ ⇒ √৩h = h + ৪২√৩ ⇒ h(√৩ − ১) = ৪২√৩।",
+     "∴ h = ৪২√৩ ⁄ (√৩ − ১) ≈ ৯৯.৩৭৩।"
+    ],
+    "en": [
+     "Let BC = x m, so BD = x + 42 m, and AB = h.",
+     "From △ABC: tan 60° = h ⁄ x ⇒ x = h ⁄ √3 …… (1)",
+     "From △ABD: tan 45° = h ⁄ (x + 42) ⇒ 1 = h ⁄ (x + 42) ⇒ h = x + 42.",
+     "Substituting x: h = h ⁄ √3 + 42 ⇒ √3h = h + 42√3 ⇒ h(√3 − 1) = 42√3.",
+     "∴ h = 42√3 ⁄ (√3 − 1) ≈ 99.373."
+    ]
+   },
+   "answer": {
+    "bn": "মিনারের উচ্চতা ৯৯.৩৭ মিটার (প্রায়)",
+    "en": "height ≈ 99.37 m"
+   }
+  },
+  {
+   "id": "CH10-EX004",
+   "page": 201,
+   "source": {
+    "bn": "উদাহরণ ৬ (পৃষ্ঠা ২০১)",
+    "en": "Example 6 (page 201)"
+   },
+   "problem": {
+    "bn": "একটি খুঁটি এমনভাবে ভেঙে গেল যে, তার অবিচ্ছিন্ন ভাঙা অংশ দণ্ডায়মান অংশের সাথে ৩০° কোণ উৎপন্ন করে খুঁটির গোড়া থেকে ১০ মিটার দূরে মাটি স্পর্শ করে। খুঁটির সম্পূর্ণ দৈর্ঘ্য নির্ণয় কর।",
+    "en": "A pole broke so that its unbroken part makes 30° with the upright part and touches the ground 10 m from the foot. Find the whole length of the pole."
+   },
+   "steps": {
+    "bn": [
+     "সম্পূর্ণ দৈর্ঘ্য AB = h, দণ্ডায়মান অংশ BC = x, ভাঙা অংশ BD = CD = h − x, ∠BCD = ৩০°, BD = ১০ মিটার।",
+     "△BCD থেকে: tan ৩০° = BD ⁄ BC ⇒ ১ ⁄ √৩ = ১০ ⁄ x ⇒ x = ১০√৩।",
+     "আবার sin ৩০° = BD ⁄ CD ⇒ ১ ⁄ ২ = ১০ ⁄ (h − x) ⇒ h − x = ২০ ⇒ h = ২০ + x = ২০ + ১০√৩ ≈ ৩৭.৩২১।"
+    ],
+    "en": [
+     "Whole length AB = h, upright part BC = x, broken part BD = CD = h − x, ∠BCD = 30°, BD = 10 m.",
+     "From △BCD: tan 30° = BD ⁄ BC ⇒ 1 ⁄ √3 = 10 ⁄ x ⇒ x = 10√3.",
+     "Also sin 30° = BD ⁄ CD ⇒ 1 ⁄ 2 = 10 ⁄ (h − x) ⇒ h − x = 20 ⇒ h = 20 + 10√3 ≈ 37.321."
+    ]
+   },
+   "answer": {
+    "bn": "খুঁটির দৈর্ঘ্য ৩৭.৩২ মিটার (প্রায়)",
+    "en": "length ≈ 37.32 m"
+   }
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "উন্নতি কোণ কোথায় মাপা হয়?",
+    "en": "Where is an elevation angle measured?"
+   },
+   "a": {
+    "bn": "ভূমি-রেখার উপরে, বস্তুর দিকে তাকালে।",
+    "en": "Above the horizontal line, looking up at the object."
+   }
+  },
+  {
+   "q": {
+    "bn": "অবনতি কোণ সর্বদা কোন দিকে মাপা হয়?",
+    "en": "On which side is a depression angle always measured?"
+   },
+   "a": {
+    "bn": "ভূমি-রেখার নিচে।",
+    "en": "Below the horizontal line."
+   }
+  },
+  {
+   "q": {
+    "bn": "উন্নতি কোণ ৪৫° হলে উচ্চতা ও দূরত্বের সম্পর্ক কী?",
+    "en": "If the elevation is 45°, how are height and distance related?"
+   },
+   "a": {
+    "bn": "উভয় সমান, কারণ tan ৪৫° = ১।",
+    "en": "They are equal, because tan 45° = 1."
+   }
+  }
+ ],
+ "mistakes": {
+  "bn": [
+   "উন্নতি ও অবনতি কোণ গুলিয়ে ফেলা — অবনতি কোণ ভূমি-রেখার নিচে মাপা হয়, তাই ত্রিভুজে সেটি সমান ভূমি-কোণের সমান ধরে কাজ করতে হয়।",
+   "উচ্চতা ও দূরত্বের জায়গায় ভুল বাহু বসানো — tan = লম্ব ⁄ ভূমি, sin = লম্ব ⁄ অতিভুজ।",
+   "দুই অবস্থানের সমস্যায় x-এর সাথে অতিরিক্ত দূরত্ব যোগ না করা (BD = x + ৪২)।",
+   "উত্তরকে √৩ যুক্ত আকারে রেখে দশমিক মান না দেওয়া — প্রশ্নে ‘প্রায়’ চাইলে আসন্ন মান লিখতে হবে।"
+  ],
+  "en": [
+   "Confusing elevation with depression — a depression angle is measured below the horizontal, so in the triangle it equals the alternate base angle.",
+   "Putting the wrong side in the ratio — tan = opposite ⁄ adjacent, sin = opposite ⁄ hypotenuse.",
+   "In two-position problems, forgetting to add the extra distance (BD = x + 42).",
+   "Leaving the answer in surd form when an approximate decimal is asked for."
+  ]
+ },
+ "questions": [
+  {
+   "id": "CH10-Q0001",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ১ (পৃষ্ঠা ২০২)",
+     "en": "Exercise 10, question 1 (page 202)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-F001"
+   ],
+   "text": {
+    "bn": "একটি দণ্ডের দৈর্ঘ্যের বর্গ তার ছায়ার দৈর্ঘ্যের বর্গের এক তৃতীয়াংশ হলে ছায়ার প্রান্ত বিন্দুতে সূর্যের উন্নতি কোণ কত?",
+    "en": "If the square of a pole's length is one third of the square of its shadow, what is the sun's elevation at the end of the shadow?"
+   },
+   "solution": {
+    "given": {
+     "bn": "দণ্ডের দৈর্ঘ্য h, ছায়ার দৈর্ঘ্য s; h² = ⅓ s²",
+     "en": "pole h, shadow s; h² = ⅓ s²"
+    },
+    "required": {
+     "bn": "উন্নতি কোণ θ",
+     "en": "the elevation θ"
+    },
+    "concept": {
+     "bn": "দণ্ড ও ছায়া সমকোণী ত্রিভুজের লম্ব ও ভূমি।",
+     "en": "The pole and its shadow are the legs of a right triangle."
+    },
+    "formula": {
+     "bn": "tan θ = h ⁄ s",
+     "en": "tan θ = h ⁄ s"
+    },
+    "steps": {
+     "bn": [
+      "h² = ⅓ s² ⇒ s² = ৩h² ⇒ s = √৩ h।",
+      "tan θ = h ⁄ s = h ⁄ (√৩ h) = ১ ⁄ √৩।",
+      "∴ θ = ৩০°।"
+     ],
+     "en": [
+      "h² = ⅓ s² ⇒ s² = 3h² ⇒ s = √3 h.",
+      "tan θ = h ⁄ s = 1 ⁄ √3.",
+      "∴ θ = 30°."
+     ]
+    },
+    "answer": {
+     "bn": "৩০° (খ)",
+     "en": "30° (option b)"
+    },
+    "check": {
+     "bn": "tan ৩০° = ১ ⁄ √৩ ⇒ h ⁄ s = ১ ⁄ √৩ ⇒ s = √৩ h ⇒ h² = s² ⁄ ৩ ✓",
+     "en": "tan 30° = 1 ⁄ √3 ⇒ s = √3 h ⇒ h² = s² ⁄ 3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাত থেকে সরাসরি",
+      "en": "Alternative: straight from the ratio"
+     },
+     "steps": {
+      "bn": [
+       "h ⁄ s = ১ ⁄ √৩ — এটি tan ৩০° এর মান, তাই কোণ ৩০°।"
+      ],
+      "en": [
+       "h ⁄ s = 1 ⁄ √3 is the value of tan 30°, so the angle is 30°."
+      ]
+     },
+     "answer": {
+      "bn": "৩০°",
+      "en": "30°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0002",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ৫ (পৃষ্ঠা ২০২)",
+     "en": "Exercise 10, question 5 (page 202)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-F001"
+   ],
+   "text": {
+    "bn": "একটি মিনারের পদদেশ থেকে কিছু দূরে একটি স্থানে মিনারটির শীর্ষের উন্নতি ৩০° এবং মিনারটির উচ্চতা ২৬ মিটার হলে, মিনার থেকে ঐ স্থানটির দূরত্ব নির্ণয় কর।",
+    "en": "From a place at some distance from the foot of a minar the elevation of its top is 30° and the minar is 26 m tall. Find the distance of that place from the minar."
+   },
+   "solution": {
+    "given": {
+     "bn": "উচ্চতা AB = ২৬ মিটার, ∠ACB = ৩০°",
+     "en": "height AB = 26 m, ∠ACB = 30°"
+    },
+    "required": {
+     "bn": "দূরত্ব BC",
+     "en": "the distance BC"
+    },
+    "concept": {
+     "bn": "উচ্চতা লম্ব, দূরত্ব ভূমি — tan অনুপাত প্রযোজ্য।",
+     "en": "Height is the opposite, distance the adjacent side; tan applies."
+    },
+    "formula": {
+     "bn": "tan ৩০° = AB ⁄ BC",
+     "en": "tan 30° = AB ⁄ BC"
+    },
+    "steps": {
+     "bn": [
+      "১ ⁄ √৩ = ২৬ ⁄ BC",
+      "⇒ BC = ২৬√৩ ≈ ৪৫.০৩।"
+     ],
+     "en": [
+      "1 ⁄ √3 = 26 ⁄ BC",
+      "⇒ BC = 26√3 ≈ 45.03."
+     ]
+    },
+    "answer": {
+     "bn": "দূরত্ব ২৬√৩ ≈ ৪৫.০৩ মিটার",
+     "en": "distance = 26√3 ≈ 45.03 m"
+    },
+    "check": {
+     "bn": "২৬ ⁄ ৪৫.০৩ ≈ ০.৫৭৭ = ১ ⁄ √৩ ✓",
+     "en": "26 ⁄ 45.03 ≈ 0.577 = 1 ⁄ √3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: cot ব্যবহার",
+      "en": "Alternative: use cot"
+     },
+     "steps": {
+      "bn": [
+       "BC = AB × cot ৩০° = ২৬ × √৩ ≈ ৪৫.০৩ মিটার।"
+      ],
+      "en": [
+       "BC = AB × cot 30° = 26 × √3 ≈ 45.03 m."
+      ]
+     },
+     "answer": {
+      "bn": "৪৫.০৩ মিটার",
+      "en": "45.03 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH10-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১০, প্রশ্ন ৭ (পৃষ্ঠা ২০২)",
+     "en": "Exercise 10, question 7 (page 202)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH10-CON003",
+    "CH10-F004"
+   ],
+   "text": {
+    "bn": "১৮ মিটার দৈর্ঘ্যের একটি মই ভূমির সাথে ৪৫° কোণ উৎপন্ন করে দেয়ালের ছাদ স্পর্শ করে। দেয়ালটির উচ্চতা নির্ণয় কর।",
+    "en": "An 18 m ladder makes 45° with the ground and touches the top of a wall. Find the height of the wall."
+   },
+   "solution": {
+    "given": {
+     "bn": "মই = অতিভুজ ১৮ মিটার, ভূমি-কোণ ৪৫°",
+     "en": "ladder (hypotenuse) 18 m, angle with the ground 45°"
+    },
+    "required": {
+     "bn": "দেয়ালের উচ্চতা",
+     "en": "the height of the wall"
+    },
+    "concept": {
+     "bn": "মই অতিভুজ, দেয়াল লম্ব — তাই sin অনুপাত।",
+     "en": "The ladder is the hypotenuse and the wall the opposite side, so sin applies."
+    },
+    "formula": {
+     "bn": "sin ৪৫° = উচ্চতা ⁄ ১৮",
+     "en": "sin 45° = height ⁄ 18"
+    },
+    "steps": {
+     "bn": [
+      "১ ⁄ √২ = h ⁄ ১৮",
+      "⇒ h = ১৮ ⁄ √২ = ৯√২ ≈ ১২.৭৩।"
+     ],
+     "en": [
+      "1 ⁄ √2 = h ⁄ 18",
+      "⇒ h = 18 ⁄ √2 = 9√2 ≈ 12.73."
+     ]
+    },
+    "answer": {
+     "bn": "দেয়ালের উচ্চতা ৯√২ ≈ ১২.৭৩ মিটার",
+     "en": "height = 9√2 ≈ 12.73 m"
+    },
+    "check": {
+     "bn": "৯√২ × √২ = ১৮ ✓ (লম্ব² + ভূমি² = ১২.৭৩² + ১২.৭৩² = ৩২৪ = ১৮²)",
+     "en": "9√2 × √2 = 18 ✓ (12.73² + 12.73² = 324 = 18²)"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমকোণী সমদ্বিবাহু ত্রিভুজ",
+      "en": "Alternative: isosceles right triangle"
+     },
+     "steps": {
+      "bn": [
+       "৪৫° কোণে উচ্চতা = ভূমি, তাই ত্রিভুজটি সমদ্বিবাহু",
+       "h² + h² = ১৮² ⇒ ২h² = ৩২৪ ⇒ h² = ১৬২ ⇒ h = ৯√২"
+      ],
+      "en": [
+       "At 45° the height equals the base, so the triangle is isosceles.",
+       "h² + h² = 18² ⇒ 2h² = 324 ⇒ h² = 162 ⇒ h = 9√2."
+      ]
+     },
+     "answer": {
+      "bn": "৯√২ ≈ ১২.৭৩ মিটার",
+      "en": "9√2 ≈ 12.73 m"
+     }
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "bn": [
+   "ভূমি-রেখা ভূমি তলে, উল্লম্ব রেখা ভূমি তলের উপর লম্ব; এরা মিলে উল্লম্বতল তৈরি করে।",
+   "উন্নতি কোণ ভূমি-রেখার উপরে, অবনতি কোণ ভূমি-রেখার নিচে মাপা হয়।",
+   "প্রতিটি সমস্যায় উচ্চতা, দূরত্ব ও দৃষ্টিরেখা দিয়ে সমকোণী ত্রিভুজ আঁকতে হয়।",
+   "tan θ = লম্ব ⁄ ভূমি — উচ্চতা ও দূরত্বের প্রশ্নে এটিই প্রধান অনুপাত।",
+   "দুই অবস্থানের সমস্যায় একই উচ্চতা ব্যবহার করে দুইটি সমীকরণ মেলাতে হয়।",
+   "ভাঙা বাঁশ/খুঁটির সমস্যায় tan ও sin দুইটিই লাগে, কারণ ভাঙা অংশ অতিভুজ।"
+  ],
+  "en": [
+   "A horizontal line lies in the ground plane and a vertical line is perpendicular to it; together they fix the vertical plane.",
+   "An elevation angle is measured above the horizontal, a depression angle below it.",
+   "Each problem becomes a right triangle from the height, the distance and the sight line.",
+   "tan θ = opposite ⁄ adjacent is the main ratio for height and distance.",
+   "Two-position problems use the same height to set up two equations.",
+   "The broken pole problem needs both tan and sin, because the broken part is the hypotenuse."
+  ]
+ },
+ "exercises": {
+  "bn": "অনুশীলনী ১০ (পৃষ্ঠা ২০২–২০৪): ১. ছায়া ও উন্নতি কোণ; ২. চিত্র থেকে x এর মান; ৩. উন্নতি কোণের শনাক্তকরণ; ৪. বহুনির্বাচনি ধারণামূলক প্রশ্ন; ৫. মিনারের দূরত্ব; ৬. গাছের উচ্চতা; ৭. মই ও দেয়াল। — এই ডেকে ১৯৭, ১৯৯, ২০১ ও ২০২ পৃষ্ঠা ব্যবহৃত; উদাহরণ ৩ ও ৪ এবং অনুশীলনীর ৯–১৪ নম্বর প্রশ্ন এখনো যুক্ত হয়নি।",
+  "en": "Exercise 10 (pages 202–204): 1. shadow and elevation; 2. find x from the figure; 3. identifying an elevation angle; 4. conceptual multiple choice; 5. distance to a minar; 6. height of a tree; 7. ladder and wall. This deck uses pages 197, 199, 201 and 202; Examples 3 and 4 and questions 9–14 of the exercise are not included yet."
+ }
+}
