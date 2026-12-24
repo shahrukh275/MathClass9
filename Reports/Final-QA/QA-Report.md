@@ -1,0 +1,130 @@
+# QA Report — MathClass9
+
+Last full run: 2026-12-24, on the commit that added the corpus exporter and the
+audit scripts. Every number below is measured, not estimated.
+
+Status vocabulary: **PASS**, **FAIL**, **NOT TESTED**, **BLOCKED**.
+
+---
+
+## 1. Deck integrity
+
+| Deck | Slides | Overflowing text frames | Card overlaps / spill | Out-of-bounds shapes | Internal jump links | Cross-deck language links |
+|------|-------:|------------------------:|----------------------:|---------------------:|--------------------:|---------------------------:|
+| Chapter-01-Bangla | 63 | 0 | 0 | 0 | 201 | 63 |
+| Chapter-02-Bangla | 56 | 0 | 0 | 0 | 177 | 56 |
+| Chapter-03-Bangla | 49 | 0 | 0 | 0 | 156 | 49 |
+| Chapter-04-Bangla | 47 | 0 | 0 | 0 | 150 | 47 |
+| Chapter-05-Bangla | 48 | 0 | 0 | 0 | 153 | 48 |
+| Chapter-01-English | 63 | 0 | 0 | 0 | 201 | 63 |
+| Chapter-02-English | 56 | 0 | 0 | 0 | 177 | 56 |
+| Chapter-03-English | 49 | 0 | 0 | 0 | 156 | 49 |
+| Chapter-04-English | 47 | 0 | 0 | 0 | 150 | 47 |
+| Chapter-05-English | 48 | 0 | 0 | 0 | 153 | 48 |
+| **Total** | **526** | **0** | **0** | **0** | **1674** | **526** |
+
+* **PASS — text fit.** `check_layout.py` loads the bundled Noto Sans Bengali and
+  Carlito, wraps each paragraph at the frame's real width and compares the needed
+  height with the frame height. 0 overflows across 526 slides in both languages.
+* **PASS — structure.** `validate_decks.py` walks shape geometry: no two content
+  cards overlap, no text box spills outside the card that hosts it, no shape
+  leaves the 13.333 × 7.5 in canvas.
+* **PASS — links.** `audit_links.py` reads the raw OOXML: 1,674
+  `ppaction://hlinksldjump` internal jumps whose `r:id` resolves to an existing
+  `slideN.xml`, plus 526 external relationships to the sibling-language deck,
+  each checked to exist on disk. 0 broken, 0 hyperlinks without an `r:id`.
+* **PASS — duplicates.** `audit_duplicates.py`: 10 decks, 0 identical file
+  hashes, 0 non-canonical names. Exactly one file per chapter per language.
+
+## 2. Language parity
+
+| Chapter | Bangla slides | English slides | Result |
+|---------|--------------:|---------------:|--------|
+| 01 | 63 | 63 | PASS |
+| 02 | 56 | 56 | PASS |
+| 03 | 49 | 49 | PASS |
+| 04 | 47 | 47 | PASS |
+| 05 | 48 | 48 | PASS |
+
+Parity is structural: both decks are generated from the same
+`Data/chapters/chNN.json` record, so a missing English string cannot produce a
+shorter deck — it would produce a KeyError at build time.
+
+## 3. Content traceability
+
+`Data/traceability.csv` — 188 rows of `chapter, item_id, type, textbook_page,
+pptx_file, slide_number, language, status`, covering every concept, formula,
+theorem, example and question in the five built chapters, in both languages.
+
+Every concept carries a textbook page number taken from the printed folio of the
+Bangla edition. The page map (`book page = PDF page − 5`) was verified against
+pp. 1–8.
+
+**Concept count per chapter:** 17, 19, 12, 13, 12 (73 total).
+
+## 4. Machine-readable corpus
+
+| Measure | Value |
+|---------|-------|
+| Text-bearing slides indexed | 526 |
+| Lexical terms in the index | 2,096 |
+| Distinct math symbols indexed | 33 |
+| Decks with SHA-256 recorded | 10 |
+
+Exported from the generated PPTX files, so the corpus matches what ships. The
+same claim is written into each deck's document properties (`comments` field), so
+a reader of the PPTX alone can find the corpus.
+
+## 5. What could not be tested
+
+These are **NOT TESTED** and are not claimed as working:
+
+* **Rendering in Microsoft PowerPoint, LibreOffice or Keynote.** No office suite
+  is installed here. Layout was validated by measurement (`check_layout.py`),
+  geometry rules (`validate_decks.py`) and an approximate PIL renderer, not by a
+  real layout engine. Font metrics match Calibri/Nirmala UI closely, but a real
+  render can still differ by a line.
+* **Animations and transitions.** None were added. There is no `p:timing` in any
+  slide. Step-by-step teaching is done by splitting steps across lines and
+  slides, which does not depend on the animation engine.
+* **Print and PDF export.** Not attempted.
+* **Windows-only fonts.** Bangla decks specify Nirmala UI (present on Windows and
+  in Office). The bundled Noto Sans Bengali is what the fit checks measured and
+  is a close metric match; on a machine with neither font, PowerPoint will
+  substitute and line breaks may shift.
+* **Actual Office behaviour of the cross-deck language link.** The relationship
+  target `../English/Chapter-0N-English.pptx` is relative and exists in the
+  repository, which is what makes it work when both folders travel together. It
+  has not been clicked in a real PowerPoint session.
+
+## 6. Known content gaps
+
+**This is the most important section of this report.**
+
+* **12 of 17 chapters are not built** (6–17). No decks exist for geometry,
+  trigonometry, series, statistics or mensuration.
+* **Built chapters are partial.** 36 of 491 textbook pages were read closely
+  enough to teach. Each deck names its own gap on the exercise slide; for example
+  Chapter 3 omits the remainder theorem, factor theorem and algebraic fractions
+  (pp. 54–74), and Chapter 5 omits the quadratic formula and the nature of roots
+  (pp. 106–110).
+* **Board-question database is small and honest.** 21 questions, of which the
+  ones marked `verified: true` are textbook examples or exercises with a page
+  number; the rest are `board_pattern` practice with no board or year attribution
+  because no board paper could be authenticated here.
+* **No OCR.** The textbook PDFs are scans without a text layer, so nothing was
+  machine-extracted. Concepts were read from rendered page images, which is
+  slower but does not misread an exponent.
+
+## 7. Reproduction
+
+```bash
+python Scripts/generation/build_all.py
+python Scripts/generation/build_corpus.py
+python Scripts/validation/check_layout.py
+python Scripts/validation/validate_decks.py
+python Scripts/validation/audit_links.py
+python Scripts/validation/audit_duplicates.py
+```
+
+All six exit 0 on the current tree.

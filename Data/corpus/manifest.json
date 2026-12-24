@@ -1,0 +1,108 @@
+{
+ "generated_from": "generated PPTX files (not source JSON)",
+ "decks": [
+  {
+   "file": "Bangla/Chapter-01-Bangla.pptx",
+   "chapter": 1,
+   "language": "Bangla",
+   "slides": 63,
+   "text_slides": 63,
+   "sha256": "0b87a965cdd289439cf20adbb0cdda3ddfea5566e24bac71b6e8f36addeef84f",
+   "bytes": 192957
+  },
+  {
+   "file": "Bangla/Chapter-02-Bangla.pptx",
+   "chapter": 2,
+   "language": "Bangla",
+   "slides": 56,
+   "text_slides": 56,
+   "sha256": "3b225d62fbb3fc3445848e2ce23aa3600bfea02eb338e7f06eac2eef4c5c03cd",
+   "bytes": 174147
+  },
+  {
+   "file": "Bangla/Chapter-03-Bangla.pptx",
+   "chapter": 3,
+   "language": "Bangla",
+   "slides": 49,
+   "text_slides": 49,
+   "sha256": "05ba454bd7d523bdc9013813aec57ab5abe9a70f1b1e76489abd60f6e0418523",
+   "bytes": 154690
+  },
+  {
+   "file": "Bangla/Chapter-04-Bangla.pptx",
+   "chapter": 4,
+   "language": "Bangla",
+   "slides": 47,
+   "text_slides": 47,
+   "sha256": "69b0f3b7ca5b3dd4ce0ae67fcaf75dadf82e78f4f81cc79c409c5005fed77651",
+   "bytes": 148468
+  },
+  {
+   "file": "Bangla/Chapter-05-Bangla.pptx",
+   "chapter": 5,
+   "language": "Bangla",
+   "slides": 48,
+   "text_slides": 48,
+   "sha256": "e6c39f1c6b35ecdc2e5f159dd11e8b5a3c77e5740eefd720be6b0605f4e0ce3a",
+   "bytes": 154642
+  },
+  {
+   "file": "English/Chapter-01-English.pptx",
+   "chapter": 1,
+   "language": "English",
+   "slides": 63,
+   "text_slides": 63,
+   "sha256": "858e2ea0dcdf965da4604ec89bcb8b3631e2068e2a678193491c011e7db2455c",
+   "bytes": 184384
+  },
+  {
+   "file": "English/Chapter-02-English.pptx",
+   "chapter": 2,
+   "language": "English",
+   "slides": 56,
+   "text_slides": 56,
+   "sha256": "5537ff38ab6ff79da87bdf0473b3d5c4cc1371ec648ff917e6f8b25901e09404",
+   "bytes": 166057
+  },
+  {
+   "file": "English/Chapter-03-English.pptx",
+   "chapter": 3,
+   "language": "English",
+   "slides": 49,
+   "text_slides": 49,
+   "sha256": "992dcb1ed61f85176601c62f0142f8719b58aa97d512fa0e3ce9a52ee6475283",
+   "bytes": 148421
+  },
+  {
+   "file": "English/Chapter-04-English.pptx",
+   "chapter": 4,
+   "language": "English",
+   "slides": 47,
+   "text_slides": 47,
+   "sha256": "bd3ff505fc75767a5f290ad6566f66ba4a4f46ef2b7399b8a540849593e804ac",
+   "bytes": 143058
+  },
+  {
+   "file": "English/Chapter-05-English.pptx",
+   "chapter": 5,
+   "language": "English",
+   "slides": 48,
+   "text_slides": 48,
+   "sha256": "c7e15d4e963fc40eee4f1588d8b3cd408d4192cf509932355fcb4bb82f8bad48",
+   "bytes": 147320
+  }
+ ],
+ "slides_indexed": 526,
+ "lexical_terms": 2096,
+ "symbols": 33,
+ "files": [
+  "corpus.jsonl",
+  "lexical_index.json",
+  "symbolic_index.json"
+ ],
+ "schema": {
+  "corpus.jsonl": "one JSON object per text-bearing slide: slide_id, chapter, language, deck, slide, heading, text, math_tokens",
+  "lexical_index.json": "term -> [slide_id]; Bengali digits normalised to ASCII",
+  "symbolic_index.json": "math symbol -> [slide_id]"
+ }
+}

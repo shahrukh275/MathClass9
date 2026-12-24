@@ -1,53 +1,211 @@
 {
-  "title": {"bn": "সাধারণ গণিত", "en": "General Mathematics"},
-  "class_level": "9-10",
-  "publisher": "National Curriculum and Textbook Board (NCTB), Bangladesh",
-  "edition": "2025 reprint for the 2026 academic year; based on the 2012 curriculum, revised against the 2024 curriculum framework",
-  "edition_evidence": {"bn": "প্রসঙ্গকথা, অক্টোবর ২০২৫ — '২০২৪ সালের পরিবর্তিত পরিস্থিতিতে প্রয়োজনীয় পরিমার্জন করা হয়েছে'; ২০১২ সালের শিক্ষাক্রম অনুযায়ী প্রণীত।",
-                       "en": "Preface dated October 2025 states the book was revised for the changed situation of 2024 and is based on the 2012 curriculum."},
-  "verified_on": "2026-12-24",
-  "pdf": {
-    "bangla": {
-      "file": "nctb_math_9-10_bangla.pdf",
-      "url_drive": "https://drive.google.com/file/d/1IuuYwHXUpTGHOpumKq-x6Th4h2xf1b9s/view?usp=drive_link",
-      "url_direct": "https://drive.egovcloud.gov.bd/index.php/s/HwrCrAtDhb9K484/download",
-      "bytes": 106241164,
-      "pdf_pages": 362,
-      "sha256": "6131d29fe293e9ad88d6a78812b24bed2a457efead895aa0e3ba2885cb0595cb",
-      "text_layer": false,
-      "note": "Scanned image PDF (no text layer). Content was read visually page by page."
-    },
-    "english": {
-      "file": "nctb_math_9-10_english.pdf",
-      "url_drive": "https://drive.google.com/file/d/1qMHB4hCVg-5yPtiV5UoWyGf2Q2gpOAqm/view?usp=drive_link",
-      "url_direct": "https://drive.egovcloud.gov.bd/index.php/s/xRY6S1rHN20EoMR/download",
-      "bytes": null,
-      "sha256": null,
-      "status": "download incomplete in this environment; not used as a source"
-    }
+ "title": {
+  "bn": "সাধারণ গণিত",
+  "en": "General Mathematics"
+ },
+ "class_level": "9-10",
+ "publisher": "National Curriculum and Textbook Board (NCTB), Bangladesh",
+ "edition": "2025 reprint for the 2026 academic year; based on the 2012 curriculum, revised against the 2024 curriculum framework",
+ "edition_evidence": {
+  "bn": "প্রসঙ্গকথা, অক্টোবর ২০২৫ — '২০২৪ সালের পরিবর্তিত পরিস্থিতিতে প্রয়োজনীয় পরিমার্জন করা হয়েছে'; ২০১২ সালের শিক্ষাক্রম অনুযায়ী প্রণীত।",
+  "en": "Preface dated October 2025 states the book was revised for the changed situation of 2024 and is based on the 2012 curriculum."
+ },
+ "verified_on": "2026-12-24",
+ "pdf": {
+  "bangla": {
+   "file": "nctb_math_9-10_bangla.pdf",
+   "url_drive": "https://drive.google.com/file/d/1IuuYwHXUpTGHOpumKq-x6Th4h2xf1b9s/view?usp=drive_link",
+   "url_direct": "https://drive.egovcloud.gov.bd/index.php/s/HwrCrAtDhb9K484/download",
+   "bytes": 106241164,
+   "pdf_pages": 362,
+   "sha256": "6131d29fe293e9ad88d6a78812b24bed2a457efead895aa0e3ba2885cb0595cb",
+   "text_layer": false,
+   "note": "Scanned image PDF (no text layer). Content was read visually page by page."
   },
-  "page_mapping": "book_page = pdf_page - 5 (verified against printed folios on pp. 1-8)",
-  "chapters": [
-    {"no": 1, "bn": "বাস্তব সংখ্যা", "en": "Real Numbers", "pages": [1, 20]},
-    {"no": 2, "bn": "সেট ও ফাংশন", "en": "Sets and Functions", "pages": [21, 42]},
-    {"no": 3, "bn": "বীজগাণিতিক রাশি", "en": "Algebraic Expressions", "pages": [43, 74]},
-    {"no": 4, "bn": "সূচক ও লগারিদম", "en": "Exponents and Logarithms", "pages": [75, 92]},
-    {"no": 5, "bn": "এক চলকবিশিষ্ট সমীকরণ", "en": "Equations in One Variable", "pages": [93, 110]},
-    {"no": 6, "bn": "রেখা, কোণ ও ত্রিভুজ", "en": "Lines, Angles and Triangles", "pages": [111, 135]},
-    {"no": 7, "bn": "ব্যবহারিক জ্যামিতি", "en": "Practical Geometry", "pages": [136, 151]},
-    {"no": 8, "bn": "বৃত্ত", "en": "Circle", "pages": [152, 173]},
-    {"no": 9, "bn": "ত্রিকোণমিতিক অনুপাত", "en": "Trigonometric Ratios", "pages": [174, 196]},
-    {"no": 10, "bn": "দূরত্ব ও উচ্চতা", "en": "Distance and Height", "pages": [197, 204]},
-    {"no": 11, "bn": "বীজগাণিতিক অনুপাত ও সমানুপাত", "en": "Algebraic Ratio and Proportion", "pages": [205, 223]},
-    {"no": 12, "bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণ", "en": "Simple Simultaneous Equations in Two Variables", "pages": [224, 248]},
-    {"no": 13, "bn": "সসীম ধারা", "en": "Finite Series", "pages": [249, 265]},
-    {"no": 14, "bn": "অনুপাত, সদৃশতা ও প্রতিসমতা", "en": "Ratio, Similarity and Symmetry", "pages": [266, 284]},
-    {"no": 15, "bn": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য", "en": "Area Related Theorems and Constructions", "pages": [285, 293]},
-    {"no": 16, "bn": "পরিমিতি", "en": "Mensuration", "pages": [294, 325]},
-    {"no": 17, "bn": "পরিসংখ্যান", "en": "Statistics", "pages": [326, 344]}
-  ],
-  "back_matter": [
-    {"bn": "অনুশীলনীর উত্তর", "en": "Exercise answers", "pages": [345, 354]},
-    {"bn": "স্মরণীয় কয়েকজন গণিতবিদ", "en": "Some memorable mathematicians", "pages": [355, 356]}
-  ]
+  "english": {
+   "file": "nctb_math_9-10_english.pdf",
+   "url_drive": "https://drive.google.com/file/d/1qMHB4hCVg-5yPtiV5UoWyGf2Q2gpOAqm/view?usp=drive_link",
+   "url_direct": "https://drive.egovcloud.gov.bd/index.php/s/xRY6S1rHN20EoMR/download",
+   "bytes": 75544812,
+   "sha256": "d0b7aebc13ae7ee4e593be58deae9dea1171478623f08059a4a29cf6b523bd6a",
+   "status": "downloaded and verified as a PDF; used only for cross-checking terminology",
+   "pdf_pages": 390,
+   "text_layer": false,
+   "note": "Scanned image PDF (no text layer). Its pagination differs from the Bangla edition (390 vs 362 pages) and its page map has NOT been verified, so every page reference in this repository follows the Bangla edition."
+  }
+ },
+ "page_mapping": "book_page = pdf_page - 5 (verified against printed folios on pp. 1-8)",
+ "chapters": [
+  {
+   "no": 1,
+   "bn": "বাস্তব সংখ্যা",
+   "en": "Real Numbers",
+   "pages": [
+    1,
+    20
+   ]
+  },
+  {
+   "no": 2,
+   "bn": "সেট ও ফাংশন",
+   "en": "Sets and Functions",
+   "pages": [
+    21,
+    42
+   ]
+  },
+  {
+   "no": 3,
+   "bn": "বীজগাণিতিক রাশি",
+   "en": "Algebraic Expressions",
+   "pages": [
+    43,
+    74
+   ]
+  },
+  {
+   "no": 4,
+   "bn": "সূচক ও লগারিদম",
+   "en": "Exponents and Logarithms",
+   "pages": [
+    75,
+    92
+   ]
+  },
+  {
+   "no": 5,
+   "bn": "এক চলকবিশিষ্ট সমীকরণ",
+   "en": "Equations in One Variable",
+   "pages": [
+    93,
+    110
+   ]
+  },
+  {
+   "no": 6,
+   "bn": "রেখা, কোণ ও ত্রিভুজ",
+   "en": "Lines, Angles and Triangles",
+   "pages": [
+    111,
+    135
+   ]
+  },
+  {
+   "no": 7,
+   "bn": "ব্যবহারিক জ্যামিতি",
+   "en": "Practical Geometry",
+   "pages": [
+    136,
+    151
+   ]
+  },
+  {
+   "no": 8,
+   "bn": "বৃত্ত",
+   "en": "Circle",
+   "pages": [
+    152,
+    173
+   ]
+  },
+  {
+   "no": 9,
+   "bn": "ত্রিকোণমিতিক অনুপাত",
+   "en": "Trigonometric Ratios",
+   "pages": [
+    174,
+    196
+   ]
+  },
+  {
+   "no": 10,
+   "bn": "দূরত্ব ও উচ্চতা",
+   "en": "Distance and Height",
+   "pages": [
+    197,
+    204
+   ]
+  },
+  {
+   "no": 11,
+   "bn": "বীজগাণিতিক অনুপাত ও সমানুপাত",
+   "en": "Algebraic Ratio and Proportion",
+   "pages": [
+    205,
+    223
+   ]
+  },
+  {
+   "no": 12,
+   "bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণ",
+   "en": "Simple Simultaneous Equations in Two Variables",
+   "pages": [
+    224,
+    248
+   ]
+  },
+  {
+   "no": 13,
+   "bn": "সসীম ধারা",
+   "en": "Finite Series",
+   "pages": [
+    249,
+    265
+   ]
+  },
+  {
+   "no": 14,
+   "bn": "অনুপাত, সদৃশতা ও প্রতিসমতা",
+   "en": "Ratio, Similarity and Symmetry",
+   "pages": [
+    266,
+    284
+   ]
+  },
+  {
+   "no": 15,
+   "bn": "ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য",
+   "en": "Area Related Theorems and Constructions",
+   "pages": [
+    285,
+    293
+   ]
+  },
+  {
+   "no": 16,
+   "bn": "পরিমিতি",
+   "en": "Mensuration",
+   "pages": [
+    294,
+    325
+   ]
+  },
+  {
+   "no": 17,
+   "bn": "পরিসংখ্যান",
+   "en": "Statistics",
+   "pages": [
+    326,
+    344
+   ]
+  }
+ ],
+ "back_matter": [
+  {
+   "bn": "অনুশীলনীর উত্তর",
+   "en": "Exercise answers",
+   "pages": [
+    345,
+    354
+   ]
+  },
+  {
+   "bn": "স্মরণীয় কয়েকজন গণিতবিদ",
+   "en": "Some memorable mathematicians",
+   "pages": [
+    355,
+    356
+   ]
+  }
+ ]
 }

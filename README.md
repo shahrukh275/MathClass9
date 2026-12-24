@@ -1,1 +1,195 @@
-# MathClass9
+# MathClass9 — SSC 2027 General Mathematics, bilingual teaching decks
+
+Classroom-ready PowerPoint decks for the NCTB **Class 9–10 General Mathematics**
+textbook, one deck per chapter per language (Bangla and English), generated from a
+bilingual content database and checked by scripts that measure the real glyphs.
+
+**Status: 5 of 17 chapters built.** Chapters 1–5 are complete in both languages
+(10 decks, 526 text-bearing slides). Chapters 6–17 are not built yet — see
+[What is and is not done](#what-is-and-is-not-done) before using this in class.
+
+---
+
+## Get the decks
+
+| Chapter | Bangla | English |
+|---------|--------|---------|
+| 01 বাস্তব সংখ্যা / Real Numbers | [Chapter-01-Bangla.pptx](PPTX/Bangla/Chapter-01-Bangla.pptx) | [Chapter-01-English.pptx](PPTX/English/Chapter-01-English.pptx) |
+| 02 সেট ও ফাংশন / Sets and Functions | [Chapter-02-Bangla.pptx](PPTX/Bangla/Chapter-02-Bangla.pptx) | [Chapter-02-English.pptx](PPTX/English/Chapter-02-English.pptx) |
+| 03 বীজগাণিতিক রাশি / Algebraic Expressions | [Chapter-03-Bangla.pptx](PPTX/Bangla/Chapter-03-Bangla.pptx) | [Chapter-03-English.pptx](PPTX/English/Chapter-03-English.pptx) |
+| 04 সূচক ও লগারিদম / Exponents and Logarithms | [Chapter-04-Bangla.pptx](PPTX/Bangla/Chapter-04-Bangla.pptx) | [Chapter-04-English.pptx](PPTX/English/Chapter-04-English.pptx) |
+| 05 এক চলকবিশিষ্ট সমীকরণ / Equations in One Variable | [Chapter-05-Bangla.pptx](PPTX/Bangla/Chapter-05-Bangla.pptx) | [Chapter-05-English.pptx](PPTX/English/Chapter-05-English.pptx) |
+
+## Textbook
+
+Bangla edition, official government distribution, verified 2026-12-24:
+
+* **Direct PDF (verified, `200 application/pdf`):**
+  https://drive.egovcloud.gov.bd/index.php/s/HwrCrAtDhb9K484/download
+* **Google Drive viewer (partially verified):**
+  https://drive.google.com/file/d/1IuuYwHXUpTGHOpumKq-x6Th4h2xf1b9s/view
+* 362 pages, scanned images, SHA-256
+  `6131d29fe293e9ad88d6a78812b24bed2a457efead895aa0e3ba2885cb0595cb`
+
+English edition (390 pages, different pagination):
+https://drive.egovcloud.gov.bd/index.php/s/xRY6S1rHN20EoMR/download
+
+Full records, including what failed to resolve: [Resources/Book-Download-Directory.csv](Resources/Book-Download-Directory.csv),
+[Link-Verification-Report.md](Resources/Link-Verification-Report.md).
+
+Every page reference in this repository is to the **Bangla** edition, where the
+map `book page = PDF page − 5` was checked against the printed folios.
+
+---
+
+## What is inside each deck
+
+Each chapter deck is built from `Data/chapters/chNN.json` and follows the same
+teaching order, in this order, for every topic:
+
+1. cover → contents → learning outcomes → prerequisites
+2. topic divider → concept map for the topic
+3. concept slides: one slide per textbook concept, each carrying
+   `CHnn-CONnnn`, its textbook page, and the textbook wording
+4. formulas / theorems, with the conditions under which they apply
+5. worked textbook examples, step by step
+6. common mistakes and misconceptions
+7. concept-check questions with answers
+8. practice questions → full solution → alternative solution
+9. summary, references, and a self-documenting system slide
+
+Navigation is real: every slide carries `« Prev`, `Next »` and `Index`
+hyperlinks to specific slides, the header language badge jumps to the same
+chapter in the other language, and each question slide has an
+**"Open the solution →"** button so students can attempt it first. All three are
+internal or cross-file hyperlinks, verified by script — no decorative buttons.
+
+Every slide's footer shows the textbook page it comes from.
+
+## Machine-readable corpus
+
+The decks declare in their document properties that their lexical and symbolic
+content is machine-readable, and it is:
+
+| File | What it holds |
+|------|---------------|
+| `Data/corpus/corpus.jsonl` | one JSON object per text-bearing slide: `slide_id` (`CHnn-LL-Snnn`), chapter, language, deck, slide number, heading, full text, math symbols used |
+| `Data/corpus/lexical_index.json` | term → list of slide ids (Bengali digits normalised to ASCII so `২০২৭` and `2027` meet) |
+| `Data/corpus/symbolic_index.json` | math symbol (`=`, `√`, `∪`, `∈`, `⟹`, `²`, …) → list of slide ids |
+| `Data/corpus/manifest.json` | per-deck SHA-256, slide counts, and the schema of the three files above |
+| `Data/traceability.csv` | `chapter, item_id, type, textbook_page, pptx_file, slide_number, language, status` |
+
+The corpus is exported from the **generated PPTX files**, not from the source
+JSON, so it cannot drift from what is shipped. Rebuild with:
+
+```bash
+python Scripts/generation/build_corpus.py
+```
+
+---
+
+## How it is built
+
+```bash
+python Scripts/generation/build_all.py            # all chapters, both languages
+python Scripts/generation/build_all.py --chapters 3
+python Scripts/generation/build_corpus.py          # corpus + indexes
+python Scripts/validation/check_layout.py          # glyph-metric text fit
+python Scripts/validation/validate_decks.py        # overlap / spill / parity / links
+python Scripts/validation/render_preview.py PPTX/Bangla/Chapter-01-Bangla.pptx 1,2,6
+```
+
+| Path | Role |
+|------|------|
+| `Data/chapters/chNN.json` | the single source of truth for a chapter, in both languages |
+| `Scripts/lib/theme.py` | colours, geometry, fonts |
+| `Scripts/lib/deck.py` | slide primitives, two-pass navigation, hyperlink resolution |
+| `Scripts/generation/chapter_builder.py` | chapter JSON → slide sequence |
+| `Scripts/validation/check_layout.py` | measures wrapped text with the bundled fonts and reports any frame that needs more room than it has |
+| `Scripts/validation/validate_decks.py` | card overlap, text spilling out of cards, out-of-bounds shapes, missing link targets, language parity |
+| `Scripts/validation/render_preview.py` | approximate PNG previews for eyeballing a deck without an office suite |
+
+Generation is idempotent: one canonical file per chapter per language, rewritten
+in place. There are no `final-2`, `copy` or `updated` variants anywhere.
+
+### Why the content database is bilingual
+
+Every string is a `{"bn": …, "en": …}` pair in one file, and the builder emits
+both decks from that one record. Language parity is therefore structural rather
+than something to check afterwards — the parity check exists to catch builder
+bugs, and it currently reports 5/5 chapters equal in slide count.
+
+### Fonts
+
+* Bangla: **Noto Sans Bengali** (bundled at `Assets/Fonts/NotoSansBengali.ttf`)
+* English: **Carlito** (bundled, metric-compatible with Calibri)
+
+Bengali digits are used in Bangla decks (`পৃষ্ঠা ২`, `২০২৭`), Latin digits in
+English decks.
+
+---
+
+## What is and is not done
+
+Honest status, as of the last commit.
+
+### Done
+
+* Official textbook acquired, identified, hashed and page-mapped (362 pp).
+* 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
+* Chapters 1–5: 20 topics, 73 concepts, 21 formulas, 5 theorems, 18 worked
+  examples, 21 questions with 21 alternative solutions — each concept carrying
+  its textbook page number.
+* 10 decks, 526 slides, all passing `check_layout.py` (0 overflowing frames) and
+  `validate_decks.py` (0 structural problems, 0 missing link targets).
+* Corpus, lexical index, symbolic index, per-deck hashes.
+* Per-concept traceability: 188 rows in `Data/traceability.csv`.
+
+### Not done yet
+
+* **Chapters 6–17 are not built.** No decks, no content JSON.
+* **Chapter coverage is partial, not complete.** Each built chapter covers the
+  pages listed in `pages_inspected` (36 of 491 textbook pages were read closely
+  enough to teach). Known gaps are named inside each deck — for example Chapter 3
+  stops before the remainder theorem, factor theorem and algebraic fractions
+  (pp. 54–74), and Chapter 5 stops before the quadratic formula and the nature of
+  roots (pp. 106–110). Those decks say so on their exercise slide rather than
+  pretending otherwise.
+* **No board question is labelled as verified unless it is genuinely from the
+  textbook.** Questions whose source is a textbook example or exercise carry
+  `verified: true` and the page. Questions marked `board_pattern` are practice in
+  board style, carry `verified: false`, and are deliberately *not* attributed to
+  any board or year — no board question paper could be authenticated from this
+  environment, and inventing "Dhaka Board 2019" attributions would be worse than
+  leaving them unattributed.
+* Chapter cross-checking against the English edition (390 pp, different
+  pagination) has not been done.
+
+### Deliberate design decisions worth flagging
+
+* **Recurring decimals are written in expanded form** (`0.4747…`, `2.13535…`),
+  not with the textbook's overdot, after a preview render showed the combining
+  dot U+0307 collapsing and turning `0.4̇7̇` into `0.47`. The notation itself is
+  still taught, in words, on the concept slide that introduces it.
+* **Bullets and buttons use characters that exist in the bundled fonts**
+  (`•`, `×`, `«`, `»`, `→`) instead of emoji, so nothing degrades into a box.
+* **Concepts are never presented as NCTB wording unless they are.** Each concept
+  slide reproduces the textbook's own definitions and rules; supplementary
+  explanations are marked as such in the content file.
+
+---
+
+## Reports
+
+* [Reports/Textbook-Coverage/coverage.csv](Reports/Textbook-Coverage/coverage.csv) — pages inspected vs chapter extent, per chapter
+* [Reports/Final-QA/QA-Report.md](Reports/Final-QA/QA-Report.md) — every check, what it measured, and what it could not test
+* [Resources/Link-Verification-Report.md](Resources/Link-Verification-Report.md) — link status with the actual HTTP results
+
+## Licence and attribution
+
+Mathematics content follows the NCTB Class 9–10 General Mathematics textbook,
+published by the National Curriculum and Textbook Board, Bangladesh, and
+distributed free of charge. The textbook PDFs are **not** redistributed here;
+only official source links, page counts and hashes are recorded. Slide
+composition, generator code and English translation are this repository's own
+work.

@@ -1,0 +1,49 @@
+{
+ "checked_on": "2026-12-24",
+ "books": [
+  {
+   "serial": 1,
+   "title_bn": "সাধারণ গণিত (নবম-দশম শ্রেণি)",
+   "title_en": "General Mathematics (Class 9-10)",
+   "publisher": "NCTB Bangladesh",
+   "class_subject": "Class 9-10, General Mathematics",
+   "edition": "2025 reprint, 2026 academic year",
+   "language": "Bangla",
+   "drive_url": "https://drive.google.com/file/d/1IuuYwHXUpTGHOpumKq-x6Th4h2xf1b9s/view?usp=drive_link",
+   "direct_url": "https://drive.egovcloud.gov.bd/index.php/s/HwrCrAtDhb9K484/download",
+   "official_page": "https://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612",
+   "format": "PDF (scanned)",
+   "bytes": 106241164,
+   "pages": 362,
+   "sha256": "6131d29fe293e9ad88d6a78812b24bed2a457efead895aa0e3ba2885cb0595cb",
+   "access": "Free, official government distribution",
+   "drive_status": "PARTIALLY VERIFIED",
+   "direct_status": "VERIFIED",
+   "official_page_status": "UNREACHABLE",
+   "checked_on": "2026-12-24",
+   "note": "Direct eGovCloud link returned HTTP 200 with Content-Type application/pdf."
+  },
+  {
+   "serial": 2,
+   "title_bn": "গণিত (English Version, নবম-দশম শ্রেণি)",
+   "title_en": "Mathematics (English Version, Class 9-10)",
+   "publisher": "NCTB Bangladesh",
+   "class_subject": "Class 9-10, General Mathematics",
+   "edition": "2025 reprint, 2026 academic year",
+   "language": "English",
+   "drive_url": "https://drive.google.com/file/d/1qMHB4hCVg-5yPtiV5UoWyGf2Q2gpOAqm/view?usp=drive_link",
+   "direct_url": "https://drive.egovcloud.gov.bd/index.php/s/xRY6S1rHN20EoMR/download",
+   "official_page": "https://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612",
+   "format": "PDF (scanned)",
+   "bytes": 75544812,
+   "pages": 390,
+   "sha256": "d0b7aebc13ae7ee4e593be58deae9dea1171478623f08059a4a29cf6b523bd6a",
+   "access": "Free, official government distribution",
+   "drive_status": "PARTIALLY VERIFIED",
+   "direct_status": "VERIFIED",
+   "official_page_status": "UNREACHABLE",
+   "checked_on": "2026-12-24",
+   "note": "Pagination differs from the Bangla edition; not used for page references."
+  }
+ ]
+}
