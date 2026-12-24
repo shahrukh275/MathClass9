@@ -167,8 +167,8 @@ Honest status, as of the last commit.
 
 * **Chapters 6–17 are not built.** No decks, no content JSON.
 * **Chapter coverage is partial, not complete.** Each built chapter covers the
-  pages listed in `pages_inspected` (36 of 491 textbook pages were read closely
-  enough to teach). Known gaps are named inside each deck — for example Chapter 3
+  pages listed in `pages_inspected` (36 pages were read closely enough to teach, out of the
+  110 pages chapters 1–5 span (the whole book has 344 body pages)). Known gaps are named inside each deck — for example Chapter 3
   stops before the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), and Chapter 5 stops before the quadratic formula and the nature of
   roots (pp. 106–110). Those decks say so on their exercise slide rather than

@@ -117,8 +117,8 @@ These are **NOT TESTED** and are not claimed as working:
 
 * **12 of 17 chapters are not built** (6–17). No decks exist for geometry,
   trigonometry, series, statistics or mensuration.
-* **Built chapters are partial.** 36 of 491 textbook pages were read closely
-  enough to teach. Each deck names its own gap on the exercise slide; for example
+* **Built chapters are partial.** 36 pages were read closely enough to teach, out of the
+  110 pages chapters 1–5 span (the whole book has 344 body pages). Each deck names its own gap on the exercise slide; for example
   Chapter 3 omits the remainder theorem, factor theorem and algebraic fractions
   (pp. 54–74), and Chapter 5 omits the quadratic formula and the nature of roots
   (pp. 106–110).
