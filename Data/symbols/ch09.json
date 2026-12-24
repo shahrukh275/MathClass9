@@ -1,0 +1,47 @@
+{
+ "chapter": 9,
+ "symbols": [
+  {
+   "sym": "θ",
+   "mean": {
+    "bn": "অজানা কোণ",
+    "en": "an unknown angle"
+   }
+  },
+  {
+   "sym": "α",
+   "mean": {
+    "bn": "অপর একটি কোণ",
+    "en": "a second angle"
+   }
+  },
+  {
+   "sym": "sin θ",
+   "mean": {
+    "bn": "লম্ব ÷ অতিভুজ",
+    "en": "opposite ÷ hypotenuse"
+   }
+  },
+  {
+   "sym": "cos θ",
+   "mean": {
+    "bn": "সন্নিহিত বাহু ÷ অতিভুজ",
+    "en": "adjacent ÷ hypotenuse"
+   }
+  },
+  {
+   "sym": "tan θ",
+   "mean": {
+    "bn": "লম্ব ÷ সন্নিহিত বাহু",
+    "en": "opposite ÷ adjacent"
+   }
+  },
+  {
+   "sym": "°",
+   "mean": {
+    "bn": "ডিগ্রি",
+    "en": "degree"
+   }
+  }
+ ]
+}

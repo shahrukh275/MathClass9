@@ -26,6 +26,9 @@ def load():
             laws_path = os.path.join(ROOT, "Data", "laws", f"ch{ch['chapter']:02d}.json")
             ch["laws"] = (json.load(open(laws_path, encoding="utf-8"))["laws"]
                           if os.path.exists(laws_path) else [])
+            sym_path = os.path.join(ROOT, "Data", "symbols", f"ch{ch['chapter']:02d}.json")
+            ch["symbols"] = (json.load(open(sym_path, encoding="utf-8"))["symbols"]
+                             if os.path.exists(sym_path) else [])
             chapters[ch["chapter"]] = ch
     trace = {}
     with open(os.path.join(ROOT, "Data", "traceability.csv"), encoding="utf-8") as fh:
@@ -112,6 +115,14 @@ def audit_chapter(n, ch, trace, corpus):
                 problems.append(f"{c['id']}: detail slide {r['pptx_file']}#"
                                 f"{r['slide_number']} has only {len(rec['text'])} chars")
 
+    # 4c. the signs-and-symbols table, where the chapter has one
+    for sym in ch.get("symbols") or []:
+        counts["symbol"] += 1
+        if not str(sym.get("sym", "")).strip() or not has_both_languages(sym.get("mean", {})):
+            problems.append(f"symbol {sym.get('sym', '?')}: meaning missing in one language")
+    if ch.get("symbols") and len(ch["symbols"]) < 4:
+        notes.append("symbols table has fewer than four entries")
+
     # 5. every topic has at least one concept
     for t in ch["topics"]:
         tagged = [c for c in ch["concepts"] if c["id"].startswith(t["id"].replace("-T", "-CON"))]
@@ -180,6 +191,7 @@ def main():
             "pages_total": cov["pages_total"],
             "page_coverage_pct": f"{ratio * 100:.0f}",
             "concepts": counts["concept"], "concept_details": counts["detail"],
+            "symbols": counts["symbol"],
             "formulas": counts["formula"],
             "laws": counts["law"], "theorems": counts["theorem"], "examples": counts["example"],
             "questions": counts["question"],
@@ -191,7 +203,7 @@ def main():
                       f"({cov['pages_total']} pages), pages actually read: "
                       f"{len(ch['pages_inspected'])} ({ratio * 100:.0f}%)\n")
         report.append(f"* Concept detail slides: {counts['detail']} of "
-                      f"{counts['concept']} concepts\n")
+                      f"{counts['concept']} concepts; signs and symbols: {counts['symbol']}\n")
         report.append(f"* Items: {counts['concept']} concepts, {counts['formula']} formulas, "
                       f"{counts['law']} laws with reasoning, {counts['theorem']} theorems, "
                       f"{counts['example']} worked examples, {counts['question']} questions\n")

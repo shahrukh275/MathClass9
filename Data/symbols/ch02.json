@@ -1,0 +1,47 @@
+{
+ "chapter": 2,
+ "symbols": [
+  {
+   "sym": "∈",
+   "mean": {
+    "bn": "সেটের উপাদান",
+    "en": "is an element of"
+   }
+  },
+  {
+   "sym": "∉",
+   "mean": {
+    "bn": "সেটের উপাদান নয়",
+    "en": "is not an element of"
+   }
+  },
+  {
+   "sym": "∪",
+   "mean": {
+    "bn": "সংযোগ সেট",
+    "en": "union of two sets"
+   }
+  },
+  {
+   "sym": "∩",
+   "mean": {
+    "bn": "ছেদ সেট",
+    "en": "intersection of two sets"
+   }
+  },
+  {
+   "sym": "∅",
+   "mean": {
+    "bn": "ফাঁকা সেট",
+    "en": "the empty set"
+   }
+  },
+  {
+   "sym": "⊆",
+   "mean": {
+    "bn": "উপসেট",
+    "en": "is a subset of"
+   }
+  }
+ ]
+}

@@ -706,7 +706,28 @@
      "en": "70 + 28 = 98 ✓ and 28 = 2 ⁄ 5 × 70 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাতের অংশ ধরে",
+      "en": "Alternative: work in ratio parts"
+     },
+     "steps": {
+      "bn": [
+       "দুই সংখ্যার অনুপাত ৫ : ২, তাই মোট ৭ অংশ = ৯৮।",
+       "∴ ১ অংশ = ১৪, সংখ্যা দুইটি ৫ × ১৪ = ৭০ ও ২ × ১৪ = ২৮।"
+      ],
+      "en": [
+       "The numbers are in the ratio 5 : 2, so 7 parts make 98.",
+       "∴ one part is 14 and the numbers are 5 × 14 = 70 and 2 × 14 = 28."
+      ]
+     },
+     "answer": {
+      "bn": "70 ও 28",
+      "en": "70 and 28"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0002",
@@ -767,7 +788,28 @@
      "en": "27 = 72 − 45 ✓ and 7 + 2 = 9 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অঙ্ক বদলের ৯-এর নিয়মে",
+      "en": "Alternative: the rule of 9 for digit swaps"
+     },
+     "steps": {
+      "bn": [
+       "অঙ্ক দুইটি অদলবদল করলে মান ৯(a − b) বদলায়; এখানে ৯(a − b) = ৪৫, তাই a − b = ৫।",
+       "a + b = ৯ ও a − b = ৫ মিলিয়ে a = ৭, b = ২; ∴ সংখ্যা ৭২।"
+      ],
+      "en": [
+       "Swapping two digits changes the value by 9(a − b); here 9(a − b) = 45, so a − b = 5.",
+       "With a + b = 9 and a − b = 5, a = 7 and b = 2; ∴ the number is 72."
+      ]
+     },
+     "answer": {
+      "bn": "সংখ্যাটি 72",
+      "en": "the number is 72"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0003",
@@ -826,7 +868,28 @@
      "en": "160 + 96 = 256 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সব টাকায় ৪% ধরে অতিরিক্ত মাপা",
+      "en": "Alternative: start from 4% on the whole sum"
+     },
+     "steps": {
+      "bn": [
+       "৫৬০০ টাকায় ৪% হলে মুনাফা হতো ২২৪ টাকা; প্রকৃত মুনাফা ২৫৬, অতিরিক্ত ৩২ টাকা।",
+       "এই ৩২ টাকা আসে x টাকার ১% থেকে, তাই x ⁄ ১০০ = ৩২, x = ৩২০০।"
+      ],
+      "en": [
+       "At 4% the whole 5600 would earn 224 taka; the actual profit is 256, so 32 taka more.",
+       "That extra 32 is 1% of x, so x ⁄ 100 = 32 and x = 3200."
+      ]
+     },
+     "answer": {
+      "bn": "3200 টাকার উপর 5%",
+      "en": "3200 taka earned 5%"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0004",
@@ -885,7 +948,28 @@
      "en": "7 + 8 = 15 ✓, 7 × 8 = 56 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (a − b)² = (a + b)² − 4ab ব্যবহারে",
+      "en": "Alternative: use (a − b)² = (a + b)² − 4ab"
+     },
+     "steps": {
+      "bn": [
+       "(a − b)² = ১৫² − ৪ × ৫৬ = ২২৫ − ২২৪ = ১, তাই a − b = ১।",
+       "a + b = ১৫ ও a − b = ১ থেকে অঙ্ক ৮ ও ৭; ∴ সংখ্যা ৮৭ বা ৭৮।"
+      ],
+      "en": [
+       "(a − b)² = 15² − 4 × 56 = 225 − 224 = 1, so a − b = 1.",
+       "With a + b = 15 and a − b = 1 the digits are 8 and 7; ∴ the number is 87 or 78."
+      ]
+     },
+     "answer": {
+      "bn": "78 অথবা 87",
+      "en": "78 or 87"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0005",
@@ -946,7 +1030,30 @@
      "en": "16 × 12 = 192 ✓ and 12 × 16 = 192 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ক্ষেত্রফল অপরিবর্তিত রেখে শর্ত সরল করা",
+      "en": "Alternative: use the unchanged area to remove fractions"
+     },
+     "steps": {
+      "bn": [
+       "দৈর্ঘ্য x ও প্রস্থ b হলে xb = ১৯২ এবং (x − ৪)(b + ৪) = ১৯২।",
+       "দ্বিতীয়টি বিস্তার করে xb বাদ দিলে ৪x − ৪b − ১৬ = ০, অর্থাৎ x − b = ৪।",
+       "তাই b(b + ৪) = ১৯২ → b = ১২, x = ১৬; ∴ দৈর্ঘ্য ১৬ মি., প্রস্থ ১২ মি.।"
+      ],
+      "en": [
+       "With length x and breadth b, xb = 192 and (x − 4)(b + 4) = 192.",
+       "Expanding and cancelling xb leaves 4x − 4b − 16 = 0, that is x − b = 4.",
+       "So b(b + 4) = 192 gives b = 12 and x = 16: length 16 m, breadth 12 m."
+      ]
+     },
+     "answer": {
+      "bn": "দৈর্ঘ্য 16 মিটার, প্রস্থ 12 মিটার",
+      "en": "length 16 m, breadth 12 m"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0006",
@@ -1007,7 +1114,28 @@
      "en": "9² + 12² = 225 = 15² ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পরিচিত ৯-১২-১৫ ত্রিভুজ চিনে",
+      "en": "Alternative: recognise the 9-12-15 triangle"
+     },
+     "steps": {
+      "bn": [
+       "বাহু দুইটির অন্তর ৩ এবং অতিভুজ ১৫ — ৯, ১২, ১৫ এই শর্ত মেলায়।",
+       "যাচাই: ৯² + ১২² = ৮১ + ১৪৪ = ২২৫ = ১৫²। ∴ বাহু ৯ সে.মি. ও ১২ সে.মি.।"
+      ],
+      "en": [
+       "The legs differ by 3 and the hypotenuse is 15, which fits 9, 12, 15.",
+       "Check: 9² + 12² = 81 + 144 = 225 = 15². ∴ the sides are 9 cm and 12 cm."
+      ]
+     },
+     "answer": {
+      "bn": "9 সে.মি. ও 12 সে.মি.",
+      "en": "9 cm and 12 cm"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0007",
@@ -1064,7 +1192,28 @@
      "en": "(7 + 5)(7 − 5) = 24 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সব পদ এক পাশে এনে উৎপাদকে",
+      "en": "Alternative: bring everything to one side and factorise"
+     },
+     "steps": {
+      "bn": [
+       "(y + ৫)(y − ৫) = ২৪ থেকে y² − ২৫ − ২৪ = ০।",
+       "∴ y² − ৪৯ = ০, অর্থাৎ (y − ৭)(y + ৭) = ০ এবং y = ±৭।"
+      ],
+      "en": [
+       "From (y + 5)(y − 5) = 24 we get y² − 25 − 24 = 0.",
+       "∴ y² − 49 = 0, that is (y − 7)(y + 7) = 0 and y = ±7."
+      ]
+     },
+     "answer": {
+      "bn": "y = ±7, S = {7, −7}",
+      "en": "y = ±7, S = {7, −7}"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0008",
@@ -1121,7 +1270,28 @@
      "en": "1 + 1 ⁄ 1 = 2 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অসমতার সাহায্যে",
+      "en": "Alternative: by an inequality"
+     },
+     "steps": {
+      "bn": [
+       "x > ০ হলে x + ১ ⁄ x ≥ ২, সমতা কেবল x = ১-এ; x < ০ হলে রাশিটি ≤ −২, তাই ঋণাত্মক সমাধান নেই।",
+       "∴ একমাত্র সমাধান x = ১।"
+      ],
+      "en": [
+       "For x > 0, x + 1 ⁄ x ≥ 2 with equality only at x = 1; for x < 0 the expression is ≤ −2, so no negative root.",
+       "∴ the only solution is x = 1."
+      ]
+     },
+     "answer": {
+      "bn": "x = 1 (দুইটি মূল সমান)",
+      "en": "x = 1 (a repeated root)"
+     }
+    }
+   ]
   },
   {
    "id": "CH05-Q0009",
@@ -1178,7 +1348,28 @@
      "en": "(x − 4)² = x² − 8x + 16, zero at x = 4 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: নিশ্চায়ক (discriminant) দেখে",
+      "en": "Alternative: read it from the discriminant"
+     },
+     "steps": {
+      "bn": [
+       "(x − ৪)² = ০ থেকে x² − ৮x + ১৬ = ০, যার নিশ্চায়ক b² − ৪ac = ৬৪ − ৬৪ = ০।",
+       "নিশ্চায়ক শূন্য হলে মূল দুইটি সমান, তাই বাস্তব ও ভিন্ন মূল একটিই — উত্তর (a)।"
+      ],
+      "en": [
+       "(x − 4)² = 0 expands to x² − 8x + 16 = 0, whose discriminant is 64 − 64 = 0.",
+       "A zero discriminant means the two roots coincide, so there is one distinct root: option (a)."
+      ]
+     },
+     "answer": {
+      "bn": "1টি (বিকল্প ক)",
+      "en": "one (option a)"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

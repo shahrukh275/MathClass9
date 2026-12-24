@@ -1,0 +1,47 @@
+{
+ "chapter": 16,
+ "symbols": [
+  {
+   "sym": "π",
+   "mean": {
+    "bn": "৩.১৪১৬ — বৃত্তের ধ্রুবক",
+    "en": "3.1416, the circle constant"
+   }
+  },
+  {
+   "sym": "r",
+   "mean": {
+    "bn": "ব্যাসার্ধ",
+    "en": "radius"
+   }
+  },
+  {
+   "sym": "h",
+   "mean": {
+    "bn": "উচ্চতা",
+    "en": "height"
+   }
+  },
+  {
+   "sym": "θ",
+   "mean": {
+    "bn": "কেন্দ্রস্থ কোণ",
+    "en": "the central angle"
+   }
+  },
+  {
+   "sym": "√",
+   "mean": {
+    "bn": "বর্গমূল",
+    "en": "square root"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "লম্ব",
+    "en": "perpendicular"
+   }
+  }
+ ]
+}

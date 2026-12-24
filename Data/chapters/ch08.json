@@ -916,7 +916,28 @@
      "en": "diameter 5 cm, π × 5 = 15.71 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ব্যাস দিয়ে",
+      "en": "Alternative: use the diameter"
+     },
+     "steps": {
+      "bn": [
+       "ব্যাস d = ২ × ২.৫ = ৫ সে.মি.।",
+       "পরিধি = πd = ৩.১৪১৬ × ৫ = ১৫.৭১ সে.মি. (প্রায়)।"
+      ],
+      "en": [
+       "The diameter is d = 2 × 2.5 = 5 cm.",
+       "Circumference = πd = 3.1416 × 5 = 15.71 cm (approximately)."
+      ]
+     },
+     "answer": {
+      "bn": "পরিধি ১৫.৭১ সে.মি. (প্রায়)",
+      "en": "15.71 cm (approximately)"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0002",
@@ -1055,7 +1076,28 @@
      "en": "2∠BAC = 2 × 60° = 120° ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কেন্দ্রস্থ কোণ তিনটি সমান",
+      "en": "Alternative: the three central angles are equal"
+     },
+     "steps": {
+      "bn": [
+       "সমবাহু ত্রিভুজের তিন বাহু সমান, তাই তিনটি চাপও সমান।",
+       "সমান চাপে সমান কেন্দ্রস্থ কোণ হয়; তিনটির যোগফল ৩৬০°, তাই প্রতিটি ৩৬০° ÷ ৩ = ১২০°।"
+      ],
+      "en": [
+       "The sides of the equilateral triangle are equal, so its three arcs are equal.",
+       "Equal arcs give equal central angles, and the three add to 360°, so each is 360° ÷ 3 = 120°."
+      ]
+     },
+     "answer": {
+      "bn": "∠BOC = ১২০°",
+      "en": "∠BOC = 120°"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0004",
@@ -1114,7 +1156,28 @@
      "en": "90 + 90 + 60 + 120 = 360 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: স্পর্শক-কেন্দ্রস্থ কোণের নিয়মে",
+      "en": "Alternative: the tangent-centre angle rule"
+     },
+     "steps": {
+      "bn": [
+       "দুই স্পর্শক ও কেন্দ্র মিলে যে চতুর্ভুজ হয়, তার দুই কোণ ৯০°।",
+       "∴ ∠BOC = ১৮০° − ∠BAC = ১৮০° − ৬০° = ১২০°।"
+      ],
+      "en": [
+       "The two radii to the points of contact are perpendicular to the tangents, so two angles are 90°.",
+       "∴ ∠BOC = 180° − ∠BAC = 180° − 60° = 120°."
+      ]
+     },
+     "answer": {
+      "bn": "∠BOC = ১২০°",
+      "en": "∠BOC = 120°"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0005",
@@ -1171,7 +1234,30 @@
      "en": "110° + 70° = 180° ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: চাপের হিসাবে",
+      "en": "Alternative: through the arcs"
+     },
+     "steps": {
+      "bn": [
+       "∠PQR = ১১০° বৃত্তস্থ কোণ, তাই তার চাপ PR-এর মাপ ২২০°।",
+       "∴ অবশিষ্ট চাপ = ৩৬০° − ২২০° = ১৪০°, আর ∠PSR সেই চাপের অর্ধেক।",
+       "∴ ∠PSR = ৭০°।"
+      ],
+      "en": [
+       "The inscribed angle ∠PQR = 110° stands on an arc of 220°.",
+       "∴ the remaining arc is 360° − 220° = 140°, and ∠PSR is half of it.",
+       "∴ ∠PSR = 70°."
+      ]
+     },
+     "answer": {
+      "bn": "∠PSR = ৭০°",
+      "en": "∠PSR = 70°"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0006",
@@ -1228,7 +1314,28 @@
      "en": "answer 8 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: স্পর্শবিন্দু কেন্দ্রদ্বয়ের মধ্য দিয়ে যায়",
+      "en": "Alternative: the point of contact lies on the line of centres"
+     },
+     "steps": {
+      "bn": [
+       "বহিঃস্পর্শী বৃত্তে স্পর্শবিন্দু কেন্দ্রদ্বয়ের সংযোজক রেখার উপর থাকে।",
+       "∴ কেন্দ্রদূরত্ব = r₁ + r₂ = ৪ + ৪ = ৮ সে.মি.।"
+      ],
+      "en": [
+       "For externally touching circles the point of contact lies on the line of centres.",
+       "∴ centre distance = r₁ + r₂ = 4 + 4 = 8 cm."
+      ]
+     },
+     "answer": {
+      "bn": "কেন্দ্রদ্বয়ের দূরত্ব ৮ সে.মি.",
+      "en": "the centre distance is 8 cm"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0007",
@@ -1289,7 +1396,30 @@
      "en": "OA = OB = OC, all equal to the radius ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মধ্যবিন্দুর সমদূরত্ব দিয়ে",
+      "en": "Alternative: equidistance from the midpoint"
+     },
+     "steps": {
+      "bn": [
+       "সমকোণী ত্রিভুজের অতিভুজের মধ্যবিন্দু M; ত্রিভুজের মধ্যমা-ধর্মে MA = MB = MC = AC ⁄ ২।",
+       "সুতরাং M তিনটি শীর্ষ থেকে সমদূরত্বে, অর্থাৎ M-ই পরিবৃত্তের কেন্দ্র।",
+       "∴ কেন্দ্র অতিভুজের মধ্যবিন্দু। (প্রমাণিত)"
+      ],
+      "en": [
+       "Let M be the midpoint of the hypotenuse; the median property gives MA = MB = MC = AC ⁄ 2.",
+       "So M is equidistant from all three vertices, which makes it the circumcentre.",
+       "∴ the centre is the midpoint of the hypotenuse. (proved)"
+      ]
+     },
+     "answer": {
+      "bn": "O, অতিভুজ AC-এর মধ্যবিন্দু",
+      "en": "O is the midpoint of the hypotenuse AC"
+     }
+    }
+   ]
   },
   {
    "id": "CH08-Q0008",
@@ -1348,7 +1478,28 @@
      "en": "corresponding parts of congruent triangles are equal ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পিথাগোরাস দিয়ে দুই স্পর্শক",
+      "en": "Alternative: Pythagoras on the two tangents"
+     },
+     "steps": {
+      "bn": [
+       "PA² = PO² − OA² এবং PB² = PO² − OB²; OA = OB হওয়ায় PA² = PB², ∴ PA = PB।",
+       "△PAO ও △PBO সর্বসম, তাই OP সাধারণ বাহুর দুই পাশে সমান কোণ করে — OP, ∠APB-কে সমদ্বিখণ্ডিত করে। (প্রমাণিত)"
+      ],
+      "en": [
+       "PA² = PO² − OA² and PB² = PO² − OB²; since OA = OB, PA² = PB² and PA = PB.",
+       "△PAO and △PBO are congruent, so OP makes equal angles with the two tangents: OP bisects ∠APB. (proved)"
+      ]
+     },
+     "answer": {
+      "bn": "PA = PB এবং OP, ∠APB-কে সমদ্বিখণ্ডিত করে",
+      "en": "PA = PB and OP bisects ∠APB"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

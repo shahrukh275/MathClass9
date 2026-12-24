@@ -1,0 +1,47 @@
+{
+ "chapter": 5,
+ "symbols": [
+  {
+   "sym": "x",
+   "mean": {
+    "bn": "অজানা রাশি (চলক)",
+    "en": "the unknown quantity"
+   }
+  },
+  {
+   "sym": "±",
+   "mean": {
+    "bn": "দুইটি মূল: ধনাত্মক ও ঋণাত্মক",
+    "en": "two roots, positive and negative"
+   }
+  },
+  {
+   "sym": "{ }",
+   "mean": {
+    "bn": "সমাধান সেট",
+    "en": "the solution set"
+   }
+  },
+  {
+   "sym": "≠",
+   "mean": {
+    "bn": "সমান নয়",
+    "en": "is not equal to"
+   }
+  },
+  {
+   "sym": "−",
+   "mean": {
+    "bn": "বিয়োগ বা ঋণাত্মক",
+    "en": "subtraction or negative"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "chapter": 12,
+ "symbols": [
+  {
+   "sym": "x, y",
+   "mean": {
+    "bn": "দুই অজানা রাশি",
+    "en": "the two unknowns"
+   }
+  },
+  {
+   "sym": "(x, y)",
+   "mean": {
+    "bn": "ক্রমজোড় সমাধান",
+    "en": "the solution as an ordered pair"
+   }
+  },
+  {
+   "sym": "≠",
+   "mean": {
+    "bn": "সমান নয়",
+    "en": "is not equal to"
+   }
+  },
+  {
+   "sym": "±",
+   "mean": {
+    "bn": "যোগ বা বিয়োগ",
+    "en": "plus or minus"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  },
+  {
+   "sym": "−",
+   "mean": {
+    "bn": "বিয়োগ",
+    "en": "subtraction"
+   }
+  }
+ ]
+}

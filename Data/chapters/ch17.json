@@ -802,7 +802,30 @@
      "en": "25th and 26th values are 60, so the median is 60 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অবস্থান (n + ১) ÷ ২ দিয়ে",
+      "en": "Alternative: locate the (n + 1) ÷ 2 position"
+     },
+     "steps": {
+      "bn": [
+       "n = ৫০, তাই মধ্যমার অবস্থান (৫০ + ১) ÷ ২ = ২৫.৫ — অর্থাৎ ২৫তম ও ২৬তম মানের গড়।",
+       "ক্রমযোজিত গণনায় ১৬ থেকে ৩২ পর্যন্ত মান ৬০, তাই ২৫তম ও ২৬তম দুটিই ৬০।",
+       "∴ মধ্যমা ৬০ কেজি।"
+      ],
+      "en": [
+       "With n = 50 the median sits at position (50 + 1) ÷ 2 = 25.5, the mean of the 25th and 26th values.",
+       "The cumulative count reaches 60 for both of them, so both values are 60.",
+       "∴ the median is 60 kg."
+      ]
+     },
+     "answer": {
+      "bn": "মধ্যমা ৬০ কেজি",
+      "en": "median 60 kg"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0002",
@@ -859,7 +882,28 @@
      "en": "9.5 × 10 = 95 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কল্পিত গড় (assumed mean) পদ্ধতিতে",
+      "en": "Alternative: the assumed-mean method"
+     },
+     "steps": {
+      "bn": [
+       "কল্পিত গড় A = ১০ ধরি; বিচ্যুতি: ০, −১, −২, −৪, ১, ২, −৩, ৩, ৪, −৫ — যোগফল −৫।",
+       "∴ গড় = ১০ + (−৫ ÷ ১০) = ১০ − ০.৫ = ৯.৫ °C।"
+      ],
+      "en": [
+       "Take the assumed mean A = 10; the deviations are 0, −1, −2, −4, 1, 2, −3, 3, 4, −5, summing to −5.",
+       "∴ mean = 10 + (−5 ÷ 10) = 9.5 °C."
+      ]
+     },
+     "answer": {
+      "bn": "গড় ৯.৫° সে.",
+      "en": "mean 9.5 °C"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0003",
@@ -916,7 +960,28 @@
      "en": "median equals the mean here, but that is not always so ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (n + ১) ÷ ২ অবস্থানে",
+      "en": "Alternative: at position (n + 1) ÷ 2"
+     },
+     "steps": {
+      "bn": [
+       "n = ১০, তাই মধ্যমা ৫ম ও ৬ষ্ঠ মানের গড়।",
+       "সাজানো তালিকায় ৫ম = ৯, ৬ষ্ঠ = ১০; ∴ মধ্যমা = (৯ + ১০) ÷ ২ = ৯.৫ °C।"
+      ],
+      "en": [
+       "With n = 10 the median is the mean of the 5th and 6th values.",
+       "In order these are 9 and 10, so the median is (9 + 10) ÷ 2 = 9.5 °C."
+      ]
+     },
+     "answer": {
+      "bn": "মধ্যমা ৯.৫° সে.",
+      "en": "median 9.5 °C"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0004",
@@ -973,7 +1038,28 @@
      "en": "22 < 30 < 42 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ক্রমযোজিত গণনা কোথায় ৩০ ছাড়ায় দেখে",
+      "en": "Alternative: find where the cumulative count passes 30"
+     },
+     "steps": {
+      "bn": [
+       "n ÷ ২ = ৩০; ক্রমযোজিত গণনা ৫৫–৫৯ শ্রেণিতে ২২, ৬০–৬৪ শ্রেণিতে ৪২।",
+       "প্রথমবার ৩০ ছাড়ায় ৬০–৬৪ শ্রেণিতে, ∴ মধ্যমা শ্রেণি ৬০–৬৪।"
+      ],
+      "en": [
+       "n ÷ 2 = 30; the cumulative count is 22 at 55–59 and 42 at 60–64.",
+       "It first passes 30 in the class 60–64, so that is the median class."
+      ]
+     },
+     "answer": {
+      "bn": "মধ্যমা শ্রেণি ৬০–৬৪",
+      "en": "the median class is 60–64"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0005",
@@ -1030,7 +1116,28 @@
      "en": "62.78 lies inside the modal class 60–64 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শ্রেণির ভেতরে অবস্থান ভেবে",
+      "en": "Alternative: reason about the position inside the class"
+     },
+     "steps": {
+      "bn": [
+       "মোড শ্রেণি ৬০–৬৪; আগের গণনা ১০, পরের গণনা ১২ — তাই মোডটি নিচের সীমার কাছাকাছি।",
+       "অবস্থান = ৫ × ১০ ⁄ (১০ + ৮) = ২.৭৮, ∴ মোড = ৬০ + ২.৭৮ = ৬২.৭৮ (প্রায়)।"
+      ],
+      "en": [
+       "The modal class is 60–64; the neighbouring counts are 10 and 12, so the mode sits nearer the lower limit.",
+       "Offset = 5 × 10 ⁄ (10 + 8) = 2.78, ∴ mode = 60 + 2.78 = 62.78 (approximately)."
+      ]
+     },
+     "answer": {
+      "bn": "প্রচুরক ৬২.৭৮ (প্রায়)",
+      "en": "mode 62.78 approximately"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0006",
@@ -1089,7 +1196,28 @@
      "en": "(79 − 38) + 1 = 42 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্রটি উল্টে লিখে",
+      "en": "Alternative: rearrange the range formula"
+     },
+     "steps": {
+      "bn": [
+       "পরিসর = (সর্বোচ্চ − সর্বনিম্ন) + ১ থেকে সর্বনিম্ন = সর্বোচ্চ + ১ − পরিসর।",
+       "∴ সর্বনিম্ন = ৭৯ + ১ − ৪২ = ৩৮।"
+      ],
+      "en": [
+       "From range = (largest − smallest) + 1 we get smallest = largest + 1 − range.",
+       "∴ smallest = 79 + 1 − 42 = 38."
+      ]
+     },
+     "answer": {
+      "bn": "সর্বনিম্ন মান ৩৮",
+      "en": "the smallest value is 38"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0007",
@@ -1146,7 +1274,28 @@
      "en": "(a + 2c − a) ⁄ 2 = c ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শ্রেণি-প্রস্থ বের করে",
+      "en": "Alternative: go through the class width"
+     },
+     "steps": {
+      "bn": [
+       "শ্রেণি-প্রস্থ w = ২(c − a), কারণ মধ্যবিন্দু নিম্নসীমা থেকে অর্ধেক প্রস্থ উপরে।",
+       "∴ ঊর্ধ্বসীমা = a + w = a + ২c − ২a = ২c − a।"
+      ],
+      "en": [
+       "The class width is w = 2(c − a), since the midpoint is half a width above the lower limit.",
+       "∴ upper limit = a + w = a + 2c − 2a = 2c − a."
+      ]
+     },
+     "answer": {
+      "bn": "ঊর্ধ্বসীমা = ২c − a",
+      "en": "upper limit = 2c − a"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0008",
@@ -1203,7 +1352,28 @@
      "en": "3 ⁄ 8 × 8 = 3 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই গণনার অনুপাতে ভাগ",
+      "en": "Alternative: split the interval in the ratio of the counts"
+     },
+     "steps": {
+      "bn": [
+       "f₁ = ৩ ও f₂ = ৫, মোট ৮ — শ্রেণি-প্রস্থ ৮-কে ৩ : ৫ অনুপাতে ভাগ করলে নিচের অংশ ৩।",
+       "∴ মোড = ৪০ + ৩ = ৪৩।"
+      ],
+      "en": [
+       "f₁ = 3 and f₂ = 5 total 8, so the interval 8 splits as 3 : 5 and the lower part is 3.",
+       "∴ mode = 40 + 3 = 43."
+      ]
+     },
+     "answer": {
+      "bn": "প্রচুরক ৪৩",
+      "en": "mode 43"
+     }
+    }
+   ]
   },
   {
    "id": "CH17-Q0009",
@@ -1263,7 +1433,30 @@
      "en": "the interval is 2, not 3, so (i) fails ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিটি বিবৃতি আলাদা করে যাচাই",
+      "en": "Alternative: test each statement separately"
+     },
+     "steps": {
+      "bn": [
+       "শ্রেণি-ব্যবধান = ৮ − ৬ = ২, তাই (i) ভুল।",
+       "n ÷ ২ = ৯; ক্রমযোজিত ৫, ১৪, ১৮ — ৯তম মান ৮–১০ শ্রেণিতে, তাই (ii) সত্য।",
+       "তাপমাত্রা যেকোনো ভগ্নাংশ মান নিতে পারে, তাই (iii) সত্য। উত্তর: (ii) ও (iii)।"
+      ],
+      "en": [
+       "The class interval is 8 − 6 = 2, so (i) is false.",
+       "n ÷ 2 = 9; the cumulative counts are 5, 14, 18, so the 9th value is in 8–10 and (ii) is true.",
+       "Temperature takes fractional values, so (iii) is true. Answer: (ii) and (iii)."
+      ]
+     },
+     "answer": {
+      "bn": "(ii) ও (iii) সঠিক",
+      "en": "(ii) and (iii) are correct"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

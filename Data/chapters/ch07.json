@@ -521,7 +521,30 @@
      "en": "5 + 6 > 9 ✓ and 9 − 6 = 3 < 5 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বিকল্পগুলো একে একে যাচাই",
+      "en": "Alternative: test the four options"
+     },
+     "steps": {
+      "bn": [
+       "৪ হলে ৪ + ৪ = ৮ < ৯ — ত্রিভুজ হয় না।",
+       "৫ হলে ৫ + ৪ = ৯ — ত্রিভুজ হয় না (সরলরেখা); ১৩ হলে ৪ + ৯ = ১৩ — তাও নয়।",
+       "৬ হলে ৪ + ৬ = ১০ > ৯ — শর্ত মেলে। ∴ উত্তর (c)।"
+      ],
+      "en": [
+       "With 4: 4 + 4 = 8 < 9, so no triangle.",
+       "With 5: 5 + 4 = 9, degenerate; with 13: 4 + 9 = 13, degenerate.",
+       "With 6: 4 + 6 = 10 > 9, so it works. ∴ option (c)."
+      ]
+     },
+     "answer": {
+      "bn": "৬ সে.মি. (বিকল্প গ)",
+      "en": "6 cm (option c)"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0002",
@@ -578,7 +601,28 @@
      "en": "3² + 4² = 25 = 5² ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৩-৪-৫ ত্রিক চিনে",
+      "en": "Alternative: recognise the 3-4-5 triple"
+     },
+     "steps": {
+      "bn": [
+       "অতিভুজ ৫ ও এক বাহু ৪ — ৩-৪-৫ ত্রিভুজের শর্ত মেলে, তাই অন্য বাহু ৩।",
+       "যাচাই: ৩² + ৪² = ৯ + ১৬ = ২৫ = ৫²।"
+      ],
+      "en": [
+       "Hypotenuse 5 with one leg 4 fits the 3-4-5 triple, so the other leg is 3.",
+       "Check: 3² + 4² = 9 + 16 = 25 = 5²."
+      ]
+     },
+     "answer": {
+      "bn": "অপর বাহু ৩ সে.মি.",
+      "en": "the other leg is 3 cm"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0003",
@@ -638,7 +682,28 @@
      "en": "each case supplies five data ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: তথ্যের সংখ্যা গণনা করে",
+      "en": "Alternative: count the independent data"
+     },
+     "steps": {
+      "bn": [
+       "চতুর্ভুজ আঁকতে ৫টি স্বাধীন তথ্য লাগে; তিনটি বিকল্পেই ঠিক ৫টি আছে।",
+       "কেবল চারটি বাহুর মতো অসম্পূর্ণ তথ্য কোথাও নেই, তাই তিনটিই নির্মাণযোগ্য — উত্তর (d)।"
+      ],
+      "en": [
+       "A quadrilateral needs five independent data, and each option supplies exactly five.",
+       "None of them is the incomplete 'four sides only' case, so all three work: option (d)."
+      ]
+     },
+     "answer": {
+      "bn": "(i), (ii) ও (iii) — উত্তর ঘ",
+      "en": "all three, option d"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0004",
@@ -698,7 +763,30 @@
      "en": "when h < c < b the side-side-angle case has two solutions ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: sine সূত্রে দুইটি কোণ পাওয়া",
+      "en": "Alternative: the sine rule gives two angles"
+     },
+     "steps": {
+      "bn": [
+       "৩.৫ সে.মি. বাহুর বিপরীত কোণ ৩০°, তাই sine সূত্রে sin B = ৪.৫ × sin ৩০° ⁄ ৩.৫ = ০.৬৪২৯।",
+       "∴ B = ৪০° বা ১৪০°; ৩০° + ১৪০° = ১৭০° < ১৮০°, তাই দুইটিই সম্ভব।",
+       "∴ দুইটি ভিন্ন ত্রিভুজ আঁকা যায়।"
+      ],
+      "en": [
+       "The 3.5 cm side is opposite 30°, so the sine rule gives sin B = 4.5 × sin 30° ⁄ 3.5 = 0.6429.",
+       "∴ B = 40° or 140°; both are admissible because 30° + 140° < 180°.",
+       "∴ two different triangles can be drawn."
+      ]
+     },
+     "answer": {
+      "bn": "দুইটি ত্রিভুজ",
+      "en": "two triangles"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0005",
@@ -757,7 +845,28 @@
      "en": "4 × 3 = 12 = 3 + 4 + 5 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পরিসীমা থেকেই বাহু",
+      "en": "Alternative: get the side straight from the perimeter"
+     },
+     "steps": {
+      "bn": [
+       "ত্রিভুজের পরিসীমা ৩ + ৪ + ৫ = ১২ সে.মি., বর্গের পরিসীমাও ১২ সে.মি.।",
+       "বর্গের চার বাহু সমান, তাই বাহু = ১২ ÷ ৪ = ৩ সে.মি. — এটিই অঙ্কনের মাপ।"
+      ],
+      "en": [
+       "The triangle's perimeter is 3 + 4 + 5 = 12 cm, and so is the square's.",
+       "All four sides of a square are equal, so each side is 12 ÷ 4 = 3 cm, the length to construct."
+      ]
+     },
+     "answer": {
+      "bn": "বর্গের বাহু ৩ সে.মি.",
+      "en": "the side of the square is 3 cm"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0006",
@@ -820,7 +929,30 @@
      "en": "AB + AC = 8 cm, equal to BD ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: আগে বাহুর দৈর্ঘ্য বের করে SSS",
+      "en": "Alternative: find the sides first, then use SSS"
+     },
+     "steps": {
+      "bn": [
+       "AB = t ধরলে AC = ৮ − t; কোসাইন সূত্রে (৮ − t)² = t² + ৩.৫² − ২ · t · ৩.৫ · cos ৬০°।",
+       "সরল করলে ৫১.৭৫ = ১২.৫t, তাই AB ≈ ৪.১৪ সে.মি. ও AC ≈ ৩.৮৬ সে.মি.।",
+       "∴ তিন বাহুই জানা, তাই SSS নিয়মে ত্রিভুজ আঁকা যায় এবং AB + AC = ৮ সে.মি. মেলে।"
+      ],
+      "en": [
+       "Let AB = t, so AC = 8 − t; the cosine rule gives (8 − t)² = t² + 3.5² − 2 · t · 3.5 · cos 60°.",
+       "Simplifying, 51.75 = 12.5t, so AB ≈ 4.14 cm and AC ≈ 3.86 cm.",
+       "∴ all three sides are known, so SSS construction works and AB + AC = 8 cm."
+      ]
+     },
+     "answer": {
+      "bn": "△ABC, যার AB + AC = ৮ সে.মি., BC = ৩.৫ সে.মি., ∠B = ৬০°",
+      "en": "△ABC with AB + AC = 8 cm, BC = 3.5 cm and ∠B = 60°"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0007",
@@ -881,7 +1013,28 @@
      "en": "4.72² ≈ 22.28, close to 22.25 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বাহু = অর্ধেক √(d₁² + d₂²)",
+      "en": "Alternative: side = half of √(d₁² + d₂²)"
+     },
+     "steps": {
+      "bn": [
+       "রম্বসের বাহু s হলে ৪s² = d₁² + d₂², তাই s = ½√(২৫ + ৬৪)।",
+       "s = ½√৮৯ = ৪.৭২ সে.মি. (প্রায়)।"
+      ],
+      "en": [
+       "For a rhombus 4s² = d₁² + d₂², so s = ½√(25 + 64).",
+       "s = ½√89 ≈ 4.72 cm."
+      ]
+     },
+     "answer": {
+      "bn": "বাহু ৪.৭২ সে.মি. (প্রায়)",
+      "en": "side ≈ 4.72 cm"
+     }
+    }
+   ]
   },
   {
    "id": "CH07-Q0008",
@@ -940,7 +1093,30 @@
      "en": "3 × 4 = 12 = p ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৬০° কোণ কেটে আঁকা",
+      "en": "Alternative: build it with a 60° angle"
+     },
+     "steps": {
+      "bn": [
+       "প্রতিটি বাহু ১২ ÷ ৩ = ৪ সে.মি.।",
+       "BC = ৪ সে.মি. এঁকে B-তে ৬০° কোণ বানিয়ে BA = ৪ সে.মি. কাটি; A, C যোগ করি।",
+       "SAS সর্বসমতা অনুযায়ী AC = ৪ সে.মি., তাই ত্রিভুজটি সমবাহু।"
+      ],
+      "en": [
+       "Each side is 12 ÷ 3 = 4 cm.",
+       "Draw BC = 4 cm, make 60° at B and cut BA = 4 cm; join A to C.",
+       "By SAS congruence AC = 4 cm, so the triangle is equilateral."
+      ]
+     },
+     "answer": {
+      "bn": "বাহু ৪ সে.মি.",
+      "en": "each side is 4 cm"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

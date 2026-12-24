@@ -8,7 +8,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 1–20 (20 pages), pages actually read: 8 (40%)
 
-* Concept detail slides: 0 of 20 concepts
+* Concept detail slides: 0 of 20 concepts; signs and symbols: 6
 
 * Items: 20 concepts, 3 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 5 questions
 
@@ -28,7 +28,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 21–42 (22 pages), pages actually read: 9 (41%)
 
-* Concept detail slides: 0 of 19 concepts
+* Concept detail slides: 0 of 19 concepts; signs and symbols: 6
 
 * Items: 19 concepts, 4 formulas, 5 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
 
@@ -48,7 +48,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 43–74 (32 pages), pages actually read: 7 (22%)
 
-* Concept detail slides: 0 of 12 concepts
+* Concept detail slides: 0 of 12 concepts; signs and symbols: 6
 
 * Items: 12 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
 
@@ -68,7 +68,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 75–92 (18 pages), pages actually read: 18 (100%)
 
-* Concept detail slides: 0 of 16 concepts
+* Concept detail slides: 0 of 16 concepts; signs and symbols: 6
 
 * Items: 16 concepts, 14 formulas, 9 laws with reasoning, 0 theorems, 9 worked examples, 9 questions
 
@@ -86,7 +86,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 93–110 (18 pages), pages actually read: 18 (100%)
 
-* Concept detail slides: 0 of 14 concepts
+* Concept detail slides: 0 of 14 concepts; signs and symbols: 6
 
 * Items: 14 concepts, 8 formulas, 6 laws with reasoning, 0 theorems, 8 worked examples, 9 questions
 
@@ -104,7 +104,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 111–135 (25 pages), pages actually read: 8 (32%)
 
-* Concept detail slides: 0 of 13 concepts
+* Concept detail slides: 0 of 13 concepts; signs and symbols: 6
 
 * Items: 13 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 2 worked examples, 3 questions
 
@@ -124,7 +124,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 136–151 (16 pages), pages actually read: 16 (100%)
 
-* Concept detail slides: 0 of 12 concepts
+* Concept detail slides: 0 of 12 concepts; signs and symbols: 6
 
 * Items: 12 concepts, 6 formulas, 6 laws with reasoning, 0 theorems, 4 worked examples, 8 questions
 
@@ -141,7 +141,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 152–173 (22 pages), pages actually read: 22 (100%)
 
-* Concept detail slides: 0 of 18 concepts
+* Concept detail slides: 0 of 18 concepts; signs and symbols: 6
 
 * Items: 18 concepts, 6 formulas, 8 laws with reasoning, 10 theorems, 0 worked examples, 8 questions
 
@@ -160,7 +160,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 174–196 (23 pages), pages actually read: 5 (22%)
 
-* Concept detail slides: 0 of 7 concepts
+* Concept detail slides: 0 of 7 concepts; signs and symbols: 6
 
 * Items: 7 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 3 worked examples, 3 questions
 
@@ -181,7 +181,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 197–204 (8 pages), pages actually read: 8 (100%)
 
-* Concept detail slides: 0 of 7 concepts
+* Concept detail slides: 0 of 7 concepts; signs and symbols: 6
 
 * Items: 7 concepts, 5 formulas, 4 laws with reasoning, 0 theorems, 7 worked examples, 10 questions
 
@@ -201,7 +201,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 205–223 (19 pages), pages actually read: 6 (32%)
 
-* Concept detail slides: 0 of 13 concepts
+* Concept detail slides: 0 of 13 concepts; signs and symbols: 6
 
 * Items: 13 concepts, 8 formulas, 8 laws with reasoning, 2 theorems, 2 worked examples, 5 questions
 
@@ -221,7 +221,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 224–248 (25 pages), pages actually read: 6 (24%)
 
-* Concept detail slides: 0 of 10 concepts
+* Concept detail slides: 0 of 10 concepts; signs and symbols: 6
 
 * Items: 10 concepts, 4 formulas, 6 laws with reasoning, 0 theorems, 3 worked examples, 5 questions
 
@@ -241,7 +241,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 249–265 (17 pages), pages actually read: 17 (100%)
 
-* Concept detail slides: 0 of 13 concepts
+* Concept detail slides: 0 of 13 concepts; signs and symbols: 6
 
 * Items: 13 concepts, 11 formulas, 9 laws with reasoning, 0 theorems, 8 worked examples, 8 questions
 
@@ -259,7 +259,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 266–284 (19 pages), pages actually read: 4 (21%)
 
-* Concept detail slides: 0 of 5 concepts
+* Concept detail slides: 0 of 5 concepts; signs and symbols: 6
 
 * Items: 5 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 3 worked examples, 3 questions
 
@@ -279,7 +279,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 285–293 (9 pages), pages actually read: 9 (100%)
 
-* Concept detail slides: 0 of 9 concepts
+* Concept detail slides: 0 of 9 concepts; signs and symbols: 6
 
 * Items: 9 concepts, 8 formulas, 7 laws with reasoning, 4 theorems, 3 worked examples, 11 questions
 
@@ -299,7 +299,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 294–325 (32 pages), pages actually read: 32 (100%)
 
-* Concept detail slides: 0 of 23 concepts
+* Concept detail slides: 0 of 23 concepts; signs and symbols: 6
 
 * Items: 23 concepts, 15 formulas, 11 laws with reasoning, 4 theorems, 20 worked examples, 10 questions
 
@@ -318,7 +318,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Textbook pages: 326–344 (19 pages), pages actually read: 19 (100%)
 
-* Concept detail slides: 0 of 17 concepts
+* Concept detail slides: 0 of 17 concepts; signs and symbols: 6
 
 * Items: 17 concepts, 8 formulas, 8 laws with reasoning, 0 theorems, 10 worked examples, 9 questions
 

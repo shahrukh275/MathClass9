@@ -95,7 +95,7 @@ def textbox(slide, x, y, w, h, anchor=MSO_ANCHOR.TOP):
 
 
 BN_CHAR = re.compile(r"[\u0980-\u09FF]")
-MATH_ONLY = set("±²³¹′→∅∈∉∓√∩∪∴≈≠≤≥⊂⊆✓⟹⟺½¼⅓⅔∠△≅Σθπ")
+MATH_ONLY = set("±²³¹′→∅∈∉∓√∩∪∴≈≠≤≥⊂⊆✓⟹⟺½¼⅓⅔∠△≅Σθπ⊥∥∼⇒")
 
 
 def split_script(text):
@@ -358,7 +358,8 @@ class Deck:
         write(tf, expr, size=s, color=T.NAVY, bold=True, font=self.font, first=True,
               space_after=0, line_spacing=1.15)
 
-    def table(self, slide, x, y, w, rows, col_w, header=True, size=11.5, row_h=0.34):
+    def table(self, slide, x, y, w, rows, col_w, header=True, size=11.5, row_h=0.34,
+              align=None):
         n_rows = len(rows)
         n_cols = len(rows[0])
         shp = slide.shapes.add_table(n_rows, n_cols, Inches(x), Inches(y), Inches(w),
@@ -379,6 +380,8 @@ class Deck:
                 p = write(tf, str(val), size=size,
                           color=T.WHITE if is_head else T.DARK, bold=is_head,
                           font=self.font, first=True, space_after=0)
+                if align and j < len(align) and align[j]:
+                    p.alignment = align[j]
                 cell.fill.solid()
                 cell.fill.fore_color.rgb = T.NAVY if is_head else (
                     T.LIGHT if i % 2 else T.WHITE)

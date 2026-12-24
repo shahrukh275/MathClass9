@@ -1,0 +1,47 @@
+{
+ "chapter": 13,
+ "symbols": [
+  {
+   "sym": "a",
+   "mean": {
+    "bn": "প্রথম পদ",
+    "en": "the first term"
+   }
+  },
+  {
+   "sym": "d",
+   "mean": {
+    "bn": "সাধারণ অন্তর",
+    "en": "the common difference"
+   }
+  },
+  {
+   "sym": "n",
+   "mean": {
+    "bn": "পদসংখ্যা",
+    "en": "the number of terms"
+   }
+  },
+  {
+   "sym": "Sₙ",
+   "mean": {
+    "bn": "প্রথম n পদের সমষ্টি",
+    "en": "the sum of the first n terms"
+   }
+  },
+  {
+   "sym": "∞",
+   "mean": {
+    "bn": "অসীম পর্যন্ত চলা",
+    "en": "continuing without end"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

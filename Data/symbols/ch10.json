@@ -1,0 +1,47 @@
+{
+ "chapter": 10,
+ "symbols": [
+  {
+   "sym": "θ",
+   "mean": {
+    "bn": "উন্নতি বা অবনতি কোণ",
+    "en": "the angle of elevation or depression"
+   }
+  },
+  {
+   "sym": "°",
+   "mean": {
+    "bn": "ডিগ্রি",
+    "en": "degree"
+   }
+  },
+  {
+   "sym": "√",
+   "mean": {
+    "bn": "বর্গমূল",
+    "en": "square root"
+   }
+  },
+  {
+   "sym": "≈",
+   "mean": {
+    "bn": "প্রায় সমান",
+    "en": "approximately equal"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "লম্ব দূরত্ব",
+    "en": "perpendicular distance"
+   }
+  },
+  {
+   "sym": "⇒",
+   "mean": {
+    "bn": "অতএব হয়",
+    "en": "implies"
+   }
+  }
+ ]
+}

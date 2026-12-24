@@ -821,7 +821,28 @@
      "en": "4^(3⁄2) = (√4)³ = 8 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই পাশে log₂ নিয়ে",
+      "en": "Alternative: take log₂ of both sides"
+     },
+     "steps": {
+      "bn": [
+       "লগারিদমের সংজ্ঞা থেকে ৪ˣ = ৮ মানে x = log₂ ৮ ⁄ log₂ ৪।",
+       "log₂ ৮ = ৩ ও log₂ ৪ = ২, তাই x = ৩ ⁄ ২।"
+      ],
+      "en": [
+       "By the definition of a logarithm, 4ˣ = 8 means x = log₂8 ⁄ log₂4.",
+       "log₂8 = 3 and log₂4 = 2, so x = 3 ⁄ 2."
+      ]
+     },
+     "answer": {
+      "bn": "x = 3 ⁄ 2",
+      "en": "x = 3 ⁄ 2"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0002",
@@ -878,7 +899,28 @@
      "en": "2^(2·3+1) = 2⁷ = 128 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দুই পাশকে ২ দিয়ে ভাগ",
+      "en": "Alternative: divide both sides by 2"
+     },
+     "steps": {
+      "bn": [
+       "২^(2x+1) = ১২৮-এর দুই পাশকে ২ দিয়ে ভাগ করলে ২^(2x) = ৬৪।",
+       "৬৪ = ২⁶, তাই 2x = ৬ এবং x = ৩।"
+      ],
+      "en": [
+       "Dividing 2^(2x+1) = 128 through by 2 gives 2^(2x) = 64.",
+       "Since 64 = 2⁶, 2x = 6 and x = 3."
+      ]
+     },
+     "answer": {
+      "bn": "x = 3",
+      "en": "x = 3"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0003",
@@ -939,7 +981,28 @@
      "en": "x = 0: 1 + 2 = 3 ✓; x = 1: 2 + 1 = 3 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ২ˣ দিয়ে হর উঠিয়ে",
+      "en": "Alternative: clear the denominator with 2ˣ"
+     },
+     "steps": {
+      "bn": [
+       "দুই পাশে ২ˣ দিয়ে গুণ করলে ২^(2x) + ২ = ৩ · ২ˣ, অর্থাৎ (২ˣ)² − ৩ · ২ˣ + ২ = ০।",
+       "∴ (২ˣ − ১)(২ˣ − ২) = ০, তাই ২ˣ = ১ বা ২ˣ = ২; x = ০ বা ১।"
+      ],
+      "en": [
+       "Multiplying both sides by 2ˣ gives 2^(2x) + 2 = 3 · 2ˣ, that is (2ˣ)² − 3 · 2ˣ + 2 = 0.",
+       "∴ (2ˣ − 1)(2ˣ − 2) = 0, so 2ˣ = 1 or 2ˣ = 2 and x = 0 or x = 1."
+      ]
+     },
+     "answer": {
+      "bn": "x = 0 অথবা x = 1",
+      "en": "x = 0 or x = 1"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0004",
@@ -996,7 +1059,28 @@
      "en": "3⁴ = 81 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সংজ্ঞা দিয়ে সূচক মিলিয়ে",
+      "en": "Alternative: match exponents from the definition"
+     },
+     "steps": {
+      "bn": [
+       "log₃ ৮১ = x ধরলে ৩ˣ = ৮১।",
+       "৮১ = ৩⁴, তাই x = ৪।"
+      ],
+      "en": [
+       "Let log₃81 = x, so 3ˣ = 81.",
+       "Since 81 = 3⁴, x = 4."
+      ]
+     },
+     "answer": {
+      "bn": "4",
+      "en": "4"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0005",
@@ -1051,7 +1135,28 @@
      "en": "log₅125 = 3 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মান বসিয়ে যাচাই",
+      "en": "Alternative: substitute and verify"
+     },
+     "steps": {
+      "bn": [
+       "লগারিদমের সংজ্ঞা থেকে x = ৫³ = ১২৫।",
+       "যাচাই: log₅ ১২৫ = log₅ ৫³ = ৩ — শর্ত মেলে।"
+      ],
+      "en": [
+       "From the definition x = 5³ = 125.",
+       "Check: log₅125 = log₅5³ = 3, which satisfies the equation."
+      ]
+     },
+     "answer": {
+      "bn": "x = 125",
+      "en": "x = 125"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0006",
@@ -1108,7 +1213,28 @@
      "en": "log₄(1⁄16) = −2 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভিত্তি পরিবর্তন করে",
+      "en": "Alternative: change the base"
+     },
+     "steps": {
+      "bn": [
+       "log_x(১ ⁄ ১৬) = −২ থেকে log(১ ⁄ ১৬) ⁄ log x = −২।",
+       "∴ log x = log ১৬ ⁄ ২ = log ৪, তাই x = ৪।"
+      ],
+      "en": [
+       "From log_x(1 ⁄ 16) = −2 we get log(1 ⁄ 16) ⁄ log x = −2.",
+       "∴ log x = log 16 ⁄ 2 = log 4, so x = 4."
+      ]
+     },
+     "answer": {
+      "bn": "x = 4",
+      "en": "x = 4"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0007",
@@ -1165,7 +1291,28 @@
      "en": "9 = 3² so the value doubles ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: গুণফলের নিয়মে",
+      "en": "Alternative: with the product rule"
+     },
+     "steps": {
+      "bn": [
+       "৯ = ৩ × ৩, তাই log ৯ = log ৩ + log ৩।",
+       "= ০.৪৭৭১২ + ০.৪৭৭১২ = ০.৯৫৪২৪।"
+      ],
+      "en": [
+       "9 = 3 × 3, so log 9 = log 3 + log 3.",
+       "= 0.47712 + 0.47712 = 0.95424."
+      ]
+     },
+     "answer": {
+      "bn": "log9 = 0.95424",
+      "en": "log 9 = 0.95424"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0008",
@@ -1222,7 +1369,28 @@
      "en": "characteristic 1, since 28 has two digits ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৪ ও ৭-এর গুণফল ধরে",
+      "en": "Alternative: work through 4 and 7"
+     },
+     "steps": {
+      "bn": [
+       "২৮ = ৪ × ৭, তাই log ২৮ = log ৪ + log ৭।",
+       "log ৪ = ২ log ২ = ০.৬০২০৬, ∴ log ২৮ = ০.৬০২০৬ + ০.৮৫৪১০ = ১.৪৫৬১৬।"
+      ],
+      "en": [
+       "28 = 4 × 7, so log 28 = log 4 + log 7.",
+       "log 4 = 2 log 2 = 0.60206, ∴ log 28 = 0.60206 + 0.85410 = 1.45616."
+      ]
+     },
+     "answer": {
+      "bn": "log28 = 1.45616",
+      "en": "log 28 = 1.45616"
+     }
+    }
+   ]
   },
   {
    "id": "CH04-Q0009",
@@ -1280,7 +1448,28 @@
      "en": "2.25 × 10⁻² = 0.0225 ✓"
     }
    },
-   "alt": []
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ১০-এর ঘাতের মধ্যে আটকে",
+      "en": "Alternative: bracket it between powers of 10"
+     },
+     "steps": {
+      "bn": [
+       "০.০১ = ১০⁻² ≤ ০.০২২৫ < ১০⁻¹, তাই log ০.০২২৫-এর পূর্ণসংখ্যা অংশ −২, অর্থাৎ characteristic ২̄।",
+       "আর ০.০২২৫ = ২.২৫ × ১০⁻², যা-ই বৈজ্ঞানিক রূপ।"
+      ],
+      "en": [
+       "0.01 = 10⁻² ≤ 0.0225 < 10⁻¹, so the integer part of log 0.0225 is −2: characteristic 2̄.",
+       "And 0.0225 = 2.25 × 10⁻², which is the scientific form."
+      ]
+     },
+     "answer": {
+      "bn": "2.25 × 10⁻²; পূর্ণক 2̄",
+      "en": "2.25 × 10⁻²; characteristic 2̄"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

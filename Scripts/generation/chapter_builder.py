@@ -75,7 +75,8 @@ LBL = {
            "contd": "(চলবে)", "detail": "বিস্তারিত ব্যাখ্যা",
            "why_step": "কেন ও কীভাবে — ধাপে ধাপে", "eg": "উদাহরণ",
            "try": "নিজে করো", "uses": "কোথায় কাজে লাগে",
-           "detail_note": "এই ব্যাখ্যা ও অনুশীলনটি পাঠ্যপুস্তকের ধারণাটি বোঝার জন্য অতিরিক্ত সহায়তা; মূল কথা উপরের স্লাইডে পাঠ্যপুস্তকের ভাষায় দেওয়া আছে।"},
+           "detail_note": "এই ব্যাখ্যা ও অনুশীলনটি পাঠ্যপুস্তকের ধারণাটি বোঝার জন্য অতিরিক্ত সহায়তা; মূল কথা উপরের স্লাইডে পাঠ্যপুস্তকের ভাষায় দেওয়া আছে।",
+           "symbols": "চিহ্ন ও প্রতীক", "symbol": "প্রতীক", "meaning": "অর্থ"},
     "en": {"given": "Given", "required": "To find", "concept": "Concept used",
            "formula": "Formula / rule used", "steps": "Step-by-step solution", "answer": "Answer",
            "check": "Check", "mistakes": "Common mistakes and cautions", "check_q": "Concept check",
@@ -92,7 +93,8 @@ LBL = {
            "contd": "(continued)", "detail": "In detail",
            "why_step": "Why and how, step by step", "eg": "Example",
            "try": "Your turn", "uses": "Where it is used",
-           "detail_note": "This explanation and practice are added support for the textbook idea above; the textbook wording is on the previous slide."},
+           "detail_note": "This explanation and practice are added support for the textbook idea above; the textbook wording is on the previous slide.",
+           "symbols": "Signs and symbols", "symbol": "Symbol", "meaning": "Meaning"},
 }
 
 
@@ -384,6 +386,19 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         write(tf, item, size=14, color=T.DARK, font=f, first=True)
         y += 1.12
     d.footer(s)
+
+    # ---------------------------------------------------------------- signs and symbols
+    syms = ch.get("symbols") or []
+    if syms:
+        s = d.blank()
+        d.header(s, t["symbols"], t["symbols"])
+        rows = [[t["symbol"], t["meaning"]]]
+        for rec in syms[:7]:
+            rows.append([rec["sym"], rec["mean"][lang]])
+        n = len(rows) - 1
+        d.table(s, 0.55, 1.35, 12.2, rows, [3.1, 9.1], size=14,
+                row_h=min(0.75, 4.9 / max(n, 1)), align=[PP_ALIGN.CENTER, PP_ALIGN.LEFT])
+        d.footer(s)
 
     # ---------------------------------------------------------------- topics & concepts
     for tp in ch["topics"]:

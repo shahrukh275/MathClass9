@@ -73,6 +73,15 @@ def attach_details(ch):
     return ch
 
 
+def attach_symbols(ch):
+    """Merge the chapter's signs-and-symbols table from Data/symbols/chNN.json."""
+    path = os.path.join(ROOT, "Data", "symbols", f"ch{ch['chapter']:02d}.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as fh:
+            ch["symbols"] = json.load(fh)["symbols"]
+    return ch
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--chapters", default="", help="comma separated chapter numbers")
@@ -87,7 +96,7 @@ def main():
         with open(path, encoding="utf-8") as fh:
             ch = json.load(fh)
         n = ch["chapter"]
-        attach_details(attach_laws(ch))
+        attach_symbols(attach_details(attach_laws(ch)))
         if wanted and n not in wanted:
             continue
         for lang in langs:

@@ -1,0 +1,47 @@
+{
+ "chapter": 17,
+ "symbols": [
+  {
+   "sym": "Σf",
+   "mean": {
+    "bn": "গণনার সমষ্টি",
+    "en": "the sum of the frequencies"
+   }
+  },
+  {
+   "sym": "Σfx",
+   "mean": {
+    "bn": "মান ও গণনার গুণফলের সমষ্টি",
+    "en": "the sum of value × frequency"
+   }
+  },
+  {
+   "sym": "n",
+   "mean": {
+    "bn": "মোট গণনা",
+    "en": "the total frequency"
+   }
+  },
+  {
+   "sym": "L",
+   "mean": {
+    "bn": "মোড-শ্রেণির নিম্নসীমা",
+    "en": "the lower limit of the modal class"
+   }
+  },
+  {
+   "sym": "h",
+   "mean": {
+    "bn": "শ্রেণি-প্রস্থ",
+    "en": "the class interval"
+   }
+  },
+  {
+   "sym": "≈",
+   "mean": {
+    "bn": "প্রায় সমান",
+    "en": "approximately equal"
+   }
+  }
+ ]
+}

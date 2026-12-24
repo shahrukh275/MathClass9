@@ -225,3 +225,17 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   `"...text."]}` belongs is the most common error in these files and the parser
   reports it at the *next* line. Load every new file with `json.load` before
   building.
+
+## Notes added after the basics-depth pass
+
+* **Every question now has an alternative method** (114/114). When adding one,
+  `alt` needs `title`, `steps` (equal length in bn/en) and `answer` — the builder
+  does *not* backfill `answer` and raises `KeyError: 'answer'` without it.
+  Backfill with `a['answer'] = dict(q['solution']['answer'])`.
+* **`Data/symbols/chNN.json`** holds the signs-and-symbols table (6 entries per
+  chapter, 102 total), merged by `attach_symbols()` and drawn as a table slide
+  right after prerequisites. Only list notation that the chapter data already
+  contains, so each meaning stays checkable.
+* `deck.table()` takes an optional `align=[...]` list so one column can be
+  centred (the symbol column is; the preview renderer ignores it).
+* `⊥ ∥ ∼ ⇒` are now in `MATH_ONLY` with `½ ¼ ⅓ ⅔ ∠ △ ≅ Σ θ π`.

@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 2,834 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
+records 17 chapters, 34 decks and 2,982 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
 16 and 17 have complete page coverage; the other eight chapters are partial.
 
 Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
@@ -63,7 +63,9 @@ Each chapter deck is built from `Data/chapters/chNN.json` and follows the same
 teaching order, in this order, for every topic:
 
 1. cover → contents → learning outcomes → prerequisites
-2. topic divider → concept map for the topic
+2. a **signs and symbols** table: the notation the chapter actually uses, with
+   its meaning in one line each
+2b. topic divider → concept map for the topic
 3. concept slides: one slide per textbook concept, each carrying
    `CHnn-CONnnn`, its textbook page, and the textbook wording
 3b. a **concept detail** slide directly after it: the same idea explained in
@@ -76,7 +78,8 @@ teaching order, in this order, for every topic:
 5. worked textbook examples, step by step
 6. common mistakes and misconceptions
 7. concept-check questions with answers
-8. practice questions → full solution → alternative solution
+8. practice questions → full solution → alternative solution (every one of the
+   114 questions carries a second, genuinely different method)
 9. summary, references, and a self-documenting system slide
 
 ### The concept detail layer
@@ -229,7 +232,7 @@ Honest status, as of the last commit.
   each rendered as its own slide in both decks, plus one "at a glance" table per
   chapter. This is the derivation layer: statement → formula → why it is true →
   when it applies → numeric check → the mistake students make.
-* 34 canonical decks and 2,834 slides are recorded in the current corpus
+* 34 canonical decks and 2,982 slides are recorded in the current corpus
   manifest. `check_layout.py`, `validate_decks.py`, `audit_links.py` and
   `audit_text.py` all pass on this set.
 * Corpus, lexical index, symbolic index, per-deck hashes.

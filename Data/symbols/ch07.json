@@ -1,0 +1,47 @@
+{
+ "chapter": 7,
+ "symbols": [
+  {
+   "sym": "∠",
+   "mean": {
+    "bn": "কোণের চিহ্ন",
+    "en": "the angle sign"
+   }
+  },
+  {
+   "sym": "△",
+   "mean": {
+    "bn": "ত্রিভুজ",
+    "en": "triangle"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "লম্ব আঁকা",
+    "en": "perpendicular"
+   }
+  },
+  {
+   "sym": "∥",
+   "mean": {
+    "bn": "সমান্তরাল",
+    "en": "parallel"
+   }
+  },
+  {
+   "sym": "≅",
+   "mean": {
+    "bn": "সর্বসম",
+    "en": "is congruent to"
+   }
+  },
+  {
+   "sym": "°",
+   "mean": {
+    "bn": "ডিগ্রি",
+    "en": "degree"
+   }
+  }
+ ]
+}

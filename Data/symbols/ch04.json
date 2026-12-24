@@ -1,0 +1,47 @@
+{
+ "chapter": 4,
+ "symbols": [
+  {
+   "sym": "aᵐ",
+   "mean": {
+    "bn": "a ভিত্তি, m সূচক",
+    "en": "base a raised to the exponent m"
+   }
+  },
+  {
+   "sym": "logₐ x",
+   "mean": {
+    "bn": "a ভিত্তিতে x-এর লগারিদম",
+    "en": "the logarithm of x to base a"
+   }
+  },
+  {
+   "sym": "√a",
+   "mean": {
+    "bn": "a-এর বর্গমূল, অর্থাৎ a¹⁄²",
+    "en": "the square root of a, that is a¹⁄²"
+   }
+  },
+  {
+   "sym": "−n",
+   "mean": {
+    "bn": "ঋণাত্মক সূচক: a⁻ⁿ = ১ ⁄ aⁿ",
+    "en": "negative exponent: a⁻ⁿ = 1 ⁄ aⁿ"
+   }
+  },
+  {
+   "sym": "≠",
+   "mean": {
+    "bn": "সমান নয়",
+    "en": "is not equal to"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

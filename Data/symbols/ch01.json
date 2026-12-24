@@ -1,0 +1,47 @@
+{
+ "chapter": 1,
+ "symbols": [
+  {
+   "sym": "√a",
+   "mean": {
+    "bn": "a-এর বর্গমূল",
+    "en": "the square root of a"
+   }
+  },
+  {
+   "sym": "±",
+   "mean": {
+    "bn": "যোগ বা বিয়োগ — দুইটি মান বোঝায়",
+    "en": "plus or minus: two values"
+   }
+  },
+  {
+   "sym": "≠",
+   "mean": {
+    "bn": "সমান নয়",
+    "en": "is not equal to"
+   }
+  },
+  {
+   "sym": "∉",
+   "mean": {
+    "bn": "সেটের অন্তর্গত নয়",
+    "en": "is not a member of the set"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব / সুতরাং",
+    "en": "therefore"
+   }
+  },
+  {
+   "sym": "×",
+   "mean": {
+    "bn": "গুণ",
+    "en": "multiplied by"
+   }
+  }
+ ]
+}

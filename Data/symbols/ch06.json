@@ -1,0 +1,47 @@
+{
+ "chapter": 6,
+ "symbols": [
+  {
+   "sym": "∠ABC",
+   "mean": {
+    "bn": "B শীর্ষবিন্দুতে কোণ",
+    "en": "the angle at vertex B"
+   }
+  },
+  {
+   "sym": "°",
+   "mean": {
+    "bn": "ডিগ্রি (কোণের একক)",
+    "en": "degree, the unit of angle"
+   }
+  },
+  {
+   "sym": "△ABC",
+   "mean": {
+    "bn": "ABC ত্রিভুজ",
+    "en": "the triangle ABC"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "লম্ব",
+    "en": "is perpendicular to"
+   }
+  },
+  {
+   "sym": "∥",
+   "mean": {
+    "bn": "সমান্তরাল",
+    "en": "is parallel to"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

@@ -13,7 +13,7 @@ OUT = os.path.join(ROOT, "Reports", "Textbook-Coverage", "coverage.csv")
 HEADER = ["chapter", "title_bn", "title_en", "book_pages", "pages_total",
           "pages_inspected", "inspected_list", "topics", "concepts", "formulas",
           "laws", "theorems", "examples", "questions", "alternative_solutions",
-          "concept_details", "status"]
+          "concept_details", "symbols", "status"]
 
 
 def main():
@@ -25,6 +25,9 @@ def main():
         details_path = os.path.join(ROOT, "Data", "details", f"ch{ch['chapter']:02d}.json")
         details = (json.load(open(details_path, encoding="utf-8"))["details"]
                    if os.path.exists(details_path) else [])
+        sym_path = os.path.join(ROOT, "Data", "symbols", f"ch{ch['chapter']:02d}.json")
+        syms = (json.load(open(sym_path, encoding="utf-8"))["symbols"]
+                if os.path.exists(sym_path) else [])
         lo, hi = ch["book_pages"]
         inspected = sorted(set(ch["pages_inspected"]))
         total = hi - lo + 1
@@ -34,7 +37,7 @@ def main():
             len(inspected), " ".join(str(p) for p in inspected), len(ch["topics"]),
             len(ch["concepts"]), len(ch.get("formulas", [])), len(laws), len(ch.get("theorems", [])),
             len(ch.get("examples", [])), len(ch["questions"]),
-            sum(len(q.get("alt", [])) for q in ch["questions"]), len(details),
+            sum(len(q.get("alt", [])) for q in ch["questions"]), len(details), len(syms),
             "COMPLETE" if not missing else "PARTIAL",
         ])
     with open(OUT, "w", newline="", encoding="utf-8") as fh:
@@ -45,7 +48,8 @@ def main():
     print(f"coverage.csv: {len(rows)} chapters, {done} complete")
     print(f"pages read: {sum(r[5] for r in rows)} / {sum(r[4] for r in rows)}")
     print(f"laws with reasoning: {sum(r[10] for r in rows)}")
-    print(f"concept detail slides: {sum(r[-2] for r in rows)}")
+    print(f"concept detail slides: {sum(r[-3] for r in rows)}")
+    print(f"symbols listed: {sum(r[-2] for r in rows)}")
 
 
 if __name__ == "__main__":

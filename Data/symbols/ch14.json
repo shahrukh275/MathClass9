@@ -1,0 +1,47 @@
+{
+ "chapter": 14,
+ "symbols": [
+  {
+   "sym": "△ABC ∼ △DEF",
+   "mean": {
+    "bn": "সদৃশ ত্রিভুজ",
+    "en": "similar triangles"
+   }
+  },
+  {
+   "sym": "∥",
+   "mean": {
+    "bn": "সমান্তরাল রেখা",
+    "en": "parallel lines"
+   }
+  },
+  {
+   "sym": "≅",
+   "mean": {
+    "bn": "সর্বসম",
+    "en": "congruent"
+   }
+  },
+  {
+   "sym": "⇒",
+   "mean": {
+    "bn": "অতএব হয়",
+    "en": "implies"
+   }
+  },
+  {
+   "sym": "∠",
+   "mean": {
+    "bn": "কোণ",
+    "en": "angle"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

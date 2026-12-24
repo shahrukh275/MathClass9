@@ -1,0 +1,47 @@
+{
+ "chapter": 15,
+ "symbols": [
+  {
+   "sym": "△ABC",
+   "mean": {
+    "bn": "ত্রিভুজের ক্ষেত্রফল বোঝাতে",
+    "en": "used for the triangle whose area is meant"
+   }
+  },
+  {
+   "sym": "½",
+   "mean": {
+    "bn": "অর্ধেক",
+    "en": "one half"
+   }
+  },
+  {
+   "sym": "∥",
+   "mean": {
+    "bn": "একই ভূমি ও সমান্তরালের মধ্যে",
+    "en": "same base, between the same parallels"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "উচ্চতা (লম্ব দূরত্ব)",
+    "en": "the height, a perpendicular distance"
+   }
+  },
+  {
+   "sym": "≅",
+   "mean": {
+    "bn": "সর্বসম ত্রিভুজ",
+    "en": "congruent triangles"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}

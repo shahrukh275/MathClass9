@@ -1,0 +1,47 @@
+{
+ "chapter": 8,
+ "symbols": [
+  {
+   "sym": "O",
+   "mean": {
+    "bn": "বৃত্তের কেন্দ্র",
+    "en": "the centre of the circle"
+   }
+  },
+  {
+   "sym": "∠BOC",
+   "mean": {
+    "bn": "কেন্দ্রস্থ কোণ",
+    "en": "a central angle"
+   }
+  },
+  {
+   "sym": "∠BAC",
+   "mean": {
+    "bn": "বৃত্তস্থ কোণ",
+    "en": "an inscribed angle"
+   }
+  },
+  {
+   "sym": "⊥",
+   "mean": {
+    "bn": "স্পর্শক ব্যাসার্ধে লম্ব",
+    "en": "a tangent is perpendicular to the radius"
+   }
+  },
+  {
+   "sym": "≅",
+   "mean": {
+    "bn": "সর্বসম ত্রিভুজ",
+    "en": "congruent triangles"
+   }
+  },
+  {
+   "sym": "∴",
+   "mean": {
+    "bn": "অতএব",
+    "en": "therefore"
+   }
+  }
+ ]
+}
