@@ -32,10 +32,10 @@
    "file": "Bangla/Chapter-04-Bangla.pptx",
    "chapter": 4,
    "language": "Bangla",
-   "slides": 47,
-   "text_slides": 47,
-   "sha256": "fdbbaa5369300f78188914ad53c4a93a6fd9e5909a55dbfaa4e6bb1e81d22be0",
-   "bytes": 161405
+   "slides": 71,
+   "text_slides": 71,
+   "sha256": "cb8f24484b0e365dadcbc6e87571fce6f9a63bd81efe32adb32f39299c078d3d",
+   "bytes": 239481
   },
   {
    "file": "Bangla/Chapter-05-Bangla.pptx",
@@ -185,10 +185,10 @@
    "file": "English/Chapter-04-English.pptx",
    "chapter": 4,
    "language": "English",
-   "slides": 47,
-   "text_slides": 47,
-   "sha256": "51b0ed52df81036771910eecc66d4f0edfee0db36f7762455a2e8081988a8f20",
-   "bytes": 145390
+   "slides": 71,
+   "text_slides": 71,
+   "sha256": "3ae43988859b573e75e8d8fd2482f69df6307c64b588523a1257c91debfb9133",
+   "bytes": 208788
   },
   {
    "file": "English/Chapter-05-English.pptx",
@@ -308,9 +308,9 @@
    "bytes": 208140
   }
  ],
- "slides_indexed": 2016,
- "lexical_terms": 4960,
- "symbols": 33,
+ "slides_indexed": 2064,
+ "lexical_terms": 5077,
+ "symbols": 35,
  "files": [
   "corpus.jsonl",
   "lexical_index.json",

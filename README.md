@@ -3,8 +3,8 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 2,016 slides. Chapters 7, 8, 10, 13, 15, 16 and
-17 have complete page coverage; the other ten chapters are partial.
+records 17 chapters, 34 decks and 2,064 slides. Chapters 4, 7, 8, 10, 13, 15, 16
+and 17 have complete page coverage; the other nine chapters are partial.
 
 Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
 before using these materials as a complete course. The textbook PDF is not
@@ -163,7 +163,7 @@ Honest status, as of the last commit.
   23 theorems, 54 worked examples and 77 questions — every question with a full
   default solution and one alternative solution (77 alternatives in total);
   these are recorded items, not evidence that all textbook material is covered.
-* 34 canonical decks and 2,016 slides are recorded in the current corpus
+* 34 canonical decks and 2,064 slides are recorded in the current corpus
   manifest. `check_layout.py`, `validate_decks.py`, `audit_links.py` and
   `audit_text.py` all pass on this set.
 * Corpus, lexical index, symbolic index, per-deck hashes.
@@ -193,9 +193,10 @@ the title. All four are fixed.
 
 ### Not done yet
 
-* **Textbook coverage is partial.** The chapter records list 188 of 344 body pages
-  as inspected (54.7%). Chapters 7 (16/16), 8 (22/22), 10 (8/8), 13 (17/17),
-  15 (9/9), 16 (32/32) and 17 (19/19) are complete; the other ten are partial. Known gaps are named inside
+* **Textbook coverage is partial.** The chapter records list 201 of 344 body pages
+  as inspected (58.4%). Chapters 4 (18/18), 7 (16/16), 8 (22/22), 10 (8/8),
+  13 (17/17), 15 (9/9), 16 (32/32) and 17 (19/19) are complete; the other nine
+  are partial. Known gaps are named inside
   the decks — for example Chapter 3 stops before the remainder theorem, factor
   theorem and algebraic fractions (pp. 54–74), Chapter 5 stops before the
   quadratic formula and the nature of roots (pp. 106–110) and Chapter 12 stops

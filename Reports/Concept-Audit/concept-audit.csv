@@ -2,7 +2,7 @@ chapter,title_bn,book_pages,pages_inspected,pages_total,page_coverage_pct,concep
 CH01,বাস্তব সংখ্যা,1-20,8,20,40,20,3,1,4,5,PASS,FAIL,PASS
 CH02,সেট ও ফাংশন,21-42,9,22,41,19,4,1,4,4,PASS,FAIL,PASS
 CH03,বীজগাণিতিক রাশি,43-74,7,32,22,12,6,1,4,4,PASS,FAIL,PASS
-CH04,সূচক ও লগারিদম,75-92,5,18,28,13,4,1,2,4,PASS,FAIL,PASS
+CH04,সূচক ও লগারিদম,75-92,18,18,100,16,14,0,9,9,PASS,PASS,PASS
 CH05,এক চলকবিশিষ্ট সমীকরণ,93-110,7,18,39,9,4,1,4,4,PASS,FAIL,PASS
 CH06,"রেখা, কোণ ও ত্রিভুজ",111-135,8,25,32,13,5,2,2,3,PASS,FAIL,PASS
 CH07,ব্যবহারিক জ্যামিতি,136-151,16,16,100,12,6,0,4,8,PASS,PASS,PASS

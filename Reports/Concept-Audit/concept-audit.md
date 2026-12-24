@@ -60,20 +60,19 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 04 — সূচক ও লগারিদম / Exponents and Logarithms
 
-* Textbook pages: 75–92 (18 pages), pages actually read: 5 (28%)
+* Textbook pages: 75–92 (18 pages), pages actually read: 18 (100%)
 
-* Items: 13         Concepts, 4 formulas, 1 theorems, 2 worked examples, 4 questions
+* Items: 16         Concepts, 14 formulas, 0 theorems, 9 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 75, 78, 79, 81, 84, 85, 86, 87, 88, 89, 90, 91, 92
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH04-T02 (শূন্য, ঋণাত্মক ও ভগ্ন সূচক) has no concept carrying its own id prefix
-* note: CH04-T03 (লগারিদম ও তার সূত্রাবলি) has no concept carrying its own id prefix
+* note: CH04-T02 (n তম মূল ও ভগ্নাংশ সূচক) has no concept carrying its own id prefix
+* note: CH04-T03 (লগারিদম ও তার সূত্র) has no concept carrying its own id prefix
+* note: CH04-T04 (বৈজ্ঞানিক রূপ, পূর্ণক ও অংশক) has no concept carrying its own id prefix
 
 ### Chapter 05 — এক চলকবিশিষ্ট সমীকরণ / Equations in One Variable
 

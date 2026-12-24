@@ -2,7 +2,7 @@ chapter,title_bn,title_en,book_pages,pages_total,pages_inspected,inspected_list,
 1,বাস্তব সংখ্যা,Real Numbers,1-20,20,8,1 2 3 4 5 6 7 8,5,20,3,1,4,5,5,PARTIAL
 2,সেট ও ফাংশন,Sets and Functions,21-42,22,9,21 22 24 26 28 30 31 34 35,4,19,4,1,4,4,4,PARTIAL
 3,বীজগাণিতিক রাশি,Algebraic Expressions,43-74,32,7,43 44 45 46 47 51 53,4,12,6,1,4,4,4,PARTIAL
-4,সূচক ও লগারিদম,Exponents and Logarithms,75-92,18,5,76 77 80 82 83,3,13,4,1,2,4,4,PARTIAL
+4,সূচক ও লগারিদম,Exponents and Logarithms,75-92,18,18,75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92,4,16,14,0,9,9,0,COMPLETE
 5,এক চলকবিশিষ্ট সমীকরণ,Equations in One Variable,93-110,18,7,96 98 101 102 103 104 105,4,9,4,1,4,4,4,PARTIAL
 6,"রেখা, কোণ ও ত্রিভুজ","Lines, Angles and Triangles",111-135,25,8,111 113 115 117 119 121 123 125,4,13,5,2,2,3,3,PARTIAL
 7,ব্যবহারিক জ্যামিতি,Practical Geometry,136-151,16,16,136 137 138 139 140 141 142 143 144 145 146 147 148 149 150 151,3,12,6,0,4,8,0,COMPLETE

@@ -142,3 +142,24 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   `₁`, `₂` are already used across the data and render.
 * **Complete chapters today:** 8, 10, 15, 16, 17. Twelve still partial, so the
   overall concept gate still fails; say so.
+
+## Notes added after the chapter 4 wave
+
+* **Check every textbook example against arithmetic before copying it.** The
+  chapter 4 example `(5⁴ × 8 × 16) ⁄ (25 × 125)` prints 20, but the denominator
+  is 5⁵, so the value is 2⁷ ⁄ 5 = 25.6. The example was dropped from the deck
+  and a verified one used instead — never propagate a printed answer you have
+  not recomputed.
+* **`paginate(..., 620)` decides slide parity.** A Bengali body over 620
+  characters splits into two slides while its shorter English twin stays on one,
+  and `validate_decks.py` then fails parity. Check with
+  `paginate(body['bn'],620)` vs `paginate(body['en'],620)` right after writing a
+  chapter, before spending time on a build.
+* **`audit_text.py` catches CJK punctuation.** A `。` (U+3002) typed into a
+  Bengali sentence is invisible in review but fails the audit; Bengali needs
+  `।`.
+* **`file_editor` is the safe way to write a chapter.** A single very large tool
+  call can come back as malformed JSON; write the chapter in two files
+  (`chNN_a.py` concepts/formulas, `chNN_b.py` examples/questions/summary) and
+  assemble from the second.
+* **Complete chapters now:** 4, 7, 8, 10, 13, 15, 16, 17 (201/344 pages).

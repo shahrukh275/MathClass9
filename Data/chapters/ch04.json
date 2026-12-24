@@ -1,192 +1,1370 @@
 {
  "chapter": 4,
- "title": {"bn": "সূচক ও লগারিদম", "en": "Exponents and Logarithms"},
- "book_pages": [75, 92],
- "pages_inspected": [76, 77, 80, 82, 83],
- "coverage": {"pages_total": 18, "inspected": 5, "status": "PARTIAL"},
+ "title": {
+  "bn": "সূচক ও লগারিদম",
+  "en": "Exponents and Logarithms"
+ },
+ "book_pages": [
+  75,
+  92
+ ],
+ "pages_inspected": [
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86,
+  87,
+  88,
+  89,
+  90,
+  91,
+  92
+ ],
+ "coverage": {
+  "pages_total": 18,
+  "inspected": 18,
+  "status": "COMPLETE"
+ },
  "topics": [
-  {"id": "CH04-T01", "bn": "সূচক ও সূচকের সূত্রাবলি", "en": "Exponents and the Laws of Indices", "pages": [76, 78]},
-  {"id": "CH04-T02", "bn": "শূন্য, ঋণাত্মক ও ভগ্ন সূচক", "en": "Zero, Negative and Fractional Indices", "pages": [77, 80]},
-  {"id": "CH04-T03", "bn": "লগারিদম ও তার সূত্রাবলি", "en": "Logarithms and Their Laws", "pages": [82, 84]}
+  {
+   "id": "CH04-T01",
+   "bn": "সূচক ও সূচকের নিয়ম",
+   "en": "Exponents and the laws of indices",
+   "pages": [
+    75,
+    78
+   ]
+  },
+  {
+   "id": "CH04-T02",
+   "bn": "n তম মূল ও ভগ্নাংশ সূচক",
+   "en": "n-th roots and fractional indices",
+   "pages": [
+    79,
+    81
+   ]
+  },
+  {
+   "id": "CH04-T03",
+   "bn": "লগারিদম ও তার সূত্র",
+   "en": "Logarithms and their formulae",
+   "pages": [
+    82,
+    86
+   ]
+  },
+  {
+   "id": "CH04-T04",
+   "bn": "বৈজ্ঞানিক রূপ, পূর্ণক ও অংশক",
+   "en": "Scientific form, characteristic and mantissa",
+   "pages": [
+    87,
+    92
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["সূচক ও সূচকীয় রাশির ধারণা ব্যাখ্যা করতে পারবে।", "সূচকের সূত্রাবলি ও শূন্য-ঋণাত্মক সূচকের ধারণা প্রয়োগ করতে পারবে।", "লগারিদমের সংজ্ঞা ও সূত্রাবলি ব্যাখ্যা করতে পারবে।", "লগারিদমের সূত্রাবলি প্রমাণ ও প্রয়োগ করতে পারবে।", "ভিত্তি পরিবর্তন করে লগারিদমের মান নির্ণয় করতে পারবে।"],
-  "en": ["Explain exponents and exponential expressions.", "Apply the laws of indices and the zero and negative index rules.", "Explain the definition and laws of logarithms.", "Prove and apply the laws of logarithms.", "Find logarithm values by changing base."]
+  "bn": [
+   "মূলদ সূচক ব্যাখ্যা করতে পারবে; ধনাত্মক পূর্ণসংখ্যক, শূন্য ও ঋণাত্মক পূর্ণসংখ্যক সূচক ব্যাখ্যা ও প্রয়োগ করতে পারবে।",
+   "সূচকের নিয়মাবলি বর্ণনা ও প্রয়োগ করে সমস্যার সমাধান করতে পারবে।",
+   "n তম মূল ও মূলদ ভগ্নাংশ সূচক ব্যাখ্যা করতে পারবে এবং n তম মূলকে সূচক আকারে প্রকাশ করতে পারবে।",
+   "লগারিদম ব্যাখ্যা করতে পারবে এবং তার সূত্রাবলি প্রমাণ ও প্রয়োগ করতে পারবে।",
+   "সাধারণ ও স্বাভাবিক লগারিদম এবং সংখ্যার বৈজ্ঞানিক রূপ ব্যাখ্যা করতে পারবে।",
+   "সাধারণ লগারিদমের পূর্ণক ও অংশক এবং ক্যালকুলেটরের সাহায্যে লগারিদম নির্ণয় করতে পারবে।"
+  ],
+  "en": [
+   "Explain rational exponents and use positive integral, zero and negative integral exponents.",
+   "State the laws of indices and apply them to simplify expressions.",
+   "Explain nth roots and rational fractional indices and write a root as a power.",
+   "Explain logarithms and prove and apply their formulae.",
+   "Explain common and natural logarithms and the scientific form of a number.",
+   "Find the characteristic and mantissa of a common logarithm, including with a calculator."
+  ]
  },
  "prerequisites": {
-  "bn": ["গুণ ও ভাগের মৌলিক নিয়ম এবং পূর্ণসংখ্যার ঘাত।", "মৌলিক উৎপাদকে বিশ্লেষণ (যেমন 32 = 2⁵)।", "মূলদ ও অমূলদ সংখ্যার ধারণা।", "বীজগাণিতিক রাশির ধারণা (অধ্যায় ৩)।"],
-  "en": ["Basic multiplication and division rules and integer powers.", "Prime factorisation (e.g. 32 = 2⁵).", "Rational and irrational numbers.", "Algebraic expressions (Chapter 3)."]
+  "bn": [
+   "পূর্ণসংখ্যার ঘাত, গুণ ও ভাগ এবং মৌলিক উৎপাদকে বিশ্লেষণ।",
+   "বর্গমূল ও ঘনমূলের ধারণা এবং মূলদ-অমূলদ সংখ্যা।",
+   "বীজগাণিতিক রাশির গুণ, ভাগ ও সূচকের মৌলিক ব্যবহার।"
+  ],
+  "en": [
+   "Integral powers, multiplication and division, and prime factorisation.",
+   "Square and cube roots, rational and irrational numbers.",
+   "Multiplication and division of algebraic expressions."
+  ]
  },
  "concepts": [
-  {"id": "CH04-CON001", "kind": "definition", "page": 76,
-   "title": {"bn": "সূচক ও ভিত্তি", "en": "Index (Exponent) and Base"},
-   "body": {"bn": "a যেকোনো বাস্তব সংখ্যা এবং n যেকোনো ধনাত্মক পূর্ণসংখ্যা হলে, n সংখ্যক a এর ক্রমিক গুণ হল aⁿ। অর্থাৎ a × a × a × … × a (n সংখ্যক বার) = aⁿ। এখানে n হলো সূচক বা ঘাত এবং a হলে ভিত্তি। সূচক ও ভিত্তি সংবলিত রাশিকে সূচকীয় রাশি বলা হয়। বিপরীতক্রমে aⁿ = a × a × … × a (n সংখ্যক বার)।",
-            "en": "For any real number a and any positive integer n, the product of n copies of a is aⁿ: a × a × … × a (n times) = aⁿ. Here n is the index or exponent and a is the base. An expression containing a base and an index is an exponential expression."}},
-  {"id": "CH04-CON002", "kind": "formula", "page": 76,
-   "title": {"bn": "সূত্র ১ ও ২: গুণ ও ভাগ", "en": "Formulas 1 and 2: Multiplication and Division"},
-   "body": {"bn": "সূত্র ১ (গুণ): aᵐ × aⁿ = aᵐ⁺ⁿ। সূত্র ২ (ভাগ): aᵐ ÷ aⁿ = aᵐ⁻ⁿ যখন m ≥ n; এবং aᵐ ÷ aⁿ = 1/aⁿ⁻ᵐ যখন n > m। একই ভিত্তির সূচকগুলো গুণ করলে সূচক যোগ হয়, ভাগ করলে সূচক বিয়োগ হয়।",
-            "en": "Formula 1 (multiplication): aᵐ × aⁿ = aᵐ⁺ⁿ. Formula 2 (division): aᵐ ÷ aⁿ = aᵐ⁻ⁿ when m ≥ n, and aᵐ ÷ aⁿ = 1/aⁿ⁻ᵐ when n > m. With the same base, exponents add for products and subtract for quotients."}},
-  {"id": "CH04-CON003", "kind": "formula", "page": 77,
-   "title": {"bn": "সূত্র ৩ ও ৪: গুণফল ও ভাগফলের ঘাত", "en": "Formulas 3 and 4: Power of a Product and a Quotient"},
-   "body": {"bn": "সূত্র ৩ (গুণফলের ঘাত): (ab)ⁿ = aⁿ × bⁿ। সূত্র ৪ (ভাগফলের ঘাত): (a/b)ⁿ = aⁿ/bⁿ, যেখানে b ≠ 0। যেমন (5 × 2)³ = 5³ × 2³।",
-            "en": "Formula 3 (power of a product): (ab)ⁿ = aⁿ × bⁿ. Formula 4 (power of a quotient): (a/b)ⁿ = aⁿ/bⁿ with b ≠ 0. For example (5 × 2)³ = 5³ × 2³."}},
-  {"id": "CH04-CON004", "kind": "formula", "page": 77,
-   "title": {"bn": "সূত্র ৫: ঘাতের ঘাত", "en": "Formula 5: Power of a Power"},
-   "body": {"bn": "সূত্র ৫ (ঘাতের ঘাত): (aᵐ)ⁿ = aᵐⁿ। কারণ (aᵐ)ⁿ মানে n সংখ্যক aᵐ এর গুণ, যেখানে সূচকগুলো যোগ হয়ে m + m + … + m = mn হয়।",
-            "en": "Formula 5 (power of a power): (aᵐ)ⁿ = aᵐⁿ, because (aᵐ)ⁿ means n copies of aᵐ multiplied, adding the indices m + m + … + m = mn."}},
-  {"id": "CH04-CON005", "kind": "definition", "page": 77,
-   "title": {"bn": "শূন্য ও ঋণাত্মক সূচক", "en": "Zero and Negative Indices"},
-   "body": {"bn": "সংজ্ঞা ১ (শূন্য সূচক): a⁰ = 1, যেখানে a ≠ 0। সংজ্ঞা ২ (ঋণাত্মক সূচক): a⁻ⁿ = 1/aⁿ, যেখানে a ≠ 0 এবং n ∈ N। এই দুই সংজ্ঞার ফলে সূচকের বিধি m ও n এর সকল পূর্ণসাংখ্যিক মানের জন্য বলবৎ থাকে।",
-            "en": "Definition 1 (zero index): a⁰ = 1 for a ≠ 0. Definition 2 (negative index): a⁻ⁿ = 1/aⁿ for a ≠ 0 and n ∈ N. With these two definitions the laws of indices hold for all integer values of m and n."}},
-  {"id": "CH04-CON006", "kind": "definition", "page": 82,
-   "title": {"bn": "লগারিদমের সংজ্ঞা", "en": "Definition of Logarithm"},
-   "body": {"bn": "aˣ = N, (a > 0, a ≠ 1) হলে, x = log_a N কে N এর a ভিত্তিক লগ বলা হয়। সাধারণ লগারিদমকে সংক্ষেপে লগ (Log) লেখা হয়। যেমন 2³ = 8 এই গাণিতিক উক্তিটিকে লগের মাধ্যমে লেখা হয় log₂8 = 3। আবার 2⁻³ = 1/8 কে লেখা যায় log₂(1/8) = −3।",
-            "en": "If aˣ = N with a > 0 and a ≠ 1, then x = log_a N is called the logarithm of N to base a. For example 2³ = 8 is written log₂8 = 3, and 2⁻³ = 1/8 is written log₂(1/8) = −3."}},
-  {"id": "CH04-CON007", "kind": "note", "page": 82,
-   "title": {"bn": "লগের প্রযোজ্যতার শর্ত", "en": "Where a Logarithm Is Defined"},
-   "body": {"bn": "দ্রষ্টব্য: x ধনাত্মক বা ঋণাত্মক যাই হোক না কেন, a > 0 হলে aˣ সর্বদা ধনাত্মক। তাই শুধু ধনাত্মক সংখ্যারই লগের মান আছে; শূন্য বা ঋণাত্মক সংখ্যার লগের বাস্তব মান নেই।",
-            "en": "Remark: whether x is positive or negative, aˣ is always positive when a > 0. So only positive numbers have a real logarithm; zero and negative numbers do not."}},
-  {"id": "CH04-CON008", "kind": "formula", "page": 82,
-   "title": {"bn": "সূত্র ৬: শূন্য ও একের লগ", "en": "Formula 6: Logarithm of 1 and of the Base"},
-   "body": {"bn": "সূত্র ৬: (ক) log_a1 = 0, কারণ a⁰ = 1। (খ) log_a a = 1, কারণ a¹ = a। এখানে a > 0, a ≠ 1।",
-            "en": "Formula 6: (a) log_a1 = 0 because a⁰ = 1. (b) log_a a = 1 because a¹ = a. Here a > 0, a ≠ 1."}},
-  {"id": "CH04-CON009", "kind": "formula", "page": 83,
-   "title": {"bn": "সূত্র ৭: গুণফলের লগ", "en": "Formula 7: Logarithm of a Product"},
-   "body": {"bn": "সূত্র ৭: log_a(MN) = log_aM + log_aN। প্রমাণ: ধরি log_aM = x, log_aN = y; তবে M = aˣ, N = aʸ। এখন MN = aˣ · aʸ = aˣ⁺ʸ, তাই log_a(MN) = x + y = log_aM + log_aN। দ্রষ্টব্য: log_a(MNP…) = log_aM + log_aN + log_aP + … এবং log_a(M ± N) ≠ log_aM ± log_aN।",
-            "en": "Formula 7: log_a(MN) = log_aM + log_aN. Proof: let log_aM = x and log_aN = y, so M = aˣ and N = aʸ. Then MN = aˣ · aʸ = aˣ⁺ʸ, so log_a(MN) = x + y = log_aM + log_aN. Remark: log_a(MNP…) = log_aM + log_aN + log_aP + …, and log_a(M ± N) ≠ log_aM ± log_aN."}},
-  {"id": "CH04-CON010", "kind": "formula", "page": 83,
-   "title": {"bn": "সূত্র ৮: ভাগফলের লগ", "en": "Formula 8: Logarithm of a Quotient"},
-   "body": {"bn": "সূত্র ৮: log_a(M/N) = log_aM − log_aN। প্রমাণ: M/N = aˣ/aʸ = aˣ⁻ʸ, তাই log_a(M/N) = x − y = log_aM − log_aN।",
-            "en": "Formula 8: log_a(M/N) = log_aM − log_aN. Proof: M/N = aˣ/aʸ = aˣ⁻ʸ, so log_a(M/N) = x − y = log_aM − log_aN."}},
-  {"id": "CH04-CON011", "kind": "formula", "page": 83,
-   "title": {"bn": "সূত্র ৯: ঘাতের লগ", "en": "Formula 9: Logarithm of a Power"},
-   "body": {"bn": "সূত্র ৯: log_aMʳ = r log_aM। প্রমাণ: log_aM = x হলে M = aˣ; এখন (M)ʳ = (aˣ)ʳ = aʳˣ, তাই log_aMʳ = rx = r log_aM। দ্রষ্টব্য: (log_aM)ʳ এবং r log_aM সমান নাও হতে পারে; যেমন (log₂4)⁵ = 2⁵ = 32 কিন্তু 5 log₂4 = 5 × 2 = 10।",
-            "en": "Formula 9: log_aMʳ = r log_aM. Proof: if log_aM = x then M = aˣ; now (M)ʳ = (aˣ)ʳ = aʳˣ, so log_aMʳ = rx = r log_aM. Remark: (log_aM)ʳ and r log_aM need not be equal; e.g. (log₂4)⁵ = 2⁵ = 32 but 5 log₂4 = 5 × 2 = 10."}},
-  {"id": "CH04-CON012", "kind": "formula", "page": 83,
-   "title": {"bn": "সূত্র ১০: ভিত্তি পরিবর্তন", "en": "Formula 10: Change of Base"},
-   "body": {"bn": "সূত্র ১০: log_aM = log_bM × log_a b। ভিত্তি পরিবর্তনের সূত্রটি ভিন্ন ভিত্তিতে দেওয়া লগকে অন্য ভিত্তিতে প্রকাশ করতে দেয়, যা মান নির্ণয়ে অপরিহার্য।",
-            "en": "Formula 10: log_aM = log_bM × log_a b. Changing base lets a logarithm given in one base be written in another, which is essential for evaluating it."}},
-  {"id": "CH04-CON013", "kind": "rule", "page": 80,
-   "title": {"bn": "লক্ষণীয়: সূচক তুলনা", "en": "Key Rule: Comparing Indices"},
-   "body": {"bn": "লক্ষণীয়: (ক) a > 0, a ≠ 1 শর্তে aˣ = aʸ হলে x = y। (খ) a > 0, b > 0, x ≠ 0 শর্তে aˣ = bˣ হলে a = b। এই নিয়মই সূচকীয় সমীকরণ সমাধানের ভিত্তি — দুই পক্ষকে একই ভিত্তির ঘাতে প্রকাশ করতে হয়।",
-            "en": "Key rule: (a) with a > 0, a ≠ 1, aˣ = aʸ implies x = y. (b) with a > 0, b > 0, x ≠ 0, aˣ = bˣ implies a = b. This is the basis of solving exponential equations — express both sides as powers of the same base."}}
+  {
+   "id": "CH04-CON001",
+   "kind": "note",
+   "page": 75,
+   "topic": "CH04-T01",
+   "title": {
+    "bn": "সূচক ও লগারিদম কেন দরকার",
+    "en": "Why exponents and logarithms matter"
+   },
+   "body": {
+    "bn": "অনেক বড় বা অনেক ছোট সংখ্যা বা রাশিকে সূচকের সাহায্যে লিখে অতি সহজে প্রকাশ করা যায়, ফলে হিসাব ও গাণিতিক সমস্যার সমাধান সহজতর হয়। তাছাড়া সূচকের মাধ্যমে সংখ্যার বৈজ্ঞানিক বা আদর্শ রূপ প্রকাশ করা হয়, তাই প্রত্যেক শিক্ষার্থীর সূচকের ধারণা ও প্রয়োগ সম্পর্কে ধারণা থাকা আবশ্যক। সূচক থেকেই লগারিদমের সৃষ্টি; লগারিদমের সাহায্যে সংখ্যার বা রাশির গুণ, ভাগ ও সূচক সংক্রান্ত গণনার কাজ অনেক সহজ হয়ে যায়। ক্যালকুলেটর ও কম্পিউটারের ব্যবহার প্রচলনের পূর্ব পর্যন্ত বৈজ্ঞানিক হিসাব ও গণনায় লগারিদমই একমাত্র উপায় ছিল।",
+    "en": "Very large or very small numbers are written compactly with exponents, which makes arithmetic and problem solving easier, and the scientific form of a number is an exponent expression. The logarithm grew out of the exponent: it turns multiplication, division and powers into addition, subtraction and multiplication. Until calculators and computers were widespread, logarithms were the only practical way to do scientific computation."
+   }
+  },
+  {
+   "id": "CH04-CON002",
+   "kind": "definition",
+   "page": 76,
+   "topic": "CH04-T01",
+   "title": {
+    "bn": "সূচক ও ভিত্তি",
+    "en": "Index and base"
+   },
+   "body": {
+    "bn": "কোনো রাশিতে যে সংখ্যা বা চিহ্নটি বার বার গুণ আকারে থাকে তাকে ভিত্তি (Base) এবং কতবার গুণ করা হবে তা যে সংখ্যা দিয়ে বোঝানো হয় তাকে সূচক (Index বা Exponent) বলে। যেমন 3 × 3 × 3 × 3 = 3⁴; এখানে 3 হলো ভিত্তি এবং 4 হলো সূচক, আর 3⁴ কে 3-এর চতুর্থ ঘাত বলা হয়। সাধারণভাবে aⁿ = a × a × a × … × a (n সংখ্যক a), যেখানে a ভিত্তি ও n সূচক।",
+    "en": "The quantity that is multiplied repeatedly is the base, and the number of times it is taken is the index or exponent. For example 3 × 3 × 3 × 3 = 3⁴, where 3 is the base, 4 the index, and 3⁴ reads as the fourth power of 3. In general aⁿ = a × a × … × a with n factors."
+   }
+  },
+  {
+   "id": "CH04-CON003",
+   "kind": "rule",
+   "page": 76,
+   "topic": "CH04-T01",
+   "title": {
+    "bn": "সূত্র ১ ও ২: গুণ ও ভাগের নিয়ম",
+    "en": "Formulae 1 and 2: multiplication and division"
+   },
+   "body": {
+    "bn": "একই ভিত্তির ঘাতগুলো গুণ করলে সূচকগুলো যোগ হয় এবং ভাগ করলে সূচকগুলো বিয়োগ হয়: aᵐ × aⁿ = aᵐ⁺ⁿ এবং aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0)। যেমন 5² × 5³ = 5⁵ এবং 5⁵ ÷ 5² = 5³। মনে রাখতে হবে, নিয়মটি কেবল একই ভিত্তির ক্ষেত্রে প্রযোজ্য; ভিন্ন ভিত্তির ঘাত সরাসরি যোগ বা বিয়োগ করা যায় না।",
+    "en": "For the same base, multiplying adds the indices and dividing subtracts them: aᵐ × aⁿ = aᵐ⁺ⁿ and aᵐ ÷ aⁿ = aᵐ⁻ⁿ (a ≠ 0), for example 5² × 5³ = 5⁵ and 5⁵ ÷ 5² = 5³. The rule applies only to equal bases."
+   }
+  },
+  {
+   "id": "CH04-CON004",
+   "kind": "rule",
+   "page": 77,
+   "topic": "CH04-T01",
+   "title": {
+    "bn": "সূত্র ৩, ৪ ও ৫: গুণফল, ভাগফল ও ঘাতের ঘাত",
+    "en": "Formulae 3, 4 and 5: product, quotient and power of a power"
+   },
+   "body": {
+    "bn": "গুণফলের ঘাত প্রত্যেক উৎপাদকের ঘাতের গুণফলের সমান: (ab)ⁿ = aⁿbⁿ। ভাগফলের ঘাত লব ও হরের ঘাতের ভাগফলের সমান: (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ (b ≠ 0)। ঘাতের উপর আবার ঘাত থাকলে সূচকগুলো গুণ হয়: (aᵐ)ⁿ = aᵐⁿ। যেমন (2 × 3)² = 2² × 3² = 36, (2 ⁄ 3)³ = 2³ ⁄ 3³ এবং (5²)³ = 5⁶।",
+    "en": "The power of a product is the product of the powers, (ab)ⁿ = aⁿbⁿ; the power of a quotient is the quotient of the powers, (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ (b ≠ 0); and a power of a power multiplies the indices, (aᵐ)ⁿ = aᵐⁿ. For example (2 × 3)² = 36, (2 ⁄ 3)³ = 2³ ⁄ 3³ and (5²)³ = 5⁶."
+   }
+  },
+  {
+   "id": "CH04-CON005",
+   "kind": "derivation",
+   "page": 78,
+   "topic": "CH04-T01",
+   "title": {
+    "bn": "শূন্য ও ঋণাত্মক সূচক কীভাবে আসে",
+    "en": "Where the zero and negative indices come from"
+   },
+   "body": {
+    "bn": "লক্ষ করি, aⁿ ÷ aⁿ = aⁿ⁻ⁿ = a⁰। কিন্তু aⁿ ⁄ aⁿ = (a × a × … × a) ⁄ (a × a × … × a) = 1, যেখানে n সংখ্যক a। ∴ a⁰ = 1 (a ≠ 0)। আবার 1 ⁄ aⁿ = a⁰ ⁄ aⁿ = a⁰⁻ⁿ = a⁻ⁿ, ∴ a⁻ⁿ = 1 ⁄ aⁿ (a ≠ 0)। অর্থাৎ শূন্য ঘাতের মান 1 এবং ঋণাত্মক ঘাত মানে ভিত্তির ধনাত্মক ঘাতের বিপরীত রাশি।",
+    "en": "Since aⁿ ÷ aⁿ = aⁿ⁻ⁿ = a⁰, while aⁿ ⁄ aⁿ is a product divided by itself and equals 1, we get a⁰ = 1 for a ≠ 0. Likewise 1 ⁄ aⁿ = a⁰ ⁄ aⁿ = a⁻ⁿ, so a⁻ⁿ = 1 ⁄ aⁿ. A zero index gives 1 and a negative index inverts the power."
+   }
+  },
+  {
+   "id": "CH04-CON006",
+   "kind": "derivation",
+   "page": 79,
+   "topic": "CH04-T02",
+   "title": {
+    "bn": "n তম মূল ও ভগ্নাংশ সূচক",
+    "en": "nth roots and fractional indices"
+   },
+   "body": {
+    "bn": "লক্ষ করি, 5^(½) × 5^(½) = 5^(½ + ½) = 5¹ = 5, ∴ (5^(½))² = 5। 5-এর বর্গ (দ্বিতীয় ঘাত) 5 এবং 5-এর বর্গমূল (দ্বিতীয় মূল) 5^(½); 5^(½) কে বর্গমূলের চিহ্ন √-এর মাধ্যমে √5 আকারে লেখা হয়। অনুরূপে 5^(⅓) × 5^(⅓) × 5^(⅓) = 5¹, ∴ 5^(⅓) = ∛5। সাধারণভাবে a^(1 ⁄ n) × a^(1 ⁄ n) × … × a^(1 ⁄ n) [n সংখ্যক] = a^(n × 1 ⁄ n) = a, ∴ (a^(1 ⁄ n))ⁿ = a; অর্থাৎ a^(1 ⁄ n) হলো a-এর n তম মূল, যা ⁿ√a আকারে লেখা হয়।",
+    "en": "Because 5^(½) × 5^(½) = 5, the half power is the square root: 5^(½) = √5, and similarly 5^(⅓) = ∛5. In general n factors of a^(1 ⁄ n) multiply to a, so (a^(1 ⁄ n))ⁿ = a and a^(1 ⁄ n) is the nth root of a, written ⁿ√a."
+   }
+  },
+  {
+   "id": "CH04-CON007",
+   "kind": "rule",
+   "page": 80,
+   "topic": "CH04-T02",
+   "title": {
+    "bn": "সূচক তুলনার নিয়ম",
+    "en": "Comparing indices"
+   },
+   "body": {
+    "bn": "একই ভিত্তিবিশিষ্ট দুইটি ঘাত পরস্পর সমান হলে সূচকগুলোও সমান হয়: aˣ = aʸ হলে x = y, যেখানে a > 0 এবং a ≠ 1। এই নিয়মই সূচকীয় সমীকরণ সমাধানের মূল ভিত্তি — দুই পক্ষকে একই ভিত্তির ঘাতে প্রকাশ করে সূচক সমান ধরা হয়। যেমন 4ˣ = 8 লিখলে 2²ˣ = 2³, ∴ 2x = 3, ∴ x = 3 ⁄ 2। ভিত্তি এক করা সম্ভব না হলে লগারিদম ব্যবহার করতে হয়।",
+    "en": "If two powers of the same base are equal then the indices are equal: aˣ = aʸ gives x = y when a > 0 and a ≠ 1. This is the basis for solving exponential equations by writing both sides as powers of one base, for example 4ˣ = 8 becomes 2²ˣ = 2³ and x = 3 ⁄ 2. When a common base is impossible, logarithms are used."
+   }
+  },
+  {
+   "id": "CH04-CON008",
+   "kind": "definition",
+   "page": 82,
+   "topic": "CH04-T03",
+   "title": {
+    "bn": "লগারিদমের সংজ্ঞা",
+    "en": "Definition of logarithm"
+   },
+   "body": {
+    "bn": "a > 0, a ≠ 1 এবং N > 0 হলে, aˣ = N সমীকরণে x-এর যে মান পাওয়া যায়, সেই মানকে a ভিত্তিতে N-এর লগারিদম বলা হয় এবং x = log_a N লেখা হয়। অর্থাৎ aˣ = N হলে x = log_a N। যেমন 2³ = 8, ∴ log₂8 = 3; আবার 10² = 100, ∴ log₁₀100 = 2। লগারিদম আসলে সূচকেরই অপর রূপ — সূচক থেকে লগারিদমে রূপান্তর ও লগারিদম থেকে সূচকে রূপান্তর দুই দিকেই করা যায়।",
+    "en": "For a > 0, a ≠ 1 and N > 0, the value of x in aˣ = N is the logarithm of N to base a, written x = log_a N. So aˣ = N is equivalent to x = log_a N, for example log₂8 = 3 and log₁₀100 = 2. A logarithm is the exponent written the other way round, and the conversion works in both directions."
+   }
+  },
+  {
+   "id": "CH04-CON009",
+   "kind": "rule",
+   "page": 82,
+   "topic": "CH04-T03",
+   "title": {
+    "bn": "লগারিদম কোথায় সংজ্ঞায়িত",
+    "en": "Where a logarithm is defined"
+   },
+   "body": {
+    "bn": "লগারিদম সংজ্ঞায়িত হওয়ার জন্য তিনটি শর্ত লাগে: ভিত্তি a > 0 হতে হবে, a ≠ 1 হতে হবে এবং সংখ্যা N > 0 হতে হবে। কারণ a = 1 হলে 1ˣ = N-এ x-এর কোনো অনন্য মান পাওয়া যায় না, আর N ≤ 0 হলে ধনাত্মক ভিত্তির কোনো ঘাতই সেই মান দেয় না। তাই log_a 0 বা ঋণাত্মক সংখ্যার লগারিদম সংজ্ঞায়িত নয়, এবং ভিত্তি 1 বা ঋণাত্মক হতে পারে না।",
+    "en": "A logarithm is defined only when the base a > 0, a ≠ 1 and the number N > 0. With a = 1 the equation 1ˣ = N has no unique exponent, and no power of a positive base gives zero or a negative number, so the logarithm of 0 or of a negative number does not exist and the base cannot be 1 or negative."
+   }
+  },
+  {
+   "id": "CH04-CON010",
+   "kind": "formula",
+   "page": 82,
+   "topic": "CH04-T03",
+   "title": {
+    "bn": "সূত্র ৬: ১ ও ভিত্তির লগারিদম",
+    "en": "Formula 6: logarithm of 1 and of the base"
+   },
+   "body": {
+    "bn": "যেকোনো অনুমোদিত ভিত্তির ক্ষেত্রে log_a 1 = 0 এবং log_a a = 1। কারণ a⁰ = 1 এবং a¹ = a। এই দুইটি ফল প্রায় প্রতিটি লগারিদমের গণনায় ব্যবহৃত হয়; যেমন log₃1 = 0, log₅5 = 1, এবং সরলীকরণের সময় log_a a = 1 ধরে পদ বাদ দেওয়া হয়।",
+    "en": "For any admissible base, log_a 1 = 0 and log_a a = 1, because a⁰ = 1 and a¹ = a. These two results are used in almost every logarithmic calculation, for example log₃1 = 0 and log₅5 = 1."
+   }
+  },
+  {
+   "id": "CH04-CON011",
+   "kind": "formula",
+   "page": 83,
+   "topic": "CH04-T03",
+   "title": {
+    "bn": "সূত্র ৭, ৮ ও ৯: গুণফল, ভাগফল ও ঘাতের লগারিদম",
+    "en": "Formulae 7, 8 and 9: product, quotient and power"
+   },
+   "body": {
+    "bn": "গুণফলের লগারিদম = লগারিদমগুলোর যোগফল: log_a(MN) = log_a M + log_a N। ভাগফলের লগারিদম = লগারিদমগুলোর বিয়োগফল: log_a(M ⁄ N) = log_a M − log_a N। ঘাতের লগারিদম = সূচক × লগারিদম: log_a M^r = r log_a M। এই তিনটি সূত্রই লগারিদমের সংজ্ঞা ও সূচকের নিয়ম থেকে প্রমাণিত হয়, এবং এদের সাহায্যেই গুণ-ভাগ-ঘাতের গণনা যোগ-বিয়োগ-গুণে রূপান্তরিত হয়।",
+    "en": "The logarithm of a product is the sum, log_a(MN) = log_a M + log_a N; of a quotient the difference, log_a(M ⁄ N) = log_a M − log_a N; and of a power the multiple, log_a M^r = r log_a M. All three follow from the definition and the laws of indices, and they turn multiplication, division and powers into addition, subtraction and multiplication."
+   }
+  },
+  {
+   "id": "CH04-CON012",
+   "kind": "formula",
+   "page": 83,
+   "topic": "CH04-T03",
+   "title": {
+    "bn": "সূত্র ১০: ভিত্তি পরিবর্তন ও তার অনুসিদ্ধান্ত",
+    "en": "Formula 10: change of base and its corollary"
+   },
+   "body": {
+    "bn": "এক ভিত্তির লগারিদমকে অন্য ভিত্তিতে প্রকাশ করা যায়: log_a M = log_b M × log_a b। এর অনুসিদ্ধান্ত হিসেবে পাওয়া যায় log_b a = 1 ⁄ log_a b, অর্থাৎ log_a b × log_b a = 1। প্রমাণ: log_a M = log_b M × log_a b সূত্রে M = a বসিয়ে log_a a = log_b a × log_a b, ∴ 1 = log_b a × log_a b। এই সূত্র দিয়েই ক্যালকুলেটরের সাধারণ লগারিদম থেকে অন্য ভিত্তির লগারিদম বের করা হয়।",
+    "en": "A logarithm in one base can be expressed in another: log_a M = log_b M × log_a b, and putting M = a gives the corollary log_b a = 1 ⁄ log_a b, that is log_a b × log_b a = 1. This is how a logarithm in any base is computed from the common logarithms of a calculator."
+   }
+  },
+  {
+   "id": "CH04-CON013",
+   "kind": "definition",
+   "page": 87,
+   "topic": "CH04-T04",
+   "title": {
+    "bn": "সংখ্যার বৈজ্ঞানিক বা আদর্শ রূপ",
+    "en": "Scientific or standard form of a number"
+   },
+   "body": {
+    "bn": "সূচকের সাহায্যে অনেক বড় বা অনেক ছোট সংখ্যাকে a × 10ⁿ আকারে প্রকাশ করা হয়, যেখানে 1 ≤ a < 10 এবং n ∈ Z; কোনো সংখ্যাকে এভাবে বলা হলে সেটি সংখ্যাটির বৈজ্ঞানিক বা আদর্শ রূপ। যেমন আলোর গতি 300000 কিমি/সে. = 3 × 10⁵ কিমি/সে., এবং হাইড্রোজেন পরমাণুর ব্যাসার্ধ 0.0000000037 সে.মি. = 3.7 × 10⁻⁹ সে.মি.। লক্ষ করো, a এক অঙ্কবিশিষ্টও হতে পারে, কিন্তু 1-এর কম বা 10-এর সমান বা বেশি নয়।",
+    "en": "Very large or very small numbers are written as a × 10ⁿ with 1 ≤ a < 10 and n an integer, and that is the scientific or standard form. For example the speed of light 300000 km/s = 3 × 10⁵ km/s and the radius of a hydrogen atom 0.0000000037 cm = 3.7 × 10⁻⁹ cm. The factor a may be a single digit but is never below 1 or at least 10."
+   }
+  },
+  {
+   "id": "CH04-CON014",
+   "kind": "classification",
+   "page": 87,
+   "topic": "CH04-T04",
+   "title": {
+    "bn": "স্বাভাবিক ও সাধারণ লগারিদম",
+    "en": "Natural and common logarithms"
+   },
+   "body": {
+    "bn": "লগারিদম পদ্ধতি দুই ধরনের। ক) স্বাভাবিক লগারিদম: স্কটল্যান্ডের গণিতবিদ জন নেপিয়ার (John Napier: 1550-1617) 1614 সালে e কে ভিত্তি ধরে প্রথম লগারিদম সম্পর্কিত বই প্রকাশ করেন; e একটি অমূলদ সংখ্যা, e = 2.71828…; তাই e ভিত্তিক লগারিদমকে নেপিয়রিয়ান লগারিদম বা স্বাভাবিক লগারিদম বলে এবং log_e x কে ln x আকারেও লেখা হয়। খ) সাধারণ লগারিদম: ইংল্যান্ডের গণিতবিদ হেনরি ব্রিগস (Henry Briggs: 1561-1630) 1628 সালে 10 কে ভিত্তি ধরে লগারিদমের টেবিল তৈরি করেন; তাই 10 ভিত্তিক লগারিদমকে ব্রিগস লগারিদম, সাধারণ লগারিদম বা ব্যবহারিক লগারিদম বলে এবং log₁₀x আকারে লেখা হয়।",
+    "en": "There are two systems. In the natural logarithm John Napier (1550-1617) published the first book on logarithms in 1614 using the irrational base e = 2.71828…, so base-e logarithms are Napiers or natural logarithms, written ln x. In the common logarithm Henry Briggs (1561-1630) built the tables in 1628 on base 10, so base-10 logarithms are Briggs or common logarithms, written log₁₀x."
+   }
+  },
+  {
+   "id": "CH04-CON015",
+   "kind": "rule",
+   "page": 88,
+   "topic": "CH04-T04",
+   "title": {
+    "bn": "সাধারণ লগারিদমের পূর্ণক",
+    "en": "The characteristic of a common logarithm"
+   },
+   "body": {
+    "bn": "সংখ্যা N কে বৈজ্ঞানিক আকারে N = a × 10ⁿ (N > 0, 1 ≤ a < 10) লিখে উভয়পক্ষে 10 ভিত্তিতে লগ নিলে log₁₀N = log₁₀a + n log₁₀10 = n + log₁₀a, ∴ log N = n + log a; এখানে n-কে বলা হয় log N-এর পূর্ণক। নিয়ম: পূর্ণ অংশে m অঙ্ক থাকলে পূর্ণক = m − 1 (যেমন 6237 = 6.237 × 10³, পূর্ণক 4 − 1 = 3); আর দশমিক বিন্দু ও তার পরবর্তী ১ম সার্থক অঙ্কের মাঝে k সংখ্যক শূন্য থাকলে পূর্ণক = −(k + 1) (যেমন 0.6237-এ k = 0, পূর্ণক −1, যা 1̄ লেখা হয়)।",
+    "en": "Writing N = a × 10ⁿ and taking logarithms gives log N = n + log a, and n is the characteristic. If the integral part has m digits the characteristic is m − 1 (6237 = 6.237 × 10³ gives 4 − 1 = 3); if there are k zeros between the decimal point and the first significant digit the characteristic is −(k + 1) (0.6237 gives −1, written 1̄)."
+   }
+  },
+  {
+   "id": "CH04-CON016",
+   "kind": "note",
+   "page": 90,
+   "topic": "CH04-T04",
+   "title": {
+    "bn": "অংশক ও ক্যালকুলেটর",
+    "en": "The mantissa and the calculator"
+   },
+   "body": {
+    "bn": "কোনো সংখ্যার সাধারণ লগের অংশক 1 অপেক্ষা ছোট একটি অঋণাত্মক সংখ্যা; এটি মূলত অমূলদ সংখ্যা, তাই নির্দিষ্ট দশমিক স্থান পর্যন্ত মান বের করা হয় এবং লগ তালিকা বা ক্যালকুলেটর থেকে পাওয়া যায়। যেমন log 2717 = 3.43409, ∴ পূর্ণক 3 ও অংশক .43409; log 0.00836 = −2.07779 = −3 + 0.92221, ∴ পূর্ণক −3 (লেখা হয় 3̄) ও অংশক .92221 — অংশক সর্বদা অঋণাত্মক, তাই ঋণাত্মক পূর্ণকেই ‘−’ চিহ্নটি সংখ্যার উপরে দেখানো হয়।",
+    "en": "The mantissa of a common logarithm is a non-negative number below 1; it is irrational, so it is found to a fixed number of places from a table or calculator. For example log 2717 = 3.43409 gives characteristic 3 and mantissa .43409, while log 0.00836 = −2.07779 = −3 + 0.92221 gives characteristic 3̄ and mantissa .92221. The mantissa is never negative, so the minus sign is shown over the characteristic."
+   }
+  }
  ],
+ "theorems": [],
  "formulas": [
-  {"id": "CH04-F001", "page": 76, "label": {"bn": "সূচকের সূত্র", "en": "Laws of indices"},
-   "expr": "aᵐ × aⁿ = aᵐ⁺ⁿ ;  aᵐ ÷ aⁿ = aᵐ⁻ⁿ ;  (ab)ⁿ = aⁿbⁿ ;  (a/b)ⁿ = aⁿ/bⁿ ;  (aᵐ)ⁿ = aᵐⁿ",
-   "note": {"bn": "ভিত্তি একই থাকলে গুণে সূচক যোগ, ভাগে সূচক বিয়োগ।", "en": "Same base: add indices for a product, subtract for a quotient."}},
-  {"id": "CH04-F002", "page": 77, "label": {"bn": "শূন্য ও ঋণাত্মক সূচক", "en": "Zero and negative indices"},
-   "expr": "a⁰ = 1 (a ≠ 0) ;  a⁻ⁿ = 1/aⁿ (a ≠ 0)",
-   "note": {"bn": "এই দুই সংজ্ঞা ছাড়া নিচের সূত্র ভগ্নাংশের ক্ষেত্রে কাজ করে না।", "en": "Without these definitions the index laws break down for quotients."}},
-  {"id": "CH04-F003", "page": 83, "label": {"bn": "লগারিদমের সূত্র", "en": "Laws of logarithms"},
-   "expr": "log_a(MN) = log_aM + log_aN ;  log_a(M/N) = log_aM − log_aN ;  log_aMʳ = r log_aM",
-   "note": {"bn": "লগের ভেতরের গুণ → বাইরে যোগ; ভাগ → বিয়োগ; ঘাত → গুণ।", "en": "Product inside → sum outside; quotient → difference; power → multiplier."}},
-  {"id": "CH04-F004", "page": 83, "label": {"bn": "ভিত্তি পরিবর্তন", "en": "Change of base"},
-   "expr": "log_aM = log_bM × log_a b",
-   "note": {"bn": "সাধারণ লগ (ভিত্তি 10) বা স্বাভাবিক লগ (ভিত্তি e) এ রূপান্তরে ব্যবহৃত।", "en": "Used to convert to common log (base 10) or natural log (base e)."}}
- ],
- "theorems": [
-  {"id": "CH04-TH001", "page": 83, "title": {"bn": "গুণফলের লগের সূত্র", "en": "Logarithm of a Product"},
-   "statement": {"bn": "log_a(MN) = log_aM + log_aN", "en": "log_a(MN) = log_aM + log_aN"},
-   "method": {"bn": "সূচকের সূত্রে ফিরিয়ে এনে প্রমাণ", "en": "Proof by converting back to indices"},
-   "proof_ref": "CH04-CON009"}
+  {
+   "id": "CH04-F001",
+   "page": 76,
+   "label": {
+    "bn": "গুণ ও ভাগ",
+    "en": "Product and quotient"
+   },
+   "expr": "aᵐ × aⁿ = aᵐ⁺ⁿ ;  aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+   "note": {
+    "bn": "একই ভিত্তি হলে; a ≠ 0।",
+    "en": "Same base; a ≠ 0."
+   }
+  },
+  {
+   "id": "CH04-F002",
+   "page": 77,
+   "label": {
+    "bn": "গুণফল ও ভাগফলের ঘাত",
+    "en": "Power of product and quotient"
+   },
+   "expr": "(ab)ⁿ = aⁿbⁿ ;  (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ",
+   "note": {
+    "bn": "b ≠ 0।",
+    "en": "b ≠ 0."
+   }
+  },
+  {
+   "id": "CH04-F003",
+   "page": 77,
+   "label": {
+    "bn": "ঘাতের ঘাত",
+    "en": "Power of a power"
+   },
+   "expr": "(aᵐ)ⁿ = aᵐⁿ",
+   "note": {
+    "bn": "সূচকগুলো গুণ হয়।",
+    "en": "The indices multiply."
+   }
+  },
+  {
+   "id": "CH04-F004",
+   "page": 78,
+   "label": {
+    "bn": "শূন্য ও ঋণাত্মক সূচক",
+    "en": "Zero and negative index"
+   },
+   "expr": "a⁰ = 1 ;  a⁻ⁿ = 1 ⁄ aⁿ",
+   "note": {
+    "bn": "a ≠ 0।",
+    "en": "a ≠ 0."
+   }
+  },
+  {
+   "id": "CH04-F005",
+   "page": 79,
+   "label": {
+    "bn": "n তম মূল",
+    "en": "nth root"
+   },
+   "expr": "(a^(1 ⁄ n))ⁿ = a ;  ⁿ√a = a^(1 ⁄ n)",
+   "note": {
+    "bn": "n ধনাত্মক পূর্ণসংখ্যা।",
+    "en": "n a positive integer."
+   }
+  },
+  {
+   "id": "CH04-F006",
+   "page": 82,
+   "label": {
+    "bn": "লগারিদমের সংজ্ঞা",
+    "en": "Definition of a logarithm"
+   },
+   "expr": "aˣ = N ⟺ x = log_a N",
+   "note": {
+    "bn": "a > 0, a ≠ 1, N > 0।",
+    "en": "a > 0, a ≠ 1, N > 0."
+   }
+  },
+  {
+   "id": "CH04-F007",
+   "page": 82,
+   "label": {
+    "bn": "১ ও ভিত্তির লগ",
+    "en": "Log of 1 and of the base"
+   },
+   "expr": "log_a 1 = 0 ;  log_a a = 1",
+   "note": {
+    "bn": "সূত্র ৬।",
+    "en": "Formula 6."
+   }
+  },
+  {
+   "id": "CH04-F008",
+   "page": 83,
+   "label": {
+    "bn": "গুণফলের লগ",
+    "en": "Log of a product"
+   },
+   "expr": "log_a(MN) = log_a M + log_a N",
+   "note": {
+    "bn": "সূত্র ৭।",
+    "en": "Formula 7."
+   }
+  },
+  {
+   "id": "CH04-F009",
+   "page": 83,
+   "label": {
+    "bn": "ভাগফলের লগ",
+    "en": "Log of a quotient"
+   },
+   "expr": "log_a(M ⁄ N) = log_a M − log_a N",
+   "note": {
+    "bn": "সূত্র ৮।",
+    "en": "Formula 8."
+   }
+  },
+  {
+   "id": "CH04-F010",
+   "page": 83,
+   "label": {
+    "bn": "ঘাতের লগ",
+    "en": "Log of a power"
+   },
+   "expr": "log_a M^r = r log_a M",
+   "note": {
+    "bn": "সূত্র ৯।",
+    "en": "Formula 9."
+   }
+  },
+  {
+   "id": "CH04-F011",
+   "page": 83,
+   "label": {
+    "bn": "ভিত্তি পরিবর্তন",
+    "en": "Change of base"
+   },
+   "expr": "log_a M = log_b M × log_a b",
+   "note": {
+    "bn": "সূত্র ১০।",
+    "en": "Formula 10."
+   }
+  },
+  {
+   "id": "CH04-F012",
+   "page": 84,
+   "label": {
+    "bn": "অনুসিদ্ধান্ত",
+    "en": "Corollary"
+   },
+   "expr": "log_b a = 1 ⁄ log_a b",
+   "note": {
+    "bn": "log_a b × log_b a = 1।",
+    "en": "log_a b × log_b a = 1."
+   }
+  },
+  {
+   "id": "CH04-F013",
+   "page": 87,
+   "label": {
+    "bn": "বৈজ্ঞানিক রূপ",
+    "en": "Scientific form"
+   },
+   "expr": "N = a × 10ⁿ,  1 ≤ a < 10",
+   "note": {
+    "bn": "n ∈ Z।",
+    "en": "n is an integer."
+   }
+  },
+  {
+   "id": "CH04-F014",
+   "page": 88,
+   "label": {
+    "bn": "পূর্ণক",
+    "en": "Characteristic"
+   },
+   "expr": "log N = n + log a",
+   "note": {
+    "bn": "n = পূর্ণক, log a = অংশক।",
+    "en": "n is the characteristic, log a the mantissa."
+   }
+  }
  ],
  "examples": [
-  {"id": "CH04-EX001", "page": 80, "source": {"bn": "উদাহরণ ৫", "en": "Example 5"},
-   "problem": {"bn": "সমাধান করো: 4ˣ⁺¹ = 32", "en": "Solve: 4ˣ⁺¹ = 32"},
-   "steps": {"bn": ["4ˣ⁺¹ = 32 ⟹ (2²)ˣ⁺¹ = 32 ⟹ 2²ˣ⁺² = 2⁵", "∴ 2x + 2 = 5  [aˣ = aʸ হলে x = y]", "2x = 3 ⟹ x = 3/2"],
-             "en": ["4ˣ⁺¹ = 32 ⟹ (2²)ˣ⁺¹ = 32 ⟹ 2²ˣ⁺² = 2⁵", "∴ 2x + 2 = 5  [aˣ = aʸ implies x = y]", "2x = 3 ⟹ x = 3/2"]},
-   "answer": {"bn": "x = 3/2", "en": "x = 3/2"}},
-  {"id": "CH04-EX002", "page": 82, "source": {"bn": "লগের সংজ্ঞা থেকে", "en": "From the definition of a logarithm"},
-   "problem": {"bn": "log₃81 এবং log₂(1/8) এর মান নির্ণয় করো।", "en": "Find log₃81 and log₂(1/8)."},
-   "steps": {"bn": ["81 = 3⁴, তাই log₃81 = 4", "1/8 = 2⁻³, তাই log₂(1/8) = −3"],
-             "en": ["81 = 3⁴, so log₃81 = 4", "1/8 = 2⁻³, so log₂(1/8) = −3"]},
-   "answer": {"bn": "4 এবং −3", "en": "4 and −3"}}
+  {
+   "id": "CH04-EX001",
+   "page": 78,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 78",
+    "en": "Worked example · page 78"
+   },
+   "problem": {
+    "bn": "মান নির্ণয় করো: ক) 5² ⁄ 5³  খ) (2 ⁄ 3)⁵ × (2 ⁄ 3)⁻⁵।",
+    "en": "Find the value of (a) 5² ⁄ 5³ and (b) (2 ⁄ 3)⁵ × (2 ⁄ 3)⁻⁵."
+   },
+   "steps": {
+    "bn": [
+     "ক) 5² ⁄ 5³ = 5²⁻³ = 5⁻¹ = 1 ⁄ 5¹ = 1 ⁄ 5।",
+     "খ) (2 ⁄ 3)⁵ × (2 ⁄ 3)⁻⁵ = (2 ⁄ 3)⁵⁻⁵ = (2 ⁄ 3)⁰ = 1।"
+    ],
+    "en": [
+     "(a) 5² ⁄ 5³ = 5²⁻³ = 5⁻¹ = 1 ⁄ 5.",
+     "(b) (2 ⁄ 3)⁵ × (2 ⁄ 3)⁻⁵ = (2 ⁄ 3)⁰ = 1."
+    ]
+   },
+   "answer": {
+    "bn": "ক) 1 ⁄ 5  খ) 1",
+    "en": "(a) 1 ⁄ 5 (b) 1"
+   }
+  },
+  {
+   "id": "CH04-EX002",
+   "page": 78,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 78",
+    "en": "Worked example · page 78"
+   },
+   "problem": {
+    "bn": "সরল করো: (3·2ⁿ − 4·2ⁿ⁻²) ⁄ (2ⁿ − 2ⁿ⁻¹)।",
+    "en": "Simplify (3·2ⁿ − 4·2ⁿ⁻²) ⁄ (2ⁿ − 2ⁿ⁻¹)."
+   },
+   "steps": {
+    "bn": [
+     "লব = (3·2ⁿ − 2²·2ⁿ⁻²) ⁄ (2ⁿ − 2ⁿ·2⁻¹) [∵ 4 = 2²]।",
+     "= (3·2ⁿ − 2ⁿ) ⁄ (2ⁿ − 2ⁿ · ½) = (2·2ⁿ) ⁄ (½·2ⁿ) = 2 ⁄ ½ = 4।"
+    ],
+    "en": [
+     "Numerator = 3·2ⁿ − 2²·2ⁿ⁻² = 3·2ⁿ − 2ⁿ = 2·2ⁿ.",
+     "Denominator = 2ⁿ − 2ⁿ · ½ = ½·2ⁿ, so the quotient is 2 ⁄ ½ = 4."
+    ]
+   },
+   "answer": {
+    "bn": "4",
+    "en": "4"
+   }
+  },
+  {
+   "id": "CH04-EX003",
+   "page": 78,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 78",
+    "en": "Worked example · page 78"
+   },
+   "problem": {
+    "bn": "দেখাও যে, (aᵖ)^(q−r) · (a^q)^(r−p) · (a^r)^(p−q) = 1।",
+    "en": "Show that (aᵖ)^(q−r) · (a^q)^(r−p) · (a^r)^(p−q) = 1."
+   },
+   "steps": {
+    "bn": [
+     "বামপক্ষ = a^(p(q−r)) · a^(q(r−p)) · a^(r(p−q)) [∵ (aᵐ)ⁿ = aᵐⁿ]",
+     "= a^(pq − pr + qr − pq + rp − rq) = a⁰ = 1 = ডানপক্ষ।"
+    ],
+    "en": [
+     "LHS = a^(p(q−r)) · a^(q(r−p)) · a^(r(p−q)) using (aᵐ)ⁿ = aᵐⁿ,",
+     "= a^(pq − pr + qr − pq + rp − rq) = a⁰ = 1 = RHS."
+    ]
+   },
+   "answer": {
+    "bn": "প্রমাণিত",
+    "en": "proved"
+   }
+  },
+  {
+   "id": "CH04-EX004",
+   "page": 79,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 79",
+    "en": "Worked example · page 79"
+   },
+   "problem": {
+    "bn": "সরল করো: 12^(−½) × 54^(⅓)।",
+    "en": "Simplify 12^(−½) × 54^(⅓)."
+   },
+   "steps": {
+    "bn": [
+     "12^(−½) × 54^(⅓) = (1 ⁄ 12^(½)) × 54^(⅓)।",
+     "12 = 2² × 3 এবং 54 = 2 × 3³, ∴ রাশি = (1 ⁄ (2 × 3^(½))) × (2^(⅓) × 3)।",
+     "= (3 ⁄ 3^(½)) × (2^(⅓) ⁄ 2) = 3^(½) × 2^(−⅔)।",
+     "∴ মান = 2^(−⅔) × 3^(½)।"
+    ],
+    "en": [
+     "12^(−½) × 54^(⅓) = (1 ⁄ (2² × 3)^(½)) × (2 × 3³)^(⅓)",
+     "= (1 ⁄ (2 × 3^(½))) × (2^(⅓) × 3)",
+     "= 2^(−⅔) × 3^(½)."
+    ]
+   },
+   "answer": {
+    "bn": "2^(−⅔) × 3^(½)",
+    "en": "2^(−⅔) × 3^(½)"
+   }
+  },
+  {
+   "id": "CH04-EX005",
+   "page": 84,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 84",
+    "en": "Worked example · page 84"
+   },
+   "problem": {
+    "bn": "মান নির্ণয় করো: ক) log₁₀100  খ) log₃(1 ⁄ 9)  গ) log_√3 81।",
+    "en": "Find (a) log₁₀100 (b) log₃(1 ⁄ 9) (c) log_√3 81."
+   },
+   "steps": {
+    "bn": [
+     "ক) log₁₀100 = log₁₀10² = 2log₁₀10 = 2 × 1 = 2 [∵ log_a M^r = r log_a M, log_a a = 1]।",
+     "খ) log₃(1 ⁄ 9) = log₃(1 ⁄ 3²) = log₃3⁻² = −2log₃3 = −2।",
+     "গ) log_√3 81 = log_√3 3⁴ = log_√3 ((√3)²)⁴ = log_√3 (√3)⁸ = 8log_√3 √3 = 8।"
+    ],
+    "en": [
+     "(a) log₁₀100 = 2 log₁₀10 = 2 using log_a M^r = r log_a M and log_a a = 1.",
+     "(b) log₃(1 ⁄ 9) = log₃3⁻² = −2.",
+     "(c) log_√3 81 = log_√3 (√3)⁸ = 8."
+    ]
+   },
+   "answer": {
+    "bn": "ক) 2  খ) −2  গ) 8",
+    "en": "(a) 2 (b) −2 (c) 8"
+   }
+  },
+  {
+   "id": "CH04-EX006",
+   "page": 85,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 85",
+    "en": "Worked example · page 85"
+   },
+   "problem": {
+    "bn": "x-এর মান নির্ণয় করো: ক) log₁₀x = −2  খ) log_x 324 = 4।",
+    "en": "Find x when (a) log₁₀x = −2 and (b) log_x 324 = 4."
+   },
+   "steps": {
+    "bn": [
+     "ক) log₁₀x = −2, ∴ x = 10⁻² = 1 ⁄ 10² = 1 ⁄ 100 = 0.01।",
+     "খ) log_x 324 = 4, ∴ x⁴ = 324 = 3⁴ × 2² = 3⁴ × (√2)⁴ = (3√2)⁴।",
+     "∴ x = 3√2 [∵ aˣ = bˣ, x ≠ 0 হলে a = b]।"
+    ],
+    "en": [
+     "(a) log₁₀x = −2 gives x = 10⁻² = 0.01.",
+     "(b) log_x 324 = 4 gives x⁴ = 324 = 3⁴ × (√2)⁴ = (3√2)⁴.",
+     "∴ x = 3√2, since equal powers of a non-zero base have equal bases."
+    ]
+   },
+   "answer": {
+    "bn": "ক) 0.01  খ) 3√2",
+    "en": "(a) 0.01 (b) 3√2"
+   }
+  },
+  {
+   "id": "CH04-EX007",
+   "page": 89,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 89",
+    "en": "Worked example · page 89"
+   },
+   "problem": {
+    "bn": "নিচের সংখ্যাগুলোর লগের পূর্ণক নির্ণয় করো: ক) 5570  খ) 45.70  গ) 0.4305  ঘ) 0.000435।",
+    "en": "Find the characteristic of the logarithm of (a) 5570 (b) 45.70 (c) 0.4305 (d) 0.000435."
+   },
+   "steps": {
+    "bn": [
+     "ক) 5570 = 5.570 × 10³; সংখ্যাটিতে অঙ্ক 4টি, ∴ পূর্ণক = 4 − 1 = 3।",
+     "খ) 45.70 = 4.570 × 10¹; পূর্ণ অংশে 2টি অঙ্ক, ∴ পূর্ণক = 2 − 1 = 1।",
+     "গ) 0.4305 = 4.305 × 10⁻¹; দশমিক বিন্দু ও ১ম সার্থক অঙ্কের মাঝে 0টি শূন্য, ∴ পূর্ণক = −(0 + 1) = −1 = 1̄।",
+     "ঘ) 0.000435 = 4.35 × 10⁻⁴; মাঝে 3টি শূন্য, ∴ পূর্ণক = −(3 + 1) = −4 = 4̄।"
+    ],
+    "en": [
+     "(a) 5570 = 5.570 × 10³ and has 4 digits, so the characteristic is 4 − 1 = 3.",
+     "(b) 45.70 = 4.570 × 10¹ with 2 digits, so the characteristic is 1.",
+     "(c) 0.4305 = 4.305 × 10⁻¹ with no zero after the point, so the characteristic is −1 = 1̄.",
+     "(d) 0.000435 = 4.35 × 10⁻⁴ with three zeros, so the characteristic is −4 = 4̄."
+    ]
+   },
+   "answer": {
+    "bn": "ক) 3  খ) 1  গ) 1̄  ঘ) 4̄",
+    "en": "(a) 3 (b) 1 (c) 1̄ (d) 4̄"
+   }
+  },
+  {
+   "id": "CH04-EX008",
+   "page": 90,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 90",
+    "en": "Worked example · page 90"
+   },
+   "problem": {
+    "bn": "log 2717, log 43.517 এবং log 0.00836 এর পূর্ণক ও অংশক নির্ণয় করো (ক্যালকুলেটরের সাহায্যে)।",
+    "en": "Find the characteristic and mantissa of log 2717, log 43.517 and log 0.00836 with a calculator."
+   },
+   "steps": {
+    "bn": [
+     "ক্যালকুলেটরে log 2717 = 3.43409, ∴ পূর্ণক 3, অংশক .43409।",
+     "log 43.517 = 1.63866, ∴ পূর্ণক 1, অংশক .63866।",
+     "log 0.00836 = −2.07779 = −3 + 0.92221 = 3̄.92221, ∴ পূর্ণক 3̄, অংশক .92221।",
+     "লক্ষণীয়, অংশক কখনো ঋণাত্মক নয়; তাই 3̄.92221 আকারে লেখা হয়।"
+    ],
+    "en": [
+     "log 2717 = 3.43409, so characteristic 3 and mantissa .43409.",
+     "log 43.517 = 1.63866, so characteristic 1 and mantissa .63866.",
+     "log 0.00836 = −2.07779 = 3̄.92221, so characteristic 3̄ and mantissa .92221.",
+     "The mantissa is never negative, which is why the result is written 3̄.92221."
+    ]
+   },
+   "answer": {
+    "bn": "3̄.92221; অংশক সর্বদা অঋণাত্মক",
+    "en": "3̄.92221; the mantissa is never negative"
+   }
+  },
+  {
+   "id": "CH04-EX009",
+   "page": 84,
+   "source": {
+    "bn": "উদাহরণ · পৃষ্ঠা 84",
+    "en": "Worked example · page 84"
+   },
+   "problem": {
+    "bn": "ক) log₅ 5√5 এর মান কত? খ) log_a 400 = 4 হলে ভিত্তি a কত?",
+    "en": "(a) Find log₅ 5√5. (b) If log_a 400 = 4, find the base a."
+   },
+   "steps": {
+    "bn": [
+     "ক) log₅ 5√5 = log₅(5 × 5^(½)) = log₅ 5^(3 ⁄ 2) = (3 ⁄ 2)log₅ 5 = 3 ⁄ 2।",
+     "খ) মনে করি ভিত্তি a; প্রশ্নমতে log_a 400 = 4, ∴ a⁴ = 400।",
+     "400 = (20)² = {(2√5)²}² = (2√5)⁴, ∴ a = 2√5 [∵ aˣ = bˣ, a ≠ 0 হলে a = b]।"
+    ],
+    "en": [
+     "(a) log₅ 5√5 = log₅ 5^(3⁄2) = (3 ⁄ 2) log₅ 5 = 3 ⁄ 2.",
+     "(b) log_a 400 = 4 means a⁴ = 400.",
+     "400 = (2√5)⁴, so a = 2√5, since equal powers of a non-zero base have equal bases."
+    ]
+   },
+   "answer": {
+    "bn": "ক) 3 ⁄ 2  খ) 2√5",
+    "en": "(a) 3 ⁄ 2 (b) 2√5"
+   }
+  }
+ ],
+ "questions": [
+  {
+   "id": "CH04-Q0001",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.১, প্রশ্ন ১৭ (পৃষ্ঠা 81)",
+     "en": "Exercise 8.1, question 17 (page 81)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON007",
+    "CH04-F003"
+   ],
+   "text": {
+    "bn": "সমাধান করো: 4ˣ = 8।",
+    "en": "Solve 4ˣ = 8."
+   },
+   "solution": {
+    "given": {
+     "bn": "4ˣ = 8।",
+     "en": "4ˣ = 8."
+    },
+    "required": {
+     "bn": "x-এর মান",
+     "en": "the value of x"
+    },
+    "concept": {
+     "bn": "উভয় পক্ষকে একই ভিত্তির ঘাতে প্রকাশ করে সূচক সমান ধরা হয়: aˣ = aʸ হলে x = y।",
+     "en": "Write both sides as powers of one base; aˣ = aʸ implies x = y."
+    },
+    "formula": {
+     "bn": "4ˣ = (2²)ˣ = 2²ˣ",
+     "en": "4ˣ = (2²)ˣ = 2²ˣ"
+    },
+    "steps": {
+     "bn": [
+      "4ˣ = 8, ∴ (2²)ˣ = 2³, ∴ 2²ˣ = 2³।",
+      "ভিত্তি একই, ∴ 2x = 3, ∴ x = 3 ⁄ 2।"
+     ],
+     "en": [
+      "4ˣ = 8 gives (2²)ˣ = 2³, so 2²ˣ = 2³.",
+      "The bases are equal, so 2x = 3 and x = 3 ⁄ 2."
+     ]
+    },
+    "answer": {
+     "bn": "x = 3 ⁄ 2",
+     "en": "x = 3 ⁄ 2"
+    },
+    "check": {
+     "bn": "4^(3⁄2) = (√4)³ = 2³ = 8 ✓",
+     "en": "4^(3⁄2) = (√4)³ = 8 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0002",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.১, প্রশ্ন ১৮ (পৃষ্ঠা 81)",
+     "en": "Exercise 8.1, question 18 (page 81)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON007",
+    "CH04-F003"
+   ],
+   "text": {
+    "bn": "সমাধান করো: 2^(2x+1) = 128।",
+    "en": "Solve 2^(2x+1) = 128."
+   },
+   "solution": {
+    "given": {
+     "bn": "2^(2x+1) = 128।",
+     "en": "2^(2x+1) = 128."
+    },
+    "required": {
+     "bn": "x-এর মান",
+     "en": "the value of x"
+    },
+    "concept": {
+     "bn": "128 কে 2-এর ঘাতে প্রকাশ করে সূচক তুলনা করা হয়।",
+     "en": "Write 128 as a power of 2 and compare indices."
+    },
+    "formula": {
+     "bn": "2^(2x+1) = 2⁷",
+     "en": "2^(2x+1) = 2⁷"
+    },
+    "steps": {
+     "bn": [
+      "128 = 2⁷, ∴ 2^(2x+1) = 2⁷।",
+      "∴ 2x + 1 = 7, ∴ 2x = 6, ∴ x = 3।"
+     ],
+     "en": [
+      "128 = 2⁷, so 2^(2x+1) = 2⁷.",
+      "∴ 2x + 1 = 7, giving x = 3."
+     ]
+    },
+    "answer": {
+     "bn": "x = 3",
+     "en": "x = 3"
+    },
+    "check": {
+     "bn": "2^(2×3+1) = 2⁷ = 128 ✓",
+     "en": "2^(2·3+1) = 2⁷ = 128 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0003",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.১, প্রশ্ন ২০ (পৃষ্ঠা 81)",
+     "en": "Exercise 8.1, question 20 (page 81)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON007",
+    "CH04-F004"
+   ],
+   "text": {
+    "bn": "সমাধান করো: 2ˣ + 2^(1−x) = 3।",
+    "en": "Solve 2ˣ + 2^(1−x) = 3."
+   },
+   "solution": {
+    "given": {
+     "bn": "2ˣ + 2^(1−x) = 3।",
+     "en": "2ˣ + 2^(1−x) = 3."
+    },
+    "required": {
+     "bn": "x-এর মান",
+     "en": "the value of x"
+    },
+    "concept": {
+     "bn": "2ˣ = y ধরলে সমীকরণটি y-এর দ্বিঘাত সমীকরণে পরিণত হয়; মূল বের করে 2ˣ = y থেকে x পাওয়া যায়।",
+     "en": "Putting y = 2ˣ turns the equation into a quadratic in y; then 2ˣ = y gives x."
+    },
+    "formula": {
+     "bn": "y + 2 ⁄ y = 3",
+     "en": "y + 2 ⁄ y = 3"
+    },
+    "steps": {
+     "bn": [
+      "ধরি 2ˣ = y (y > 0); তাহলে 2^(1−x) = 2 ⁄ 2ˣ = 2 ⁄ y।",
+      "∴ y + 2 ⁄ y = 3, বা y² − 3y + 2 = 0, বা (y − 1)(y − 2) = 0, ∴ y = 1 বা y = 2।",
+      "y = 1 হলে 2ˣ = 1 = 2⁰, ∴ x = 0; y = 2 হলে 2ˣ = 2¹, ∴ x = 1।",
+      "∴ x = 0 অথবা x = 1।"
+     ],
+     "en": [
+      "Let y = 2ˣ with y > 0; then 2^(1−x) = 2 ⁄ y.",
+      "So y + 2 ⁄ y = 3, giving y² − 3y + 2 = 0 and y = 1 or y = 2.",
+      "y = 1 gives 2ˣ = 2⁰ so x = 0; y = 2 gives x = 1.",
+      "∴ x = 0 or x = 1."
+     ]
+    },
+    "answer": {
+     "bn": "x = 0 অথবা x = 1",
+     "en": "x = 0 or x = 1"
+    },
+    "check": {
+     "bn": "x = 0: 1 + 2 = 3 ✓; x = 1: 2 + 1 = 3 ✓",
+     "en": "x = 0: 1 + 2 = 3 ✓; x = 1: 2 + 1 = 3 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0004",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.২, প্রশ্ন ১(ক) (পৃষ্ঠা 86)",
+     "en": "Exercise 8.2, question 1(a) (page 86)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON008",
+    "CH04-F010"
+   ],
+   "text": {
+    "bn": "মান নির্ণয় করো: log₃81।",
+    "en": "Find log₃81."
+   },
+   "solution": {
+    "given": {
+     "bn": "log₃81, ভিত্তি 3।",
+     "en": "log₃81 with base 3."
+    },
+    "required": {
+     "bn": "লগারিদমের মান",
+     "en": "the value of the logarithm"
+    },
+    "concept": {
+     "bn": "aˣ = N হলে x = log_a N; আবার log_a M^r = r log_a M এবং log_a a = 1।",
+     "en": "aˣ = N means x = log_a N, and log_a M^r = r log_a M with log_a a = 1."
+    },
+    "formula": {
+     "bn": "log₃81 = log₃3⁴",
+     "en": "log₃81 = log₃3⁴"
+    },
+    "steps": {
+     "bn": [
+      "81 = 3⁴, ∴ log₃81 = log₃3⁴ = 4log₃3।",
+      "log₃3 = 1, ∴ log₃81 = 4 × 1 = 4।"
+     ],
+     "en": [
+      "81 = 3⁴, so log₃81 = 4 log₃3.",
+      "Since log₃3 = 1, log₃81 = 4."
+     ]
+    },
+    "answer": {
+     "bn": "4",
+     "en": "4"
+    },
+    "check": {
+     "bn": "3⁴ = 81 ✓",
+     "en": "3⁴ = 81 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0005",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.২, প্রশ্ন ২(ক) (পৃষ্ঠা 86)",
+     "en": "Exercise 8.2, question 2(a) (page 86)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON008",
+    "CH04-F006"
+   ],
+   "text": {
+    "bn": "x-এর মান নির্ণয় করো: log₅x = 3।",
+    "en": "Find x if log₅x = 3."
+   },
+   "solution": {
+    "given": {
+     "bn": "log₅x = 3।",
+     "en": "log₅x = 3."
+    },
+    "required": {
+     "bn": "x-এর মান",
+     "en": "the value of x"
+    },
+    "concept": {
+     "bn": "লগারিদমের সংজ্ঞা: log_a N = x হলে aˣ = N।",
+     "en": "Definition: log_a N = x means aˣ = N."
+    },
+    "formula": {
+     "bn": "x = 5³",
+     "en": "x = 5³"
+    },
+    "steps": {
+     "bn": [
+      "log₅x = 3, ∴ x = 5³ = 125।"
+     ],
+     "en": [
+      "log₅x = 3, so x = 5³ = 125."
+     ]
+    },
+    "answer": {
+     "bn": "x = 125",
+     "en": "x = 125"
+    },
+    "check": {
+     "bn": "log₅125 = log₅5³ = 3 ✓",
+     "en": "log₅125 = 3 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0006",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.২, প্রশ্ন ২(গ) (পৃষ্ঠা 86)",
+     "en": "Exercise 8.2, question 2(c) (page 86)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON008",
+    "CH04-F004"
+   ],
+   "text": {
+    "bn": "x-এর মান নির্ণয় করো: log_x(1 ⁄ 16) = −2।",
+    "en": "Find x if log_x(1 ⁄ 16) = −2."
+   },
+   "solution": {
+    "given": {
+     "bn": "log_x(1 ⁄ 16) = −2।",
+     "en": "log_x(1 ⁄ 16) = −2."
+    },
+    "required": {
+     "bn": "x-এর মান",
+     "en": "the value of x"
+    },
+    "concept": {
+     "bn": "সংজ্ঞা অনুসারে x^(−2) = 1 ⁄ 16, এবং x⁻ⁿ = 1 ⁄ xⁿ।",
+     "en": "By definition x^(−2) = 1 ⁄ 16, and x⁻ⁿ = 1 ⁄ xⁿ."
+    },
+    "formula": {
+     "bn": "1 ⁄ x² = 1 ⁄ 16",
+     "en": "1 ⁄ x² = 1 ⁄ 16"
+    },
+    "steps": {
+     "bn": [
+      "log_x(1 ⁄ 16) = −2, ∴ x⁻² = 1 ⁄ 16, ∴ 1 ⁄ x² = 1 ⁄ 16, ∴ x² = 16।",
+      "ভিত্তি ধনাত্মক, ∴ x = 4।"
+     ],
+     "en": [
+      "log_x(1 ⁄ 16) = −2 gives x⁻² = 1 ⁄ 16, so x² = 16.",
+      "The base is positive, so x = 4."
+     ]
+    },
+    "answer": {
+     "bn": "x = 4",
+     "en": "x = 4"
+    },
+    "check": {
+     "bn": "log₄(1 ⁄ 16) = log₄4⁻² = −2 ✓",
+     "en": "log₄(1⁄16) = −2 ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0007",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.৩, প্রশ্ন ১১(ক) (পৃষ্ঠা 91)",
+     "en": "Exercise 8.3, question 11(a) (page 91)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON012",
+    "CH04-F010"
+   ],
+   "text": {
+    "bn": "যদি log2 = 0.30103, log3 = 0.47712 এবং log7 = 0.85410 হয়, তবে log9 এর মান নির্ণয় করো।",
+    "en": "If log 2 = 0.30103, log 3 = 0.47712 and log 7 = 0.85410, find log 9."
+   },
+   "solution": {
+    "given": {
+     "bn": "log9 = log3²।",
+     "en": "log 9 = log 3²."
+    },
+    "required": {
+     "bn": "log9 এর মান",
+     "en": "the value of log 9"
+    },
+    "concept": {
+     "bn": "ঘাতের লগারিদমের সূত্র: log M^r = r log M।",
+     "en": "Log of a power: log M^r = r log M."
+    },
+    "formula": {
+     "bn": "log9 = 2log3",
+     "en": "log 9 = 2 log 3"
+    },
+    "steps": {
+     "bn": [
+      "log9 = log3² = 2log3 = 2 × 0.47712।",
+      "∴ log9 = 0.95424।"
+     ],
+     "en": [
+      "log 9 = 2 log 3 = 2 × 0.47712.",
+      "∴ log 9 = 0.95424."
+     ]
+    },
+    "answer": {
+     "bn": "log9 = 0.95424",
+     "en": "log 9 = 0.95424"
+    },
+    "check": {
+     "bn": "9 = 3², ∴ মান 3-এর লগের দ্বিগুণ ✓",
+     "en": "9 = 3² so the value doubles ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0008",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "অনুশীলনী ৮.৩, প্রশ্ন ১১(খ) (পৃষ্ঠা 91)",
+     "en": "Exercise 8.3, question 11(b) (page 91)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON012",
+    "CH04-F008"
+   ],
+   "text": {
+    "bn": "একই উপাত্ত ব্যবহার করে log28 এর মান নির্ণয় করো।",
+    "en": "Using the same data, find log 28."
+   },
+   "solution": {
+    "given": {
+     "bn": "28 = 4 × 7 = 2² × 7।",
+     "en": "28 = 4 × 7 = 2² × 7."
+    },
+    "required": {
+     "bn": "log28 এর মান",
+     "en": "the value of log 28"
+    },
+    "concept": {
+     "bn": "গুণফলের লগ = লগগুলোর যোগফল, ঘাতের লগ = সূচক × লগ।",
+     "en": "Log of a product is the sum of logs; log of a power is the index times the log."
+    },
+    "formula": {
+     "bn": "log28 = 2log2 + log7",
+     "en": "log 28 = 2 log 2 + log 7"
+    },
+    "steps": {
+     "bn": [
+      "log28 = log(2² × 7) = log2² + log7 = 2log2 + log7।",
+      "= 2 × 0.30103 + 0.85410 = 0.60206 + 0.85410 = 1.45616।"
+     ],
+     "en": [
+      "log 28 = log 2² + log 7 = 2 log 2 + log 7.",
+      "= 0.60206 + 0.85410 = 1.45616."
+     ]
+    },
+    "answer": {
+     "bn": "log28 = 1.45616",
+     "en": "log 28 = 1.45616"
+    },
+    "check": {
+     "bn": "পূর্ণক 1, কারণ 28-এ দুইটি অঙ্ক ✓",
+     "en": "characteristic 1, since 28 has two digits ✓"
+    }
+   },
+   "alt": []
+  },
+  {
+   "id": "CH04-Q0009",
+   "marks": "—",
+   "source": {
+    "type": "textbook",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন ৩ ও ৪ (পৃষ্ঠা 92)",
+     "en": "Sample questions 3 and 4 (page 92)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH04-CON013",
+    "CH04-CON014",
+    "CH04-F013"
+   ],
+   "text": {
+    "bn": "0.0225 সংখ্যাটির বৈজ্ঞানিক আকার নিচের কোনটি, এবং সংখ্যাটির সাধারণ লগের পূর্ণক কত?",
+    "en": "Which is the scientific form of 0.0225, and what is the characteristic of its common logarithm?"
+   },
+   "solution": {
+    "given": {
+     "bn": "সংখ্যাটি 0.0225।",
+     "en": "The number is 0.0225."
+    },
+    "required": {
+     "bn": "বৈজ্ঞানিক রূপ ও পূর্ণক",
+     "en": "the scientific form and the characteristic"
+    },
+    "concept": {
+     "bn": "N = a × 10ⁿ, 1 ≤ a < 10; দশমিক বিন্দু ও ১ম সার্থক অঙ্কের মাঝে k শূন্য থাকলে পূর্ণক = −(k + 1)।",
+     "en": "Here N = a × 10ⁿ with 1 ≤ a < 10; with k zeros between the point and the first significant digit the characteristic is −(k + 1)."
+    },
+    "formula": {
+     "bn": "0.0225 = 2.25 × 10⁻²",
+     "en": "0.0225 = 2.25 × 10⁻²"
+    },
+    "steps": {
+     "bn": [
+      "0.0225 = 2.25 × 10⁻², ∴ বৈজ্ঞানিক রূপ 2.25 × 10⁻²।",
+      "দশমিক বিন্দুর পর একটি শূন্য আছে, ∴ পূর্ণক = −(1 + 1) = −2 = 2̄।"
+     ],
+     "en": [
+      "0.0225 = 2.25 × 10⁻², so that is the scientific form.",
+      "There is one zero after the point, so the characteristic is −(1 + 1) = −2 = 2̄."
+     ]
+    },
+    "answer": {
+     "bn": "2.25 × 10⁻²; পূর্ণক 2̄",
+     "en": "2.25 × 10⁻²; characteristic 2̄"
+    },
+    "check": {
+     "bn": "2.25 × 10⁻² = 0.0225 ✓",
+     "en": "2.25 × 10⁻² = 0.0225 ✓"
+    }
+   },
+   "alt": []
+  }
+ ],
+ "concept_check": [
+  {
+   "q": {
+    "bn": "a⁰ = ১ কেন, এবং কোন শর্তে?",
+    "en": "Why is a⁰ = 1, and under what condition?"
+   },
+   "a": {
+    "bn": "aⁿ ⁄ aⁿ = ১ আবার aⁿ⁻ⁿ = a⁰, ∴ a⁰ = ১; শর্ত a ≠ ০।",
+    "en": "Because aⁿ ⁄ aⁿ = 1 while aⁿ⁻ⁿ = a⁰, so a⁰ = 1 for a ≠ 0."
+   }
+  },
+  {
+   "q": {
+    "bn": "log_a 1 ও log_a a এর মান কত?",
+    "en": "What are log_a 1 and log_a a?"
+   },
+   "a": {
+    "bn": "log_a 1 = ০ এবং log_a a = ১, কারণ a⁰ = ১ ও a¹ = a।",
+    "en": "log_a 1 = 0 and log_a a = 1, because a⁰ = 1 and a¹ = a."
+   }
+  },
+  {
+   "q": {
+    "bn": "লগারিদমের ভিত্তি ১ বা ঋণাত্মক হতে পারে না কেন?",
+    "en": "Why can the base of a logarithm not be 1 or negative?"
+   },
+   "a": {
+    "bn": "a = ১ হলে ১ˣ = N-এ x অনন্য নয়, আর ঋণাত্মক ভিত্তির ঘাত সব ধনাত্মক সংখ্যা দেয় না।",
+    "en": "If a = 1 the exponent in 1ˣ = N is not unique, and powers of a negative base do not give every positive number."
+   }
+  },
+  {
+   "q": {
+    "bn": "0.0035-এর সাধারণ লগের পূর্ণক কত?",
+    "en": "What is the characteristic of log 0.0035?"
+   },
+   "a": {
+    "bn": "0.0035 = 3.5 × 10⁻³; বিন্দুর পর দুইটি শূন্য, ∴ পূর্ণক = −(২ + ১) = −৩ = 3̄।",
+    "en": "0.0035 = 3.5 × 10⁻³ with two zeros after the point, so the characteristic is −3 = 3̄."
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["log_a(M + N) = log_aM + log_aN লেখা — লগ যোগফলের উপর সরাসরি কাজ করে না।", "(log_aM)ʳ = r log_aM ধরে নেওয়া; আসলে log_a(Mʳ) = r log_aM।", "a⁰ = 0 লেখা; সঠিক মান 1।", "ঋণাত্মক সংখ্যার লগ নির্ণয়ের চেষ্টা — বাস্তব মান নেই।", "aˣ = bʸ এ সূচক তুলনা করা যখন ভিত্তি আলাদা — আগে একই ভিত্তিতে আনতে হবে।"],
-  "en": ["Writing log_a(M + N) = log_aM + log_aN — a logarithm does not split over a sum.", "Assuming (log_aM)ʳ = r log_aM; the correct law is log_a(Mʳ) = r log_aM.", "Writing a⁰ = 0; the correct value is 1.", "Trying to take the logarithm of a negative number — no real value exists.", "Comparing exponents in aˣ = bʸ when the bases differ — convert to the same base first."]
+  "bn": [
+   "ভিন্ন ভিত্তির ঘাতেও সূচক যোগ-বিয়োগ করা (যেমন 2³ × 3² = 6⁵ ভাবা)।",
+   "(aᵐ)ⁿ কে aᵐ⁺ⁿ লেখা — এখানে সূচক গুণ হয়।",
+   "log_a(M + N) = log_a M + log_a N ভাবা; সূত্রটি গুণফলের জন্য, যোগফলের জন্য নয়।",
+   "log_a M − log_a N কে log_a(M − N) ভাবা।",
+   "অংশককে ঋণাত্মক লেখা; অংশক সর্বদা অঋণাত্মক, ঋণাত্মক পূর্ণককেই 3̄ আকারে লেখা হয়।",
+   "বৈজ্ঞানিক রূপে 1 ≤ a < 10 শর্ত ভঙ্গ করা (যেমন 0.225 × 10⁻¹ লেখা)।",
+   "4ˣ = 8 সমাধানে x = 2 ভাবা — 4² = 16, ∴ সঠিক মান 3 ⁄ 2।"
+  ],
+  "en": [
+   "Adding or subtracting indices of different bases, for example treating 2³ × 3² as 6⁵.",
+   "Writing (aᵐ)ⁿ as aᵐ⁺ⁿ; here the indices multiply.",
+   "Assuming log_a(M + N) = log_a M + log_a N; that formula is for products.",
+   "Writing log_a M − log_a N as log_a(M − N).",
+   "Making the mantissa negative; the mantissa is never negative, only the characteristic carries the bar.",
+   "Breaking 1 ≤ a < 10 in the scientific form, for example writing 0.225 × 10⁻¹.",
+   "Answering x = 2 for 4ˣ = 8; since 4² = 16, the answer is 3 ⁄ 2."
+  ]
  },
- "concept_check": [
-  {"q": {"bn": "log₂32 = কত?", "en": "What is log₂32?"}, "a": {"bn": "5, কারণ 2⁵ = 32", "en": "5, because 2⁵ = 32"}},
-  {"q": {"bn": "log_a1 = কত?", "en": "What is log_a1?"}, "a": {"bn": "0", "en": "0"}},
-  {"q": {"bn": "(2³)² = কত?", "en": "What is (2³)²?"}, "a": {"bn": "2⁶ = 64", "en": "2⁶ = 64"}}
- ],
- "exercises": {
-  "bn": "অনুশীলনী ৪.১ (সূচক) ও ৪.২ (লগারিদম), পাঠ্যপুস্তক পৃষ্ঠা ৮০ ও ৮৪–৯২। এই ডেকে পৃষ্ঠা ৭৬–৭৭, ৮০, ৮২–৮৩ ব্যবহৃত।",
-  "en": "Exercises 4.1 (indices) and 4.2 (logarithms), textbook pages 80 and 84–92. This deck uses pages 76–77, 80 and 82–83."
- },
- "questions": [
-  {"id": "CH04-Q0001", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৫ (পৃষ্ঠা ৮০)", "en": "Example 5 (page 80)"}, "verified": true},
-   "concept_ids": ["CH04-CON013", "CH04-F001"],
-   "text": {"bn": "সমাধান করো: 9ˣ⁻¹ = 27", "en": "Solve: 9ˣ⁻¹ = 27"},
-   "solution": {"given": {"bn": "9ˣ⁻¹ = 27", "en": "9ˣ⁻¹ = 27"},
-    "required": {"bn": "x এর মান", "en": "the value of x"},
-    "concept": {"bn": "দুই পক্ষকে একই ভিত্তির (3) ঘাতে প্রকাশ করে সূচক তুলনা।", "en": "Express both sides as powers of the same base (3) and compare indices."},
-    "formula": {"bn": "aˣ = aʸ হলে x = y (a > 0, a ≠ 1)", "en": "aˣ = aʸ implies x = y (a > 0, a ≠ 1)"},
-    "steps": {"bn": ["9ˣ⁻¹ = 27 ⟹ (3²)ˣ⁻¹ = 3³", "⟹ 3²ˣ⁻² = 3³", "∴ 2x − 2 = 3 ⟹ 2x = 5 ⟹ x = 5/2"],
-              "en": ["9ˣ⁻¹ = 27 ⟹ (3²)ˣ⁻¹ = 3³", "⟹ 3²ˣ⁻² = 3³", "∴ 2x − 2 = 3 ⟹ 2x = 5 ⟹ x = 5/2"]},
-    "answer": {"bn": "x = 5/2", "en": "x = 5/2"},
-    "check": {"bn": "x = 5/2 হলে 9^(3/2) = (√9)³ = 3³ = 27 ✓", "en": "With x = 5/2, 9^(3/2) = (√9)³ = 3³ = 27 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: লগ নিয়ে সমাধান", "en": "Alternative: take logarithms"},
-            "steps": {"bn": ["উভয় পক্ষে log₃ নিয়ে, log₃(9ˣ⁻¹) = log₃27", "(x − 1) log₃9 = 3 ⟹ (x − 1)(2) = 3", "x − 1 = 3/2 ⟹ x = 5/2"],
-                      "en": ["Taking log₃ of both sides, log₃(9ˣ⁻¹) = log₃27", "(x − 1) log₃9 = 3 ⟹ (x − 1)(2) = 3", "x − 1 = 3/2 ⟹ x = 5/2"]},
-            "answer": {"bn": "x = 5/2", "en": "x = 5/2"}}]},
-
-  {"id": "CH04-Q0002", "marks": 4,
-   "source": {"type": "textbook_proof", "ref": {"bn": "সূত্র ৭ এর প্রমাণ (পৃষ্ঠা ৮৩)", "en": "Proof of Formula 7 (page 83)"}, "verified": true},
-   "concept_ids": ["CH04-CON009", "CH04-TH001"],
-   "text": {"bn": "প্রমাণ করো: log_a(MN) = log_aM + log_aN", "en": "Prove that log_a(MN) = log_aM + log_aN"},
-   "solution": {"given": {"bn": "a > 0, a ≠ 1 এবং M, N > 0", "en": "a > 0, a ≠ 1 and M, N > 0"},
-    "required": {"bn": "গুণফলের লগের সূত্র প্রমাণ", "en": "to prove the logarithm of a product law"},
-    "concept": {"bn": "লগের সংজ্ঞাকে সূচকে রূপান্তর করে সূচকের গুণ সূত্র প্রয়োগ।", "en": "Convert the logarithm definition to indices and apply the index product law."},
-    "formula": {"bn": "aˣ = M ⟺ x = log_aM ;  aˣ · aʸ = aˣ⁺ʸ", "en": "aˣ = M ⟺ x = log_aM ;  aˣ · aʸ = aˣ⁺ʸ"},
-    "steps": {"bn": ["ধরি log_aM = x এবং log_aN = y", "∴ M = aˣ এবং N = aʸ", "এখন MN = aˣ · aʸ = aˣ⁺ʸ", "∴ log_a(MN) = x + y", "= log_aM + log_aN (প্রমাণিত)"],
-              "en": ["Let log_aM = x and log_aN = y", "∴ M = aˣ and N = aʸ", "Now MN = aˣ · aʸ = aˣ⁺ʸ", "∴ log_a(MN) = x + y", "= log_aM + log_aN (proved)"]},
-    "answer": {"bn": "log_a(MN) = log_aM + log_aN (প্রমাণিত)", "en": "log_a(MN) = log_aM + log_aN (proved)"},
-    "check": {"bn": "M = 4, N = 8, a = 2: log₂32 = 5 এবং log₂4 + log₂8 = 2 + 3 = 5 ✓", "en": "M = 4, N = 8, a = 2: log₂32 = 5 and log₂4 + log₂8 = 2 + 3 = 5 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: সূচকীয় রূপে লিখে যাচাই", "en": "Alternative: verify in exponential form"},
-            "steps": {"bn": ["log_aM + log_aN = p ধরি; তবে aᵖ = a^(log_aM + log_aN) = a^(log_aM) · a^(log_aN) = M · N", "∴ p = log_a(MN), অর্থাৎ log_a(MN) = log_aM + log_aN"],
-                      "en": ["Let p = log_aM + log_aN; then aᵖ = a^(log_aM + log_aN) = a^(log_aM) · a^(log_aN) = M · N", "∴ p = log_a(MN), that is log_a(MN) = log_aM + log_aN"]},
-            "answer": {"bn": "প্রমাণিত", "en": "Proved"}}]},
-
-  {"id": "CH04-Q0003", "marks": 2,
-   "source": {"type": "textbook_activity", "ref": {"bn": "কাজ (পৃষ্ঠা ৮০), প্রশ্ন ক", "en": "Activity (page 80), item a"}, "verified": true},
-   "concept_ids": ["CH04-CON002"],
-   "text": {"bn": "সরল করো: (2⁴ · 2²) / 32", "en": "Simplify: (2⁴ · 2²) / 32"},
-   "solution": {"given": {"bn": "(2⁴ · 2²) / 32", "en": "(2⁴ · 2²) / 32"},
-    "required": {"bn": "সরলতম মান", "en": "the simplest value"},
-    "concept": {"bn": "গুণে সূচক যোগ, ভাগে সূচক বিয়োগ; 32 = 2⁵।", "en": "Add indices for a product, subtract for a quotient; 32 = 2⁵."},
-    "formula": {"bn": "aᵐ × aⁿ = aᵐ⁺ⁿ ;  aᵐ ÷ aⁿ = aᵐ⁻ⁿ", "en": "aᵐ × aⁿ = aᵐ⁺ⁿ ;  aᵐ ÷ aⁿ = aᵐ⁻ⁿ"},
-    "steps": {"bn": ["2⁴ · 2² = 2⁴⁺² = 2⁶", "32 = 2⁵", "∴ 2⁶ ÷ 2⁵ = 2⁶⁻⁵ = 2¹ = 2"],
-              "en": ["2⁴ · 2² = 2⁴⁺² = 2⁶", "32 = 2⁵", "∴ 2⁶ ÷ 2⁵ = 2⁶⁻⁵ = 2¹ = 2"]},
-    "answer": {"bn": "2", "en": "2"},
-    "check": {"bn": "16 × 4 = 64; 64 ÷ 32 = 2 ✓", "en": "16 × 4 = 64; 64 ÷ 32 = 2 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: সরাসরি মান বসিয়ে", "en": "Alternative: substitute values directly"},
-            "steps": {"bn": ["2⁴ = 16, 2² = 4, তাই লব = 64", "64 ÷ 32 = 2", "একই ফল — তবে সূচকের নিয়ম বড় সংখ্যায় দ্রুততর।"],
-                      "en": ["2⁴ = 16 and 2² = 4, so the numerator is 64", "64 ÷ 32 = 2", "Same result — the index law is faster with large numbers."]},
-            "answer": {"bn": "2", "en": "2"}}]},
-
-  {"id": "CH04-Q0004", "marks": 3,
-   "source": {"type": "board_pattern", "ref": {"bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ৪)", "en": "SSC board-pattern practice (Chapter 4)"}, "verified": false},
-   "concept_ids": ["CH04-CON011", "CH04-CON010"],
-   "text": {"bn": "log₂8 + log₂16 − log₂4 এর মান নির্ণয় করো।", "en": "Find the value of log₂8 + log₂16 − log₂4."},
-   "solution": {"given": {"bn": "log₂8 + log₂16 − log₂4", "en": "log₂8 + log₂16 − log₂4"},
-    "required": {"bn": "মান", "en": "the value"},
-    "concept": {"bn": "প্রতিটি লগ আলাদা করে মান বের করে যোগ-বিয়োগ, অথবা লগের সূত্রে একত্র করা।", "en": "Evaluate each logarithm and combine, or merge with the log laws."},
-    "formula": {"bn": "log_a(MN) = log_aM + log_aN ; log_a(M/N) = log_aM − log_aN", "en": "log_a(MN) = log_aM + log_aN ; log_a(M/N) = log_aM − log_aN"},
-    "steps": {"bn": ["log₂8 = 3, log₂16 = 4, log₂4 = 2", "∴ মান = 3 + 4 − 2 = 5"],
-              "en": ["log₂8 = 3, log₂16 = 4, log₂4 = 2", "∴ value = 3 + 4 − 2 = 5"]},
-    "answer": {"bn": "5", "en": "5"},
-    "check": {"bn": "log₂(8 × 16 ÷ 4) = log₂32 = 5 ✓", "en": "log₂(8 × 16 ÷ 4) = log₂32 = 5 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: লগের সূত্রে একত্র করে", "en": "Alternative: combine with the log laws"},
-            "steps": {"bn": ["log₂8 + log₂16 = log₂(8 × 16) = log₂128", "log₂128 − log₂4 = log₂(128/4) = log₂32", "log₂32 = 5"],
-                      "en": ["log₂8 + log₂16 = log₂(8 × 16) = log₂128", "log₂128 − log₂4 = log₂(128/4) = log₂32", "log₂32 = 5"]},
-            "answer": {"bn": "5", "en": "5"}}]}
- ],
  "summary": {
-  "bn": ["aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ।", "a⁰ = 1 এবং a⁻ⁿ = 1/aⁿ (a ≠ 0)।", "aˣ = N ⟺ x = log_aN (a > 0, a ≠ 1, N > 0)।", "log_a1 = 0, log_a a = 1।", "log_a(MN) = log_aM + log_aN, log_a(M/N) = log_aM − log_aN, log_aMʳ = r log_aM।", "log_aM = log_bM × log_a b (ভিত্তি পরিবর্তন)।", "সূচকীয় সমীকরণে দুই পক্ষকে একই ভিত্তিতে এনে সূচক সমান ধরতে হয়।"],
-  "en": ["aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (aᵐ)ⁿ = aᵐⁿ.", "a⁰ = 1 and a⁻ⁿ = 1/aⁿ for a ≠ 0.", "aˣ = N ⟺ x = log_aN (a > 0, a ≠ 1, N > 0).", "log_a1 = 0 and log_a a = 1.", "log_a(MN) = log_aM + log_aN, log_a(M/N) = log_aM − log_aN, log_aMʳ = r log_aM.", "log_aM = log_bM × log_a b (change of base).", "For an exponential equation, bring both sides to the same base and equate indices."]
+  "bn": [
+   "সূচকের নিয়ম: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (ab)ⁿ = aⁿbⁿ, (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ, (aᵐ)ⁿ = aᵐⁿ।",
+   "a⁰ = ১ ও a⁻ⁿ = ১ ⁄ aⁿ (a ≠ ০); a^(১ ⁄ n) = ⁿ√a হলো n তম মূল।",
+   "লগারিদম: aˣ = N ⟺ x = log_a N, যেখানে a > ০, a ≠ ১, N > ০।",
+   "সূত্র: log_a ১ = ০; log_a a = ১; log_a(MN) = log_a M + log_a N; log_a(M ⁄ N) = log_a M − log_a N; log_a M^r = r log_a M; log_a M = log_b M × log_a b; log_b a = ১ ⁄ log_a b।",
+   "বৈজ্ঞানিক রূপ: N = a × 10ⁿ, ১ ≤ a < ১০; log N = পূর্ণক + অংশক।",
+   "পূর্ণক: পূর্ণ অংশে m অঙ্ক হলে m − ১; বিন্দুর পর k শূন্য থাকলে −(k + ১); অংশক সর্বদা অঋণাত্মক।"
+  ],
+  "en": [
+   "Laws of indices: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ, (ab)ⁿ = aⁿbⁿ, (a ⁄ b)ⁿ = aⁿ ⁄ bⁿ, (aᵐ)ⁿ = aᵐⁿ.",
+   "a⁰ = 1 and a⁻ⁿ = 1 ⁄ aⁿ for a ≠ 0; a^(1 ⁄ n) = ⁿ√a is the nth root.",
+   "Logarithm: aˣ = N ⟺ x = log_a N with a > 0, a ≠ 1 and N > 0.",
+   "Formulae: log_a 1 = 0; log_a a = 1; log_a(MN) = log_a M + log_a N; log_a(M ⁄ N) = log_a M − log_a N; log_a M^r = r log_a M; log_a M = log_b M × log_a b; log_b a = 1 ⁄ log_a b.",
+   "Scientific form: N = a × 10ⁿ with 1 ≤ a < 10; log N = characteristic + mantissa.",
+   "Characteristic: m − 1 for m digits, −(k + 1) for k zeros after the point; the mantissa is never negative."
+  ]
+ },
+ "exercises": {
+  "bn": "এই ডেক অধ্যায় ৪-এর ১৮টি পৃষ্ঠা (৭৫–৯২) সম্পূর্ণ কভার করে: সূচক ও ভিত্তি, সূচকের পাঁচটি সূত্র, শূন্য ও ঋণাত্মক সূচকের প্রতিপাদন, n তম মূল ও ভগ্নাংশ সূচক, সূচক তুলনার নিয়ম, লগারিদমের সংজ্ঞা ও দশটি সূত্র, সংখ্যার বৈজ্ঞানিক রূপ, স্বাভাবিক ও সাধারণ লগারিদম, পূর্ণক ও অংশক। ৮টি উদাহরণ সম্পূর্ণ সমাধানসহ দেওয়া হয়েছে। অনুশীলনী ৮.১ (পৃষ্ঠা ৮১), ৮.২ (পৃষ্ঠা ৮৬), ৮.৩ (পৃষ্ঠা ৯১) ও নমুনা প্রশ্ন (পৃষ্ঠা ৯২) থেকে ৯টি প্রশ্ন সমাধান করা হয়েছে; বাকিগুলো ওই পৃষ্ঠাগুলো দেখে অনুশীলন করতে হবে।",
+  "en": "This deck covers all 18 pages of chapter 4 (75-92): index and base, the five laws of indices, the derivation of the zero and negative indices, nth roots and fractional indices, comparing indices, the definition of a logarithm and its ten formulae, the scientific form of a number, natural and common logarithms, characteristic and mantissa. Eight worked examples are solved in full. Nine questions from Exercise 8.1 (page 81), 8.2 (page 86), 8.3 (page 91) and the sample questions (page 92) are solved; the rest are to be practised from those pages."
  }
 }
