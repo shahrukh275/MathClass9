@@ -1,77 +1,307 @@
 {
-  "chapter": 3,
-  "laws": [
-    {
-      "id": "CH03-L001",
-      "page": 44,
-      "topic": "CH03-T02",
-      "title": {"bn": "যোগফল ও বিয়োগফলের বর্গ", "en": "Square of a sum and of a difference"},
-      "statement": {"bn": "দুই পদের যোগফল বা বিয়োগফলের বর্গে প্রথম পদের বর্গ, দ্বিতীয় পদের বর্গ এবং দুই পদের গুণফলের দ্বিগুণ থাকে।", "en": "The square of a sum or difference holds the square of the first term, the square of the second, and twice their product."},
-      "expr": "(a + b)² = a² + 2ab + b² ;   (a − b)² = a² − 2ab + b²",
-      "why": {"bn": ["(a + b)² = (a + b)(a + b) — প্রতিটি পদকে অন্যটির প্রতিটি পদ দিয়ে গুণ করতে হয়।", "a·a = a², a·b = ab, b·a = ab, b·b = b² — মাঝের দুইটি পদের যোগফল 2ab।", "(a − b)²-এ মাঝের পদটি ঋণাত্মক হয়, শেষ পদটি তবু ধনাত্মক, কারণ (−b)(−b) = b²।"], "en": ["(a + b)² = (a + b)(a + b), so each term multiplies both terms of the other bracket.", "The four products are a², ab, ab and b²; the two middle ones add to 2ab.", "In (a − b)² the middle term turns negative while the last stays positive, since (−b)(−b) = b²."]},
-      "condition": {"bn": "a, b যেকোনো বাস্তব রাশি; চিহ্ন যা-ই হোক শেষ পদটি সর্বদা ধনাত্মক।", "en": "a and b are any real expressions; the last term is always positive whatever the signs."},
-      "example": {"bn": "(x + ৩)² = x² + ৬x + ৯; (২a − ৫)² = ৪a² − ২০a + ২৫।", "en": "(x + 3)² = x² + 6x + 9; and (2a − 5)² = 4a² − 20a + 25."},
-      "pitfall": {"bn": "(a + b)² কে a² + b² লেখা ভুল — মাঝের 2ab বাদ পড়ে যায়।", "en": "(a + b)² is not a² + b²; the middle term 2ab is missing."}
-    },
-    {
-      "id": "CH03-L002",
-      "page": 45,
-      "topic": "CH03-T02",
-      "title": {"bn": "বর্গের অন্তর", "en": "Difference of two squares"},
-      "statement": {"bn": "দুই বর্গের বিয়োগফলকে তাদের যোগফল ও বিয়োগফলের গুণফল হিসেবে উৎপাদকে বিশ্লেষণ করা যায়।", "en": "A difference of two squares factorises into the product of their sum and their difference."},
-      "expr": "a² − b² = (a + b)(a − b)",
-      "why": {"bn": ["ডান পাশ বিস্তার করলে a² − ab + ab − b² পাওয়া যায়।", "মাঝের দুইটি পদ কেটে যায়, শুধু a² − b² থাকে।", "তাই উৎপাদক দুইটি সঠিক; বর্গের যোগফল a² + b² অবশ্য এভাবে বিশ্লেষণ হয় না।"], "en": ["Expanding the right side gives a² − ab + ab − b².", "The middle terms cancel, leaving a² − b².", "So the factorisation is correct; a sum of squares a² + b² does not factorise this way."]},
-      "condition": {"bn": "কেবল বিয়োগফলের ক্ষেত্রে; বর্গের যোগফলে এই সূত্র খাটে না।", "en": "Only for a difference; the formula does not apply to a sum of squares."},
-      "example": {"bn": "৪৯x² − ১৬ = (৭x + ৪)(৭x − ৪); ১০২² − ৯৮² = ২০০ × ৪ = ৮০০।", "en": "49x² − 16 = (7x + 4)(7x − 4); and 102² − 98² = 200 × 4 = 800."},
-      "pitfall": {"bn": "a² + b² কে (a + b)(a + b) ভাঙা যায় না।", "en": "a² + b² cannot be split as (a + b)(a + b)."}
-    },
-    {
-      "id": "CH03-L003",
-      "page": 45,
-      "topic": "CH03-T02",
-      "title": {"bn": "গুণফলকে বর্গের অন্তরে লেখা", "en": "Writing a product as a difference of squares"},
-      "statement": {"bn": "দুই রাশির গুণফলকে তাদের গড়ের বর্গ থেকে অর্ধ-অন্তরের বর্গ বিয়োগ করে প্রকাশ করা যায়।", "en": "A product can be written as the square of the mean minus the square of half the difference."},
-      "expr": "ab = {(a + b)/2}² − {(a − b)/2}² ;   (a + b)² = (a − b)² + 4ab",
-      "why": {"bn": ["{(a + b)/2}² − {(a − b)/2}² = [(a + b)² − (a − b)²]/4।", "লবে (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab।", "৪ দিয়ে ভাগ করলে ab পাওয়া যায়।"], "en": ["{(a + b)/2}² − {(a − b)/2}² equals [(a + b)² − (a − b)²]/4.", "The numerator is (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab.", "Dividing by 4 returns ab."]},
-      "condition": {"bn": "a, b যেকোনো বাস্তব রাশি; এটি মান নির্ণয় ও সূত্র মনে রাখার সহায়ক রূপ।", "en": "a and b any real expressions; this is the form used for fast evaluation and recall."},
-      "example": {"bn": "৭ × ৫ = ৬² − ১² = ৩৬ − ১ = ৩৫।", "en": "7 × 5 = 6² − 1² = 36 − 1 = 35."},
-      "pitfall": {"bn": "বিভাজক ২ হারিয়ে {(a + b)/2}²-এর বদলে (a + b)² লেখা ভুল।", "en": "Do not drop the division by 2: the squares are of the half-sum and half-difference."}
-    },
-    {
-      "id": "CH03-L004",
-      "page": 45,
-      "topic": "CH03-T02",
-      "title": {"bn": "তিন পদের বর্গ", "en": "Square of three terms"},
-      "statement": {"bn": "তিন পদের বর্গে প্রতিটি পদের বর্গ এবং প্রতি জোড়া পদের গুণফলের দ্বিগুণ থাকে।", "en": "The square of three terms holds each square plus twice every pairwise product."},
-      "expr": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
-      "why": {"bn": ["(a + b + c)² = (a + b)² + ২(a + b)c + c² ধরে বিস্তার করা যায়।", "(a + b)² = a² + 2ab + b² এবং ২(a + b)c = 2ac + 2bc।", "সব যোগ করলে তিনটি বর্গ ও তিনটি দ্বিগুণ গুণফল পাওয়া যায়।"], "en": ["Treat (a + b + c)² as (a + b)² + 2(a + b)c + c².", "That gives a² + 2ab + b² plus 2ac + 2bc plus c².", "Collecting the terms produces three squares and three doubled products."]},
-      "condition": {"bn": "তিনটি পদ থাকলেই প্রযোজ্য; যেকোনো একটির চিহ্ন ঋণাত্মক হলে সেই পদটির গুণফলগুলো ঋণাত্মক হয়।", "en": "Applies to any three terms; a negative term makes the products containing it negative."},
-      "example": {"bn": "(x + ২y + ৩)² = x² + ৪y² + ৯ + ৪xy + ৬x + ১২y।", "en": "(x + 2y + 3)² = x² + 4y² + 9 + 4xy + 6x + 12y."},
-      "pitfall": {"bn": "শুধু তিনটি বর্গ লিখে দ্বিগুণ গুণফলগুলোর জোড়া বাদ দেওয়া।", "en": "Writing the three squares only and leaving out the three doubled products."}
-    },
-    {
-      "id": "CH03-L005",
-      "page": 47,
-      "topic": "CH03-T03",
-      "title": {"bn": "যোগফল ও বিয়োগফলের ঘন", "en": "Cube of a sum and of a difference"},
-      "statement": {"bn": "দুই পদের যোগফল বা বিয়োগফলের ঘনে চারটি পদ থাকে: দুই ঘন ও দুইটি তিন-গুণ পদ।", "en": "The cube of a sum or difference has four terms: the two cubes and two trebled products."},
-      "expr": "(a + b)³ = a³ + 3a²b + 3ab² + b³ ;   (a − b)³ = a³ − 3a²b + 3ab² − b³",
-      "why": {"bn": ["(a + b)³ = (a + b)(a + b)² = (a + b)(a² + 2ab + b²)।", "বিস্তার করলে a³ + 2a²b + ab² + a²b + 2ab² + b³ পাওয়া যায়।", "সদৃশ পদ যোগ করলে a³ + 3a²b + 3ab² + b³।", "(a − b)³-এ চিহ্নগুলো একান্তরভাবে ঋণাত্মক হয়।"], "en": ["(a + b)³ = (a + b)(a + b)² = (a + b)(a² + 2ab + b²).", "Expanding gives a³ + 2a²b + ab² + a²b + 2ab² + b³.", "Collecting like terms gives a³ + 3a²b + 3ab² + b³.", "In (a − b)³ the signs alternate and the last term becomes −b³."]},
-      "condition": {"bn": "a, b যেকোনো বাস্তব রাশি; ঋণাত্মক পদ থাকলে চিহ্ন একান্তরভাবে বসে।", "en": "a and b any real expressions; with a negative term the signs alternate."},
-      "example": {"bn": "(x + ২)³ = x³ + ৬x² + ১২x + ৮।", "en": "(x + 2)³ = x³ + 6x² + 12x + 8."},
-      "pitfall": {"bn": "(a + b)³ কে a³ + b³ লেখা ভুল — মাঝের দুইটি পদ বাদ পড়ে।", "en": "(a + b)³ is not a³ + b³; the two middle terms are missing."}
-    },
-    {
-      "id": "CH03-L006",
-      "page": 47,
-      "topic": "CH03-T03",
-      "title": {"bn": "ঘনফলের যোগ ও অন্তর", "en": "Sum and difference of cubes"},
-      "statement": {"bn": "দুই ঘনের যোগফল বা বিয়োগফলকে দুই পদের যোগফল বা বিয়োগফল এবং একটি দ্বিঘাত রাশির গুণফলে ভাঙা যায়।", "en": "A sum or difference of cubes factorises into the sum or difference of the two terms times a quadratic factor."},
-      "expr": "a³ + b³ = (a + b)(a² − ab + b²) ;   a³ − b³ = (a − b)(a² + ab + b²)",
-      "why": {"bn": ["ডান পাশ বিস্তার করলে a³ − a²b + ab² + a²b − ab² + b³ পাওয়া যায়।", "মাঝের চারটি পদ জোড়ায় কেটে যায়, শুধু a³ + b³ থাকে।", "দ্বিতীয় সূত্রেও একইভাবে বিস্তার করলে a³ − b³ পাওয়া যায়।"], "en": ["Expanding the right side gives a³ − a²b + ab² + a²b − ab² + b³.", "The four middle terms cancel in pairs, leaving a³ + b³.", "The second identity expands the same way to a³ − b³."]},
-      "condition": {"bn": "দ্বিতীয় বন্ধনীর মাঝের পদটি বিপরীত চিহ্নের: যোগফলে −ab, অন্তরে +ab।", "en": "The middle term of the second bracket has the opposite sign: −ab for a sum, +ab for a difference."},
-      "example": {"bn": "৮x³ + ২৭ = (২x + ৩)(৪x² − ৬x + ৯)।", "en": "8x³ + 27 = (2x + 3)(4x² − 6x + 9)."},
-      "pitfall": {"bn": "দ্বিতীয় বন্ধনীতে a² + ab + b² ভুলভাবে লেখা হয় যোগফলের সূত্রে; সেখানে −ab হবে।", "en": "For a sum of cubes the quadratic factor is a² − ab + b², not a² + ab + b²."}
-    }
-  ]
+ "chapter": 3,
+ "laws": [
+  {
+   "id": "CH03-L001",
+   "page": 44,
+   "topic": "CH03-T02",
+   "title": {
+    "bn": "যোগফল ও বিয়োগফলের বর্গ",
+    "en": "Square of a sum and of a difference"
+   },
+   "statement": {
+    "bn": "দুই পদের যোগফল বা বিয়োগফলের বর্গে প্রথম পদের বর্গ, দ্বিতীয় পদের বর্গ এবং দুই পদের গুণফলের দ্বিগুণ থাকে।",
+    "en": "The square of a sum or difference holds the square of the first term, the square of the second, and twice their product."
+   },
+   "expr": "(a + b)² = a² + 2ab + b² ;   (a − b)² = a² − 2ab + b²",
+   "why": {
+    "bn": [
+     "(a + b)² = (a + b)(a + b) — প্রতিটি পদকে অন্যটির প্রতিটি পদ দিয়ে গুণ করতে হয়।",
+     "a·a = a², a·b = ab, b·a = ab, b·b = b² — মাঝের দুইটি পদের যোগফল 2ab।",
+     "(a − b)²-এ মাঝের পদটি ঋণাত্মক হয়, শেষ পদটি তবু ধনাত্মক, কারণ (−b)(−b) = b²।"
+    ],
+    "en": [
+     "(a + b)² = (a + b)(a + b), so each term multiplies both terms of the other bracket.",
+     "The four products are a², ab, ab and b²; the two middle ones add to 2ab.",
+     "In (a − b)² the middle term turns negative while the last stays positive, since (−b)(−b) = b²."
+    ]
+   },
+   "condition": {
+    "bn": "a, b যেকোনো বাস্তব রাশি; চিহ্ন যা-ই হোক শেষ পদটি সর্বদা ধনাত্মক।",
+    "en": "a and b are any real expressions; the last term is always positive whatever the signs."
+   },
+   "example": {
+    "bn": "(x + ৩)² = x² + ৬x + ৯; (২a − ৫)² = ৪a² − ২০a + ২৫।",
+    "en": "(x + 3)² = x² + 6x + 9; and (2a − 5)² = 4a² − 20a + 25."
+   },
+   "pitfall": {
+    "bn": "(a + b)² কে a² + b² লেখা ভুল — মাঝের 2ab বাদ পড়ে যায়।",
+    "en": "(a + b)² is not a² + b²; the middle term 2ab is missing."
+   }
+  },
+  {
+   "id": "CH03-L002",
+   "page": 45,
+   "topic": "CH03-T02",
+   "title": {
+    "bn": "বর্গের অন্তর",
+    "en": "Difference of two squares"
+   },
+   "statement": {
+    "bn": "দুই বর্গের বিয়োগফলকে তাদের যোগফল ও বিয়োগফলের গুণফল হিসেবে উৎপাদকে বিশ্লেষণ করা যায়।",
+    "en": "A difference of two squares factorises into the product of their sum and their difference."
+   },
+   "expr": "a² − b² = (a + b)(a − b)",
+   "why": {
+    "bn": [
+     "ডান পাশ বিস্তার করলে a² − ab + ab − b² পাওয়া যায়।",
+     "মাঝের দুইটি পদ কেটে যায়, শুধু a² − b² থাকে।",
+     "তাই উৎপাদক দুইটি সঠিক; বর্গের যোগফল a² + b² অবশ্য এভাবে বিশ্লেষণ হয় না।"
+    ],
+    "en": [
+     "Expanding the right side gives a² − ab + ab − b².",
+     "The middle terms cancel, leaving a² − b².",
+     "So the factorisation is correct; a sum of squares a² + b² does not factorise this way."
+    ]
+   },
+   "condition": {
+    "bn": "কেবল বিয়োগফলের ক্ষেত্রে; বর্গের যোগফলে এই সূত্র খাটে না।",
+    "en": "Only for a difference; the formula does not apply to a sum of squares."
+   },
+   "example": {
+    "bn": "৪৯x² − ১৬ = (৭x + ৪)(৭x − ৪); ১০২² − ৯৮² = ২০০ × ৪ = ৮০০।",
+    "en": "49x² − 16 = (7x + 4)(7x − 4); and 102² − 98² = 200 × 4 = 800."
+   },
+   "pitfall": {
+    "bn": "a² + b² কে (a + b)(a + b) ভাঙা যায় না।",
+    "en": "a² + b² cannot be split as (a + b)(a + b)."
+   }
+  },
+  {
+   "id": "CH03-L003",
+   "page": 45,
+   "topic": "CH03-T02",
+   "title": {
+    "bn": "গুণফলকে বর্গের অন্তরে লেখা",
+    "en": "Writing a product as a difference of squares"
+   },
+   "statement": {
+    "bn": "দুই রাশির গুণফলকে তাদের গড়ের বর্গ থেকে অর্ধ-অন্তরের বর্গ বিয়োগ করে প্রকাশ করা যায়।",
+    "en": "A product can be written as the square of the mean minus the square of half the difference."
+   },
+   "expr": "ab = {(a + b)/2}² − {(a − b)/2}² ;   (a + b)² = (a − b)² + 4ab",
+   "why": {
+    "bn": [
+     "{(a + b)/2}² − {(a − b)/2}² = [(a + b)² − (a − b)²]/4।",
+     "লবে (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab।",
+     "৪ দিয়ে ভাগ করলে ab পাওয়া যায়।"
+    ],
+    "en": [
+     "{(a + b)/2}² − {(a − b)/2}² equals [(a + b)² − (a − b)²]/4.",
+     "The numerator is (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab.",
+     "Dividing by 4 returns ab."
+    ]
+   },
+   "condition": {
+    "bn": "a, b যেকোনো বাস্তব রাশি; এটি মান নির্ণয় ও সূত্র মনে রাখার সহায়ক রূপ।",
+    "en": "a and b any real expressions; this is the form used for fast evaluation and recall."
+   },
+   "example": {
+    "bn": "৭ × ৫ = ৬² − ১² = ৩৬ − ১ = ৩৫।",
+    "en": "7 × 5 = 6² − 1² = 36 − 1 = 35."
+   },
+   "pitfall": {
+    "bn": "বিভাজক ২ হারিয়ে {(a + b)/2}²-এর বদলে (a + b)² লেখা ভুল।",
+    "en": "Do not drop the division by 2: the squares are of the half-sum and half-difference."
+   }
+  },
+  {
+   "id": "CH03-L004",
+   "page": 45,
+   "topic": "CH03-T02",
+   "title": {
+    "bn": "তিন পদের বর্গ",
+    "en": "Square of three terms"
+   },
+   "statement": {
+    "bn": "তিন পদের বর্গে প্রতিটি পদের বর্গ এবং প্রতি জোড়া পদের গুণফলের দ্বিগুণ থাকে।",
+    "en": "The square of three terms holds each square plus twice every pairwise product."
+   },
+   "expr": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
+   "why": {
+    "bn": [
+     "(a + b + c)² = (a + b)² + ২(a + b)c + c² ধরে বিস্তার করা যায়।",
+     "(a + b)² = a² + 2ab + b² এবং ২(a + b)c = 2ac + 2bc।",
+     "সব যোগ করলে তিনটি বর্গ ও তিনটি দ্বিগুণ গুণফল পাওয়া যায়।"
+    ],
+    "en": [
+     "Treat (a + b + c)² as (a + b)² + 2(a + b)c + c².",
+     "That gives a² + 2ab + b² plus 2ac + 2bc plus c².",
+     "Collecting the terms produces three squares and three doubled products."
+    ]
+   },
+   "condition": {
+    "bn": "তিনটি পদ থাকলেই প্রযোজ্য; যেকোনো একটির চিহ্ন ঋণাত্মক হলে সেই পদটির গুণফলগুলো ঋণাত্মক হয়।",
+    "en": "Applies to any three terms; a negative term makes the products containing it negative."
+   },
+   "example": {
+    "bn": "(x + ২y + ৩)² = x² + ৪y² + ৯ + ৪xy + ৬x + ১২y।",
+    "en": "(x + 2y + 3)² = x² + 4y² + 9 + 4xy + 6x + 12y."
+   },
+   "pitfall": {
+    "bn": "শুধু তিনটি বর্গ লিখে দ্বিগুণ গুণফলগুলোর জোড়া বাদ দেওয়া।",
+    "en": "Writing the three squares only and leaving out the three doubled products."
+   }
+  },
+  {
+   "id": "CH03-L005",
+   "page": 47,
+   "topic": "CH03-T03",
+   "title": {
+    "bn": "যোগফল ও বিয়োগফলের ঘন",
+    "en": "Cube of a sum and of a difference"
+   },
+   "statement": {
+    "bn": "দুই পদের যোগফল বা বিয়োগফলের ঘনে চারটি পদ থাকে: দুই ঘন ও দুইটি তিন-গুণ পদ।",
+    "en": "The cube of a sum or difference has four terms: the two cubes and two trebled products."
+   },
+   "expr": "(a + b)³ = a³ + 3a²b + 3ab² + b³ ;   (a − b)³ = a³ − 3a²b + 3ab² − b³",
+   "why": {
+    "bn": [
+     "(a + b)³ = (a + b)(a + b)² = (a + b)(a² + 2ab + b²)।",
+     "বিস্তার করলে a³ + 2a²b + ab² + a²b + 2ab² + b³ পাওয়া যায়।",
+     "সদৃশ পদ যোগ করলে a³ + 3a²b + 3ab² + b³।",
+     "(a − b)³-এ চিহ্নগুলো একান্তরভাবে ঋণাত্মক হয়।"
+    ],
+    "en": [
+     "(a + b)³ = (a + b)(a + b)² = (a + b)(a² + 2ab + b²).",
+     "Expanding gives a³ + 2a²b + ab² + a²b + 2ab² + b³.",
+     "Collecting like terms gives a³ + 3a²b + 3ab² + b³.",
+     "In (a − b)³ the signs alternate and the last term becomes −b³."
+    ]
+   },
+   "condition": {
+    "bn": "a, b যেকোনো বাস্তব রাশি; ঋণাত্মক পদ থাকলে চিহ্ন একান্তরভাবে বসে।",
+    "en": "a and b any real expressions; with a negative term the signs alternate."
+   },
+   "example": {
+    "bn": "(x + ২)³ = x³ + ৬x² + ১২x + ৮।",
+    "en": "(x + 2)³ = x³ + 6x² + 12x + 8."
+   },
+   "pitfall": {
+    "bn": "(a + b)³ কে a³ + b³ লেখা ভুল — মাঝের দুইটি পদ বাদ পড়ে।",
+    "en": "(a + b)³ is not a³ + b³; the two middle terms are missing."
+   }
+  },
+  {
+   "id": "CH03-L006",
+   "page": 47,
+   "topic": "CH03-T03",
+   "title": {
+    "bn": "ঘনফলের যোগ ও অন্তর",
+    "en": "Sum and difference of cubes"
+   },
+   "statement": {
+    "bn": "দুই ঘনের যোগফল বা বিয়োগফলকে দুই পদের যোগফল বা বিয়োগফল এবং একটি দ্বিঘাত রাশির গুণফলে ভাঙা যায়।",
+    "en": "A sum or difference of cubes factorises into the sum or difference of the two terms times a quadratic factor."
+   },
+   "expr": "a³ + b³ = (a + b)(a² − ab + b²) ;   a³ − b³ = (a − b)(a² + ab + b²)",
+   "why": {
+    "bn": [
+     "ডান পাশ বিস্তার করলে a³ − a²b + ab² + a²b − ab² + b³ পাওয়া যায়।",
+     "মাঝের চারটি পদ জোড়ায় কেটে যায়, শুধু a³ + b³ থাকে।",
+     "দ্বিতীয় সূত্রেও একইভাবে বিস্তার করলে a³ − b³ পাওয়া যায়।"
+    ],
+    "en": [
+     "Expanding the right side gives a³ − a²b + ab² + a²b − ab² + b³.",
+     "The four middle terms cancel in pairs, leaving a³ + b³.",
+     "The second identity expands the same way to a³ − b³."
+    ]
+   },
+   "condition": {
+    "bn": "দ্বিতীয় বন্ধনীর মাঝের পদটি বিপরীত চিহ্নের: যোগফলে −ab, অন্তরে +ab।",
+    "en": "The middle term of the second bracket has the opposite sign: −ab for a sum, +ab for a difference."
+   },
+   "example": {
+    "bn": "৮x³ + ২৭ = (২x + ৩)(৪x² − ৬x + ৯)।",
+    "en": "8x³ + 27 = (2x + 3)(4x² − 6x + 9)."
+   },
+   "pitfall": {
+    "bn": "দ্বিতীয় বন্ধনীতে a² + ab + b² ভুলভাবে লেখা হয় যোগফলের সূত্রে; সেখানে −ab হবে।",
+    "en": "For a sum of cubes the quadratic factor is a² − ab + b², not a² + ab + b²."
+   }
+  },
+  {
+   "id": "CH03-L007",
+   "page": 55,
+   "topic": "CH03-T05",
+   "title": {
+    "bn": "দুইটি বর্গের অন্তর",
+    "en": "Difference of two squares"
+   },
+   "statement": {
+    "bn": "a² − b² = (a + b)(a − b)।",
+    "en": "a² − b² = (a + b)(a − b)."
+   },
+   "expr": "a² − b² = (a + b)(a − b)",
+   "why": {
+    "bn": [
+     "ডানপক্ষ বিস্তার করলে a² − ab + ab − b² = a² − b²।",
+     "উৎপাদনে দুই বর্গের অন্তর খুঁজলেই সূত্র বসানো যায়।"
+    ],
+    "en": [
+     "Expanding the right side gives a² − b².",
+     "Look for a difference of squares to apply it."
+    ]
+   },
+   "condition": {
+    "bn": "দুইটি পদই পূর্ণবর্গ।",
+    "en": "Both terms are perfect squares."
+   },
+   "example": {
+    "bn": "a⁴ + 64b⁴ = (a² + 8b² + 4ab)(a² + 8b² − 4ab)।",
+    "en": "a⁴ + 64b⁴ = (a² + 8b² + 4ab)(a² + 8b² − 4ab)."
+   },
+   "pitfall": {
+    "bn": "a² − b² = (a − b)² লেখা।",
+    "en": "Writing a² − b² = (a − b)²."
+   }
+  },
+  {
+   "id": "CH03-L008",
+   "page": 64,
+   "topic": "CH03-T07",
+   "title": {
+    "bn": "সরল ও চক্রবৃদ্ধি মুনাফা",
+    "en": "Simple and compound interest"
+   },
+   "statement": {
+    "bn": "সরল মুনাফায় A = P(1 + nr); চক্রবৃদ্ধিতে C = P(1 + r)ⁿ।",
+    "en": "Simple interest: A = P(1 + nr); compound: C = P(1 + r)ⁿ."
+   },
+   "expr": "A = P(1 + nr) , C = P(1 + r)ⁿ",
+   "why": {
+    "bn": [
+     "সরল মুনাফায় প্রতি বছর মুনাফা একই থাকে।",
+     "চক্রবৃদ্ধিতে প্রতি বছরের সবৃদ্ধিমূল পরের বছরের মূলধন হয়।"
+    ],
+    "en": [
+     "Simple interest is the same each year.",
+     "In compound interest each year's amount becomes the next principal."
+    ]
+   },
+   "condition": {
+    "bn": "r দশমিক ভগ্নাংশে (যেমন 6% → 0.06)।",
+    "en": "r is a decimal fraction (6% → 0.06)."
+   },
+   "example": {
+    "bn": "P = 15000, r = 0.06, n = 3 → C = 17865.24 টাকা।",
+    "en": "P = 15000, r = 0.06, n = 3 → C = 17865.24 taka."
+   },
+   "pitfall": {
+    "bn": "6% কে 6 ধরে হিসাব করা।",
+    "en": "Using 6 instead of 0.06 for 6%."
+   }
+  }
+ ]
 }

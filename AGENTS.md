@@ -4,8 +4,11 @@
 Bilingual (Bangla/English) slide decks for the NCTB Class 9-10 General
 Mathematics textbook, generated from `Data/chapters/chNN.json` by
 `Scripts/generation/build_all.py`. The repository has decks for all 17 chapters
-in both languages. Only Chapters 10 and 15 have complete recorded page coverage;
-the remaining 15 are partial. **Deck existence is not evidence of completeness.**
+in both languages. **All 17 chapters now record complete page coverage**
+(344/344 body pages, `audit_concepts.py` reports no gate failures as of
+2026-12-25). Coverage is still only as good as the pages that were actually
+read: the page list in each `Data/chapters/chNN.json` is the evidence, so check
+`pages_inspected` before repeating the claim.
 
 ## The one hard constraint you cannot engineer around
 The referenced textbook PDFs are **scanned images with no text layer** (Bangla
@@ -78,8 +81,9 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   (identities, solutions, series sums). SymPy symbols are declared `positive=True`
   by default there — use fresh unconstrained symbols when a solution can be
   negative, or `solve` silently returns an empty list.
-* **Still incomplete:** 15 chapters have only partial page coverage. All chapters
-  have decks, and the figure engine is already in `Scripts/lib/figures.py`.
+* **Coverage was still partial when this note was written.** As of 2026-12-25
+  all 17 chapters record every page of their extent; see
+  `Reports/Final-QA/All-Chapters-Complete-2026-12-25.md`.
 
 
 ## Rendering and figures
@@ -140,8 +144,8 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Avoid `x̄` and `ᵢ` (combining macron, subscript i).** They are not in the
   Latin font's coverage; write "mean = (Σfx) ⁄ n" in words instead. `Σ`, `²`,
   `₁`, `₂` are already used across the data and render.
-* **Complete chapters today:** 8, 10, 15, 16, 17. Twelve still partial, so the
-  overall concept gate still fails; say so.
+* **Complete chapters when this note was written:** 8, 10, 15, 16, 17. The
+  remaining twelve were finished later; the gate now passes (2026-12-25).
 
 ## Notes added after the chapter 4 wave
 
@@ -162,7 +166,8 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   call can come back as malformed JSON; write the chapter in two files
   (`chNN_a.py` concepts/formulas, `chNN_b.py` examples/questions/summary) and
   assemble from the second.
-* **Complete chapters now:** 4, 5, 7, 8, 10, 13, 15, 16, 17 (212/344 pages).
+* **Complete chapters when this note was written:** 4, 5, 7, 8, 10, 13, 15, 16,
+  17 (212/344 pages). All 344 pages are recorded as of 2026-12-25.
 * **The chapter-5 deck has no quadratic formula**, because the book does not
   derive one in pp. 93-110: it solves quadratics by factorising, by substitution
   and by checking roots. Do not add a formula the textbook never states.
@@ -239,3 +244,29 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * `deck.table()` takes an optional `align=[...]` list so one column can be
   centred (the symbol column is; the preview renderer ignores it).
 * `⊥ ∥ ∼ ⇒` are now in `MATH_ONLY` with `½ ¼ ⅓ ⅔ ∠ △ ≅ Σ θ π`.
+
+
+
+## Notes added after the final coverage wave (2026-12-25)
+
+* **All 17 chapters are complete.** `build_coverage.py` prints
+  `coverage.csv: 17 chapters, 17 complete` and `audit_concepts.py` prints
+  `chapter QA gate failures: none`. Re-run both before repeating either claim.
+* **Reading budget is the real cost.** A chapter needed 8-13 rendered page
+  images. Render two pages per image with `/tmp/render.py` and delete the PNGs
+  afterwards; `book page = pdf page − 5`.
+* **Non-Bengali characters sneak into hand-written Bangla.** In this wave a CJK
+  full stop `。` landed in five chapter-9 strings and a Devanagari cluster in a
+  chapter-3 heading. `audit_text.py` catches both, but only after a build — check
+  the report file `Reports/Final-QA/Text-Script-Audit.md`, not just the console
+  line, because it is the report that names the JSON path.
+* **Verify every example you copy, then verify the numbering.**
+  Chapter 12 pages 232-234 print example labels that do not run in order
+  (a cross-multiplication example and the system `6x − y = 1`, `3x + 2y = 13`
+  do not pair up with the printed answer `(4, 3)`; the correct solution is
+  `(1, 5)`). The example was replaced with ones whose answers recompute
+  (substitution `2x + y = 8`, `3x − 2y = 5` → `(3, 2)`; the symbolic
+  `ax − by = ab`, `bx − ay = ab` → `(ab/(a+b), −ab/(a+b))`).
+* **Chapter 3 exercise answers worth remembering** (recomputed): `a² + b² = 25`,
+  `ab = 12` → `a − b = ±1`; `x³ − y³ = 208`, `x − y = 4` → `xy = 12`;
+  `2x³ − 4x² + 3x − 1 = (x − 1)(2x² − 2x + 1)`.

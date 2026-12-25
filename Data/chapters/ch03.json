@@ -1,206 +1,1727 @@
 {
  "chapter": 3,
- "title": {"bn": "বীজগাণিতিক রাশি", "en": "Algebraic Expressions"},
- "book_pages": [43, 74],
- "pages_inspected": [43, 44, 45, 46, 47, 51, 53],
- "coverage": {"pages_total": 32, "inspected": 7, "status": "PARTIAL"},
+ "title": {
+  "bn": "বীজগাণিতিক রাশি",
+  "en": "Algebraic Expressions"
+ },
+ "book_pages": [
+  43,
+  74
+ ],
+ "pages_inspected": [
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74
+ ],
+ "coverage": {
+  "pages_total": 32,
+  "inspected": 32,
+  "status": "COMPLETE"
+ },
  "topics": [
-  {"id": "CH03-T01", "bn": "ধ্রুবক, চলক ও বীজগাণিতিক সূত্র", "en": "Constants, Variables and Algebraic Formulas", "pages": [44, 45]},
-  {"id": "CH03-T02", "bn": "বর্গ সংবলিত সূত্রাবলি ও অনুসিদ্ধান্ত", "en": "Square Identities and Their Corollaries", "pages": [44, 46]},
-  {"id": "CH03-T03", "bn": "ঘন সংবলিত সূত্রাবলি", "en": "Cube Identities", "pages": [47, 48]},
-  {"id": "CH03-T04", "bn": "সূত্রের প্রয়োগে মান নির্ণয় ও সরলীকরণ", "en": "Evaluation and Simplification Using Identities", "pages": [46, 53]}
+  {
+   "id": "CH03-T01",
+   "bn": "ধ্রুবক, চলক ও বীজগাণিতিক সূত্র",
+   "en": "Constants, Variables and Algebraic Formulas",
+   "pages": [
+    44,
+    45
+   ]
+  },
+  {
+   "id": "CH03-T02",
+   "bn": "বর্গ সংবলিত সূত্রাবলি ও অনুসিদ্ধান্ত",
+   "en": "Square Identities and Their Corollaries",
+   "pages": [
+    44,
+    46
+   ]
+  },
+  {
+   "id": "CH03-T03",
+   "bn": "ঘন সংবলিত সূত্রাবলি",
+   "en": "Cube Identities",
+   "pages": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "CH03-T04",
+   "bn": "সূত্রের প্রয়োগে মান নির্ণয় ও সরলীকরণ",
+   "en": "Evaluation and Simplification Using Identities",
+   "pages": [
+    46,
+    53
+   ]
+  },
+  {
+   "id": "CH03-T05",
+   "bn": "উৎপাদকে বিশ্লেষণ",
+   "en": "Factorisation",
+   "pages": [
+    55,
+    63
+   ]
+  },
+  {
+   "id": "CH03-T06",
+   "bn": "ভাগশেষ উপপাদ্য ও উৎপাদক উপপাদ্য",
+   "en": "Remainder Theorem and Factor Theorem",
+   "pages": [
+    59,
+    63
+   ]
+  },
+  {
+   "id": "CH03-T07",
+   "bn": "বাস্তব সমস্যায় বীজগাণিতিক সূত্রের প্রয়োগ",
+   "en": "Applying Algebraic Formulas to Real Problems",
+   "pages": [
+    63,
+    74
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["বীজগাণিতিক সূত্র ব্যাখ্যা ও প্রমাণ করতে পারবে।", "সূত্রের সাহায্যে রাশির বর্গ ও ঘন নির্ণয় করতে পারবে।", "সূত্রের সাহায্যে রাশিকে সরল করতে পারবে।", "সূত্র প্রয়োগ করে সংখ্যাগত মান নির্ণয় করতে পারবে।", "অনুসিদ্ধান্তগুলো প্রমাণ ও প্রয়োগ করতে পারবে।"],
-  "en": ["Explain and prove algebraic identities.", "Find the square and cube of expressions using identities.", "Simplify expressions using identities.", "Evaluate numerical values by applying identities.", "Prove and apply the corollaries."]
+  "bn": [
+   "বীজগাণিতিক সূত্র ব্যাখ্যা ও প্রমাণ করতে পারবে।",
+   "সূত্রের সাহায্যে রাশির বর্গ ও ঘন নির্ণয় করতে পারবে।",
+   "সূত্রের সাহায্যে রাশিকে সরল করতে পারবে।",
+   "সূত্র প্রয়োগ করে সংখ্যাগত মান নির্ণয় করতে পারবে।",
+   "অনুসিদ্ধান্তগুলো প্রমাণ ও প্রয়োগ করতে পারবে।",
+   "বীজগাণিতিক রাশি উৎপাদকে বিশ্লেষণ করতে পারবে।",
+   "ভাগশেষ ও উৎপাদক উপপাদ্য প্রয়োগ করে ভাগশেষ নির্ণয় ও উৎপাদক বের করতে পারবে।"
+  ],
+  "en": [
+   "Explain and prove algebraic identities.",
+   "Find the square and cube of expressions using identities.",
+   "Simplify expressions using identities.",
+   "Evaluate numerical values by applying identities.",
+   "Prove and apply the corollaries.",
+   "Factorise algebraic expressions.",
+   "Use the remainder and factor theorems to find remainders and factors."
+  ]
  },
  "prerequisites": {
-  "bn": ["পূর্ণসংখ্যার ঘাত ও গুণনের নিয়ম।", "বীজগাণিতিক পদ, সহগ ও চলকের ধারণা।", "বণ্টন বিধি: a(b + c) = ab + ac।", "সদৃশ পদের যোগ-বিয়োগ।"],
-  "en": ["Laws of indices and multiplication of integers.", "Terms, coefficients and variables.", "The distributive law a(b + c) = ab + ac.", "Adding and subtracting like terms."]
+  "bn": [
+   "পূর্ণসংখ্যার ঘাত ও গুণনের নিয়ম।",
+   "বীজগাণিতিক পদ, সহগ ও চলকের ধারণা।",
+   "বণ্টন বিধি: a(b + c) = ab + ac।",
+   "সদৃশ পদের যোগ-বিয়োগ।"
+  ],
+  "en": [
+   "Laws of indices and multiplication of integers.",
+   "Terms, coefficients and variables.",
+   "The distributive law a(b + c) = ab + ac.",
+   "Adding and subtracting like terms."
+  ]
  },
  "concepts": [
-  {"id": "CH03-CON001", "kind": "definition", "page": 44,
-   "title": {"bn": "ধ্রুবক ও চলক", "en": "Constant and Variable"},
-   "body": {"bn": "বীজগাণিতিক রাশিতে ব্যবহৃত সংখ্যা ও সংখ্যা প্রতীকগুলো ধ্রুবক (constant), এদের মান নির্দিষ্ট। আর অক্ষর প্রতীকগুলো চলক (variables), এদের মান নির্দিষ্ট নয়, এরা বিভিন্ন মান ধারণ করতে পারে।",
-            "en": "The numbers and numeral symbols used in an algebraic expression are constants — their values are fixed. The letter symbols are variables — their values are not fixed and can take different values."}},
-  {"id": "CH03-CON002", "kind": "definition", "page": 44,
-   "title": {"bn": "বীজগাণিতিক সূত্র", "en": "Algebraic Formula"},
-   "body": {"bn": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়। সূত্রের প্রতিটি অক্ষর চলক; তাতে যেকোনো মান বসিয়ে সূত্রের সত্যতা যাচাই করা যায়।",
-            "en": "Any general rule or statement expressed with algebraic symbols is called an algebraic formula. Every letter in a formula is a variable; substituting any value tests its truth."}},
-  {"id": "CH03-CON003", "kind": "formula", "page": 44,
-   "title": {"bn": "সূত্র ১ ও ২: বর্গের সূত্র", "en": "Formulas 1 and 2: Squares of a Sum and a Difference"},
-   "body": {"bn": "সূত্র ১: (a + b)² = a² + 2ab + b²। সূত্র ২: (a − b)² = a² − 2ab + b²। মন্তব্য: সূত্র ১ এ b এর স্থলে −b বসালেই সূত্র ২ পাওয়া যায়, কারণ {a + (−b)}² = a² + 2a(−b) + (−b)² = a² − 2ab + b²।",
-            "en": "Formula 1: (a + b)² = a² + 2ab + b². Formula 2: (a − b)² = a² − 2ab + b². Remark: replacing b by −b in Formula 1 gives Formula 2, since {a + (−b)}² = a² + 2a(−b) + (−b)² = a² − 2ab + b²."}},
-  {"id": "CH03-CON004", "kind": "property", "page": 45,
-   "title": {"bn": "অনুসিদ্ধান্ত ১–৫", "en": "Corollaries 1–5"},
-   "body": {"bn": "১. a² + b² = (a + b)² − 2ab। ২. a² + b² = (a − b)² + 2ab। ৩. (a + b)² = (a − b)² + 4ab। ৪. (a − b)² = (a + b)² − 4ab। ৫. a² + b² = {(a + b)² + (a − b)²} / 2। এগুলো সূত্র ১ ও ২ থেকে যোগ-বিয়োগ করে প্রমাণ করা যায়।",
-            "en": "1. a² + b² = (a + b)² − 2ab. 2. a² + b² = (a − b)² + 2ab. 3. (a + b)² = (a − b)² + 4ab. 4. (a − b)² = (a + b)² − 4ab. 5. a² + b² = {(a + b)² + (a − b)²} / 2. Each is proved by adding or subtracting Formulas 1 and 2."}},
-  {"id": "CH03-CON005", "kind": "property", "page": 45,
-   "title": {"bn": "অনুসিদ্ধান্ত ৬: গুণফলকে বর্গের অন্তররূপে প্রকাশ", "en": "Corollary 6: Writing a Product as a Difference of Squares"},
-   "body": {"bn": "৬. ab = {(a + b)/2}² − {(a − b)/2}²। মন্তব্য: অনুসিদ্ধান্ত ৬ প্রয়োগ করে যেকোনো দুইটি রাশির গুণফলকে ঐ দুইটি রাশির সমষ্টির অর্ধেকের বর্গ হতে ঐ দুইটি রাশির অন্তরের অর্ধেকের বর্গের অন্তররূপে প্রকাশ করা যায়।",
-            "en": "6. ab = {(a + b)/2}² − {(a − b)/2}². Remark: by Corollary 6 the product of two quantities can be written as the square of half their sum minus the square of half their difference."}},
-  {"id": "CH03-CON006", "kind": "formula", "page": 45,
-   "title": {"bn": "সূত্র ৩: বর্গের অন্তর", "en": "Formula 3: Difference of Two Squares"},
-   "body": {"bn": "সূত্র ৩: a² − b² = (a + b)(a − b)। অর্থাৎ, দুইটি রাশির বর্গের বিয়োগফল = রাশি দুইটির যোগফল × রাশি দুইটির বিয়োগফল। উৎপাদকে বিশ্লেষণের সবচেয়ে বেশি ব্যবহৃত সূত্র এটি।",
-            "en": "Formula 3: a² − b² = (a + b)(a − b). That is, the difference of the squares of two quantities equals the sum times the difference. This is the most used identity in factorisation."}},
-  {"id": "CH03-CON007", "kind": "formula", "page": 45,
-   "title": {"bn": "সূত্র ৪: (x + a)(x + b)", "en": "Formula 4: (x + a)(x + b)"},
-   "body": {"bn": "সূত্র ৪: (x + a)(x + b) = x² + (a + b)x + ab। অর্থাৎ, (x + a)(x + b) = x² + (a ও b এর বীজগাণিতিক যোগফল) x + (a ও b এর গুণফল)।",
-            "en": "Formula 4: (x + a)(x + b) = x² + (a + b)x + ab — that is, x² plus the algebraic sum of a and b times x, plus the product ab."}},
-  {"id": "CH03-CON008", "kind": "formula", "page": 45,
-   "title": {"bn": "সূত্র ৫: তিনটি পদের বর্গ", "en": "Formula 5: Square of Three Terms"},
-   "body": {"bn": "সূত্র ৫: (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca। অনুসিদ্ধান্ত ৭: a² + b² + c² = (a + b + c)² − 2(ab + bc + ca)। অনুসিদ্ধান্ত ৮: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)।",
-            "en": "Formula 5: (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca. Corollary 7: a² + b² + c² = (a + b + c)² − 2(ab + bc + ca). Corollary 8: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)."}},
-  {"id": "CH03-CON009", "kind": "property", "page": 46,
-   "title": {"bn": "দ্রষ্টব্য: (−) চিহ্নযুক্ত তিন পদের বর্গ", "en": "Note: Three Terms Involving Minus Signs"},
-   "body": {"bn": "সূত্র ৫ প্রয়োগ করে পাই: (a + b − c)² = a² + b² + c² + 2ab − 2bc − 2ca; (a − b + c)² = a² + b² + c² − 2ab − 2bc + 2ca; (a − b − c)² = a² + b² + c² − 2ab + 2bc − 2ca। যে পদের আগে ঋণাত্মক চিহ্ন, তার সাথে অন্য পদের গুণফলের পদগুলো ঋণাত্মক হয়।",
-            "en": "Applying Formula 5: (a + b − c)² = a² + b² + c² + 2ab − 2bc − 2ca; (a − b + c)² = a² + b² + c² − 2ab − 2bc + 2ca; (a − b − c)² = a² + b² + c² − 2ab + 2bc − 2ca. Cross terms with a negative term become negative."}},
-  {"id": "CH03-CON010", "kind": "formula", "page": 47,
-   "title": {"bn": "সূত্র ৬ ও ৭: ঘনের সূত্র", "en": "Formulas 6 and 7: Cubes of a Sum and a Difference"},
-   "body": {"bn": "সূত্র ৬: (a + b)³ = a³ + 3a²b + 3ab² + b³। সূত্র ৭: (a − b)³ = a³ − 3a²b + 3ab² − b³।",
-            "en": "Formula 6: (a + b)³ = a³ + 3a²b + 3ab² + b³. Formula 7: (a − b)³ = a³ − 3a²b + 3ab² − b³."}},
-  {"id": "CH03-CON011", "kind": "formula", "page": 47,
-   "title": {"bn": "সূত্র ৮: ঘনফলের যোগ-বিয়োগ", "en": "Formula 8: Sum and Difference of Cubes"},
-   "body": {"bn": "a³ + b³ = (a + b)(a² − ab + b²) এবং a³ − b³ = (a − b)(a² + ab + b²)। প্রমাণ: a³ − b³ = (a − b)³ + 3ab(a − b) = (a − b){(a − b)² + 3ab} = (a − b)(a² − 2ab + b² + 3ab) = (a − b)(a² + ab + b²)।",
-            "en": "a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²). Proof: a³ − b³ = (a − b)³ + 3ab(a − b) = (a − b){(a − b)² + 3ab} = (a − b)(a² − 2ab + b² + 3ab) = (a − b)(a² + ab + b²)."}},
-  {"id": "CH03-CON012", "kind": "method", "page": 46,
-   "title": {"bn": "প্রতিস্থাপন করে সরলীকরণ", "en": "Simplification by Substitution"},
-   "body": {"bn": "দীর্ঘ রাশি সরল করতে অভিন্ন অংশকে একটি অক্ষর ধরে নিয়ে সূত্র প্রয়োগ করলে হিসাব সহজ হয়। যেমন (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)² এ 5x + 7y + 3z = a ও 7x − 7y − 3z = b ধরলে রাশিটি a² + 2ab + b² = (a + b)² হয়ে যায়।",
-            "en": "To simplify a long expression, name a repeated block with a letter and apply an identity. For example in (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)², putting a = 5x + 7y + 3z and b = 7x − 7y − 3z gives a² + 2ab + b² = (a + b)²."}}
+  {
+   "id": "CH03-CON001",
+   "kind": "definition",
+   "page": 44,
+   "title": {
+    "bn": "ধ্রুবক ও চলক",
+    "en": "Constant and Variable"
+   },
+   "body": {
+    "bn": "বীজগাণিতিক রাশিতে ব্যবহৃত সংখ্যা ও সংখ্যা প্রতীকগুলো ধ্রুবক (constant), এদের মান নির্দিষ্ট। আর অক্ষর প্রতীকগুলো চলক (variables), এদের মান নির্দিষ্ট নয়, এরা বিভিন্ন মান ধারণ করতে পারে।",
+    "en": "The numbers and numeral symbols used in an algebraic expression are constants — their values are fixed. The letter symbols are variables — their values are not fixed and can take different values."
+   }
+  },
+  {
+   "id": "CH03-CON002",
+   "kind": "definition",
+   "page": 44,
+   "title": {
+    "bn": "বীজগাণিতিক সূত্র",
+    "en": "Algebraic Formula"
+   },
+   "body": {
+    "bn": "বীজগাণিতিক প্রতীক দ্বারা প্রকাশিত যেকোনো সাধারণ নিয়ম বা সিদ্ধান্তকে বীজগাণিতিক সূত্র বলা হয়। সূত্রের প্রতিটি অক্ষর চলক; তাতে যেকোনো মান বসিয়ে সূত্রের সত্যতা যাচাই করা যায়।",
+    "en": "Any general rule or statement expressed with algebraic symbols is called an algebraic formula. Every letter in a formula is a variable; substituting any value tests its truth."
+   }
+  },
+  {
+   "id": "CH03-CON003",
+   "kind": "formula",
+   "page": 44,
+   "title": {
+    "bn": "সূত্র ১ ও ২: বর্গের সূত্র",
+    "en": "Formulas 1 and 2: Squares of a Sum and a Difference"
+   },
+   "body": {
+    "bn": "সূত্র ১: (a + b)² = a² + 2ab + b²। সূত্র ২: (a − b)² = a² − 2ab + b²। মন্তব্য: সূত্র ১ এ b এর স্থলে −b বসালেই সূত্র ২ পাওয়া যায়, কারণ {a + (−b)}² = a² + 2a(−b) + (−b)² = a² − 2ab + b²।",
+    "en": "Formula 1: (a + b)² = a² + 2ab + b². Formula 2: (a − b)² = a² − 2ab + b². Remark: replacing b by −b in Formula 1 gives Formula 2, since {a + (−b)}² = a² + 2a(−b) + (−b)² = a² − 2ab + b²."
+   }
+  },
+  {
+   "id": "CH03-CON004",
+   "kind": "property",
+   "page": 45,
+   "title": {
+    "bn": "অনুসিদ্ধান্ত ১–৫",
+    "en": "Corollaries 1–5"
+   },
+   "body": {
+    "bn": "১. a² + b² = (a + b)² − 2ab। ২. a² + b² = (a − b)² + 2ab। ৩. (a + b)² = (a − b)² + 4ab। ৪. (a − b)² = (a + b)² − 4ab। ৫. a² + b² = {(a + b)² + (a − b)²} / 2। এগুলো সূত্র ১ ও ২ থেকে যোগ-বিয়োগ করে প্রমাণ করা যায়।",
+    "en": "1. a² + b² = (a + b)² − 2ab. 2. a² + b² = (a − b)² + 2ab. 3. (a + b)² = (a − b)² + 4ab. 4. (a − b)² = (a + b)² − 4ab. 5. a² + b² = {(a + b)² + (a − b)²} / 2. Each is proved by adding or subtracting Formulas 1 and 2."
+   }
+  },
+  {
+   "id": "CH03-CON005",
+   "kind": "property",
+   "page": 45,
+   "title": {
+    "bn": "অনুসিদ্ধান্ত ৬: গুণফলকে বর্গের অন্তররূপে প্রকাশ",
+    "en": "Corollary 6: Writing a Product as a Difference of Squares"
+   },
+   "body": {
+    "bn": "৬. ab = {(a + b)/2}² − {(a − b)/2}²। মন্তব্য: অনুসিদ্ধান্ত ৬ প্রয়োগ করে যেকোনো দুইটি রাশির গুণফলকে ঐ দুইটি রাশির সমষ্টির অর্ধেকের বর্গ হতে ঐ দুইটি রাশির অন্তরের অর্ধেকের বর্গের অন্তররূপে প্রকাশ করা যায়।",
+    "en": "6. ab = {(a + b)/2}² − {(a − b)/2}². Remark: by Corollary 6 the product of two quantities can be written as the square of half their sum minus the square of half their difference."
+   }
+  },
+  {
+   "id": "CH03-CON006",
+   "kind": "formula",
+   "page": 45,
+   "title": {
+    "bn": "সূত্র ৩: বর্গের অন্তর",
+    "en": "Formula 3: Difference of Two Squares"
+   },
+   "body": {
+    "bn": "সূত্র ৩: a² − b² = (a + b)(a − b)। অর্থাৎ, দুইটি রাশির বর্গের বিয়োগফল = রাশি দুইটির যোগফল × রাশি দুইটির বিয়োগফল। উৎপাদকে বিশ্লেষণের সবচেয়ে বেশি ব্যবহৃত সূত্র এটি।",
+    "en": "Formula 3: a² − b² = (a + b)(a − b). That is, the difference of the squares of two quantities equals the sum times the difference. This is the most used identity in factorisation."
+   }
+  },
+  {
+   "id": "CH03-CON007",
+   "kind": "formula",
+   "page": 45,
+   "title": {
+    "bn": "সূত্র ৪: (x + a)(x + b)",
+    "en": "Formula 4: (x + a)(x + b)"
+   },
+   "body": {
+    "bn": "সূত্র ৪: (x + a)(x + b) = x² + (a + b)x + ab। অর্থাৎ, (x + a)(x + b) = x² + (a ও b এর বীজগাণিতিক যোগফল) x + (a ও b এর গুণফল)।",
+    "en": "Formula 4: (x + a)(x + b) = x² + (a + b)x + ab — that is, x² plus the algebraic sum of a and b times x, plus the product ab."
+   }
+  },
+  {
+   "id": "CH03-CON008",
+   "kind": "formula",
+   "page": 45,
+   "title": {
+    "bn": "সূত্র ৫: তিনটি পদের বর্গ",
+    "en": "Formula 5: Square of Three Terms"
+   },
+   "body": {
+    "bn": "সূত্র ৫: (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca। অনুসিদ্ধান্ত ৭: a² + b² + c² = (a + b + c)² − 2(ab + bc + ca)। অনুসিদ্ধান্ত ৮: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)।",
+    "en": "Formula 5: (a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca. Corollary 7: a² + b² + c² = (a + b + c)² − 2(ab + bc + ca). Corollary 8: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)."
+   }
+  },
+  {
+   "id": "CH03-CON009",
+   "kind": "property",
+   "page": 46,
+   "title": {
+    "bn": "দ্রষ্টব্য: (−) চিহ্নযুক্ত তিন পদের বর্গ",
+    "en": "Note: Three Terms Involving Minus Signs"
+   },
+   "body": {
+    "bn": "সূত্র ৫ প্রয়োগ করে পাই: (a + b − c)² = a² + b² + c² + 2ab − 2bc − 2ca; (a − b + c)² = a² + b² + c² − 2ab − 2bc + 2ca; (a − b − c)² = a² + b² + c² − 2ab + 2bc − 2ca। যে পদের আগে ঋণাত্মক চিহ্ন, তার সাথে অন্য পদের গুণফলের পদগুলো ঋণাত্মক হয়।",
+    "en": "Applying Formula 5: (a + b − c)² = a² + b² + c² + 2ab − 2bc − 2ca; (a − b + c)² = a² + b² + c² − 2ab − 2bc + 2ca; (a − b − c)² = a² + b² + c² − 2ab + 2bc − 2ca. Cross terms with a negative term become negative."
+   }
+  },
+  {
+   "id": "CH03-CON010",
+   "kind": "formula",
+   "page": 47,
+   "title": {
+    "bn": "সূত্র ৬ ও ৭: ঘনের সূত্র",
+    "en": "Formulas 6 and 7: Cubes of a Sum and a Difference"
+   },
+   "body": {
+    "bn": "সূত্র ৬: (a + b)³ = a³ + 3a²b + 3ab² + b³। সূত্র ৭: (a − b)³ = a³ − 3a²b + 3ab² − b³।",
+    "en": "Formula 6: (a + b)³ = a³ + 3a²b + 3ab² + b³. Formula 7: (a − b)³ = a³ − 3a²b + 3ab² − b³."
+   }
+  },
+  {
+   "id": "CH03-CON011",
+   "kind": "formula",
+   "page": 47,
+   "title": {
+    "bn": "সূত্র ৮: ঘনফলের যোগ-বিয়োগ",
+    "en": "Formula 8: Sum and Difference of Cubes"
+   },
+   "body": {
+    "bn": "a³ + b³ = (a + b)(a² − ab + b²) এবং a³ − b³ = (a − b)(a² + ab + b²)। প্রমাণ: a³ − b³ = (a − b)³ + 3ab(a − b) = (a − b){(a − b)² + 3ab} = (a − b)(a² − 2ab + b² + 3ab) = (a − b)(a² + ab + b²)।",
+    "en": "a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²). Proof: a³ − b³ = (a − b)³ + 3ab(a − b) = (a − b){(a − b)² + 3ab} = (a − b)(a² − 2ab + b² + 3ab) = (a − b)(a² + ab + b²)."
+   }
+  },
+  {
+   "id": "CH03-CON012",
+   "kind": "method",
+   "page": 46,
+   "title": {
+    "bn": "প্রতিস্থাপন করে সরলীকরণ",
+    "en": "Simplification by Substitution"
+   },
+   "body": {
+    "bn": "দীর্ঘ রাশি সরল করতে অভিন্ন অংশকে একটি অক্ষর ধরে নিয়ে সূত্র প্রয়োগ করলে হিসাব সহজ হয়। যেমন (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)² এ 5x + 7y + 3z = a ও 7x − 7y − 3z = b ধরলে রাশিটি a² + 2ab + b² = (a + b)² হয়ে যায়।",
+    "en": "To simplify a long expression, name a repeated block with a letter and apply an identity. For example in (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)², putting a = 5x + 7y + 3z and b = 7x − 7y − 3z gives a² + 2ab + b² = (a + b)²."
+   }
+  },
+  {
+   "id": "CH03-CON013",
+   "kind": "definition",
+   "page": 55,
+   "topic": "CH03-T05",
+   "title": {
+    "bn": "উৎপাদক ও উৎপাদকে বিশ্লেষণ",
+    "en": "Factors and factorisation"
+   },
+   "body": {
+    "bn": "কোনো রাশি দুই বা ততোধিক রাশির গুণফলের সমান হলে, শেষোক্ত রাশিগুলোর প্রত্যেকটিকে প্রথমোক্ত রাশির উৎপাদক বা গুণনীয়ক বলা হয়। কোনো বীজগাণিতিক রাশির উৎপাদকগুলো নির্ণয় করার পর রাশিটিকে লব্ধ উৎপাদকগুলোর গুণফলরূপে প্রকাশ করাকে উৎপাদকে বিশ্লেষণ বলা হয়। যেমন 3a²b + 6ab² + 12a²b² = 3ab(a + 2b + 4ab)।",
+    "en": "When an expression equals the product of two or more expressions, each of those is a factor of it. Writing an expression as the product of its factors is factorisation, e.g. 3a²b + 6ab² + 12a²b² = 3ab(a + 2b + 4ab)."
+   }
+  },
+  {
+   "id": "CH03-CON014",
+   "kind": "method",
+   "page": 55,
+   "topic": "CH03-T05",
+   "title": {
+    "bn": "পূর্ণবর্গ ও দুইটি বর্গের অন্তররূপে বিশ্লেষণ",
+    "en": "Perfect square and difference of two squares"
+   },
+   "body": {
+    "bn": "একটি রাশিকে পূর্ণবর্গ আকারে প্রকাশ করলে উৎপাদকে বিশ্লেষণ করা যায়: a² + 2ab + b² = (a + b)²। যেমন 4x² + 12x + 9 = (2x)² + 2 × 2x × 3 + 3² = (2x + 3)²। আবার একটি রাশিকে দুইটি বর্গের অন্তররূপে প্রকাশ করে a² − b² = (a + b)(a − b) সূত্র প্রয়োগ করেও বিশ্লেষণ করা যায়; যেমন a² − 1 + 2b − b² = a² − (b − 1)² = (a + b − 1)(a − b + 1)।",
+    "en": "Writing an expression as a perfect square gives its factors: a² + 2ab + b² = (a + b)², e.g. 4x² + 12x + 9 = (2x + 3)². Writing it as a difference of two squares and using a² − b² = (a + b)(a − b) also factorises, e.g. a² − 1 + 2b − b² = a² − (b − 1)² = (a + b − 1)(a − b + 1)."
+   }
+  },
+  {
+   "id": "CH03-CON015",
+   "kind": "method",
+   "page": 56,
+   "topic": "CH03-T05",
+   "title": {
+    "bn": "মধ্যপদ বিভক্তিকরণ",
+    "en": "Splitting the middle term"
+   },
+   "body": {
+    "bn": "x² + (a + b)x + ab = (x + a)(x + b) সূত্র ব্যবহার করে x² + px + q আকারের বহুপদীর উৎপাদক নির্ণয় করা সহজ। এ পদ্ধতিতে x² + px + q আকারের বহুপদীর জন্য দুইটি সংখ্যা a ও b এমনভাবে নির্ণয় করতে হয় যেন a + b = p এবং ab = q হয়। যেমন x² + 12x + 35 = x² + (5 + 7)x + 5 × 7 = (x + 5)(x + 7)। আর ax² + bx + c আকারে ac-এর এমন দুইটি উৎপাদক নিতে হয় যাদের বীজগাণিতিক সমষ্টি x এর সহগ b এর সমান হয়; যেমন 3x² − x − 14 = 3x² − 7x + 6x − 14 = (3x − 7)(x + 2)।",
+    "en": "Use x² + (a + b)x + ab = (x + a)(x + b) for x² + px + q: find a, b with a + b = p and ab = q, e.g. x² + 12x + 35 = (x + 5)(x + 7). For ax² + bx + c split ac into two factors whose sum is b, e.g. 3x² − x − 14 = 3x² − 7x + 6x − 14 = (3x − 7)(x + 2)."
+   }
+  },
+  {
+   "id": "CH03-CON016",
+   "kind": "definition",
+   "page": 59,
+   "topic": "CH03-T06",
+   "title": {
+    "bn": "ভাগশেষ উপপাদ্য",
+    "en": "Remainder theorem"
+   },
+   "body": {
+    "bn": "ভাজ্য = ভাজক × ভাগফল + ভাগশেষ; ভাজক (x − a) ধরলে ভাগশেষ হয় f(a)। অর্থাৎ ধনাত্মক মাত্রার বহুপদী f(x) কে (x − a) আকারের বহুপদী দ্বারা ভাগ করলে ভাগশেষ হবে f(a)। যেমন f(x) = 6x² − 7x + 5 কে (x − 1) দিয়ে ভাগ করলে ভাগশেষ f(1) = 6 − 7 + 5 = 4। আরও সাধারণভাবে f(x) কে (ax + b) দিয়ে ভাগ করলে ভাগশেষ f(−b/a)।",
+    "en": "Dividend = divisor × quotient + remainder, so dividing by (x − a) leaves f(a): for f(x) = 6x² − 7x + 5 the remainder on division by (x − 1) is f(1) = 4. More generally dividing f(x) by (ax + b) leaves f(−b/a)."
+   }
+  },
+  {
+   "id": "CH03-CON017",
+   "kind": "theorem",
+   "page": 60,
+   "topic": "CH03-T06",
+   "title": {
+    "bn": "উৎপাদক উপপাদ্য",
+    "en": "Factor theorem"
+   },
+   "body": {
+    "bn": "(x − a), f(x) এর উৎপাদক হবে যদি এবং কেবল যদি f(a) = 0 হয়। প্রমাণ: f(a) = 0 হলে ভাগশেষ উপপাদ্য অনুসারে (x − a) দিয়ে ভাগ করলে ভাগশেষ শূন্য হয়, অর্থাৎ (x − a), f(x) এর একটি উৎপাদক। বিপরীতক্রমে (x − a) উৎপাদক হলে f(x) = (x − a)·h(x); x = a বসালে f(a) = 0। এই পদ্ধতিকে শূন্যায়ন পদ্ধতি বলা হয়।",
+    "en": "(x − a) is a factor of f(x) if and only if f(a) = 0. If f(a) = 0 the remainder on division by (x − a) is zero, so (x − a) divides f(x); conversely if (x − a) is a factor then f(x) = (x − a)·h(x) and putting x = a gives f(a) = 0. This is the vanishing method."
+   }
+  },
+  {
+   "id": "CH03-CON018",
+   "kind": "method",
+   "page": 61,
+   "topic": "CH03-T06",
+   "title": {
+    "bn": "শূন্যায়ন পদ্ধতিতে উৎপাদক নির্ণয়",
+    "en": "Finding factors by the vanishing method"
+   },
+   "body": {
+    "bn": "বহুপদীর ধ্রুবপদের উৎপাদকগুলো ± চিহ্নসহ লিখে x এর জায়গায় বসিয়ে দেখা হয় কোন মানের জন্য বহুপদীর মান শূন্য হয়। যেমন f(x) = x³ − x − 6 এর ধ্রুবপদ −6 এর উৎপাদক ±1, ±2, ±3, ±6; x = 1, −1 এ মান শূন্য হয় না কিন্তু f(2) = 8 − 2 − 6 = 0, ∴ (x − 2) একটি উৎপাদক। তারপর ভাগ করে f(x) = (x − 2)(x² + 2x + 3) পাওয়া যায়।",
+    "en": "List the factors of the constant term with ± signs and test them; the value that makes the polynomial zero gives a factor. For f(x) = x³ − x − 6 the candidates are ±1, ±2, ±3, ±6; f(2) = 0, so (x − 2) is a factor, and division gives f(x) = (x − 2)(x² + 2x + 3)."
+   }
+  },
+  {
+   "id": "CH03-CON019",
+   "kind": "method",
+   "page": 64,
+   "topic": "CH03-T07",
+   "title": {
+    "bn": "বাস্তব সমস্যা সমাধানের ধাপ",
+    "en": "Steps for solving a real problem"
+   },
+   "body": {
+    "bn": "বাস্তব সমস্যা সমাধানের পদ্ধতি: (১) সমস্যাটি পর্যালোচনা করে কোনগুলো অজ্ঞাত তা চিহ্নিত করা; (২) অজ্ঞাত সংখ্যা বা সংখ্যাগুলোর জন্য চলক (যেমন x) ধরা; (৩) সমস্যাকে ক্ষুদ্র ক্ষুদ্র অংশে ভাগ করে বীজগাণিতিক রাশি দ্বারা প্রকাশ করা; (৪) প্রদত্ত শর্ত ব্যবহার করে সমীকরণ গঠন করা; (৫) সমীকরণ সমাধান করে অজ্ঞাত রাশির মান নির্ণয় করা; (৬) প্রাপ্ত ফলাফল মূল সমস্যার শর্তগুলো মেনে চলে কি না যাচাই করা।",
+    "en": "To solve a real problem: (1) read it and identify the unknowns; (2) name them with a variable such as x; (3) break the problem into small parts and write each as an algebraic expression; (4) use the given conditions to form an equation; (5) solve the equation; (6) check that the result satisfies every condition."
+   }
+  },
+  {
+   "id": "CH03-CON020",
+   "kind": "formula",
+   "page": 64,
+   "topic": "CH03-T07",
+   "title": {
+    "bn": "দৈনন্দিন সমস্যায় ব্যবহৃত সূত্র",
+    "en": "Formulas used in everyday problems"
+   },
+   "body": {
+    "bn": "দৈনন্দিন সমস্যায় বহুল ব্যবহৃত সূত্র: মোট আয় A = qn (q = জনপ্রতি আয়, n = লোকসংখ্যা); কাজ W = qnx (q = এককের কাজ, n = কর্মীসংখ্যা, x = সময়); দূরত্ব d = vt (v = গতিবেগ, t = সময়); শতকরা অংশ p = br (b = মোট রাশি, r = হার); লাভ-ক্ষতিতে বিক্রয়মূল্য S = C(1 + r) বা S = C(1 − r); সরল মুনাফা I = Pnr এবং সবৃদ্ধিমূল A = P(1 + nr); চক্রবৃদ্ধিতে সবৃদ্ধিমূল C = P(1 + r)ⁿ।",
+    "en": "Formulas used often: total income A = qn; work W = qnx; distance d = vt; percentage part p = br; selling price with profit or loss S = C(1 ± r); simple interest I = Pnr with amount A = P(1 + nr); compound amount C = P(1 + r)ⁿ."
+   }
+  }
  ],
  "formulas": [
-  {"id": "CH03-F001", "page": 44, "label": {"bn": "বর্গের সূত্র", "en": "Square identities"},
+  {
+   "id": "CH03-F001",
+   "page": 44,
+   "label": {
+    "bn": "বর্গের সূত্র",
+    "en": "Square identities"
+   },
    "expr": "(a + b)² = a² + 2ab + b² ;   (a − b)² = a² − 2ab + b²",
-   "note": {"bn": "মূল দুইটি সূত্র; অন্য সব অনুসিদ্ধান্ত এদেরই রূপান্তর।", "en": "The two root identities; every corollary is a rearrangement of these."}},
-  {"id": "CH03-F002", "page": 45, "label": {"bn": "বর্গের অন্তর", "en": "Difference of squares"},
+   "note": {
+    "bn": "মূল দুইটি সূত্র; অন্য সব অনুসিদ্ধান্ত এদেরই রূপান্তর।",
+    "en": "The two root identities; every corollary is a rearrangement of these."
+   }
+  },
+  {
+   "id": "CH03-F002",
+   "page": 45,
+   "label": {
+    "bn": "বর্গের অন্তর",
+    "en": "Difference of squares"
+   },
    "expr": "a² − b² = (a + b)(a − b)",
-   "note": {"bn": "উৎপাদকে বিশ্লেষণে সর্বাধিক ব্যবহৃত।", "en": "The most used identity in factorisation."}},
-  {"id": "CH03-F003", "page": 45, "label": {"bn": "গুণফল ও যোগফল-অন্তর", "en": "Product, sum and difference"},
+   "note": {
+    "bn": "উৎপাদকে বিশ্লেষণে সর্বাধিক ব্যবহৃত।",
+    "en": "The most used identity in factorisation."
+   }
+  },
+  {
+   "id": "CH03-F003",
+   "page": 45,
+   "label": {
+    "bn": "গুণফল ও যোগফল-অন্তর",
+    "en": "Product, sum and difference"
+   },
    "expr": "ab = {(a + b)/2}² − {(a − b)/2}² ;   (a + b)² = (a − b)² + 4ab",
-   "note": {"bn": "গুণফল জানা থাকলে যোগফল বা অন্তর নির্ণয়ে কাজে লাগে।", "en": "Useful when a product is known and the sum or difference is needed."}},
-  {"id": "CH03-F004", "page": 45, "label": {"bn": "তিন পদের বর্গ", "en": "Square of three terms"},
+   "note": {
+    "bn": "গুণফল জানা থাকলে যোগফল বা অন্তর নির্ণয়ে কাজে লাগে।",
+    "en": "Useful when a product is known and the sum or difference is needed."
+   }
+  },
+  {
+   "id": "CH03-F004",
+   "page": 45,
+   "label": {
+    "bn": "তিন পদের বর্গ",
+    "en": "Square of three terms"
+   },
    "expr": "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
-   "note": {"bn": "অনুসিদ্ধান্ত ৭ ও ৮ দিয়ে যেকোনো একটি অজানা রাশি বের করা যায়।", "en": "Corollaries 7 and 8 recover whichever quantity is unknown."}},
-  {"id": "CH03-F005", "page": 47, "label": {"bn": "ঘনের সূত্র", "en": "Cube identities"},
+   "note": {
+    "bn": "অনুসিদ্ধান্ত ৭ ও ৮ দিয়ে যেকোনো একটি অজানা রাশি বের করা যায়।",
+    "en": "Corollaries 7 and 8 recover whichever quantity is unknown."
+   }
+  },
+  {
+   "id": "CH03-F005",
+   "page": 47,
+   "label": {
+    "bn": "ঘনের সূত্র",
+    "en": "Cube identities"
+   },
    "expr": "(a + b)³ = a³ + 3a²b + 3ab² + b³ ;   (a − b)³ = a³ − 3a²b + 3ab² − b³",
-   "note": {"bn": "সূত্র ৬ এ b এর বদলে −b বসালেই সূত্র ৭।", "en": "Formula 7 follows from Formula 6 by replacing b with −b."}},
-  {"id": "CH03-F006", "page": 47, "label": {"bn": "ঘনফলের যোগ-বিয়োগ", "en": "Sum and difference of cubes"},
+   "note": {
+    "bn": "সূত্র ৬ এ b এর বদলে −b বসালেই সূত্র ৭।",
+    "en": "Formula 7 follows from Formula 6 by replacing b with −b."
+   }
+  },
+  {
+   "id": "CH03-F006",
+   "page": 47,
+   "label": {
+    "bn": "ঘনফলের যোগ-বিয়োগ",
+    "en": "Sum and difference of cubes"
+   },
    "expr": "a³ + b³ = (a + b)(a² − ab + b²) ;   a³ − b³ = (a − b)(a² + ab + b²)",
-   "note": {"bn": "মধ্যপদের চিহ্ন উল্টো হয় — খুব সাধারণ ভুলের জায়গা।", "en": "The middle term sign flips — a very common slip."}}
+   "note": {
+    "bn": "মধ্যপদের চিহ্ন উল্টো হয় — খুব সাধারণ ভুলের জায়গা।",
+    "en": "The middle term sign flips — a very common slip."
+   }
+  }
  ],
  "theorems": [
-  {"id": "CH03-TH001", "page": 45, "title": {"bn": "অনুসিদ্ধান্ত ৫ এর প্রমাণ", "en": "Proof of Corollary 5"},
-   "statement": {"bn": "a² + b² = {(a + b)² + (a − b)²} / 2", "en": "a² + b² = {(a + b)² + (a − b)²} / 2"},
-   "method": {"bn": "সূত্র ১ ও ২ যোগ করে", "en": "By adding Formulas 1 and 2"},
-   "proof_ref": "CH03-CON004"}
+  {
+   "id": "CH03-TH001",
+   "page": 45,
+   "title": {
+    "bn": "অনুসিদ্ধান্ত ৫ এর প্রমাণ",
+    "en": "Proof of Corollary 5"
+   },
+   "statement": {
+    "bn": "a² + b² = {(a + b)² + (a − b)²} / 2",
+    "en": "a² + b² = {(a + b)² + (a − b)²} / 2"
+   },
+   "method": {
+    "bn": "সূত্র ১ ও ২ যোগ করে",
+    "en": "By adding Formulas 1 and 2"
+   },
+   "proof_ref": "CH03-CON004"
+  }
  ],
  "examples": [
-  {"id": "CH03-EX001", "page": 46, "source": {"bn": "উদাহরণ ১", "en": "Example 1"},
-   "problem": {"bn": "(4x + 5y) এর বর্গ নির্ণয় করো।", "en": "Find the square of (4x + 5y)."},
-   "steps": {"bn": ["(4x + 5y)² = (4x)² + 2 × (4x) × (5y) + (5y)²", "= 16x² + 40xy + 25y²"],
-             "en": ["(4x + 5y)² = (4x)² + 2 × (4x) × (5y) + (5y)²", "= 16x² + 40xy + 25y²"]},
-   "answer": {"bn": "16x² + 40xy + 25y²", "en": "16x² + 40xy + 25y²"}},
-  {"id": "CH03-EX002", "page": 46, "source": {"bn": "উদাহরণ ৩", "en": "Example 3"},
-   "problem": {"bn": "বর্গের সূত্র প্রয়োগ করে 996 এর বর্গ নির্ণয় করো।", "en": "Using a square identity, find the square of 996."},
-   "steps": {"bn": ["(996)² = (1000 − 4)²", "= (1000)² − 2 × 1000 × 4 + 4²", "= 1000000 − 8000 + 16 = 992016"],
-             "en": ["(996)² = (1000 − 4)²", "= (1000)² − 2 × 1000 × 4 + 4²", "= 1000000 − 8000 + 16 = 992016"]},
-   "answer": {"bn": "992016", "en": "992016"}},
-  {"id": "CH03-EX003", "page": 46, "source": {"bn": "উদাহরণ ৫", "en": "Example 5"},
-   "problem": {"bn": "সরল করো: (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)²",
-               "en": "Simplify: (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)²"},
-   "steps": {"bn": ["ধরি, 5x + 7y + 3z = a এবং 7x − 7y − 3z = b", "∴ প্রদত্ত রাশি = a² + 2ab + b² = (a + b)²", "= {(5x + 7y + 3z) + (7x − 7y − 3z)}²", "= (12x)² = 144x²"],
-             "en": ["Let a = 5x + 7y + 3z and b = 7x − 7y − 3z", "∴ the expression = a² + 2ab + b² = (a + b)²", "= {(5x + 7y + 3z) + (7x − 7y − 3z)}²", "= (12x)² = 144x²"]},
-   "answer": {"bn": "144x²", "en": "144x²"}},
-  {"id": "CH03-EX004", "page": 47, "source": {"bn": "উদাহরণ ৯", "en": "Example 9"},
-   "problem": {"bn": "a + b + c = 15 এবং a² + b² + c² = 83 হলে ab + bc + ca এর মান কত?", "en": "If a + b + c = 15 and a² + b² + c² = 83, find ab + bc + ca."},
-   "steps": {"bn": ["2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)", "= (15)² − 83 = 225 − 83 = 142", "∴ ab + bc + ca = 142/2 = 71"],
-             "en": ["2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)", "= (15)² − 83 = 225 − 83 = 142", "∴ ab + bc + ca = 142/2 = 71"]},
-   "answer": {"bn": "71", "en": "71"}}
+  {
+   "id": "CH03-EX001",
+   "page": 46,
+   "source": {
+    "bn": "উদাহরণ ১",
+    "en": "Example 1"
+   },
+   "problem": {
+    "bn": "(4x + 5y) এর বর্গ নির্ণয় করো।",
+    "en": "Find the square of (4x + 5y)."
+   },
+   "steps": {
+    "bn": [
+     "(4x + 5y)² = (4x)² + 2 × (4x) × (5y) + (5y)²",
+     "= 16x² + 40xy + 25y²"
+    ],
+    "en": [
+     "(4x + 5y)² = (4x)² + 2 × (4x) × (5y) + (5y)²",
+     "= 16x² + 40xy + 25y²"
+    ]
+   },
+   "answer": {
+    "bn": "16x² + 40xy + 25y²",
+    "en": "16x² + 40xy + 25y²"
+   }
+  },
+  {
+   "id": "CH03-EX002",
+   "page": 46,
+   "source": {
+    "bn": "উদাহরণ ৩",
+    "en": "Example 3"
+   },
+   "problem": {
+    "bn": "বর্গের সূত্র প্রয়োগ করে 996 এর বর্গ নির্ণয় করো।",
+    "en": "Using a square identity, find the square of 996."
+   },
+   "steps": {
+    "bn": [
+     "(996)² = (1000 − 4)²",
+     "= (1000)² − 2 × 1000 × 4 + 4²",
+     "= 1000000 − 8000 + 16 = 992016"
+    ],
+    "en": [
+     "(996)² = (1000 − 4)²",
+     "= (1000)² − 2 × 1000 × 4 + 4²",
+     "= 1000000 − 8000 + 16 = 992016"
+    ]
+   },
+   "answer": {
+    "bn": "992016",
+    "en": "992016"
+   }
+  },
+  {
+   "id": "CH03-EX003",
+   "page": 46,
+   "source": {
+    "bn": "উদাহরণ ৫",
+    "en": "Example 5"
+   },
+   "problem": {
+    "bn": "সরল করো: (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)²",
+    "en": "Simplify: (5x + 7y + 3z)² + 2(7x − 7y − 3z)(5x + 7y + 3z) + (7x − 7y − 3z)²"
+   },
+   "steps": {
+    "bn": [
+     "ধরি, 5x + 7y + 3z = a এবং 7x − 7y − 3z = b",
+     "∴ প্রদত্ত রাশি = a² + 2ab + b² = (a + b)²",
+     "= {(5x + 7y + 3z) + (7x − 7y − 3z)}²",
+     "= (12x)² = 144x²"
+    ],
+    "en": [
+     "Let a = 5x + 7y + 3z and b = 7x − 7y − 3z",
+     "∴ the expression = a² + 2ab + b² = (a + b)²",
+     "= {(5x + 7y + 3z) + (7x − 7y − 3z)}²",
+     "= (12x)² = 144x²"
+    ]
+   },
+   "answer": {
+    "bn": "144x²",
+    "en": "144x²"
+   }
+  },
+  {
+   "id": "CH03-EX004",
+   "page": 47,
+   "source": {
+    "bn": "উদাহরণ ৯",
+    "en": "Example 9"
+   },
+   "problem": {
+    "bn": "a + b + c = 15 এবং a² + b² + c² = 83 হলে ab + bc + ca এর মান কত?",
+    "en": "If a + b + c = 15 and a² + b² + c² = 83, find ab + bc + ca."
+   },
+   "steps": {
+    "bn": [
+     "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)",
+     "= (15)² − 83 = 225 − 83 = 142",
+     "∴ ab + bc + ca = 142/2 = 71"
+    ],
+    "en": [
+     "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)",
+     "= (15)² − 83 = 225 − 83 = 142",
+     "∴ ab + bc + ca = 142/2 = 71"
+    ]
+   },
+   "answer": {
+    "bn": "71",
+    "en": "71"
+   }
+  },
+  {
+   "id": "CH03-EX005",
+   "page": 52,
+   "source": {
+    "bn": "উদাহরণ ১৬",
+    "en": "Example 16"
+   },
+   "problem": {
+    "bn": "যদি a = √3 + √2 হয়, তবে প্রমাণ করো যে, a³ + 1/a³ = 18√3।",
+    "en": "If a = √3 + √2, prove that a³ + 1/a³ = 18√3."
+   },
+   "steps": {
+    "bn": [
+     "1/a = 1/(√3 + √2) = (√3 − √2)/(3 − 2) = √3 − √2।",
+     "∴ a + 1/a = (√3 + √2) + (√3 − √2) = 2√3।",
+     "a³ + 1/a³ = (a + 1/a)³ − 3a(1/a)(a + 1/a) = (2√3)³ − 3(2√3)।",
+     "= 8 × 3√3 − 6√3 = 24√3 − 6√3 = 18√3। (প্রমাণিত)"
+    ],
+    "en": [
+     "1/a = 1/(√3 + √2) = (√3 − √2)/(3 − 2) = √3 − √2.",
+     "∴ a + 1/a = (√3 + √2) + (√3 − √2) = 2√3.",
+     "a³ + 1/a³ = (a + 1/a)³ − 3a(1/a)(a + 1/a) = (2√3)³ − 3(2√3).",
+     "= 8 × 3√3 − 6√3 = 24√3 − 6√3 = 18√3. (Proved)"
+    ]
+   },
+   "answer": {
+    "bn": "a³ + 1/a³ = 18√3 (প্রমাণিত)",
+    "en": "a³ + 1/a³ = 18√3 (proved)"
+   }
+  },
+  {
+   "id": "CH03-EX006",
+   "page": 61,
+   "source": {
+    "bn": "উদাহরণ ৩০",
+    "en": "Example 30"
+   },
+   "problem": {
+    "bn": "x³ − x − 6 কে উৎপাদকে বিশ্লেষণ করো।",
+    "en": "Factorise x³ − x − 6."
+   },
+   "steps": {
+    "bn": [
+     "f(x) = x³ − x − 6 এর ধ্রুবপদ −6 এর উৎপাদক ±1, ±2, ±3, ±6।",
+     "x = 1, −1 বসিয়ে f(x) এর মান শূন্য হয় না; কিন্তু f(2) = 8 − 2 − 6 = 0।",
+     "∴ (x − 2), f(x) এর একটি উৎপাদক।",
+     "ভাগ করে পাই f(x) = (x − 2)(x² + 2x + 3)।"
+    ],
+    "en": [
+     "The constant term −6 has factors ±1, ±2, ±3, ±6.",
+     "f(1) and f(−1) are not zero, but f(2) = 8 − 2 − 6 = 0.",
+     "∴ (x − 2) is a factor.",
+     "Dividing gives f(x) = (x − 2)(x² + 2x + 3)."
+    ]
+   },
+   "answer": {
+    "bn": "(x − 2)(x² + 2x + 3)",
+    "en": "(x − 2)(x² + 2x + 3)"
+   }
+  },
+  {
+   "id": "CH03-EX007",
+   "page": 62,
+   "source": {
+    "bn": "উদাহরণ ৩২",
+    "en": "Example 32"
+   },
+   "problem": {
+    "bn": "54x⁴ + 27x³a − 16x − 8a কে উৎপাদকে বিশ্লেষণ করো।",
+    "en": "Factorise 54x⁴ + 27x³a − 16x − 8a."
+   },
+   "steps": {
+    "bn": [
+     "f(x) = 54x⁴ + 27x³a − 16x − 8a ধরলে f(−a/2) = 0 পাওয়া যায়।",
+     "∴ x + a/2 = ½(2x + a) অর্থাৎ (2x + a), f(x) এর একটি উৎপাদক।",
+     "54x⁴ + 27x³a − 16x − 8a = 27x³(2x + a) − 8(2x + a)।",
+     "= (2x + a)(27x³ − 8) = (2x + a){(3x)³ − 2³}।",
+     "= (2x + a)(3x − 2)(9x² + 6x + 4)।"
+    ],
+    "en": [
+     "With f(x) = 54x⁴ + 27x³a − 16x − 8a, f(−a/2) = 0.",
+     "∴ x + a/2 = ½(2x + a), so (2x + a) is a factor.",
+     "54x⁴ + 27x³a − 16x − 8a = 27x³(2x + a) − 8(2x + a).",
+     "= (2x + a)(27x³ − 8) = (2x + a){(3x)³ − 2³}.",
+     "= (2x + a)(3x − 2)(9x² + 6x + 4)."
+    ]
+   },
+   "answer": {
+    "bn": "(2x + a)(3x − 2)(9x² + 6x + 4)",
+    "en": "(2x + a)(3x − 2)(9x² + 6x + 4)"
+   }
+  },
+  {
+   "id": "CH03-EX008",
+   "page": 66,
+   "source": {
+    "bn": "উদাহরণ ৩৪ (সদস্য সংখ্যা)",
+    "en": "Example 34 (club members)"
+   },
+   "problem": {
+    "bn": "বার্ষিক ক্রীড়া অনুষ্ঠান করার জন্য কোনো এক সভার সদস্যরা 45,000 টাকার বাজেট করলেন এবং সিদ্ধান্ত নিলেন যে, প্রত্যেকে সমান চাঁদা দেবেন। কিন্তু 5 জন সদস্য চাঁদা দিতে অস্বীকৃতি জানালেন। এতে প্রত্যেক সদস্যকে মাসিক চাঁদা 15 টাকা বাড়ালে চাঁদা আদায় হয়। সভায় কতজন সদস্য ছিলেন?",
+    "en": "Members of a club budgeted 45,000 taka with equal contributions. When 5 members refused to pay, each remaining member had to pay 15 taka more. How many members were there?"
+   },
+   "steps": {
+    "bn": [
+     "মনে করি সদস্য সংখ্যা x এবং জনপ্রতি চাঁদা q টাকা; ∴ xq = 45000।",
+     "5 জন না দেওয়ায় সদস্য (x − 5) এবং চাঁদা (q + 15) টাকা।",
+     "∴ xq = (x − 5)(q + 15) ⇒ xq = xq − 5q + 15x − 75 ⇒ q = 3x − 15।",
+     "q বসিয়ে (3x − 15)x = 45000 ⇒ x² − 5x − 15000 = 0।",
+     "⇒ (x − 125)(x + 120) = 0 ⇒ x = 125 বা x = −120; ঋণাত্মক অগ্রহণযোগ্য।"
+    ],
+    "en": [
+     "Let there be x members paying q taka each, so xq = 45000.",
+     "With 5 not paying there are x − 5 members paying q + 15 taka.",
+     "∴ xq = (x − 5)(q + 15) gives q = 3x − 15.",
+     "Substituting: (3x − 15)x = 45000, so x² − 5x − 15000 = 0.",
+     "⇒ (x − 125)(x + 120) = 0, so x = 125 (the negative root is rejected)."
+    ]
+   },
+   "answer": {
+    "bn": "সদস্য সংখ্যা 125",
+    "en": "125 members"
+   }
+  },
+  {
+   "id": "CH03-EX009",
+   "page": 66,
+   "source": {
+    "bn": "উদাহরণ ৩৫ (কাজের সমস্যা)",
+    "en": "Example 35 (work)"
+   },
+   "problem": {
+    "bn": "রফিক একটি কাজ 10 দিনে করতে পারে। শফিক ঐ কাজ 15 দিনে করতে পারে। তারা একত্রে কত দিনে কাজটি শেষ করতে পারবে?",
+    "en": "Rafiq needs 10 days for a job and Shafiq needs 15 days. In how many days can they finish it together?"
+   },
+   "steps": {
+    "bn": [
+     "রফিক 1 দিনে করে 1/10 অংশ এবং শফিক 1 দিনে করে 1/15 অংশ।",
+     "একত্রে d দিনে কাজ হয় d/10 + d/15 অংশ, যা সম্পূর্ণ কাজ 1 এর সমান।",
+     "∴ d(1/10 + 1/15) = 1 ⇒ d(3/30 + 2/30) = 1 ⇒ 5d/30 = 1।",
+     "∴ d = 6 দিন।"
+    ],
+    "en": [
+     "Rafiq does 1/10 and Shafiq 1/15 of the job per day.",
+     "In d days together they do d/10 + d/15, which must equal 1.",
+     "∴ d(1/10 + 1/15) = 1 ⇒ 5d/30 = 1.",
+     "∴ d = 6 days."
+    ]
+   },
+   "answer": {
+    "bn": "6 দিন",
+    "en": "6 days"
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["(a + b)² কে a² + b² লেখা — মধ্যপদ 2ab বাদ পড়া সবচেয়ে সাধারণ ভুল।", "a³ + b³ = (a + b)(a² − ab + b²) এ মধ্যপদকে +ab লেখা; a³ − b³ এ −ab লেখা।", "(a − b)² = a² − 2ab + b² এ শেষ পদ b² কে −b² লেখা।", "সূত্র ৫ এ মধ্যপদের সহগ 2 বাদ দেওয়া: 2ab + 2bc + 2ca।", "মান বসানোর সময় ঋণাত্মক সংখ্যার বর্গে বন্ধনী না দেওয়া: (−3)² = 9, কিন্তু −3² = −9।"],
-  "en": ["Writing (a + b)² as a² + b² — dropping the middle term 2ab is the commonest error.", "Writing +ab in a³ + b³ = (a + b)(a² − ab + b²) or −ab in a³ − b³.", "Writing −b² instead of +b² in (a − b)² = a² − 2ab + b².", "Dropping the factor 2 in Formula 5: 2ab + 2bc + 2ca.", "Not bracketing a negative value: (−3)² = 9 but −3² = −9."]
+  "bn": [
+   "(a + b)² কে a² + b² লেখা — মধ্যপদ 2ab বাদ পড়া সবচেয়ে সাধারণ ভুল।",
+   "a³ + b³ = (a + b)(a² − ab + b²) এ মধ্যপদকে +ab লেখা; a³ − b³ এ −ab লেখা।",
+   "(a − b)² = a² − 2ab + b² এ শেষ পদ b² কে −b² লেখা।",
+   "সূত্র ৫ এ মধ্যপদের সহগ 2 বাদ দেওয়া: 2ab + 2bc + 2ca।",
+   "মান বসানোর সময় ঋণাত্মক সংখ্যার বর্গে বন্ধনী না দেওয়া: (−3)² = 9, কিন্তু −3² = −9।",
+   "উৎপাদক উপপাদ্যে f(a) এর বদলে f(−a) হিসাব করা।",
+   "শতকরা হারকে দশমিক ভগ্নাংশে না নিয়ে সরাসরি সংখ্যা ধরা।"
+  ],
+  "en": [
+   "Writing (a + b)² as a² + b² — dropping the middle term 2ab is the commonest error.",
+   "Writing +ab in a³ + b³ = (a + b)(a² − ab + b²) or −ab in a³ − b³.",
+   "Writing −b² instead of +b² in (a − b)² = a² − 2ab + b².",
+   "Dropping the factor 2 in Formula 5: 2ab + 2bc + 2ca.",
+   "Not bracketing a negative value: (−3)² = 9 but −3² = −9.",
+   "Evaluating f(−a) instead of f(a) in the factor theorem.",
+   "Using the percentage number instead of its decimal fraction."
+  ]
  },
  "concept_check": [
-  {"q": {"bn": "a + b = 7, ab = 10 হলে a² + b² = কত?", "en": "If a + b = 7 and ab = 10, what is a² + b²?"}, "a": {"bn": "49 − 20 = 29", "en": "49 − 20 = 29"}},
-  {"q": {"bn": "x − 1/x = 3 হলে x² + 1/x² = কত?", "en": "If x − 1/x = 3, what is x² + 1/x²?"}, "a": {"bn": "9 + 2 = 11", "en": "9 + 2 = 11"}},
-  {"q": {"bn": "999 × 1001 = কত (সূত্রে)?", "en": "Using an identity, what is 999 × 1001?"}, "a": {"bn": "1000² − 1² = 999999", "en": "1000² − 1² = 999999"}}
+  {
+   "q": {
+    "bn": "a + b = 7, ab = 10 হলে a² + b² = কত?",
+    "en": "If a + b = 7 and ab = 10, what is a² + b²?"
+   },
+   "a": {
+    "bn": "49 − 20 = 29",
+    "en": "49 − 20 = 29"
+   }
+  },
+  {
+   "q": {
+    "bn": "x − 1/x = 3 হলে x² + 1/x² = কত?",
+    "en": "If x − 1/x = 3, what is x² + 1/x²?"
+   },
+   "a": {
+    "bn": "9 + 2 = 11",
+    "en": "9 + 2 = 11"
+   }
+  },
+  {
+   "q": {
+    "bn": "999 × 1001 = কত (সূত্রে)?",
+    "en": "Using an identity, what is 999 × 1001?"
+   },
+   "a": {
+    "bn": "1000² − 1² = 999999",
+    "en": "1000² − 1² = 999999"
+   }
+  }
  ],
  "exercises": {
   "bn": "অনুশীলনী ৩.১ (বর্গ সংবলিত সূত্র) ও ৩.২ (ঘন সংবলিত সূত্র), পাঠ্যপুস্তক পৃষ্ঠা ৫৩ ও ৫৫। দ্রষ্টব্য: এই ডেকে পাঠ্যপুস্তকের পৃষ্ঠা ৪৪–৪৭, ৫১ ও ৫৩ থেকে ধারণা নেওয়া হয়েছে; পৃষ্ঠা ৫৪–৭৪ এর ভাগশেষ উপপাদ্য, উৎপাদক উপপাদ্য ও বীজগাণিতিক ভগ্নাংশ এখনো যুক্ত হয়নি।",
   "en": "Exercise 3.1 (square identities) and 3.2 (cube identities), textbook pages 53 and 55. Note: this deck draws on textbook pages 44–47, 51 and 53; the remainder theorem, factor theorem and algebraic fractions on pages 54–74 are not yet included."
  },
  "questions": [
-  {"id": "CH03-Q0001", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৬ (পৃষ্ঠা ৪৭)", "en": "Example 6 (page 47)"}, "verified": true},
-   "concept_ids": ["CH03-CON004", "CH03-F003"],
-   "text": {"bn": "x − y = 2 এবং xy = 24 হলে x + y এর মান কত?", "en": "If x − y = 2 and xy = 24, find x + y."},
-   "solution": {"given": {"bn": "x − y = 2, xy = 24", "en": "x − y = 2, xy = 24"},
-    "required": {"bn": "x + y এর মান", "en": "the value of x + y"},
-    "concept": {"bn": "(a + b)² = (a − b)² + 4ab অনুসিদ্ধান্ত।", "en": "The corollary (a + b)² = (a − b)² + 4ab."},
-    "formula": {"bn": "(x + y)² = (x − y)² + 4xy", "en": "(x + y)² = (x − y)² + 4xy"},
-    "steps": {"bn": ["(x + y)² = (x − y)² + 4xy", "= (2)² + 4 × 24 = 4 + 96 = 100", "∴ x + y = ±√100 = ±10"],
-              "en": ["(x + y)² = (x − y)² + 4xy", "= (2)² + 4 × 24 = 4 + 96 = 100", "∴ x + y = ±√100 = ±10"]},
-    "answer": {"bn": "x + y = ±10", "en": "x + y = ±10"},
-    "check": {"bn": "x + y = 10 হলে x = 6, y = 4: 6 − 4 = 2 ✓, 6 × 4 = 24 ✓। x + y = −10 হলে x = −4, y = −6: −4 + 6 = 2 ✓, (−4)(−6) = 24 ✓।", "en": "If x + y = 10 then x = 6, y = 4: 6 − 4 = 2 ✓ and 6 × 4 = 24 ✓. If x + y = −10 then x = −4, y = −6: −4 + 6 = 2 ✓ and (−4)(−6) = 24 ✓."}},
-   "alt": [{"title": {"bn": "বিকল্প: y নির্ণয় করে প্রতিস্থাপন", "en": "Alternative: solve for y and substitute"},
-            "steps": {"bn": ["x = y + 2; xy = 24 এ বসিয়ে, (y + 2)y = 24 → y² + 2y − 24 = 0", "(y + 6)(y − 4) = 0 → y = −6 বা y = 4", "y = 4 হলে x = 6, x + y = 10; y = −6 হলে x = −4, x + y = −10", "∴ x + y = ±10"],
-                      "en": ["x = y + 2; substituting in xy = 24 gives (y + 2)y = 24 → y² + 2y − 24 = 0", "(y + 6)(y − 4) = 0 → y = −6 or y = 4", "y = 4 gives x = 6, x + y = 10; y = −6 gives x = −4, x + y = −10", "∴ x + y = ±10"]},
-            "answer": {"bn": "±10", "en": "±10"}}]},
-
-  {"id": "CH03-Q0002", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৯ (পৃষ্ঠা ৪৭)", "en": "Example 9 (page 47)"}, "verified": true},
-   "concept_ids": ["CH03-CON008", "CH03-F004"],
-   "text": {"bn": "a + b + c = 15 এবং a² + b² + c² = 83 হলে ab + bc + ca এর মান নির্ণয় করো।", "en": "If a + b + c = 15 and a² + b² + c² = 83, find ab + bc + ca."},
-   "solution": {"given": {"bn": "a + b + c = 15, a² + b² + c² = 83", "en": "a + b + c = 15, a² + b² + c² = 83"},
-    "required": {"bn": "ab + bc + ca", "en": "ab + bc + ca"},
-    "concept": {"bn": "অনুসিদ্ধান্ত ৮: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)।", "en": "Corollary 8: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)."},
-    "formula": {"bn": "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)", "en": "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)"},
-    "steps": {"bn": ["2(ab + bc + ca) = (15)² − 83 = 225 − 83 = 142", "∴ ab + bc + ca = 142/2 = 71"],
-              "en": ["2(ab + bc + ca) = (15)² − 83 = 225 − 83 = 142", "∴ ab + bc + ca = 142/2 = 71"]},
-    "answer": {"bn": "71", "en": "71"},
-    "check": {"bn": "a = b = c = 5 ধরে যাচাই: যোগফল 15, বর্গের যোগফল 75; তবে ab+bc+ca = 75, 2×75 = 150 ≠ 142 — তাই a, b, c সমান নয়, কিন্তু সূত্রের সম্পর্ক সত্য।", "en": "A quick sanity check with a = b = c = 5 gives sum 15 and squares 75; then ab+bc+ca = 75 and 2×75 = 150 ≠ 142, so a, b, c are not equal here — the identity itself is what is being applied."}},
-   "alt": [{"title": {"bn": "বিকল্প: সূত্র ৫ সরাসরি বসিয়ে", "en": "Alternative: substitute straight into Formula 5"},
-            "steps": {"bn": ["(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)", "225 = 83 + 2(ab + bc + ca)", "2(ab + bc + ca) = 142 ⟹ ab + bc + ca = 71"],
-                      "en": ["(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)", "225 = 83 + 2(ab + bc + ca)", "2(ab + bc + ca) = 142 ⟹ ab + bc + ca = 71"]},
-            "answer": {"bn": "71", "en": "71"}}]},
-
-  {"id": "CH03-Q0003", "marks": 3,
-   "source": {"type": "textbook_activity", "ref": {"bn": "কাজ (পৃষ্ঠা ৫৩), প্রশ্ন খ", "en": "Activity (page 53), item b"}, "verified": true},
-   "concept_ids": ["CH03-CON011", "CH03-F006"],
-   "text": {"bn": "a + b = 5 এবং ab = 6 হলে a³ + b³ + 4(a − b)² এর মান নির্ণয় করো।", "en": "If a + b = 5 and ab = 6, find a³ + b³ + 4(a − b)²."},
-   "solution": {"given": {"bn": "a + b = 5, ab = 6", "en": "a + b = 5, ab = 6"},
-    "required": {"bn": "a³ + b³ + 4(a − b)²", "en": "a³ + b³ + 4(a − b)²"},
-    "concept": {"bn": "a³ + b³ কে (a + b)³ − 3ab(a + b) আকারে এবং (a − b)² কে (a + b)² − 4ab আকারে লেখা।", "en": "Write a³ + b³ as (a + b)³ − 3ab(a + b) and (a − b)² as (a + b)² − 4ab."},
-    "formula": {"bn": "a³ + b³ = (a + b)³ − 3ab(a + b) ;   (a − b)² = (a + b)² − 4ab", "en": "a³ + b³ = (a + b)³ − 3ab(a + b) ;   (a − b)² = (a + b)² − 4ab"},
-    "steps": {"bn": ["a³ + b³ = (5)³ − 3 × 6 × 5 = 125 − 90 = 35", "(a − b)² = (5)² − 4 × 6 = 25 − 24 = 1", "∴ রাশিটির মান = 35 + 4 × 1 = 39"],
-              "en": ["a³ + b³ = (5)³ − 3 × 6 × 5 = 125 − 90 = 35", "(a − b)² = (5)² − 4 × 6 = 25 − 24 = 1", "∴ the value = 35 + 4 × 1 = 39"]},
-    "answer": {"bn": "39", "en": "39"},
-    "check": {"bn": "a = 2, b = 3 হলে: a³ + b³ = 8 + 27 = 35 ✓, (a − b)² = 1 ✓, মান = 39 ✓", "en": "With a = 2, b = 3: a³ + b³ = 8 + 27 = 35 ✓, (a − b)² = 1 ✓, value 39 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: a, b আলাদা করে", "en": "Alternative: find a and b"},
-            "steps": {"bn": ["a + b = 5, ab = 6 থেকে a, b হলো t² − 5t + 6 = 0 এর মূল", "(t − 2)(t − 3) = 0 ⟹ a = 2, b = 3 (বা উল্টো)", "a³ + b³ + 4(a − b)² = 8 + 27 + 4(1) = 39"],
-                      "en": ["From a + b = 5 and ab = 6, a and b are roots of t² − 5t + 6 = 0", "(t − 2)(t − 3) = 0 ⟹ a = 2, b = 3 (or vice versa)", "a³ + b³ + 4(a − b)² = 8 + 27 + 4(1) = 39"]},
-            "answer": {"bn": "39", "en": "39"}}]},
-
-  {"id": "CH03-Q0004", "marks": 4,
-   "source": {"type": "board_pattern", "ref": {"bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ৩)", "en": "SSC board-pattern practice (Chapter 3)"}, "verified": false},
-   "concept_ids": ["CH03-CON006", "CH03-CON012"],
-   "text": {"bn": "সরল করো: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)", "en": "Simplify: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)"},
-   "solution": {"given": {"bn": "রাশি: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)", "en": "Expression: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)"},
-    "required": {"bn": "সরলতম রূপ", "en": "the simplest form"},
-    "concept": {"bn": "পরপর a² − b² = (a + b)(a − b) প্রয়োগ।", "en": "Apply a² − b² = (a + b)(a − b) repeatedly."},
-    "formula": {"bn": "a² − b² = (a + b)(a − b)", "en": "a² − b² = (a + b)(a − b)"},
-    "steps": {"bn": ["(x + y)(x − y) = x² − y²", "∴ (x² − y²)(x² + y²) = (x²)² − (y²)² = x⁴ − y⁴", "∴ (x⁴ − y⁴)(x⁴ + y⁴) = (x⁴)² − (y⁴)² = x⁸ − y⁸"],
-              "en": ["(x + y)(x − y) = x² − y²", "∴ (x² − y²)(x² + y²) = (x²)² − (y²)² = x⁴ − y⁴", "∴ (x⁴ − y⁴)(x⁴ + y⁴) = (x⁴)² − (y⁴)² = x⁸ − y⁸"]},
-    "answer": {"bn": "x⁸ − y⁸", "en": "x⁸ − y⁸"},
-    "check": {"bn": "x = 2, y = 1: (3)(1)(5)(17) = 255 এবং 2⁸ − 1 = 255 ✓", "en": "x = 2, y = 1: (3)(1)(5)(17) = 255 and 2⁸ − 1 = 255 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: (a² − b²) আকারে জোড়া বেঁধে", "en": "Alternative: pair the factors differently"},
-            "steps": {"bn": ["শেষ দুইটি গুণনীয়ক আগে: (x² + y²)(x⁴ + y⁴) — এতে সরাসরি সূত্র লাগে না।", "তাই প্রথমে (x + y)(x − y) জোড়া বাঁধাই সুবিধাজনক; ধাপগুলো আগের মতোই।", "ফল একই: x⁸ − y⁸"],
-                      "en": ["Trying the last two factors first, (x² + y²)(x⁴ + y⁴), does not apply the identity directly.", "Pairing (x + y)(x − y) first is the efficient route; the steps are as above.", "The result is the same: x⁸ − y⁸"]},
-            "answer": {"bn": "x⁸ − y⁸", "en": "x⁸ − y⁸"}}]}
+  {
+   "id": "CH03-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৬ (পৃষ্ঠা ৪৭)",
+     "en": "Example 6 (page 47)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH03-CON004",
+    "CH03-F003"
+   ],
+   "text": {
+    "bn": "x − y = 2 এবং xy = 24 হলে x + y এর মান কত?",
+    "en": "If x − y = 2 and xy = 24, find x + y."
+   },
+   "solution": {
+    "given": {
+     "bn": "x − y = 2, xy = 24",
+     "en": "x − y = 2, xy = 24"
+    },
+    "required": {
+     "bn": "x + y এর মান",
+     "en": "the value of x + y"
+    },
+    "concept": {
+     "bn": "(a + b)² = (a − b)² + 4ab অনুসিদ্ধান্ত।",
+     "en": "The corollary (a + b)² = (a − b)² + 4ab."
+    },
+    "formula": {
+     "bn": "(x + y)² = (x − y)² + 4xy",
+     "en": "(x + y)² = (x − y)² + 4xy"
+    },
+    "steps": {
+     "bn": [
+      "(x + y)² = (x − y)² + 4xy",
+      "= (2)² + 4 × 24 = 4 + 96 = 100",
+      "∴ x + y = ±√100 = ±10"
+     ],
+     "en": [
+      "(x + y)² = (x − y)² + 4xy",
+      "= (2)² + 4 × 24 = 4 + 96 = 100",
+      "∴ x + y = ±√100 = ±10"
+     ]
+    },
+    "answer": {
+     "bn": "x + y = ±10",
+     "en": "x + y = ±10"
+    },
+    "check": {
+     "bn": "x + y = 10 হলে x = 6, y = 4: 6 − 4 = 2 ✓, 6 × 4 = 24 ✓। x + y = −10 হলে x = −4, y = −6: −4 + 6 = 2 ✓, (−4)(−6) = 24 ✓।",
+     "en": "If x + y = 10 then x = 6, y = 4: 6 − 4 = 2 ✓ and 6 × 4 = 24 ✓. If x + y = −10 then x = −4, y = −6: −4 + 6 = 2 ✓ and (−4)(−6) = 24 ✓."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: y নির্ণয় করে প্রতিস্থাপন",
+      "en": "Alternative: solve for y and substitute"
+     },
+     "steps": {
+      "bn": [
+       "x = y + 2; xy = 24 এ বসিয়ে, (y + 2)y = 24 → y² + 2y − 24 = 0",
+       "(y + 6)(y − 4) = 0 → y = −6 বা y = 4",
+       "y = 4 হলে x = 6, x + y = 10; y = −6 হলে x = −4, x + y = −10",
+       "∴ x + y = ±10"
+      ],
+      "en": [
+       "x = y + 2; substituting in xy = 24 gives (y + 2)y = 24 → y² + 2y − 24 = 0",
+       "(y + 6)(y − 4) = 0 → y = −6 or y = 4",
+       "y = 4 gives x = 6, x + y = 10; y = −6 gives x = −4, x + y = −10",
+       "∴ x + y = ±10"
+      ]
+     },
+     "answer": {
+      "bn": "±10",
+      "en": "±10"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0002",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৯ (পৃষ্ঠা ৪৭)",
+     "en": "Example 9 (page 47)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH03-CON008",
+    "CH03-F004"
+   ],
+   "text": {
+    "bn": "a + b + c = 15 এবং a² + b² + c² = 83 হলে ab + bc + ca এর মান নির্ণয় করো।",
+    "en": "If a + b + c = 15 and a² + b² + c² = 83, find ab + bc + ca."
+   },
+   "solution": {
+    "given": {
+     "bn": "a + b + c = 15, a² + b² + c² = 83",
+     "en": "a + b + c = 15, a² + b² + c² = 83"
+    },
+    "required": {
+     "bn": "ab + bc + ca",
+     "en": "ab + bc + ca"
+    },
+    "concept": {
+     "bn": "অনুসিদ্ধান্ত ৮: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)।",
+     "en": "Corollary 8: 2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)."
+    },
+    "formula": {
+     "bn": "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)",
+     "en": "2(ab + bc + ca) = (a + b + c)² − (a² + b² + c²)"
+    },
+    "steps": {
+     "bn": [
+      "2(ab + bc + ca) = (15)² − 83 = 225 − 83 = 142",
+      "∴ ab + bc + ca = 142/2 = 71"
+     ],
+     "en": [
+      "2(ab + bc + ca) = (15)² − 83 = 225 − 83 = 142",
+      "∴ ab + bc + ca = 142/2 = 71"
+     ]
+    },
+    "answer": {
+     "bn": "71",
+     "en": "71"
+    },
+    "check": {
+     "bn": "a = b = c = 5 ধরে যাচাই: যোগফল 15, বর্গের যোগফল 75; তবে ab+bc+ca = 75, 2×75 = 150 ≠ 142 — তাই a, b, c সমান নয়, কিন্তু সূত্রের সম্পর্ক সত্য।",
+     "en": "A quick sanity check with a = b = c = 5 gives sum 15 and squares 75; then ab+bc+ca = 75 and 2×75 = 150 ≠ 142, so a, b, c are not equal here — the identity itself is what is being applied."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্র ৫ সরাসরি বসিয়ে",
+      "en": "Alternative: substitute straight into Formula 5"
+     },
+     "steps": {
+      "bn": [
+       "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
+       "225 = 83 + 2(ab + bc + ca)",
+       "2(ab + bc + ca) = 142 ⟹ ab + bc + ca = 71"
+      ],
+      "en": [
+       "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)",
+       "225 = 83 + 2(ab + bc + ca)",
+       "2(ab + bc + ca) = 142 ⟹ ab + bc + ca = 71"
+      ]
+     },
+     "answer": {
+      "bn": "71",
+      "en": "71"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0003",
+   "marks": 3,
+   "source": {
+    "type": "textbook_activity",
+    "ref": {
+     "bn": "কাজ (পৃষ্ঠা ৫৩), প্রশ্ন খ",
+     "en": "Activity (page 53), item b"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH03-CON011",
+    "CH03-F006"
+   ],
+   "text": {
+    "bn": "a + b = 5 এবং ab = 6 হলে a³ + b³ + 4(a − b)² এর মান নির্ণয় করো।",
+    "en": "If a + b = 5 and ab = 6, find a³ + b³ + 4(a − b)²."
+   },
+   "solution": {
+    "given": {
+     "bn": "a + b = 5, ab = 6",
+     "en": "a + b = 5, ab = 6"
+    },
+    "required": {
+     "bn": "a³ + b³ + 4(a − b)²",
+     "en": "a³ + b³ + 4(a − b)²"
+    },
+    "concept": {
+     "bn": "a³ + b³ কে (a + b)³ − 3ab(a + b) আকারে এবং (a − b)² কে (a + b)² − 4ab আকারে লেখা।",
+     "en": "Write a³ + b³ as (a + b)³ − 3ab(a + b) and (a − b)² as (a + b)² − 4ab."
+    },
+    "formula": {
+     "bn": "a³ + b³ = (a + b)³ − 3ab(a + b) ;   (a − b)² = (a + b)² − 4ab",
+     "en": "a³ + b³ = (a + b)³ − 3ab(a + b) ;   (a − b)² = (a + b)² − 4ab"
+    },
+    "steps": {
+     "bn": [
+      "a³ + b³ = (5)³ − 3 × 6 × 5 = 125 − 90 = 35",
+      "(a − b)² = (5)² − 4 × 6 = 25 − 24 = 1",
+      "∴ রাশিটির মান = 35 + 4 × 1 = 39"
+     ],
+     "en": [
+      "a³ + b³ = (5)³ − 3 × 6 × 5 = 125 − 90 = 35",
+      "(a − b)² = (5)² − 4 × 6 = 25 − 24 = 1",
+      "∴ the value = 35 + 4 × 1 = 39"
+     ]
+    },
+    "answer": {
+     "bn": "39",
+     "en": "39"
+    },
+    "check": {
+     "bn": "a = 2, b = 3 হলে: a³ + b³ = 8 + 27 = 35 ✓, (a − b)² = 1 ✓, মান = 39 ✓",
+     "en": "With a = 2, b = 3: a³ + b³ = 8 + 27 = 35 ✓, (a − b)² = 1 ✓, value 39 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a, b আলাদা করে",
+      "en": "Alternative: find a and b"
+     },
+     "steps": {
+      "bn": [
+       "a + b = 5, ab = 6 থেকে a, b হলো t² − 5t + 6 = 0 এর মূল",
+       "(t − 2)(t − 3) = 0 ⟹ a = 2, b = 3 (বা উল্টো)",
+       "a³ + b³ + 4(a − b)² = 8 + 27 + 4(1) = 39"
+      ],
+      "en": [
+       "From a + b = 5 and ab = 6, a and b are roots of t² − 5t + 6 = 0",
+       "(t − 2)(t − 3) = 0 ⟹ a = 2, b = 3 (or vice versa)",
+       "a³ + b³ + 4(a − b)² = 8 + 27 + 4(1) = 39"
+      ]
+     },
+     "answer": {
+      "bn": "39",
+      "en": "39"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0004",
+   "marks": 4,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "এসএসসি বোর্ড-ধাঁচ অনুশীলন (অধ্যায় ৩)",
+     "en": "SSC board-pattern practice (Chapter 3)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON006",
+    "CH03-CON012"
+   ],
+   "text": {
+    "bn": "সরল করো: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)",
+    "en": "Simplify: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)"
+   },
+   "solution": {
+    "given": {
+     "bn": "রাশি: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)",
+     "en": "Expression: (x + y)(x − y)(x² + y²)(x⁴ + y⁴)"
+    },
+    "required": {
+     "bn": "সরলতম রূপ",
+     "en": "the simplest form"
+    },
+    "concept": {
+     "bn": "পরপর a² − b² = (a + b)(a − b) প্রয়োগ।",
+     "en": "Apply a² − b² = (a + b)(a − b) repeatedly."
+    },
+    "formula": {
+     "bn": "a² − b² = (a + b)(a − b)",
+     "en": "a² − b² = (a + b)(a − b)"
+    },
+    "steps": {
+     "bn": [
+      "(x + y)(x − y) = x² − y²",
+      "∴ (x² − y²)(x² + y²) = (x²)² − (y²)² = x⁴ − y⁴",
+      "∴ (x⁴ − y⁴)(x⁴ + y⁴) = (x⁴)² − (y⁴)² = x⁸ − y⁸"
+     ],
+     "en": [
+      "(x + y)(x − y) = x² − y²",
+      "∴ (x² − y²)(x² + y²) = (x²)² − (y²)² = x⁴ − y⁴",
+      "∴ (x⁴ − y⁴)(x⁴ + y⁴) = (x⁴)² − (y⁴)² = x⁸ − y⁸"
+     ]
+    },
+    "answer": {
+     "bn": "x⁸ − y⁸",
+     "en": "x⁸ − y⁸"
+    },
+    "check": {
+     "bn": "x = 2, y = 1: (3)(1)(5)(17) = 255 এবং 2⁸ − 1 = 255 ✓",
+     "en": "x = 2, y = 1: (3)(1)(5)(17) = 255 and 2⁸ − 1 = 255 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (a² − b²) আকারে জোড়া বেঁধে",
+      "en": "Alternative: pair the factors differently"
+     },
+     "steps": {
+      "bn": [
+       "শেষ দুইটি গুণনীয়ক আগে: (x² + y²)(x⁴ + y⁴) — এতে সরাসরি সূত্র লাগে না।",
+       "তাই প্রথমে (x + y)(x − y) জোড়া বাঁধাই সুবিধাজনক; ধাপগুলো আগের মতোই।",
+       "ফল একই: x⁸ − y⁸"
+      ],
+      "en": [
+       "Trying the last two factors first, (x² + y²)(x⁴ + y⁴), does not apply the identity directly.",
+       "Pairing (x + y)(x − y) first is the efficient route; the steps are as above.",
+       "The result is the same: x⁸ − y⁸"
+      ]
+     },
+     "answer": {
+      "bn": "x⁸ − y⁸",
+      "en": "x⁸ − y⁸"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0005",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ৭৩",
+     "en": "Model question, MCQ 1, page 73"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON014"
+   ],
+   "text": {
+    "bn": "½{(a + b)² − (a − b)²} এর মান নিচের কোনটি? (ক) 2(a² + b²) (খ) a² + b² (গ) 2ab (ঘ) 4ab",
+    "en": "What is ½{(a + b)² − (a − b)²}? (a) 2(a² + b²) (b) a² + b² (c) 2ab (d) 4ab"
+   },
+   "solution": {
+    "given": {
+     "bn": "a, b বাস্তব রাশি",
+     "en": "a, b are real expressions"
+    },
+    "required": {
+     "bn": "রাশিটির মান।",
+     "en": "The value of the expression."
+    },
+    "concept": {
+     "bn": "(a + b)² − (a − b)² = 4ab সূত্রটি ব্যবহার করতে হয়।",
+     "en": "Use (a + b)² − (a − b)² = 4ab."
+    },
+    "formula": {
+     "bn": "(a + b)² − (a − b)² = 4ab",
+     "en": "(a + b)² − (a − b)² = 4ab"
+    },
+    "steps": {
+     "bn": [
+      "(a + b)² − (a − b)² = (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab।",
+      "∴ ½ × 4ab = 2ab।"
+     ],
+     "en": [
+      "(a + b)² − (a − b)² = (a² + 2ab + b²) − (a² − 2ab + b²) = 4ab.",
+      "∴ ½ × 4ab = 2ab."
+     ]
+    },
+    "answer": {
+     "bn": "2ab (গ)",
+     "en": "2ab (c)"
+    },
+    "check": {
+     "bn": "a = 3, b = 2 বসিয়ে: ½(25 − 1) = 12 = 2 × 3 × 2 — যাচাই সম্পন্ন।",
+     "en": "With a = 3, b = 2: ½(25 − 1) = 12 = 2 × 3 × 2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্র মুখস্থ",
+      "en": "Alternative: recall the identity"
+     },
+     "steps": {
+      "bn": [
+       "(a + b)² − (a − b)² = 4ab, ∴ অর্ধেক = 2ab।"
+      ],
+      "en": [
+       "(a + b)² − (a − b)² = 4ab, so half of it is 2ab."
+      ]
+     },
+     "answer": {
+      "bn": "2ab",
+      "en": "2ab"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0006",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ২, পৃষ্ঠা ৭৪",
+     "en": "Model question, MCQ 2, page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON001"
+   ],
+   "text": {
+    "bn": "3a⁵ − 6a⁴ + 3a + 14 একটি বীজগাণিতিক রাশি হলে — (i) রাশিটির চলক a (ii) রাশিটির মাত্রা 5 (iii) a⁴ এর সহগ 6। কোনটি সঠিক? (ক) i, ii (খ) i, iii (গ) ii, iii (ঘ) i, ii ও iii",
+    "en": "For the expression 3a⁵ − 6a⁴ + 3a + 14: (i) the variable is a (ii) the degree is 5 (iii) the coefficient of a⁴ is 6. Which are correct? (a) i, ii (b) i, iii (c) ii, iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "3a⁵ − 6a⁴ + 3a + 14",
+     "en": "3a⁵ − 6a⁴ + 3a + 14"
+    },
+    "required": {
+     "bn": "সঠিক বিবৃতিগুলো।",
+     "en": "The correct statements."
+    },
+    "concept": {
+     "bn": "চলক, মাত্রা ও সহগের সংজ্ঞা অনুসারে যাচাই করতে হয়।",
+     "en": "Check against the definitions of variable, degree and coefficient."
+    },
+    "formula": {
+     "bn": "degree = highest power ; coefficient of a⁴ = −6",
+     "en": "degree = highest power ; coefficient of a⁴ = −6"
+    },
+    "steps": {
+     "bn": [
+      "রাশিটিতে চলক একটিই — a; ∴ (i) সঠিক।",
+      "a এর সর্বোচ্চ ঘাত 5; ∴ (ii) সঠিক।",
+      "a⁴ এর সহগ −6, 6 নয়; ∴ (iii) ভুল।"
+     ],
+     "en": [
+      "There is only one variable, a, so (i) is true.",
+      "The highest power of a is 5, so (ii) is true.",
+      "The coefficient of a⁴ is −6, not 6, so (iii) is false."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) i, ii",
+     "en": "(a) i, ii"
+    },
+    "check": {
+     "bn": "মাত্রা 5 এবং সহগের চিহ্ন ঋণাত্মক — যাচাই সম্পন্ন।",
+     "en": "Degree 5 and a negative coefficient — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সহগের চিহ্ন দেখে",
+      "en": "Alternative: check the sign"
+     },
+     "steps": {
+      "bn": [
+       "a⁴ এর পদ −6a⁴, ∴ সহগ −6; তাই (iii) বাদ।"
+      ],
+      "en": [
+       "The a⁴ term is −6a⁴, so its coefficient is −6 and (iii) is out."
+      ]
+     },
+     "answer": {
+      "bn": "i, ii",
+      "en": "i, ii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0007",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ৭৪",
+     "en": "Model question, MCQ 3, page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON004"
+   ],
+   "text": {
+    "bn": "x + 1/x = √3 হলে, x² + 1/x² এর মান কত? (ক) 4 (খ) 2 (গ) 1 (ঘ) 0",
+    "en": "If x + 1/x = √3, what is x² + 1/x²? (a) 4 (b) 2 (c) 1 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "x + 1/x = √3",
+     "en": "x + 1/x = √3"
+    },
+    "required": {
+     "bn": "x² + 1/x²।",
+     "en": "x² + 1/x²."
+    },
+    "concept": {
+     "bn": "x² + 1/x² = (x + 1/x)² − 2 সূত্র ব্যবহার করতে হয়।",
+     "en": "Use x² + 1/x² = (x + 1/x)² − 2."
+    },
+    "formula": {
+     "bn": "x² + 1/x² = (x + 1/x)² − 2",
+     "en": "x² + 1/x² = (x + 1/x)² − 2"
+    },
+    "steps": {
+     "bn": [
+      "(x + 1/x)² = (√3)² = 3।",
+      "∴ x² + 1/x² = 3 − 2 = 1।"
+     ],
+     "en": [
+      "(x + 1/x)² = (√3)² = 3.",
+      "∴ x² + 1/x² = 3 − 2 = 1."
+     ]
+    },
+    "answer": {
+     "bn": "1 (গ)",
+     "en": "1 (c)"
+    },
+    "check": {
+     "bn": "x = 1 বসালে: 2 ≠ √3, তাই সূত্র দিয়েই যাচাই: 3 − 2 = 1।",
+     "en": "The identity gives 3 − 2 = 1; direct substitution of x = 1 does not fit, as expected."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বর্গ করে",
+      "en": "Alternative: square both sides"
+     },
+     "steps": {
+      "bn": [
+       "(x + 1/x)² = x² + 2 + 1/x² = 3, ∴ x² + 1/x² = 1।"
+      ],
+      "en": [
+       "(x + 1/x)² = x² + 2 + 1/x² = 3, so x² + 1/x² = 1."
+      ]
+     },
+     "answer": {
+      "bn": "1",
+      "en": "1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0008",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৮, পৃষ্ঠা ৭৪",
+     "en": "Model question, MCQ 8, page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "x + 1/x = √3 হলে, x³ + 1/x³ এর মান কত? (ক) 3 (খ) 2 (গ) 1 (ঘ) 0",
+    "en": "If x + 1/x = √3, what is x³ + 1/x³? (a) 3 (b) 2 (c) 1 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "x + 1/x = √3",
+     "en": "x + 1/x = √3"
+    },
+    "required": {
+     "bn": "x³ + 1/x³।",
+     "en": "x³ + 1/x³."
+    },
+    "concept": {
+     "bn": "a³ + b³ = (a + b)³ − 3ab(a + b) সূত্রে a = x, b = 1/x বসাতে হয়।",
+     "en": "Use a³ + b³ = (a + b)³ − 3ab(a + b) with a = x, b = 1/x."
+    },
+    "formula": {
+     "bn": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)",
+     "en": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)"
+    },
+    "steps": {
+     "bn": [
+      "(√3)³ = 3√3।",
+      "∴ x³ + 1/x³ = 3√3 − 3√3 = 0।"
+     ],
+     "en": [
+      "(√3)³ = 3√3.",
+      "∴ x³ + 1/x³ = 3√3 − 3√3 = 0."
+     ]
+    },
+    "answer": {
+     "bn": "0 (ঘ)",
+     "en": "0 (d)"
+    },
+    "check": {
+     "bn": "3√3 − 3√3 = 0 — যাচাই সম্পন্ন।",
+     "en": "3√3 − 3√3 = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (x + 1/x)³ বিস্তার করে",
+      "en": "Alternative: expand the cube"
+     },
+     "steps": {
+      "bn": [
+       "x³ + 3x + 3/x + 1/x³ = 3√3; 3(x + 1/x) = 3√3, ∴ x³ + 1/x³ = 0।"
+      ],
+      "en": [
+       "x³ + 3x + 3/x + 1/x³ = 3√3 and 3(x + 1/x) = 3√3, so x³ + 1/x³ = 0."
+      ]
+     },
+     "answer": {
+      "bn": "0",
+      "en": "0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0009",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ক), পৃষ্ঠা ৭৪",
+     "en": "Model question, short answer 6(ka), page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON004"
+   ],
+   "text": {
+    "bn": "a² + b² = 25 এবং ab = 12 হলে, (a − b)-এর মান নির্ণয় করো।",
+    "en": "If a² + b² = 25 and ab = 12, find (a − b)."
+   },
+   "solution": {
+    "given": {
+     "bn": "a² + b² = 25, ab = 12",
+     "en": "a² + b² = 25, ab = 12"
+    },
+    "required": {
+     "bn": "(a − b)।",
+     "en": "(a − b)."
+    },
+    "concept": {
+     "bn": "(a − b)² = a² − 2ab + b²।",
+     "en": "(a − b)² = a² − 2ab + b²."
+    },
+    "formula": {
+     "bn": "(a − b)² = (a² + b²) − 2ab",
+     "en": "(a − b)² = (a² + b²) − 2ab"
+    },
+    "steps": {
+     "bn": [
+      "(a − b)² = 25 − 2 × 12 = 25 − 24 = 1।",
+      "∴ a − b = ±1।"
+     ],
+     "en": [
+      "(a − b)² = 25 − 2 × 12 = 25 − 24 = 1.",
+      "∴ a − b = ±1."
+     ]
+    },
+    "answer": {
+     "bn": "a − b = ±1",
+     "en": "a − b = ±1"
+    },
+    "check": {
+     "bn": "a = 4, b = 3 হলে 16 + 9 = 25, 4 × 3 = 12, a − b = 1 — যাচাই সম্পন্ন।",
+     "en": "With a = 4, b = 3: 16 + 9 = 25, 4 × 3 = 12 and a − b = 1 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a, b নির্ণয় করে",
+      "en": "Alternative: find a and b"
+     },
+     "steps": {
+      "bn": [
+       "ab = 12 ও a² + b² = 25 মিলে a = 4, b = 3 বা a = 3, b = 4; ∴ a − b = ±1।"
+      ],
+      "en": [
+       "ab = 12 with a² + b² = 25 gives (4, 3) or (3, 4), so a − b = ±1."
+      ]
+     },
+     "answer": {
+      "bn": "±1",
+      "en": "±1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0010",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(খ), পৃষ্ঠা ৭৪",
+     "en": "Model question, short answer 6(kha), page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "x³ − y³ = 208 এবং x − y = 4 হলে, xy-এর মান নির্ণয় করো।",
+    "en": "If x³ − y³ = 208 and x − y = 4, find xy."
+   },
+   "solution": {
+    "given": {
+     "bn": "x³ − y³ = 208, x − y = 4",
+     "en": "x³ − y³ = 208, x − y = 4"
+    },
+    "required": {
+     "bn": "xy।",
+     "en": "xy."
+    },
+    "concept": {
+     "bn": "x³ − y³ = (x − y)(x² + xy + y²) সূত্র ব্যবহার করতে হয়।",
+     "en": "Use x³ − y³ = (x − y)(x² + xy + y²)."
+    },
+    "formula": {
+     "bn": "x³ − y³ = (x − y)(x² + xy + y²)",
+     "en": "x³ − y³ = (x − y)(x² + xy + y²)"
+    },
+    "steps": {
+     "bn": [
+      "208 = 4(x² + xy + y²) ⇒ x² + xy + y² = 52।",
+      "আবার (x − y)² = 16 ⇒ x² − 2xy + y² = 16।",
+      "বিয়োগ করে 3xy = 36, ∴ xy = 12।"
+     ],
+     "en": [
+      "208 = 4(x² + xy + y²) so x² + xy + y² = 52.",
+      "Also (x − y)² = 16 gives x² − 2xy + y² = 16.",
+      "Subtracting: 3xy = 36, so xy = 12."
+     ]
+    },
+    "answer": {
+     "bn": "xy = 12",
+     "en": "xy = 12"
+    },
+    "check": {
+     "bn": "x = 6, y = 2: 216 − 8 = 208 এবং 6 − 2 = 4 — যাচাই সম্পন্ন।",
+     "en": "With x = 6, y = 2: 216 − 8 = 208 and 6 − 2 = 4 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x = y + 4 বসিয়ে",
+      "en": "Alternative: put x = y + 4"
+     },
+     "steps": {
+      "bn": [
+       "(y + 4)³ − y³ = 12y² + 48y + 64 = 208 ⇒ y² + 4y − 12 = 0 ⇒ y = 2 বা −6; ∴ xy = 12।"
+      ],
+      "en": [
+       "(y + 4)³ − y³ = 12y² + 48y + 64 = 208 ⇒ y² + 4y − 12 = 0 ⇒ y = 2 or −6, so xy = 12."
+      ]
+     },
+     "answer": {
+      "bn": "12",
+      "en": "12"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0011",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ঘ), পৃষ্ঠা ৭৪",
+     "en": "Model question, short answer 6(gha), page 74"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH03-CON018"
+   ],
+   "text": {
+    "bn": "উৎপাদকে বিশ্লেষণ করো: 2x³ − 4x² + 3x − 1।",
+    "en": "Factorise 2x³ − 4x² + 3x − 1."
+   },
+   "solution": {
+    "given": {
+     "bn": "2x³ − 4x² + 3x − 1",
+     "en": "2x³ − 4x² + 3x − 1"
+    },
+    "required": {
+     "bn": "উৎপাদক।",
+     "en": "The factors."
+    },
+    "concept": {
+     "bn": "ধ্রুবপদ −1 এর উৎপাদক ±1 যাচাই করে উৎপাদক খুঁজতে হয়।",
+     "en": "Test the factors ±1 of the constant term to find a factor."
+    },
+    "formula": {
+     "bn": "f(1) = 0 ⇒ (x − 1) factor",
+     "en": "f(1) = 0 ⇒ (x − 1) factor"
+    },
+    "steps": {
+     "bn": [
+      "f(1) = 2 − 4 + 3 − 1 = 0, ∴ (x − 1) একটি উৎপাদক।",
+      "ভাগ করে পাই 2x³ − 4x² + 3x − 1 = (x − 1)(2x² − 2x + 1)।",
+      "2x² − 2x + 1 এর কোনো বাস্তব উৎপাদক নেই (নিশ্চায়ক 4 − 8 < 0)।"
+     ],
+     "en": [
+      "f(1) = 2 − 4 + 3 − 1 = 0, so (x − 1) is a factor.",
+      "Division gives 2x³ − 4x² + 3x − 1 = (x − 1)(2x² − 2x + 1).",
+      "The quadratic 2x² − 2x + 1 has no real factor (discriminant 4 − 8 < 0)."
+     ]
+    },
+    "answer": {
+     "bn": "(x − 1)(2x² − 2x + 1)",
+     "en": "(x − 1)(2x² − 2x + 1)"
+    },
+    "check": {
+     "bn": "বিস্তার করে: 2x³ − 2x² + x − 2x² + 2x − 1 = 2x³ − 4x² + 3x − 1 — যাচাই সম্পন্ন।",
+     "en": "Expanding: 2x³ − 2x² + x − 2x² + 2x − 1 = 2x³ − 4x² + 3x − 1 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পদ সাজিয়ে",
+      "en": "Alternative: regroup the terms"
+     },
+     "steps": {
+      "bn": [
+       "2x³ − 2x² − 2x² + 2x + x − 1 = 2x²(x − 1) − 2x(x − 1) + (x − 1) = (x − 1)(2x² − 2x + 1)।"
+      ],
+      "en": [
+       "2x³ − 2x² − 2x² + 2x + x − 1 = 2x²(x − 1) − 2x(x − 1) + (x − 1) = (x − 1)(2x² − 2x + 1)."
+      ]
+     },
+     "answer": {
+      "bn": "(x − 1)(2x² − 2x + 1)",
+      "en": "(x − 1)(2x² − 2x + 1)"
+     }
+    }
+   ]
+  }
  ],
  "summary": {
-  "bn": ["(a ± b)² = a² ± 2ab + b² — মধ্যপদ কখনো বাদ যাবে না।", "a² − b² = (a + b)(a − b)।", "(a + b)² = (a − b)² + 4ab এবং a² + b² = {(a + b)² + (a − b)²}/2।", "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)।", "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³।", "a³ ± b³ = (a ± b)(a² ∓ ab + b²)।", "বড় সংখ্যার বর্গ/ঘন নির্ণয়ে সূত্র ব্যবহার করলে হিসাব দ্রুত হয়।"],
-  "en": ["(a ± b)² = a² ± 2ab + b² — never drop the middle term.", "a² − b² = (a + b)(a − b).", "(a + b)² = (a − b)² + 4ab and a² + b² = {(a + b)² + (a − b)²}/2.", "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).", "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³.", "a³ ± b³ = (a ± b)(a² ∓ ab + b²).", "Identities make the square or cube of a large number fast to evaluate."]
+  "bn": [
+   "(a ± b)² = a² ± 2ab + b² — মধ্যপদ কখনো বাদ যাবে না।",
+   "a² − b² = (a + b)(a − b)।",
+   "(a + b)² = (a − b)² + 4ab এবং a² + b² = {(a + b)² + (a − b)²}/2।",
+   "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca)।",
+   "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³।",
+   "a³ ± b³ = (a ± b)(a² ∓ ab + b²)।",
+   "বড় সংখ্যার বর্গ/ঘন নির্ণয়ে সূত্র ব্যবহার করলে হিসাব দ্রুত হয়।",
+   "(x − a) দিয়ে ভাগ করলে ভাগশেষ f(a); f(a) = 0 হলে (x − a) উৎপাদক।",
+   "বাস্তব সমস্যায় A = qn, W = qnx, I = Pnr, C = P(1 + r)ⁿ সূত্র প্রযোজ্য।"
+  ],
+  "en": [
+   "(a ± b)² = a² ± 2ab + b² — never drop the middle term.",
+   "a² − b² = (a + b)(a − b).",
+   "(a + b)² = (a − b)² + 4ab and a² + b² = {(a + b)² + (a − b)²}/2.",
+   "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).",
+   "(a ± b)³ = a³ ± 3a²b + 3ab² ± b³.",
+   "a³ ± b³ = (a ± b)(a² ∓ ab + b²).",
+   "Identities make the square or cube of a large number fast to evaluate.",
+   "Division by (x − a) leaves f(a); f(a) = 0 makes (x − a) a factor.",
+   "Real problems use A = qn, W = qnx, I = Pnr and C = P(1 + r)ⁿ."
+  ]
  }
 }

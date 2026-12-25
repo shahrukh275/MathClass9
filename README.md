@@ -2,12 +2,12 @@
 
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
-**Deck existence does not mean textbook-complete coverage.** The current audit
-records 17 chapters, 34 decks and 2,982 slides. Chapters 4, 5, 7, 8, 10, 13, 15,
-16 and 17 have complete page coverage; the other eight chapters are partial.
-
-Read the [latest status report](Reports/Final-QA/Status-after-Ch08-Ch16-Ch17.md)
-before using these materials as a complete course. The textbook PDF is not
+**Coverage is now complete against the textbook's body pages.** The audit
+records 17 chapters, 34 decks and 3,970 slides, every page of all 17 chapter
+extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
+decks of every chapter matching slide-for-slide. Evidence:
+[All-Chapters-Complete-2026-12-25.md](Reports/Final-QA/All-Chapters-Complete-2026-12-25.md)
+and `Reports/Textbook-Coverage/coverage.csv`. The textbook PDF is not
 committed here, and the 2025 reprint for academic year 2026 has not been
 confirmed as the official SSC 2027 edition.
 
@@ -264,15 +264,13 @@ the title. All four are fixed.
 
 ### Not done yet
 
-* **Textbook coverage is partial.** The chapter records list 212 of 344 body pages
-  as inspected (61.6%). Chapters 4 (18/18), 5 (18/18), 7 (16/16), 8 (22/22),
-  10 (8/8), 13 (17/17), 15 (9/9), 16 (32/32) and 17 (19/19) are complete; the
-  other eight are partial. Known gaps are named inside
-  the decks — for example Chapter 3 stops before the remainder theorem, factor
-  theorem and algebraic fractions (pp. 54–74), Chapter 5 stops before the
-  quadratic formula and the nature of roots (pp. 106–110) and Chapter 12 stops
-  before the graphical solutions and the word problems (pp. 237–248). Those decks
-  say so on their exercise slide rather than pretending otherwise.
+* **Textbook coverage is complete as recorded, not as rendered.** Every page of
+  every chapter extent is listed in `pages_inspected` and the coverage gate
+  passes; but no PDF render of the finished decks was produced in this checkout
+  (LibreOffice is unavailable), so page-level layout is verified by the
+  font-metric engine and the OOXML validators only.
+* **Animations have not been played back.** On-click build behaviour is emitted
+  by the builder; there is no automated animation test in this repository.
 * **No historical board question has been authenticated.** The 77 stored
   questions include 63 textbook-sourced items and 14 supplementary or
   board-pattern items. None has a verified board, year and original paper source;

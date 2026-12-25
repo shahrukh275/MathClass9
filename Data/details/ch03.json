@@ -1,53 +1,425 @@
 {
-  "chapter": 3,
-  "details": [
-    {"id": "CH03-CON001",
-     "explain": {"bn": ["যে রাশির মান আলোচনায় অপরিবর্তিত থাকে সেটি ধ্রুবক; যেমন ৭ বা π।", "যে রাশির মান পরিবর্তিত হয় সেটি চলক, যেমন x বা y।"], "en": ["A quantity that stays fixed in the discussion is a constant, such as 7 or π.", "A quantity that varies is a variable, such as x or y."]},
-     "example": {"bn": "২x + ৫-এ ২ ও ৫ ধ্রুবক, x চলক।", "en": "In 2x + 5, the 2 and 5 are constants and x is the variable."},
-     "check": {"bn": "৩a − ৭-এ ধ্রুবক কোনটি? উত্তর: ৩ ও −৭।", "en": "Which are constants in 3a − 7? Answer: 3 and −7."}},
-    {"id": "CH03-CON002",
-     "explain": {"bn": ["চলকের সব মানের জন্য সত্য যে সমীকরণ, সেটিই বীজগাণিতিক সূত্র বা অভেদ।", "সূত্র প্রমাণে এক পাশকে সরল করে অন্য পাশে আনা হয়, তাই মান বসিয়ে যাচাই করার দরকার হয় না।"], "en": ["An equation true for every value of the variable is an algebraic formula or identity.", "To prove one, simplify one side into the other; no value substitution is needed."]},
-     "example": {"bn": "(a + b)² = a² + ২ab + b² সব a, b-এর জন্য সত্য।", "en": "(a + b)² = a² + 2ab + b² holds for all a and b."},
-     "check": {"bn": "সূত্র কীভাবে প্রমাণ করা হয়? উত্তর: এক পাশ সরল করে অন্যপাশে নিয়ে।", "en": "How is a formula proved? Answer: by simplifying one side into the other."}},
-    {"id": "CH03-CON003",
-     "explain": {"bn": ["(a + b)² মানে (a + b)(a + b); বণ্টন নিয়মে গুণ করলে চারটি পদ আসে, মাঝের দুইটি মিলে ২ab হয়।", "একইভাবে (a − b)²-এ মাঝের পদটি −২ab হয়, কারণ চিহ্ন দুইবার ঋণাত্মক।"], "en": ["(a + b)² means (a + b)(a + b); distributing gives four terms, and the middle two combine to 2ab.", "Similarly the middle term of (a − b)² is −2ab."]},
-     "example": {"bn": "(x + ৩)² = x² + ৬x + ৯।", "en": "(x + 3)² = x² + 6x + 9."},
-     "check": {"bn": "(২x − ৫)² বিস্তার করো। উত্তর: ৪x² − ২০x + ২৫।", "en": "Expand (2x − 5)². Answer: 4x² − 20x + 25."}},
-    {"id": "CH03-CON004",
-     "explain": {"bn": ["প্রথম সূত্র থেকে a² + b², (a − b)², (a + b)²-এর সম্পর্কগুলো সরাসরি পাওয়া যায়।", "এগুলো মুখস্থ সূত্র নয় — মূল সূত্র থেকে দুই-এক ধাপে বের হয়, তাই ভুল কম হয়।"], "en": ["The first formula yields the relations among a² + b², (a − b)² and (a + b)².", "They are not separate facts: each follows in a step or two from the main formula."]},
-     "example": {"bn": "a² + b² = (a + b)² − ২ab।", "en": "a² + b² = (a + b)² − 2ab."},
-     "check": {"bn": "a + b = ৭, ab = ১০ হলে a² + b² কত? উত্তর: ৪৯ − ২০ = ২৯।", "en": "If a + b = 7 and ab = 10, find a² + b². Answer: 49 − 20 = 29."}},
-    {"id": "CH03-CON005",
-     "explain": {"bn": ["a² − b² আকারে লেখা যায় এমন গুণফলকে দুই বর্গের অন্তর হিসেবে প্রকাশ করা সুবিধাজনক।", "এতে মান নির্ণয় সহজ হয়, যেমন ১০১ × ৯৯ = ১০০² − ১।"], "en": ["A product that fits a² − b² is best written as a difference of squares.", "That makes arithmetic easy, e.g. 101 × 99 = 100² − 1."]},
-     "example": {"bn": "৫৩ × ৪৭ = (৫০ + ৩)(৫০ − ৩) = ২৫০০ − ৯ = ২৪৯১।", "en": "53 × 47 = (50 + 3)(50 − 3) = 2500 − 9 = 2491."},
-     "check": {"bn": "১০৪ × ৯৬ নির্ণয় করো। উত্তর: ১০০০০ − ১৬ = ৯৯৮৪।", "en": "Compute 104 × 96. Answer: 10000 − 16 = 9984."}},
-    {"id": "CH03-CON006",
-     "explain": {"bn": ["দুই বর্গের অন্তর উৎপাদকে ভাঙলে দুইটি রাশির যোগ ও বিয়োগফল পাওয়া যায়।", "এই উৎপাদকায়নই সমীকরণ সমাধান ও ভগ্নাংশ সরল করার মূল হাতিয়ার।"], "en": ["Factorising a difference of squares gives the sum and the difference of the two terms.", "That factorisation is the main tool for solving equations and simplifying fractions."]},
-     "example": {"bn": "x² − ২৫ = (x + ৫)(x − ৫)।", "en": "x² − 25 = (x + 5)(x − 5)."},
-     "check": {"bn": "৯a² − ১৬ উৎপাদকে ভাঙো। উত্তর: (৩a + ৪)(৩a − ৪)।", "en": "Factorise 9a² − 16. Answer: (3a + 4)(3a − 4)."}},
-    {"id": "CH03-CON007",
-     "explain": {"bn": ["(x + a)(x + b) গুণ করলে x² + (a + b)x + ab পাওয়া যায়, তাই মাঝের পদটি যোগফল ও শেষ পদটি গুণফল।", "এই নিয়মেই x² + px + q আকারের রাশি সহজে উৎপাদকে ভাঙা যায়।"], "en": ["Multiplying (x + a)(x + b) gives x² + (a + b)x + ab: middle term sum, last term product.", "That rule factorises any x² + px + q quickly."]},
-     "example": {"bn": "x² + ৭x + ১২ = (x + ৩)(x + ৪)।", "en": "x² + 7x + 12 = (x + 3)(x + 4)."},
-     "check": {"bn": "x² + ৫x + ৬ উৎপাদকে ভাঙো। উত্তর: (x + ২)(x + ৩)।", "en": "Factorise x² + 5x + 6. Answer: (x + 2)(x + 3)."}},
-    {"id": "CH03-CON008",
-     "explain": {"bn": ["(a + b + c)²-এ প্রতিটি পদের বর্গ এবং প্রতিটি জোড়ার দ্বিগুণ গুণফল যোগ হয়, মোট ছয়টি পদ।", "তাই তিনটি পদ থাকলে দুইটি পদে যতটা কাজ, এখানে তার চেয়ে বেশি সতর্কতা লাগে।"], "en": ["(a + b + c)² contains the square of each term plus twice every pairwise product: six terms.", "So three terms need more care than two."]},
-     "example": {"bn": "(x + y + ৩)² = x² + y² + ৯ + ২xy + ৬x + ৬y।", "en": "(x + y + 3)² = x² + y² + 9 + 2xy + 6x + 6y."},
-     "check": {"bn": "(a + b + c)²-এ কতটি পদ থাকে? উত্তর: ছয়টি।", "en": "How many terms has (a + b + c)²? Answer: six."}},
-    {"id": "CH03-CON009",
-     "explain": {"bn": ["তিনটি পদে ঋণাত্মক চিহ্ন থাকলে প্রতিটি জোড়ার গুণফলের চিহ্ন আলাদা করে ভাবতে হয়।", "দুইটি ঋণাত্মক পদের গুণফল ধনাত্মক হয় — এটিই সবচেয়ে বেশি ভুলের জায়গা।"], "en": ["With minus signs among three terms, the sign of each pairwise product must be worked out separately.", "The product of two negative terms is positive, which is where errors occur."]},
-     "example": {"bn": "(a − b − c)² = a² + b² + c² − ২ab − ২ac + ২bc।", "en": "(a − b − c)² = a² + b² + c² − 2ab − 2ac + 2bc."},
-     "check": {"bn": "(x − y + z)²-এ xy পদের চিহ্ন কী? উত্তর: ঋণাত্মক (−২xy)।", "en": "What is the sign of the xy term in (x − y + z)²? Answer: negative (−2xy)."}},
-    {"id": "CH03-CON010",
-     "explain": {"bn": ["(a + b)³ = a³ + ৩a²b + ৩ab² + b³, যেখানে সহগগুলো ১, ৩, ৩, ১।", "b-এর চিহ্ন ঋণাত্মক হলে পদগুলো একান্তরভাবে ঋণাত্মক ও ধনাত্মক হয়।"], "en": ["(a + b)³ = a³ + 3a²b + 3ab² + b³ with coefficients 1, 3, 3, 1.", "With a negative b the signs alternate."]},
-     "example": {"bn": "(x + ২)³ = x³ + ৬x² + ১২x + ৮।", "en": "(x + 2)³ = x³ + 6x² + 12x + 8."},
-     "check": {"bn": "(x − ১)³ বিস্তার করো। উত্তর: x³ − ৩x² + ৩x − ১।", "en": "Expand (x − 1)³. Answer: x³ − 3x² + 3x − 1."}},
-    {"id": "CH03-CON011",
-     "explain": {"bn": ["a³ + b³ = (a + b)(a² − ab + b²) এবং a³ − b³ = (a − b)(a² + ab + b²)।", "দ্বিতীয় উৎপাদকের মাঝের চিহ্নটি প্রথম উৎপাদকের বিপরীত — এটিই মনে রাখার সহজ উপায়।"], "en": ["a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²).", "The middle sign in the second factor is opposite to the first factor, which is the easy way to remember it."]},
-     "example": {"bn": "x³ + ৮ = (x + ২)(x² − ২x + ৪)।", "en": "x³ + 8 = (x + 2)(x² − 2x + 4)."},
-     "check": {"bn": "২৭ − y³ উৎপাদকে ভাঙো। উত্তর: (৩ − y)(৯ + ৩y + y²)।", "en": "Factorise 27 − y³. Answer: (3 − y)(9 + 3y + y²)."}},
-    {"id": "CH03-CON012",
-     "explain": {"bn": ["জটিল রাশিতে একই ব্লক বারবার এলে সেটিকে একটি নতুন চলক ধরলে সূত্র সরাসরি খাটানো যায়।", "শেষে নতুন চলকের মান ফিরিয়ে দিতে হয়, নাহলে উত্তর অসম্পূর্ণ থাকে।"], "en": ["When a block repeats in a complicated expression, naming it with a new variable lets the formula apply directly.", "Finally substitute back; stopping early leaves the answer incomplete."]},
-     "example": {"bn": "(x + y)² + ২(x + y) + ১-এ a = x + y ধরলে a² + ২a + ১ = (a + ১)² = (x + y + ১)²।", "en": "With a = x + y, (x + y)² + 2(x + y) + 1 = (a + 1)² = (x + y + 1)²."},
-     "check": {"bn": "a = x − ১ ধরলে (x − ১)² + ৪(x − ১) + ৪ কী হয়? উত্তর: (a + ২)² = (x + ১)²।", "en": "With a = x − 1, simplify (x − 1)² + 4(x − 1) + 4. Answer: (a + 2)² = (x + 1)²."}}
-  ]
+ "chapter": 3,
+ "details": [
+  {
+   "id": "CH03-CON001",
+   "explain": {
+    "bn": [
+     "যে রাশির মান আলোচনায় অপরিবর্তিত থাকে সেটি ধ্রুবক; যেমন ৭ বা π।",
+     "যে রাশির মান পরিবর্তিত হয় সেটি চলক, যেমন x বা y।"
+    ],
+    "en": [
+     "A quantity that stays fixed in the discussion is a constant, such as 7 or π.",
+     "A quantity that varies is a variable, such as x or y."
+    ]
+   },
+   "example": {
+    "bn": "২x + ৫-এ ২ ও ৫ ধ্রুবক, x চলক।",
+    "en": "In 2x + 5, the 2 and 5 are constants and x is the variable."
+   },
+   "check": {
+    "bn": "৩a − ৭-এ ধ্রুবক কোনটি? উত্তর: ৩ ও −৭।",
+    "en": "Which are constants in 3a − 7? Answer: 3 and −7."
+   }
+  },
+  {
+   "id": "CH03-CON002",
+   "explain": {
+    "bn": [
+     "চলকের সব মানের জন্য সত্য যে সমীকরণ, সেটিই বীজগাণিতিক সূত্র বা অভেদ।",
+     "সূত্র প্রমাণে এক পাশকে সরল করে অন্য পাশে আনা হয়, তাই মান বসিয়ে যাচাই করার দরকার হয় না।"
+    ],
+    "en": [
+     "An equation true for every value of the variable is an algebraic formula or identity.",
+     "To prove one, simplify one side into the other; no value substitution is needed."
+    ]
+   },
+   "example": {
+    "bn": "(a + b)² = a² + ২ab + b² সব a, b-এর জন্য সত্য।",
+    "en": "(a + b)² = a² + 2ab + b² holds for all a and b."
+   },
+   "check": {
+    "bn": "সূত্র কীভাবে প্রমাণ করা হয়? উত্তর: এক পাশ সরল করে অন্যপাশে নিয়ে।",
+    "en": "How is a formula proved? Answer: by simplifying one side into the other."
+   }
+  },
+  {
+   "id": "CH03-CON003",
+   "explain": {
+    "bn": [
+     "(a + b)² মানে (a + b)(a + b); বণ্টন নিয়মে গুণ করলে চারটি পদ আসে, মাঝের দুইটি মিলে ২ab হয়।",
+     "একইভাবে (a − b)²-এ মাঝের পদটি −২ab হয়, কারণ চিহ্ন দুইবার ঋণাত্মক।"
+    ],
+    "en": [
+     "(a + b)² means (a + b)(a + b); distributing gives four terms, and the middle two combine to 2ab.",
+     "Similarly the middle term of (a − b)² is −2ab."
+    ]
+   },
+   "example": {
+    "bn": "(x + ৩)² = x² + ৬x + ৯।",
+    "en": "(x + 3)² = x² + 6x + 9."
+   },
+   "check": {
+    "bn": "(২x − ৫)² বিস্তার করো। উত্তর: ৪x² − ২০x + ২৫।",
+    "en": "Expand (2x − 5)². Answer: 4x² − 20x + 25."
+   }
+  },
+  {
+   "id": "CH03-CON004",
+   "explain": {
+    "bn": [
+     "প্রথম সূত্র থেকে a² + b², (a − b)², (a + b)²-এর সম্পর্কগুলো সরাসরি পাওয়া যায়।",
+     "এগুলো মুখস্থ সূত্র নয় — মূল সূত্র থেকে দুই-এক ধাপে বের হয়, তাই ভুল কম হয়।"
+    ],
+    "en": [
+     "The first formula yields the relations among a² + b², (a − b)² and (a + b)².",
+     "They are not separate facts: each follows in a step or two from the main formula."
+    ]
+   },
+   "example": {
+    "bn": "a² + b² = (a + b)² − ২ab।",
+    "en": "a² + b² = (a + b)² − 2ab."
+   },
+   "check": {
+    "bn": "a + b = ৭, ab = ১০ হলে a² + b² কত? উত্তর: ৪৯ − ২০ = ২৯।",
+    "en": "If a + b = 7 and ab = 10, find a² + b². Answer: 49 − 20 = 29."
+   }
+  },
+  {
+   "id": "CH03-CON005",
+   "explain": {
+    "bn": [
+     "a² − b² আকারে লেখা যায় এমন গুণফলকে দুই বর্গের অন্তর হিসেবে প্রকাশ করা সুবিধাজনক।",
+     "এতে মান নির্ণয় সহজ হয়, যেমন ১০১ × ৯৯ = ১০০² − ১।"
+    ],
+    "en": [
+     "A product that fits a² − b² is best written as a difference of squares.",
+     "That makes arithmetic easy, e.g. 101 × 99 = 100² − 1."
+    ]
+   },
+   "example": {
+    "bn": "৫৩ × ৪৭ = (৫০ + ৩)(৫০ − ৩) = ২৫০০ − ৯ = ২৪৯১।",
+    "en": "53 × 47 = (50 + 3)(50 − 3) = 2500 − 9 = 2491."
+   },
+   "check": {
+    "bn": "১০৪ × ৯৬ নির্ণয় করো। উত্তর: ১০০০০ − ১৬ = ৯৯৮৪।",
+    "en": "Compute 104 × 96. Answer: 10000 − 16 = 9984."
+   }
+  },
+  {
+   "id": "CH03-CON006",
+   "explain": {
+    "bn": [
+     "দুই বর্গের অন্তর উৎপাদকে ভাঙলে দুইটি রাশির যোগ ও বিয়োগফল পাওয়া যায়।",
+     "এই উৎপাদকায়নই সমীকরণ সমাধান ও ভগ্নাংশ সরল করার মূল হাতিয়ার।"
+    ],
+    "en": [
+     "Factorising a difference of squares gives the sum and the difference of the two terms.",
+     "That factorisation is the main tool for solving equations and simplifying fractions."
+    ]
+   },
+   "example": {
+    "bn": "x² − ২৫ = (x + ৫)(x − ৫)।",
+    "en": "x² − 25 = (x + 5)(x − 5)."
+   },
+   "check": {
+    "bn": "৯a² − ১৬ উৎপাদকে ভাঙো। উত্তর: (৩a + ৪)(৩a − ৪)।",
+    "en": "Factorise 9a² − 16. Answer: (3a + 4)(3a − 4)."
+   }
+  },
+  {
+   "id": "CH03-CON007",
+   "explain": {
+    "bn": [
+     "(x + a)(x + b) গুণ করলে x² + (a + b)x + ab পাওয়া যায়, তাই মাঝের পদটি যোগফল ও শেষ পদটি গুণফল।",
+     "এই নিয়মেই x² + px + q আকারের রাশি সহজে উৎপাদকে ভাঙা যায়।"
+    ],
+    "en": [
+     "Multiplying (x + a)(x + b) gives x² + (a + b)x + ab: middle term sum, last term product.",
+     "That rule factorises any x² + px + q quickly."
+    ]
+   },
+   "example": {
+    "bn": "x² + ৭x + ১২ = (x + ৩)(x + ৪)।",
+    "en": "x² + 7x + 12 = (x + 3)(x + 4)."
+   },
+   "check": {
+    "bn": "x² + ৫x + ৬ উৎপাদকে ভাঙো। উত্তর: (x + ২)(x + ৩)।",
+    "en": "Factorise x² + 5x + 6. Answer: (x + 2)(x + 3)."
+   }
+  },
+  {
+   "id": "CH03-CON008",
+   "explain": {
+    "bn": [
+     "(a + b + c)²-এ প্রতিটি পদের বর্গ এবং প্রতিটি জোড়ার দ্বিগুণ গুণফল যোগ হয়, মোট ছয়টি পদ।",
+     "তাই তিনটি পদ থাকলে দুইটি পদে যতটা কাজ, এখানে তার চেয়ে বেশি সতর্কতা লাগে।"
+    ],
+    "en": [
+     "(a + b + c)² contains the square of each term plus twice every pairwise product: six terms.",
+     "So three terms need more care than two."
+    ]
+   },
+   "example": {
+    "bn": "(x + y + ৩)² = x² + y² + ৯ + ২xy + ৬x + ৬y।",
+    "en": "(x + y + 3)² = x² + y² + 9 + 2xy + 6x + 6y."
+   },
+   "check": {
+    "bn": "(a + b + c)²-এ কতটি পদ থাকে? উত্তর: ছয়টি।",
+    "en": "How many terms has (a + b + c)²? Answer: six."
+   }
+  },
+  {
+   "id": "CH03-CON009",
+   "explain": {
+    "bn": [
+     "তিনটি পদে ঋণাত্মক চিহ্ন থাকলে প্রতিটি জোড়ার গুণফলের চিহ্ন আলাদা করে ভাবতে হয়।",
+     "দুইটি ঋণাত্মক পদের গুণফল ধনাত্মক হয় — এটিই সবচেয়ে বেশি ভুলের জায়গা।"
+    ],
+    "en": [
+     "With minus signs among three terms, the sign of each pairwise product must be worked out separately.",
+     "The product of two negative terms is positive, which is where errors occur."
+    ]
+   },
+   "example": {
+    "bn": "(a − b − c)² = a² + b² + c² − ২ab − ২ac + ২bc।",
+    "en": "(a − b − c)² = a² + b² + c² − 2ab − 2ac + 2bc."
+   },
+   "check": {
+    "bn": "(x − y + z)²-এ xy পদের চিহ্ন কী? উত্তর: ঋণাত্মক (−২xy)।",
+    "en": "What is the sign of the xy term in (x − y + z)²? Answer: negative (−2xy)."
+   }
+  },
+  {
+   "id": "CH03-CON010",
+   "explain": {
+    "bn": [
+     "(a + b)³ = a³ + ৩a²b + ৩ab² + b³, যেখানে সহগগুলো ১, ৩, ৩, ১।",
+     "b-এর চিহ্ন ঋণাত্মক হলে পদগুলো একান্তরভাবে ঋণাত্মক ও ধনাত্মক হয়।"
+    ],
+    "en": [
+     "(a + b)³ = a³ + 3a²b + 3ab² + b³ with coefficients 1, 3, 3, 1.",
+     "With a negative b the signs alternate."
+    ]
+   },
+   "example": {
+    "bn": "(x + ২)³ = x³ + ৬x² + ১২x + ৮।",
+    "en": "(x + 2)³ = x³ + 6x² + 12x + 8."
+   },
+   "check": {
+    "bn": "(x − ১)³ বিস্তার করো। উত্তর: x³ − ৩x² + ৩x − ১।",
+    "en": "Expand (x − 1)³. Answer: x³ − 3x² + 3x − 1."
+   }
+  },
+  {
+   "id": "CH03-CON011",
+   "explain": {
+    "bn": [
+     "a³ + b³ = (a + b)(a² − ab + b²) এবং a³ − b³ = (a − b)(a² + ab + b²)।",
+     "দ্বিতীয় উৎপাদকের মাঝের চিহ্নটি প্রথম উৎপাদকের বিপরীত — এটিই মনে রাখার সহজ উপায়।"
+    ],
+    "en": [
+     "a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²).",
+     "The middle sign in the second factor is opposite to the first factor, which is the easy way to remember it."
+    ]
+   },
+   "example": {
+    "bn": "x³ + ৮ = (x + ২)(x² − ২x + ৪)।",
+    "en": "x³ + 8 = (x + 2)(x² − 2x + 4)."
+   },
+   "check": {
+    "bn": "২৭ − y³ উৎপাদকে ভাঙো। উত্তর: (৩ − y)(৯ + ৩y + y²)।",
+    "en": "Factorise 27 − y³. Answer: (3 − y)(9 + 3y + y²)."
+   }
+  },
+  {
+   "id": "CH03-CON012",
+   "explain": {
+    "bn": [
+     "জটিল রাশিতে একই ব্লক বারবার এলে সেটিকে একটি নতুন চলক ধরলে সূত্র সরাসরি খাটানো যায়।",
+     "শেষে নতুন চলকের মান ফিরিয়ে দিতে হয়, নাহলে উত্তর অসম্পূর্ণ থাকে।"
+    ],
+    "en": [
+     "When a block repeats in a complicated expression, naming it with a new variable lets the formula apply directly.",
+     "Finally substitute back; stopping early leaves the answer incomplete."
+    ]
+   },
+   "example": {
+    "bn": "(x + y)² + ২(x + y) + ১-এ a = x + y ধরলে a² + ২a + ১ = (a + ১)² = (x + y + ১)²।",
+    "en": "With a = x + y, (x + y)² + 2(x + y) + 1 = (a + 1)² = (x + y + 1)²."
+   },
+   "check": {
+    "bn": "a = x − ১ ধরলে (x − ১)² + ৪(x − ১) + ৪ কী হয়? উত্তর: (a + ২)² = (x + ১)²।",
+    "en": "With a = x − 1, simplify (x − 1)² + 4(x − 1) + 4. Answer: (a + 2)² = (x + 1)²."
+   }
+  },
+  {
+   "id": "CH03-CON013",
+   "explain": {
+    "bn": [
+     "প্রথমে সর্বোচ্চ সাধারণ উৎপাদক বের করি।",
+     "তারপর বন্ধনীর ভেতরের রাশি লিখি।"
+    ],
+    "en": [
+     "Take out the highest common factor first.",
+     "Then write what is left in the bracket."
+    ]
+   },
+   "example": {
+    "bn": "2ab(x − y) + 3ca(x − y) = (x − y)(2ab + 3ca)।",
+    "en": "2ab(x − y) + 3ca(x − y) = (x − y)(2ab + 3ca)."
+   },
+   "check": {
+    "bn": "12a²b এর উৎপাদকে 3a বের করলে কী থাকে? উত্তর: 4ab।",
+    "en": "Taking 3a out of 12a²b leaves? Answer: 4ab."
+   }
+  },
+  {
+   "id": "CH03-CON014",
+   "explain": {
+    "bn": [
+     "পূর্ণবর্গ চিনতে প্রথম ও শেষ পদ বর্গ হতে হয়।",
+     "মধ্য পদ = 2 × প্রথম × শেষ।"
+    ],
+    "en": [
+     "A perfect square needs the first and last terms to be squares.",
+     "Middle term = 2 × first × last."
+    ]
+   },
+   "example": {
+    "bn": "9x² − 30xy + 25y² = (3x − 5y)²।",
+    "en": "9x² − 30xy + 25y² = (3x − 5y)²."
+   },
+   "check": {
+    "bn": "a² − b² এর উৎপাদক কী? উত্তর: (a + b)(a − b)।",
+    "en": "Factors of a² − b²? Answer: (a + b)(a − b)."
+   }
+  },
+  {
+   "id": "CH03-CON015",
+   "explain": {
+    "bn": [
+     "দুই সংখ্যার গুণফল ও যোগফল মিলিয়ে দেখি।",
+     "না মিললে মধ্যপদ ভেঙে জোড়ায় ভাগ করি।"
+    ],
+    "en": [
+     "Match two numbers by product and sum.",
+     "If that fails, split the middle term and group."
+    ]
+   },
+   "example": {
+    "bn": "x² + 13x + 36 = (x + 4)(x + 9)।",
+    "en": "x² + 13x + 36 = (x + 4)(x + 9)."
+   },
+   "check": {
+    "bn": "x² − x − 56 এর উৎপাদক? উত্তর: (x − 8)(x + 7)।",
+    "en": "Factors of x² − x − 56? Answer: (x − 8)(x + 7)."
+   }
+  },
+  {
+   "id": "CH03-CON016",
+   "explain": {
+    "bn": [
+     "ভাগ না করে শুধু f(a) হিসাব করলেই ভাগশেষ পাওয়া যায়।",
+     "f(a) = 0 হলে ভাগশেষ শূন্য।"
+    ],
+    "en": [
+     "Compute f(a) instead of dividing to get the remainder.",
+     "If f(a) = 0 the remainder is zero."
+    ]
+   },
+   "example": {
+    "bn": "f(x) = x³ − 6x² + 11x − 6, f(1) = 0।",
+    "en": "f(x) = x³ − 6x² + 11x − 6 gives f(1) = 0."
+   },
+   "check": {
+    "bn": "x² − 4x + 4 কে (x − 2) দিয়ে ভাগ করলে ভাগশেষ? উত্তর: 0।",
+    "en": "Remainder of x² − 4x + 4 divided by (x − 2)? Answer: 0."
+   }
+  },
+  {
+   "id": "CH03-CON017",
+   "explain": {
+    "bn": [
+     "f(a) = 0 হলে (x − a) উৎপাদক।",
+     "উৎপাদক হলে f(a) অবশ্যই শূন্য।"
+    ],
+    "en": [
+     "f(a) = 0 makes (x − a) a factor.",
+     "If it is a factor then f(a) must be zero."
+    ]
+   },
+   "example": {
+    "bn": "f(x) = x³ − 1, f(1) = 0 → (x − 1) উৎপাদক।",
+    "en": "f(x) = x³ − 1 has f(1) = 0, so (x − 1) is a factor."
+   },
+   "check": {
+    "bn": "(x + 2) উৎপাদক হলে কোন মানে f শূন্য? উত্তর: x = −2।",
+    "en": "If (x + 2) is a factor, where is f zero? Answer: x = −2."
+   }
+  },
+  {
+   "id": "CH03-CON018",
+   "explain": {
+    "bn": [
+     "ধ্রুবপদের উৎপাদক দিয়ে x এর মান বসাই।",
+     "যে মানে ফল শূন্য, সেটিই উৎপাদক দেয়।"
+    ],
+    "en": [
+     "Test the factors of the constant term.",
+     "The value giving zero provides a factor."
+    ]
+   },
+   "example": {
+    "bn": "x³ + 6x² + 11x + 6 এ x = −1 শূন্য দেয়।",
+    "en": "x³ + 6x² + 11x + 6 vanishes at x = −1."
+   },
+   "check": {
+    "bn": "f(3) = 0 হলে কোনটি উৎপাদক? উত্তর: (x − 3)।",
+    "en": "If f(3) = 0, which factor follows? Answer: (x − 3)."
+   }
+  },
+  {
+   "id": "CH03-CON019",
+   "explain": {
+    "bn": [
+     "প্রথমে অজ্ঞাত রাশি চিহ্নিত করি।",
+     "শর্তগুলো সমীকরণে রূপান্তর করি।"
+    ],
+    "en": [
+     "Identify the unknowns first.",
+     "Turn each condition into an equation."
+    ]
+   },
+   "example": {
+    "bn": "সদস্য সংখ্যা x, জনপ্রতি চাঁদা q → xq = 45000।",
+    "en": "Members x, subscription q → xq = 45000."
+   },
+   "check": {
+    "bn": "ঋণাত্মক সদস্য সংখ্যা গ্রহণযোগ্য কি? উত্তর: না।",
+    "en": "Is a negative number of members acceptable? Answer: no."
+   }
+  },
+  {
+   "id": "CH03-CON020",
+   "explain": {
+    "bn": [
+     "কোন সূত্র লাগবে তা শব্দ থেকে চিনি।",
+     "সূত্রে মান বসিয়ে অজ্ঞাত রাশি বের করি।"
+    ],
+    "en": [
+     "Recognise from the words which formula is needed.",
+     "Substitute and solve for the unknown."
+    ]
+   },
+   "example": {
+    "bn": "P = 650, n = 6, r = 7/100 → I = 273 টাকা।",
+    "en": "P = 650, n = 6, r = 7/100 → I = 273 taka."
+   },
+   "check": {
+    "bn": "চক্রবৃদ্ধির সবৃদ্ধিমূলের সূত্র? উত্তর: C = P(1 + r)ⁿ।",
+    "en": "Compound amount formula? Answer: C = P(1 + r)ⁿ."
+   }
+  }
+ ]
 }

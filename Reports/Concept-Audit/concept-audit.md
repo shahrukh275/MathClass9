@@ -45,23 +45,23 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 03 — বীজগাণিতিক রাশি / Algebraic Expressions
 
-* Textbook pages: 43–74 (32 pages), pages actually read: 7 (22%)
+* Textbook pages: 43–74 (32 pages), pages actually read: 32 (100%)
 
-* Concept detail slides: 0 of 12 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 20 concepts; signs and symbols: 6
 
-* Items: 12 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
+* Items: 20 concepts, 6 formulas, 8 laws with reasoning, 1 theorems, 9 worked examples, 11 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 48, 49, 50, 52, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH03-T02 (বর্গ সংবলিত সূত্রাবলি ও অনুসিদ্ধান্ত) has no concept carrying its own id prefix
 * note: CH03-T03 (ঘন সংবলিত সূত্রাবলি) has no concept carrying its own id prefix
 * note: CH03-T04 (সূত্রের প্রয়োগে মান নির্ণয় ও সরলীকরণ) has no concept carrying its own id prefix
+* note: CH03-T05 (উৎপাদকে বিশ্লেষণ) has no concept carrying its own id prefix
+* note: CH03-T06 (ভাগশেষ উপপাদ্য ও উৎপাদক উপপাদ্য) has no concept carrying its own id prefix
+* note: CH03-T07 (বাস্তব সমস্যায় বীজগাণিতিক সূত্রের প্রয়োগ) has no concept carrying its own id prefix
 
 ### Chapter 04 — সূচক ও লগারিদম / Exponents and Logarithms
 
