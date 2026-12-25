@@ -1292,6 +1292,265 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH13-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি সাধারণ গণিত প্রশ্নব্যাংক (সকল বোর্ড), পৃ. ৭, MCQ ৯",
+     "en": "Newton Publications, SSC General Mathematics question bank (all boards), p. 7, MCQ 9"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড",
+     "en": "Dhaka Board"
+    },
+    "year": 2023,
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH13-CON010",
+    "CH13-CON011"
+   ],
+   "text": {
+    "bn": "3 + 6 + 12 + 24 + ……… + 384 ধারাটির পদসংখ্যা কত? (ক) 7 (খ) 8 (গ) 127 (ঘ) 128",
+    "en": "How many terms are there in 3 + 6 + 12 + 24 + … + 384? (a) 7 (b) 8 (c) 127 (d) 128"
+   },
+   "solution": {
+    "given": {
+     "bn": "প্রথম পদ a = 3, সাধারণ অনুপাত r = 2, শেষ পদ 384।",
+     "en": "First term a = 3, common ratio r = 2, last term 384."
+    },
+    "required": {
+     "bn": "পদসংখ্যা n।",
+     "en": "The number of terms, n."
+    },
+    "concept": {
+     "bn": "পরপর পদের অনুপাত স্থির, তাই ধারাটি গুণোত্তর; n তম পদের সূত্রে শেষ পদ বসিয়ে n পাওয়া যায়।",
+     "en": "Consecutive terms have a constant ratio, so the series is geometric; the nth-term formula with the last term gives n."
+    },
+    "formula": {
+     "bn": "r ≠ 1 হলে aₙ = a rⁿ⁻¹",
+     "en": "For r ≠ 1, aₙ = a rⁿ⁻¹"
+    },
+    "steps": {
+     "bn": [
+      "সাধারণ অনুপাত r = 6 ÷ 3 = 2; কাজেই ধারাটি গুণোত্তর।",
+      "n তম পদ: 3 × 2ⁿ⁻¹ = 384 ⇒ 2ⁿ⁻¹ = 128 = 2⁷।",
+      "∴ n − 1 = 7 ⇒ n = 8।"
+     ],
+     "en": [
+      "Common ratio r = 6 ÷ 3 = 2, so the series is geometric.",
+      "nth term: 3 × 2ⁿ⁻¹ = 384, so 2ⁿ⁻¹ = 128 = 2⁷.",
+      "Therefore n − 1 = 7 and n = 8."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) 8",
+     "en": "(b) 8"
+    },
+    "check": {
+     "bn": "3, 6, 12, 24, 48, 96, 192, 384 — আটটি পদ; প্রশ্নপত্রের উত্তরমালায়ও (খ) দেওয়া আছে।",
+     "en": "3, 6, 12, 24, 48, 96, 192, 384 — eight terms; the printed answer key also gives (b)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "দ্রুত নিয়ম: ২-এর সূচক পড়ে নেওয়া",
+      "en": "Fast route: read the exponent of 2"
+     },
+     "steps": {
+      "bn": [
+       "384 = 3 × 2⁷, তাই সূচক 7; পদসংখ্যা = 7 + 1 = 8।"
+      ],
+      "en": [
+       "384 = 3 × 2⁷, so the exponent is 7 and the number of terms is 7 + 1 = 8."
+      ]
+     },
+     "answer": {
+      "bn": "8",
+      "en": "8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH13-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি সাধারণ গণিত প্রশ্নব্যাংক (সকল বোর্ড), পৃ. ৭, MCQ ১০",
+     "en": "Newton Publications, SSC General Mathematics question bank (all boards), p. 7, MCQ 10"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড",
+     "en": "Dhaka Board"
+    },
+    "year": 2023,
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH13-CON004",
+    "CH13-CON006"
+   ],
+   "text": {
+    "bn": "−3 − 6 − 9 − 12 − ……… ধারাটির প্রথম বারোটি পদের সমষ্টি কত? (ক) −234 (খ) −162 (গ) 162 (ঘ) 234",
+    "en": "What is the sum of the first twelve terms of −3 − 6 − 9 − 12 − … ? (a) −234 (b) −162 (c) 162 (d) 234"
+   },
+   "solution": {
+    "given": {
+     "bn": "ধারা: −3 − 6 − 9 − 12 − …; a = −3, সাধারণ অন্তর d = −3, n = 12।",
+     "en": "Series: −3 − 6 − 9 − 12 − …; a = −3, common difference d = −3, n = 12."
+    },
+    "required": {
+     "bn": "প্রথম ১২টি পদের সমষ্টি S₁₂।",
+     "en": "The sum of the first twelve terms, S₁₂."
+    },
+    "concept": {
+     "bn": "পদগুলোর অন্তর সমান, তাই এটি সমান্তর ধারা; সমষ্টির সূত্রে n = 12 বসাতে হবে।",
+     "en": "The difference between terms is constant, so this is an arithmetic series; put n = 12 into the sum formula."
+    },
+    "formula": {
+     "bn": "Sₙ = (n/2){2a + (n − 1)d}",
+     "en": "Sₙ = (n/2){2a + (n − 1)d}"
+    },
+    "steps": {
+     "bn": [
+      "d = −6 − (−3) = −3; ধারাটি সমান্তর।",
+      "S₁₂ = (12/2){2(−3) + (12 − 1)(−3)} = 6(−6 − 33)।",
+      "= 6 × (−39) = −234।"
+     ],
+     "en": [
+      "d = −6 − (−3) = −3, so the series is arithmetic.",
+      "S₁₂ = (12/2){2(−3) + (12 − 1)(−3)} = 6(−6 − 33).",
+      "= 6 × (−39) = −234."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) −234",
+     "en": "(a) −234"
+    },
+    "check": {
+     "bn": "সমষ্টি = −3(1 + 2 + … + 12) = −3 × 78 = −234; উত্তরমালায়ও (ক)।",
+     "en": "Sum = −3(1 + 2 + … + 12) = −3 × 78 = −234; the printed key also gives (a)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রথম n স্বাভাবিক সংখ্যার সমষ্টির সূত্র",
+      "en": "Alternative: use the sum of the first n natural numbers"
+     },
+     "steps": {
+      "bn": [
+       "প্রতিটি পদ −3 দিয়ে গুণ করা: S₁₂ = −3(1 + 2 + … + 12)।",
+       "1 + 2 + … + 12 = 12 × 13 ÷ 2 = 78, তাই S₁₂ = −234।"
+      ],
+      "en": [
+       "Every term is −3 times a natural number: S₁₂ = −3(1 + 2 + … + 12).",
+       "1 + 2 + … + 12 = 12 × 13 ÷ 2 = 78, so S₁₂ = −234."
+      ]
+     },
+     "answer": {
+      "bn": "−234",
+      "en": "−234"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH13-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি সাধারণ গণিত প্রশ্নব্যাংক (সকল বোর্ড), পৃ. ৮, MCQ ১৪",
+     "en": "Newton Publications, SSC General Mathematics question bank (all boards), p. 8, MCQ 14"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": 2023,
+    "verified": true,
+    "book_page": 8,
+    "pdf_page": 8
+   },
+   "concept_ids": [
+    "CH13-CON010",
+    "CH13-CON011"
+   ],
+   "text": {
+    "bn": "a − a + a − a + ……… ধারাটির ২৫তম পদ কত? (ক) −25a (খ) −a (গ) a (ঘ) 25a",
+    "en": "What is the 25th term of a − a + a − a + … ? (a) −25a (b) −a (c) a (d) 25a"
+   },
+   "solution": {
+    "given": {
+     "bn": "ধারার পদ: a, −a, a, −a, …; প্রথম পদ a।",
+     "en": "Terms of the series: a, −a, a, −a, …; first term a."
+    },
+    "required": {
+     "bn": "২৫তম পদ a₂₅।",
+     "en": "The 25th term, a₂₅."
+    },
+    "concept": {
+     "bn": "পদগুলোর অন্তর সমান নয়, কিন্তু অনুপাত সমান (−1); তাই এটি গুণোত্তর ধারা, চিহ্ন পর্যায়ক্রমে বদলায়।",
+     "en": "The differences are not constant but the ratio is (−1), so this is a geometric series whose sign alternates."
+    },
+    "formula": {
+     "bn": "aₙ = a rⁿ⁻¹",
+     "en": "aₙ = a rⁿ⁻¹"
+    },
+    "steps": {
+     "bn": [
+      "r = (−a) ÷ a = −1; ধারাটি গুণোত্তর।",
+      "a₂₅ = a(−1)²⁵⁻¹ = a(−1)²⁴।",
+      "(−1)²⁴ = 1, ∴ a₂₅ = a।"
+     ],
+     "en": [
+      "r = (−a) ÷ a = −1, so the series is geometric.",
+      "a₂₅ = a(−1)²⁵⁻¹ = a(−1)²⁴.",
+      "(−1)²⁴ = 1, so a₂₅ = a."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) a",
+     "en": "(c) a"
+    },
+    "check": {
+     "bn": "বিজোড় অবস্থানের পদ a, জোড় অবস্থানের পদ −a; ২৫ বিজোড়, তাই a; উত্তরমালায়ও (গ)।",
+     "en": "Odd positions carry a, even positions −a; 25 is odd, so the term is a; the printed key also gives (c)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বিজোড়-জোড় বিচার",
+      "en": "Alternative: odd/even position argument"
+     },
+     "steps": {
+      "bn": [
+       "চিহ্ন = (−1)ⁿ⁻¹; n = 25 বিজোড় বলে সূচক জোড় এবং চিহ্ন ধনাত্মক।",
+       "∴ ২৫তম পদ = a।"
+      ],
+      "en": [
+       "Sign = (−1)ⁿ⁻¹; n = 25 is odd, so the exponent is even and the sign is positive.",
+       "Therefore the 25th term is a."
+      ]
+     },
+     "answer": {
+      "bn": "a",
+      "en": "a"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

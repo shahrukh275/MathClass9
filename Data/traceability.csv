@@ -1767,6 +1767,8 @@ CH12,CH12-Q0012,model_question,,Chapter-12-Bangla.pptx,110,bn,OK
 CH12,CH12-Q0012,model_question,,Chapter-12-English.pptx,110,en,OK
 CH12,CH12-Q0013,model_question,,Chapter-12-Bangla.pptx,114,bn,OK
 CH12,CH12-Q0013,model_question,,Chapter-12-English.pptx,114,en,OK
+CH12,CH12-Q0014,board,,Chapter-12-Bangla.pptx,118,bn,OK
+CH12,CH12-Q0014,board,,Chapter-12-English.pptx,118,en,OK
 CH13,CH13-CON001,definition,249,Chapter-13-Bangla.pptx,7,bn,OK
 CH13,CH13-CON001,concept-detail,249,Chapter-13-Bangla.pptx,8,bn,OK
 CH13,CH13-CON001,definition,249,Chapter-13-English.pptx,7,en,OK
@@ -1891,6 +1893,12 @@ CH13,CH13-Q0007,textbook,,Chapter-13-Bangla.pptx,87,bn,OK
 CH13,CH13-Q0007,textbook,,Chapter-13-English.pptx,87,en,OK
 CH13,CH13-Q0008,textbook,,Chapter-13-Bangla.pptx,91,bn,OK
 CH13,CH13-Q0008,textbook,,Chapter-13-English.pptx,91,en,OK
+CH13,CH13-Q0009,board,,Chapter-13-Bangla.pptx,95,bn,OK
+CH13,CH13-Q0009,board,,Chapter-13-English.pptx,95,en,OK
+CH13,CH13-Q0010,board,,Chapter-13-Bangla.pptx,99,bn,OK
+CH13,CH13-Q0010,board,,Chapter-13-English.pptx,99,en,OK
+CH13,CH13-Q0011,board,,Chapter-13-Bangla.pptx,103,bn,OK
+CH13,CH13-Q0011,board,,Chapter-13-English.pptx,103,en,OK
 CH14,CH14-CON001,note,266,Chapter-14-Bangla.pptx,7,bn,OK
 CH14,CH14-CON001,concept-detail,266,Chapter-14-Bangla.pptx,8,bn,OK
 CH14,CH14-CON001,note,266,Chapter-14-English.pptx,7,en,OK
@@ -2337,6 +2345,10 @@ CH16,CH16-Q0009,textbook,,Chapter-16-Bangla.pptx,137,bn,OK
 CH16,CH16-Q0009,textbook,,Chapter-16-English.pptx,137,en,OK
 CH16,CH16-Q0010,textbook,,Chapter-16-Bangla.pptx,141,bn,OK
 CH16,CH16-Q0010,textbook,,Chapter-16-English.pptx,141,en,OK
+CH16,CH16-Q0011,board,,Chapter-16-Bangla.pptx,145,bn,OK
+CH16,CH16-Q0011,board,,Chapter-16-English.pptx,145,en,OK
+CH16,CH16-Q0012,board,,Chapter-16-Bangla.pptx,149,bn,OK
+CH16,CH16-Q0012,board,,Chapter-16-English.pptx,149,en,OK
 CH16,CH16-TH001,theorem,296,Chapter-16-Bangla.pptx,75,bn,OK
 CH16,CH16-TH001,theorem,296,Chapter-16-English.pptx,75,en,OK
 CH16,CH16-TH002,theorem,297,Chapter-16-Bangla.pptx,76,bn,OK

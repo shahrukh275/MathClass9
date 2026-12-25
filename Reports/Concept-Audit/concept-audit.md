@@ -220,7 +220,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept detail slides: 0 of 15 concepts; signs and symbols: 6
 
-* Items: 15 concepts, 4 formulas, 7 laws with reasoning, 0 theorems, 8 worked examples, 13 questions
+* Items: 15 concepts, 4 formulas, 7 laws with reasoning, 0 theorems, 8 worked examples, 14 questions
 
 * Textbook traceability: **PASS**
 
@@ -241,7 +241,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept detail slides: 0 of 13 concepts; signs and symbols: 6
 
-* Items: 13 concepts, 11 formulas, 9 laws with reasoning, 0 theorems, 8 worked examples, 8 questions
+* Items: 13 concepts, 11 formulas, 9 laws with reasoning, 0 theorems, 8 worked examples, 11 questions
 
 * Textbook traceability: **PASS**
 
@@ -299,7 +299,7 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 * Concept detail slides: 0 of 23 concepts; signs and symbols: 6
 
-* Items: 23 concepts, 15 formulas, 11 laws with reasoning, 4 theorems, 20 worked examples, 10 questions
+* Items: 23 concepts, 15 formulas, 11 laws with reasoning, 4 theorems, 20 worked examples, 12 questions
 
 * Textbook traceability: **PASS**
 

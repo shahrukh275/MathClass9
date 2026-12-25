@@ -105,13 +105,14 @@ do not edit the tables by hand.
 
 ## What is still open
 
-* Board-attributed questions exist only for the chapters read in the Udvash SSC
-  2026 bank so far (see `QUESTION_BANK_INDEX.md`). Its chapter numbers follow the
-  short syllabus, not NCTB numbering — map by topic.
-* **No board question can come from that bank for NCTB chapters 5, 6, 12, 13, 14
-  and 15**: the SSC 2026 short syllabus does not include them, so the book has no
-  section for them. Those chapters need a different, inspected source (an older
-  full-syllabus question bank) before any board label can be applied.
+* Two banks have been opened and read: Udvash SSC 2026 (chapter-wise, short
+  syllabus) and Newton Publications (paper-wise, full syllabus, with a printed
+  answer key). Both are recorded in `QUESTION_BANK_INDEX.md`. The Udvash
+  chapter numbers follow the short syllabus, not NCTB numbering — map by topic.
+* **The Udvash book has no section for NCTB chapters 5, 6, 12, 13, 14 and 15**
+  because the SSC 2026 short syllabus excludes them. Newton's papers do cover
+  them, which is where the ch12, ch13 and ch16 items now come from; chapters 5,
+  6, 14 and 15 still have no board item read from any source.
 * The Udvash file is a 284-page scan without a text layer, so each item costs a
   rendered page read; extraction is verified item by item, not bulk.
 * Navigation and animations have been checked structurally

@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Coverage is now complete against the textbook's body pages.** The audit
-records 17 chapters, 34 decks and 4,190 slides, every page of all 17 chapter
+records 17 chapters, 34 decks and 4,238 slides, every page of all 17 chapter
 extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
 decks of every chapter matching slide-for-slide. Evidence:
 [All-Chapters-Complete-2026-12-25.md](Reports/Final-QA/All-Chapters-Complete-2026-12-25.md)
@@ -81,7 +81,7 @@ teaching order, in this order, for every topic:
    recorded on the chapter's law slides
 7. concept-check questions with answers
 8. practice questions → full solution → alternative solution (every one of the
-   192 questions carries a second, genuinely different method)
+   198 questions carries a second, genuinely different method)
 9. chapter **question analysis**: how many questions of each provenance, the
    marks spread, and the verified board items with board and year — or an
    explicit statement that none has been added yet
@@ -240,11 +240,10 @@ Honest status, as of the last commit.
 * The earlier project audit records the official textbook as acquired, identified,
   hashed and page-mapped (362 pp); the PDF is not committed here.
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
-* All 17 chapters built in both editions: 72 topics, 228 concepts, 122 formulas,
-  28 theorems, 94 worked examples and 192 questions — every question with a full
-  default solution and, where a second method exists, an alternative solution
-  (57 alternatives); these are recorded items, not evidence that all textbook
-  material is covered.
+* All 17 chapters built in both editions: 72 topics, 302 concepts, 122 formulas,
+  28 theorems, 94 worked examples and 198 questions — every question with a full
+  default solution and a second, genuinely different method (198 alternatives);
+  these are recorded items, not evidence that all textbook material is covered.
 * 136 laws with full reasoning across the 17 chapters (`Data/laws/chNN.json`),
   each rendered as its own slide in both decks, plus one "at a glance" table per
   chapter. This is the derivation layer: statement → formula → why it is true →

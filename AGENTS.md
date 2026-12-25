@@ -344,3 +344,28 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Still no playback test.** PowerPoint and LibreOffice are absent, so the
   animation tree is verified structurally only. Say that rather than claiming a
   played-through check.
+
+## Notes added after the board-question and glyph pass (2026-12-25)
+
+* **The Newton Publications supplement is the full-syllabus bank.**
+  `https://newtonpublications.com/ebook/ssc_supplement/common/Mathematics.pdf`
+  answers `HTTP/2 200`, `application/pdf`, 6,363,347 bytes, 158 pages. It is
+  paper-wise (one board paper per page) rather than chapter-wise, which is the
+  opposite of the Udvash book, and that is why it can supply board questions for
+  NCTB chapters the SSC 2026 short syllabus drops.
+* **Its text layer is legacy Bijoy (`WvDb‡jvW` = ডাউনলোড).** Do not try to read
+  questions from `get_text()`; render the page at 190 dpi and read the image.
+  The printed `উত্তরমালা` strip on the same page needs 300-400 dpi.
+* **Every paper page carries its own answer key**, so a board item can be checked
+  twice: against the printed key and by recomputation. Take an item only when the
+  two agree. On pages 7-8, fifteen answers were recomputed and all fifteen
+  matched, which is why those two pages are now the reference pair.
+* **Book page = PDF page** in this bank (checked p. 7 and p. 8); record both
+  fields anyway because the offset differs in the other bank.
+* **`◀` U+25C0 is not in the Bengali face** and rendered as a hollow box on the
+  alternative-solution button. Only `•  ×  «  »  →` are safe decorative glyphs.
+  Read a preview of every button you add: `audit_text.py` looks at the JSON data,
+  not at builder label strings, so it never saw this.
+* **Slide totals move with every data change.** Read them from
+  `audit_animations.py` and `build_corpus.py` output rather than reusing a number
+  from an earlier report.

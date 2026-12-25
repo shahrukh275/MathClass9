@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 192 |
+| Stored questions | 198 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 19 |
-| — model / board-pattern / supplementary | 131 |
+| — board-attributed (printed tag read from a source) | 25 |
+| — model / board-pattern / supplementary | 137 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -40,22 +40,23 @@ do not edit the tables by hand.
 | 9 | Trigonometric Ratios | COMPLETE | 23/23 | 16 | 6 | 1 | 7 | 9 | 0 | 16 | 6 |
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 7 | 6 |
 | 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 13 | 1 | 22 | 6 |
-| 12 | Simple Simultaneous Equations in Two Variables | COMPLETE | 25/25 | 15 | 7 | 0 | 8 | 13 | 0 | 15 | 6 |
-| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 8 | 0 | 13 | 6 |
+| 12 | Simple Simultaneous Equations in Two Variables | COMPLETE | 25/25 | 15 | 7 | 0 | 8 | 14 | 1 | 15 | 6 |
+| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 11 | 3 | 13 | 6 |
 | 14 | Ratio, Similarity and Symmetry | COMPLETE | 19/19 | 15 | 8 | 7 | 7 | 10 | 0 | 15 | 6 |
 | 15 | Area Related Theorems and Constructions | COMPLETE | 9/9 | 9 | 7 | 4 | 3 | 11 | 0 | 9 | 6 |
-| 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 10 | 0 | 23 | 6 |
+| 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 12 | 2 | 23 | 6 |
 | 17 | Statistics | COMPLETE | 19/19 | 17 | 8 | 0 | 10 | 12 | 3 | 17 | 6 |
 
 ## What is still open
 
-* Board-attributed questions exist only for the chapters read in the Udvash SSC
-  2026 bank so far (see `QUESTION_BANK_INDEX.md`). Its chapter numbers follow the
-  short syllabus, not NCTB numbering — map by topic.
-* **No board question can come from that bank for NCTB chapters 5, 6, 12, 13, 14
-  and 15**: the SSC 2026 short syllabus does not include them, so the book has no
-  section for them. Those chapters need a different, inspected source (an older
-  full-syllabus question bank) before any board label can be applied.
+* Two banks have been opened and read: Udvash SSC 2026 (chapter-wise, short
+  syllabus) and Newton Publications (paper-wise, full syllabus, with a printed
+  answer key). Both are recorded in `QUESTION_BANK_INDEX.md`. The Udvash
+  chapter numbers follow the short syllabus, not NCTB numbering — map by topic.
+* **The Udvash book has no section for NCTB chapters 5, 6, 12, 13, 14 and 15**
+  because the SSC 2026 short syllabus excludes them. Newton's papers do cover
+  them, which is where the ch12, ch13 and ch16 items now come from; chapters 5,
+  6, 14 and 15 still have no board item read from any source.
 * The Udvash file is a 284-page scan without a text layer, so each item costs a
   rendered page read; extraction is verified item by item, not bulk.
 * Navigation and animations have been checked structurally

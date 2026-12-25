@@ -2239,6 +2239,178 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH16-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি সাধারণ গণিত প্রশ্নব্যাংক (সকল বোর্ড), পৃ. ৭, MCQ ১৯",
+     "en": "Newton Publications, SSC General Mathematics question bank (all boards), p. 7, MCQ 19"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড",
+     "en": "Dhaka Board"
+    },
+    "year": 2023,
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH16-CON015",
+    "CH16-CON017"
+   ],
+   "text": {
+    "bn": "একটি বৃত্তের ব্যাস 16 সে.মি. হলে, এর ক্ষেত্রফল কত? (ক) 50.27 বর্গ সে.মি. (খ) 100.53 বর্গ সে.মি. (গ) 201.06 বর্গ সে.মি. (ঘ) 804.25 বর্গ সে.মি.",
+    "en": "The diameter of a circle is 16 cm. What is its area? (a) 50.27 cm² (b) 100.53 cm² (c) 201.06 cm² (d) 804.25 cm²"
+   },
+   "solution": {
+    "given": {
+     "bn": "বৃত্তের ব্যাস 16 সে.মি., অর্থাৎ ব্যাসার্ধ r = 8 সে.মি.।",
+     "en": "Diameter 16 cm, so the radius r = 8 cm."
+    },
+    "required": {
+     "bn": "বৃত্তের ক্ষেত্রফল।",
+     "en": "The area of the circle."
+    },
+    "concept": {
+     "bn": "বৃত্তের ক্ষেত্রফল ব্যাসার্ধের উপর নির্ভর করে; ব্যাস দেওয়া থাকলে আগে অর্ধেক করে ব্যাসার্ধ বের করতে হয়।",
+     "en": "The area depends on the radius, so a given diameter must first be halved."
+    },
+    "formula": {
+     "bn": "A = πr²",
+     "en": "A = πr²"
+    },
+    "steps": {
+     "bn": [
+      "r = 16 ÷ 2 = 8 সে.মি.।",
+      "A = π × 8² = 64π।",
+      "64 × 3.1416 = 201.06 বর্গ সে.মি.।"
+     ],
+     "en": [
+      "r = 16 ÷ 2 = 8 cm.",
+      "A = π × 8² = 64π.",
+      "64 × 3.1416 = 201.06 cm²."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) 201.06 বর্গ সে.মি.",
+     "en": "(c) 201.06 cm²"
+    },
+    "check": {
+     "bn": "ব্যাসকে ব্যাসার্ধ ধরে π × 16² = 804.25 — সেটিই (ঘ), অর্থাৎ ব্যাস-ব্যাসার্ধ গুলিয়ে ফেলার ফাঁদ; সঠিক উত্তর (গ)।",
+     "en": "Using 16 as the radius gives π × 16² = 804.25, which is option (d) — the diameter/radius trap; the correct answer is (c)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ব্যাস থেকেই সূত্র",
+      "en": "Alternative: formula straight from the diameter"
+     },
+     "steps": {
+      "bn": [
+       "A = πd²/4 = 3.1416 × 256 ÷ 4 = 201.06 বর্গ সে.মি.।"
+      ],
+      "en": [
+       "A = πd²/4 = 3.1416 × 256 ÷ 4 = 201.06 cm²."
+      ]
+     },
+     "answer": {
+      "bn": "201.06 বর্গ সে.মি.",
+      "en": "201.06 cm²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি সাধারণ গণিত প্রশ্নব্যাংক (সকল বোর্ড), পৃ. ৭, MCQ ২০",
+     "en": "Newton Publications, SSC General Mathematics question bank (all boards), p. 7, MCQ 20"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড",
+     "en": "Dhaka Board"
+    },
+    "year": 2023,
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH16-CON009",
+    "CH16-CON017"
+   ],
+   "text": {
+    "bn": "একটি বৃত্তের ক্ষেত্রফল একটি বর্গের ক্ষেত্রফলের সমান হলে, বৃত্তের পরিসীমা ও বর্গের পরিসীমার অনুপাত কত? (ক) √π : 2 (খ) 2 : √π (গ) √π : 4 (ঘ) 4 : √π",
+    "en": "If the area of a circle equals the area of a square, what is the ratio of the circle's perimeter to the square's perimeter? (a) √π : 2 (b) 2 : √π (c) √π : 4 (d) 4 : √π"
+   },
+   "solution": {
+    "given": {
+     "bn": "বৃত্তের ক্ষেত্রফল = বর্গের ক্ষেত্রফল; বৃত্তের ব্যাসার্ধ r, বর্গের বাহু a।",
+     "en": "Area of the circle = area of the square; circle radius r, square side a."
+    },
+    "required": {
+     "bn": "বৃত্তের পরিসীমা : বর্গের পরিসীমা।",
+     "en": "Circle perimeter : square perimeter."
+    },
+    "concept": {
+     "bn": "ক্ষেত্রফলের সমতা থেকে r ও a এর সম্পর্ক পাওয়া যায়, তারপর দুই পরিসীমার সূত্রে বসিয়ে অনুপাত নির্ণয় করা হয়।",
+     "en": "Equal areas give a relation between r and a; putting it into the two perimeter formulas gives the ratio."
+    },
+    "formula": {
+     "bn": "πr² = a², বৃত্তের পরিসীমা 2πr, বর্গের পরিসীমা 4a",
+     "en": "πr² = a², circle perimeter 2πr, square perimeter 4a"
+    },
+    "steps": {
+     "bn": [
+      "πr² = a² ⇒ a = r√π।",
+      "অনুপাত = 2πr : 4a = 2πr : 4r√π।",
+      "= π : 2√π = √π : 2।"
+     ],
+     "en": [
+      "πr² = a² gives a = r√π.",
+      "Ratio = 2πr : 4a = 2πr : 4r√π.",
+      "= π : 2√π = √π : 2."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) √π : 2",
+     "en": "(a) √π : 2"
+    },
+    "check": {
+     "bn": "r = 1 ধরে: বৃত্তের পরিসীমা 2π ≈ 6.283, বর্গের বাহু √π ≈ 1.772, পরিসীমা ≈ 7.090; অনুপাত ≈ 0.886 = √π/2 ✓; উত্তরমালায়ও (ক)।",
+     "en": "With r = 1: circle perimeter 2π ≈ 6.283, square side √π ≈ 1.772 and perimeter ≈ 7.090; ratio ≈ 0.886 = √π/2 ✓; the printed key also gives (a)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: r = 1 বসিয়ে সংখ্যায় যাচাই",
+      "en": "Alternative: substitute r = 1 and compare numbers"
+     },
+     "steps": {
+      "bn": [
+       "r = 1 হলে বৃত্তের পরিসীমা 2π এবং বর্গের বাহু √π, পরিসীমা 4√π।",
+       "অনুপাত = 2π ÷ 4√π = √π ÷ 2 — চারটি অপশনের সঙ্গে সরাসরি মিলে যায়।"
+      ],
+      "en": [
+       "With r = 1 the circle perimeter is 2π and the square side is √π, perimeter 4√π.",
+       "Ratio = 2π ÷ 4√π = √π ÷ 2, which matches one option directly."
+      ]
+     },
+     "answer": {
+      "bn": "√π : 2",
+      "en": "√π : 2"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

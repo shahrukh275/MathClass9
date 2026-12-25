@@ -72,11 +72,41 @@ recomputed with SymPy before it was written.
 | Udvash p. 111, MCQ 1 | Data conflict: PQ = 30 with radius 17 forces ∠POQ ≈ 123.8°, yet the key and the inscribed angle both give 120° |
 | Udvash p. 266, MCQ 77 (first read) | The word জোড় was lost in the scan; kept only in the correct "even numbers" form, mean 510 |
 
-## 2. Other question-bank references
+## 2. Newton Publications SSC Mathematics supplement — **inspected**
+
+| Field | Status |
+|---|---|
+| Source | `https://newtonpublications.com/ebook/ssc_supplement/common/Mathematics.pdf` |
+| Accessible | Yes — `HTTP/2 200`, `application/pdf`, 6,363,347 bytes |
+| PDF pages | 158 |
+| Text layer | Present but **legacy Bijoy encoding** (`WvDb‡jvW` for ডাউনলোড), so it is unusable for reading questions; every page was read as a rendered image |
+| Sections | SSC board papers, MCQ: book pages 7–50; CQ: from book page 51; school test papers: pages 105–118; top-school papers 119–136 |
+| Organisation | **Full syllabus** — one paper per page, each paper mixing all 17 chapters. The opposite arrangement to the Udvash bank, which is chapter-wise |
+| Board tags printed | Yes — the paper heading, e.g. `ঢাকা বোর্ড ২০২৩`, `রাজশাহী বোর্ড ২০২৩` |
+| Answer key | Yes — a printed `উত্তরমালা` strip on the same page, above a cut line |
+| Page offset | book page = PDF page (checked on pages 7 and 8) |
+| Reading quality | Question text legible at 190 dpi; the answer-key strip needs 300–400 dpi |
+
+Because its papers span the whole syllabus, this is the only inspected source
+that can supply board questions for NCTB chapters the Udvash short-syllabus book
+omits. Items were taken only when the printed key and an independent
+recomputation agreed.
+
+| Chapter | Items | Ids | Attribution | Printed key vs recomputation |
+|---|---|---|---|---|
+| 12 | 1 MCQ | `CH12-Q0014` | রাজশাহী বোর্ড ২০২৩, p. 8 MCQ 28 | key (খ) = (1, 2); solved by elimination, agrees |
+| 13 | 3 MCQ | `CH13-Q0009` … `CH13-Q0011` | ঢাকা ২০২৩ pp. 7 (Q9, Q10); রাজশাহী ২০২৩ p. 8 (Q14) | Q9 key (খ) 8, recomputed 2⁷ ⇒ n = 8; Q10 key (ক) −234, recomputed 6 × (−39); Q14 key (গ) a, recomputed (−1)²⁴ a |
+| 16 | 2 MCQ | `CH16-Q0011`, `CH16-Q0012` | ঢাকা বোর্ড ২০২৩, p. 7 MCQ 19 and MCQ 20 | Q19 key (গ) 201.06, recomputed 64π; Q20 key (ক) √π : 2, recomputed and checked with r = 1 |
+
+Nine further items on the same two pages (chapters 1, 3, 4, 8, 9, 17) were
+recomputed and matched their printed keys too, but no board item was needed for
+those chapters in this pass.
+
+## 3. Other question-bank references
 
 | Reference | Status in this repository |
 |---|---|
-| Newton Publications `Mathematics.pdf` | **Not inspected.** No page of it has been read here, so no question is attributed to it. |
+| Newton Publications `Mathematics.pdf` | **Inspected** (section 2 above). |
 | 10 Minute School SSC 2018 PDF | **Not inspected.** |
 | Satt Academy board-exam archive | Home page returns HTTP 200 (see `Resources/Source-Register.csv`), but no question has been read or extracted from it. |
 
