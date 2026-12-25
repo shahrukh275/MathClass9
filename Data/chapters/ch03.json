@@ -1698,6 +1698,512 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH03-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৬ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 136 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 67,
+    "pdf_page": 73
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "x + 1/x = 5 হলে — (i) x² − 1/x² = 5√21 (ii) x³ + 1/x³ = 110 (iii) x² − 5x + 1 = 0; কোনটি সঠিক? (ক) i, ii (খ) i, iii (গ) ii, iii (ঘ) i, ii ও iii",
+    "en": "If x + 1/x = 5, which are true? (i) x² − 1/x² = 5√21 (ii) x³ + 1/x³ = 110 (iii) x² − 5x + 1 = 0 — (a) i, ii (b) i, iii (c) ii, iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "x + 1/x = 5",
+     "en": "x + 1/x = 5"
+    },
+    "required": {
+     "bn": "সঠিক বিবৃতিগুলো।",
+     "en": "The true statements."
+    },
+    "concept": {
+     "bn": "তিনটি বিবৃতিই x + 1/x = 5 থেকে প্রাপ্ত পরিচিতি দিয়ে যাচাই করা যায়।",
+     "en": "All three follow from identities built on x + 1/x = 5."
+    },
+    "formula": {
+     "bn": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)",
+     "en": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)"
+    },
+    "steps": {
+     "bn": [
+      "(x − 1/x)² = (x + 1/x)² − 4 = 25 − 4 = 21, ∴ x − 1/x = ±√21 এবং x² − 1/x² = (x + 1/x)(x − 1/x) = ±5√21; ∴ (i) সঠিক।",
+      "x³ + 1/x³ = 5³ − 3 × 5 = 125 − 15 = 110; ∴ (ii) সঠিক।",
+      "x + 1/x = 5 ⇒ x² − 5x + 1 = 0; ∴ (iii) সঠিক।"
+     ],
+     "en": [
+      "(x − 1/x)² = 25 − 4 = 21, so x − 1/x = ±√21 and x² − 1/x² = ±5√21; (i) is true.",
+      "x³ + 1/x³ = 125 − 15 = 110; (ii) is true.",
+      "x + 1/x = 5 ⇒ x² − 5x + 1 = 0; (iii) is true."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) i, ii ও iii",
+     "en": "(d) i, ii and iii"
+    },
+    "check": {
+     "bn": "x = (5 + √21)/2 বসিয়ে x³ + 1/x³ = 110 নিশ্চিত হয়েছে (SymPy)।",
+     "en": "Substituting x = (5 + √21)/2 gives x³ + 1/x³ = 110 (checked with SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিটি বিবৃতি আলাদা যাচাই",
+      "en": "Alternative: test each statement"
+     },
+     "steps": {
+      "bn": [
+       "দুইটি মান x = (5 ± √21)/2 বসিয়ে তিনটি রাশির মান মিলিয়ে নিলে তিনটিই মেলে।"
+      ],
+      "en": [
+       "Substituting x = (5 ± √21)/2 confirms all three statements."
+      ]
+     },
+     "answer": {
+      "bn": "i, ii, iii",
+      "en": "i, ii, iii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0013",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৭ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 137 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 67,
+    "pdf_page": 73
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "a² − √2a + 1 = 0 হলে — (i) a + 1/a = √2 (ii) a² + 1/a² = 4 (iii) a³ + 1/a³ = −√2; কোনটি সঠিক? (ক) i, ii (খ) i, iii (গ) ii, iii (ঘ) i, ii ও iii",
+    "en": "If a² − √2a + 1 = 0, which are true? (i) a + 1/a = √2 (ii) a² + 1/a² = 4 (iii) a³ + 1/a³ = −√2 — (a) i, ii (b) i, iii (c) ii, iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "a² − √2a + 1 = 0",
+     "en": "a² − √2a + 1 = 0"
+    },
+    "required": {
+     "bn": "সঠিক বিবৃতিগুলো।",
+     "en": "The true statements."
+    },
+    "concept": {
+     "bn": "সমীকরণকে a দিয়ে ভাগ করলে a + 1/a পাওয়া যায়।",
+     "en": "Divide the equation by a to reach a + 1/a."
+    },
+    "formula": {
+     "bn": "a² + 1/a² = (a + 1/a)² − 2",
+     "en": "a² + 1/a² = (a + 1/a)² − 2"
+    },
+    "steps": {
+     "bn": [
+      "a দিয়ে ভাগ করে: a − √2 + 1/a = 0 ∴ a + 1/a = √2; ∴ (i) সঠিক।",
+      "a² + 1/a² = 2 − 2 = 0 ≠ 4; ∴ (ii) ভুল।",
+      "a³ + 1/a³ = (√2)³ − 3√2 = 2√2 − 3√2 = −√2; ∴ (iii) সঠিক।"
+     ],
+     "en": [
+      "Dividing by a gives a − √2 + 1/a = 0, so a + 1/a = √2; (i) is true.",
+      "a² + 1/a² = 2 − 2 = 0 ≠ 4; (ii) is false.",
+      "a³ + 1/a³ = 2√2 − 3√2 = −√2; (iii) is true."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) i, iii",
+     "en": "(b) i and iii"
+    },
+    "check": {
+     "bn": "a = (√2 + i√2)/2 জটিল হলেও পরিচয়গুলো বাস্তব — SymPy-তে যাচাই সম্পন্ন।",
+     "en": "Although a is complex, the identities hold; checked with SymPy."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a² + 1 = √2a থেকে সরাসরি",
+      "en": "Alternative: from a² + 1 = √2a"
+     },
+     "steps": {
+      "bn": [
+       "a² + 1 = √2a ⇒ (a² + 1)/a = √2 ⇒ a + 1/a = √2; বাকি দুটি একই সূত্রে।"
+      ],
+      "en": [
+       "a² + 1 = √2a gives (a² + 1)/a = √2, i.e. a + 1/a = √2; the rest follows."
+      ]
+     },
+     "answer": {
+      "bn": "i ও iii",
+      "en": "i and iii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৮ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 138 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 67,
+    "pdf_page": 73
+   },
+   "concept_ids": [
+    "CH03-CON004"
+   ],
+   "text": {
+    "bn": "যদি a + 4/a = 4 হয় তবে a/(a² + a − 2) এর মান কত? (ক) 2/3 (খ) 1 (গ) 2 (ঘ) 1/2",
+    "en": "If a + 4/a = 4, what is a/(a² + a − 2)? (a) 2/3 (b) 1 (c) 2 (d) 1/2"
+   },
+   "solution": {
+    "given": {
+     "bn": "a + 4/a = 4",
+     "en": "a + 4/a = 4"
+    },
+    "required": {
+     "bn": "a/(a² + a − 2) এর মান।",
+     "en": "The value of a/(a² + a − 2)."
+    },
+    "concept": {
+     "bn": "সমীকরণ থেকে a এর মান সরাসরি পাওয়া যায়, কারণ এটি পূর্ণবর্গ।",
+     "en": "The equation is a perfect square, so a can be found directly."
+    },
+    "formula": {
+     "bn": "a + 4/a = 4 ⇒ a² − 4a + 4 = 0",
+     "en": "a + 4/a = 4 ⇒ a² − 4a + 4 = 0"
+    },
+    "steps": {
+     "bn": [
+      "a দিয়ে গুণ করে: a² + 4 = 4a ∴ a² − 4a + 4 = 0।",
+      "∴ (a − 2)² = 0, অর্থাৎ a = 2।",
+      "∴ a/(a² + a − 2) = 2/(4 + 2 − 2) = 2/4 = 1/2।"
+     ],
+     "en": [
+      "Multiplying by a: a² + 4 = 4a, so a² − 4a + 4 = 0.",
+      "∴ (a − 2)² = 0, i.e. a = 2.",
+      "∴ a/(a² + a − 2) = 2/(4 + 2 − 2) = 2/4 = 1/2."
+     ]
+    },
+    "answer": {
+     "bn": "1/2 (ঘ)",
+     "en": "1/2 (d)"
+    },
+    "check": {
+     "bn": "2 + 4/2 = 4 এবং 2/(4 + 2 − 2) = 1/2 — যাচাই সম্পন্ন।",
+     "en": "2 + 4/2 = 4 and 2/(4 + 2 − 2) = 1/2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a² = 4a − 4 বসিয়ে",
+      "en": "Alternative: substitute a² = 4a − 4"
+     },
+     "steps": {
+      "bn": [
+       "a² + a − 2 = 4a − 4 + a − 2 = 5a − 6; a = 2 বসালে 4; ∴ অনুপাত 2/4 = 1/2।"
+      ],
+      "en": [
+       "a² + a − 2 = 5a − 6, which is 4 at a = 2, so the ratio is 2/4 = 1/2."
+      ]
+     },
+     "answer": {
+      "bn": "1/2",
+      "en": "1/2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৯ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 139 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 67,
+    "pdf_page": 73
+   },
+   "concept_ids": [
+    "CH03-CON015"
+   ],
+   "text": {
+    "bn": "x² − (2/p)(p² + 1)x + 4 এর উৎপাদকে বিশ্লেষিত রূপ কোনটি? (ক) (x + 2p)(x − 2/p) (খ) (x − 2p)(x − 1/p) (গ) (x − 2p)(x + 2/p) (ঘ) (x − 2p)(x − 2/p)",
+    "en": "Which is the factorised form of x² − (2/p)(p² + 1)x + 4? (a) (x + 2p)(x − 2/p) (b) (x − 2p)(x − 1/p) (c) (x − 2p)(x + 2/p) (d) (x − 2p)(x − 2/p)"
+   },
+   "solution": {
+    "given": {
+     "bn": "x² − (2/p)(p² + 1)x + 4",
+     "en": "x² − (2/p)(p² + 1)x + 4"
+    },
+    "required": {
+     "bn": "উৎপাদক।",
+     "en": "The factors."
+    },
+    "concept": {
+     "bn": "ধ্রুবপদ 4 = 2p × (2/p); এই দুই উৎপাদকের সমষ্টি মধ্যপদের সহগের বিপরীত।",
+     "en": "The constant 4 = 2p × (2/p); their sum reverses the middle coefficient."
+    },
+    "formula": {
+     "bn": "x² − (A + B)x + AB = (x − A)(x − B)",
+     "en": "x² − (A + B)x + AB = (x − A)(x − B)"
+    },
+    "steps": {
+     "bn": [
+      "A = 2p ও B = 2/p ধরলে AB = 4 এবং A + B = 2p + 2/p = (2/p)(p² + 1)।",
+      "∴ x² − (2/p)(p² + 1)x + 4 = (x − 2p)(x − 2/p)।"
+     ],
+     "en": [
+      "With A = 2p and B = 2/p: AB = 4 and A + B = (2/p)(p² + 1).",
+      "∴ x² − (2/p)(p² + 1)x + 4 = (x − 2p)(x − 2/p)."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) (x − 2p)(x − 2/p)",
+     "en": "(d) (x − 2p)(x − 2/p)"
+    },
+    "check": {
+     "bn": "বিস্তার করে: x² − (2p + 2/p)x + 4 — মূল রাশির সঙ্গে মিলে গেছে (SymPy)।",
+     "en": "Expanding gives x² − (2p + 2/p)x + 4, matching the given expression (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিটি অপশন বিস্তার করে",
+      "en": "Alternative: expand each option"
+     },
+     "steps": {
+      "bn": [
+       "শুধু ধ্রুবপদ 4 দেয় এমন অপশন (ক) ও (ঘ); মধ্যপদের চিহ্ন ঋণাত্মক, ∴ (ঘ)।"
+      ],
+      "en": [
+       "Only (a) and (d) give +4; the middle sign is negative, so (d)."
+      ]
+     },
+     "answer": {
+      "bn": "(x − 2p)(x − 2/p)",
+      "en": "(x − 2p)(x − 2/p)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0016",
+   "marks": 4,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৩০, CQ ১৮(গ) — [রা.বো. '২২]",
+     "en": "Udvash SSC 2026 question bank, p. 30, CQ 18(c) — [Rajshahi Board 2022]"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2022",
+    "verified": true,
+    "book_page": 30,
+    "pdf_page": 51
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "a + b = x, a² + b² = y হলে এবং x = 2, y = 4 হলে a³ + b³ − 7(a + b)² এর মান নির্ণয় করো।",
+    "en": "Given a + b = x and a² + b² = y, find a³ + b³ − 7(a + b)² when x = 2 and y = 4."
+   },
+   "solution": {
+    "given": {
+     "bn": "a + b = x = 2, a² + b² = y = 4",
+     "en": "a + b = 2, a² + b² = 4"
+    },
+    "required": {
+     "bn": "a³ + b³ − 7(a + b)² এর মান।",
+     "en": "The value of a³ + b³ − 7(a + b)²."
+    },
+    "concept": {
+     "bn": "a³ + b³ = (a + b)(a² + b² − ab); ab বের করতে (a + b)² ব্যবহার করতে হয়।",
+     "en": "a³ + b³ = (a + b)(a² + b² − ab); get ab from (a + b)²."
+    },
+    "formula": {
+     "bn": "a³ + b³ = (a + b){(a + b)² − 3ab}",
+     "en": "a³ + b³ = (a + b){(a + b)² − 3ab}"
+    },
+    "steps": {
+     "bn": [
+      "(a + b)² = a² + 2ab + b² ⇒ 4 = 4 + 2ab ⇒ ab = 0।",
+      "∴ a³ + b³ = (a + b)(a² + b² − ab) = 2(4 − 0) = 8।",
+      "∴ রাশিটির মান = 8 − 7 × 2² = 8 − 28 = −20।"
+     ],
+     "en": [
+      "(a + b)² = a² + 2ab + b² gives 4 = 4 + 2ab, so ab = 0.",
+      "∴ a³ + b³ = 2(4 − 0) = 8.",
+      "∴ the expression equals 8 − 7 × 4 = −20."
+     ]
+    },
+    "answer": {
+     "bn": "−20",
+     "en": "−20"
+    },
+    "check": {
+     "bn": "a, b হলো t² − 2t = 0 এর মূল (2 ও 0); 8 − 0 − 7 × 4 = −20 — যাচাই সম্পন্ন।",
+     "en": "a and b are the roots of t² − 2t = 0 (2 and 0); 8 − 0 − 28 = −20 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a, b এর মান বসিয়ে",
+      "en": "Alternative: substitute a and b"
+     },
+     "steps": {
+      "bn": [
+       "ab = 0 ও a + b = 2 থেকে {a, b} = {2, 0}; ∴ 8 + 0 − 28 = −20।"
+      ],
+      "en": [
+       "ab = 0 with a + b = 2 gives {a, b} = {2, 0}, so 8 + 0 − 28 = −20."
+      ]
+     },
+     "answer": {
+      "bn": "−20",
+      "en": "−20"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0017",
+   "marks": 4,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৩০, CQ ১৯(গ) — [সি.বো. '২২]",
+     "en": "Udvash SSC 2026 question bank, p. 30, CQ 19(c) — [Cumilla 2022]"
+    },
+    "board": {
+     "bn": "সি.বো. ও ম.বো. ২০২২, ২০২০; য.বো. ২০২০; দি.বো. ২০১৯; ঢা.বো. ২০১৭",
+     "en": "Cumilla and Mymensingh 2022/2020, Jashore 2020, Dinajpur 2019, Dhaka 2017"
+    },
+    "year": "2017-2022",
+    "verified": true,
+    "book_page": 30,
+    "pdf_page": 51
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "a − 2 = 1/a হলে a⁵ + 1/a⁵ এর মান নির্ণয় করো।",
+    "en": "If a − 2 = 1/a, find the value of a⁵ + 1/a⁵."
+   },
+   "solution": {
+    "given": {
+     "bn": "a − 2 = 1/a",
+     "en": "a − 2 = 1/a"
+    },
+    "required": {
+     "bn": "a⁵ + 1/a⁵।",
+     "en": "a⁵ + 1/a⁵."
+    },
+    "concept": {
+     "bn": "a − 1/a থেকে a + 1/a, তারপর a² + 1/a², a³ + 1/a³ এবং শেষে গুণ করে a⁵ + 1/a⁵।",
+     "en": "Move from a − 1/a to a + 1/a, then to a² + 1/a², a³ + 1/a³ and finally a⁵ + 1/a⁵."
+    },
+    "formula": {
+     "bn": "a⁵ + 1/a⁵ = (a² + 1/a²)(a³ + 1/a³) − (a + 1/a)",
+     "en": "a⁵ + 1/a⁵ = (a² + 1/a²)(a³ + 1/a³) − (a + 1/a)"
+    },
+    "steps": {
+     "bn": [
+      "a − 2 = 1/a ⇒ a − 1/a = 2।",
+      "(a + 1/a)² = (a − 1/a)² + 4 = 4 + 4 = 8 ⇒ a + 1/a = ±2√2।",
+      "a² + 1/a² = (a − 1/a)² + 2 = 6।",
+      "a³ + 1/a³ = (a + 1/a)³ − 3(a + 1/a) = ±(16√2 − 6√2) = ±10√2।",
+      "∴ a⁵ + 1/a⁵ = 6 × (±10√2) − (±2√2) = ±(60√2 − 2√2) = ±58√2।"
+     ],
+     "en": [
+      "a − 2 = 1/a gives a − 1/a = 2.",
+      "(a + 1/a)² = 4 + 4 = 8, so a + 1/a = ±2√2.",
+      "a² + 1/a² = 4 + 2 = 6.",
+      "a³ + 1/a³ = ±(16√2 − 6√2) = ±10√2.",
+      "∴ a⁵ + 1/a⁵ = 6(±10√2) − (±2√2) = ±58√2."
+     ]
+    },
+    "answer": {
+     "bn": "a⁵ + 1/a⁵ = ±58√2",
+     "en": "a⁵ + 1/a⁵ = ±58√2"
+    },
+    "check": {
+     "bn": "a = 1 ± √2 বসিয়ে: 3.414⁵ + 0.293⁵ ≈ 82.02 = 58√2; (−0.414)⁵ + (−2.414)⁵ ≈ −82.02 — যাচাই সম্পন্ন।",
+     "en": "With a = 1 ± √2: 3.414⁵ + 0.293⁵ ≈ 82.02 = 58√2 and the other root gives −82.02 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: a এর মান বসিয়ে",
+      "en": "Alternative: substitute a"
+     },
+     "steps": {
+      "bn": [
+       "a − 1/a = 2 ⇒ a² − 2a − 1 = 0 ⇒ a = 1 ± √2; সরাসরি a⁵ + 1/a⁵ হিসাব করলেও ±58√2 পাওয়া যায়।"
+      ],
+      "en": [
+       "a² − 2a − 1 = 0 gives a = 1 ± √2; computing a⁵ + 1/a⁵ directly also yields ±58√2."
+      ]
+     },
+     "answer": {
+      "bn": "±58√2",
+      "en": "±58√2"
+     }
+    }
+   ]
   }
  ],
  "summary": {

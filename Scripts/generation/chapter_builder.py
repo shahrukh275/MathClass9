@@ -70,7 +70,7 @@ LBL = {
            "concept_map": "বিষয়ের ধারণা-তালিকা", "marks": "নম্বর", "outcomes": "শিখনফল",
            "prereq": "পূর্বজ্ঞান", "contents": "এই অধ্যায়ে যা যা থাকছে",
            "start": "শুরু করি", "page": "পৃষ্ঠা", "verified": "যাচাইকৃত",
-           "pattern": "বোর্ড-ধাঁচ", "method": "পদ্ধতি", "statement": "বিবৃতি",
+           "pattern": "বোর্ড-ধাঁচ", "board_q": "বোর্ড প্রশ্ন", "method": "পদ্ধতি", "statement": "বিবৃতি",
            "proof": "প্রমাণ", "formulas": "সূত্রসমূহ", "chapter": "অধ্যায়",
            "contd": "(চলবে)", "detail": "বিস্তারিত ব্যাখ্যা",
            "why_step": "কেন ও কীভাবে — ধাপে ধাপে", "eg": "উদাহরণ",
@@ -88,7 +88,7 @@ LBL = {
            "concept_map": "Concept list for this topic", "marks": "Marks", "outcomes": "Learning outcomes",
            "prereq": "Prerequisite knowledge", "contents": "What this chapter covers",
            "start": "Start", "page": "Page", "verified": "verified",
-           "pattern": "board pattern", "method": "Method", "statement": "Statement",
+           "pattern": "board pattern", "board_q": "board question", "method": "Method", "statement": "Statement",
            "proof": "Proof", "formulas": "Formulas", "chapter": "Chapter",
            "contd": "(continued)", "detail": "In detail",
            "why_step": "Why and how, step by step", "eg": "Example",
@@ -654,7 +654,12 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     for q in ch["questions"]:
         sol = q["solution"]
         src = q["source"]
-        badge = t["verified"] if src.get("verified") else t["pattern"]
+        if src.get("type") == "board":
+            badge = t["board_q"]
+        elif src.get("verified"):
+            badge = t["verified"]
+        else:
+            badge = t["pattern"]
 
         s = d.blank()
         slide_map["questions"].setdefault(q["id"], {})["question"] = d.n

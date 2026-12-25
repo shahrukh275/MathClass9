@@ -270,3 +270,26 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Chapter 3 exercise answers worth remembering** (recomputed): `a² + b² = 25`,
   `ab = 12` → `a − b = ±1`; `x³ − y³ = 208`, `x − y = 4` → `xy = 12`;
   `2x³ − 4x² + 3x − 1 = (x − 1)(2x² − 2x + 1)`.
+
+## Notes added after the question-bank wave (2026-12-25)
+
+* **The Udvash Drive PDF downloads here.** `1OSt7_sJxijUwMqjJPtZp1kdyhCLrXfwm`
+  answers with a virus-scan page; POST/GET
+  `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t&uuid=<uuid>`
+  with the printed `uuid` returns the 206,876,932-byte file. It is a CamScanner
+  scan (284 pages, no text layer), so every page must be rendered.
+* **Its own page numbers, not NCTB pages.** Book page = PDF page − 6
+  (verified: book 30 at PDF 51, book 67 at PDF 73). The সূচিপত্র on PDF pages 5–6
+  is the map; `QUESTION_BANK_INDEX.md` holds the chapter table.
+* **Read board tags at ≥160 dpi and crop.** At 95 dpi a `+` reads as `−` and a
+  `x² + x + 1` denominator reads as `x⁴ + x² + 1`. One MCQ (135) was dropped
+  because its printed denominator could not be resolved; its answer only works
+  if the denominator is x² + x + 1.
+* **Board questions carry `source.type = "board"`** plus `board`, `year`,
+  `book_page`, `pdf_page`; `chapter_builder.py` renders the chip as
+  "বোর্ড প্রশ্ন / board question" for that type. The reference line has a hard
+  6.4 in × 0.3 in budget — a five-board tag list overflowed it, so the short tag
+  goes in `ref` and the full list in `source.board`.
+* **The book is the SSC 2026 short syllabus**: 1, 2, 3, 4, 8, 10, 11, 16, 17
+  only. Chapters 5, 6, 7, 9, 12, 13, 14, 15 have no question section there, so
+  they cannot be enriched from this source at all.

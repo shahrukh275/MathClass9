@@ -271,10 +271,12 @@ the title. All four are fixed.
   font-metric engine and the OOXML validators only.
 * **Animations have not been played back.** On-click build behaviour is emitted
   by the builder; there is no automated animation test in this repository.
-* **No historical board question has been authenticated.** The 77 stored
-  questions include 63 textbook-sourced items and 14 supplementary or
-  board-pattern items. None has a verified board, year and original paper source;
-  do not present them as historical SSC board questions.
+* **Six board questions are now attributed, the rest are not.** The Udvash SSC
+  2026 question bank was downloaded, read and indexed
+  (`QUESTION_BANK_INDEX.md`); `CH03-Q0012` … `CH03-Q0017` carry the board tag and
+  year exactly as that book prints them, with the book and PDF page recorded.
+  The other 173 questions are textbook-exercise, model or board-pattern items and
+  must not be presented as past board questions.
 * Chapter cross-checking against the English edition (390 pp, different
   pagination) has not been done.
 
