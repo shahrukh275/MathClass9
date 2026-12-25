@@ -11,15 +11,34 @@
  "pages_inspected": [
   224,
   225,
+  226,
   227,
+  228,
+  229,
   230,
+  231,
+  232,
   233,
-  236
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248
  ],
  "coverage": {
   "pages_total": 25,
-  "inspected": 6,
-  "status": "PARTIAL"
+  "inspected": 25,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -57,6 +76,33 @@
     236,
     236
    ]
+  },
+  {
+   "id": "CH12-T05",
+   "bn": "আড়গুণন পদ্ধতি ও লেখচিত্র পদ্ধতি",
+   "en": "Cross-multiplication and Graphical Methods",
+   "pages": [
+    231,
+    242
+   ]
+  },
+  {
+   "id": "CH12-T06",
+   "bn": "বাস্তব সমস্যায় সহসমীকরণ গঠন",
+   "en": "Forming Simultaneous Equations from Real Problems",
+   "pages": [
+    243,
+    246
+   ]
+  },
+  {
+   "id": "CH12-T07",
+   "bn": "অনুশীলনী ১২.৩, ১২.৪ ও নমুনা প্রশ্ন",
+   "en": "Exercises 12.3, 12.4 and Model Questions",
+   "pages": [
+    242,
+    248
+   ]
   }
  ],
  "outcomes": {
@@ -65,14 +111,18 @@
    "দুই চলকবিশিষ্ট দুইটি সমীকরণের পরস্পর নির্ভরশীলতা যাচাই করতে পারবে।",
    "সমাধানের আড়গুণন পদ্ধতি ব্যাখ্যা করতে পারবে।",
    "বাস্তবিক গাণিতিক সমস্যার সহসমীকরণ গঠন করে সমাধান করতে পারবে।",
-   "লেখচিত্রের সাহায্যে দুই চলকবিশিষ্ট সরল সহসমীকরণ সমাধান করতে পারবে।"
+   "লেখচিত্রের সাহায্যে দুই চলকবিশিষ্ট সরল সহসমীকরণ সমাধান করতে পারবে।",
+   "আড়গুণন ও লেখচিত্র পদ্ধতিতে সহসমীকরণ সমাধান করতে পারবে।",
+   "বাস্তব সমস্যা থেকে সহসমীকরণ গঠন করে সমাধান করতে পারবে।"
   ],
   "en": [
    "Test whether simultaneous equations in two variables are consistent.",
    "Test whether two equations are mutually dependent.",
    "Explain the cross-multiplication method of solution.",
    "Form and solve simultaneous equations for real problems.",
-   "Solve simultaneous equations with the help of a graph."
+   "Solve simultaneous equations with the help of a graph.",
+   "Solve simultaneous equations by cross-multiplication and by graphing.",
+   "Form equations from real problems and solve them."
   ]
  },
  "prerequisites": {
@@ -216,6 +266,76 @@
    "body": {
     "bn": "দুই চলকবিশিষ্ট একটি সরল সমীকরণে বিদ্যমান চলক x ও y এর সম্পর্ককে চিত্রের সাহায্যে প্রকাশ করা যায়। এই চিত্রকে ঐ সম্পর্কের লেখচিত্র বলা হয়। এ জাতীয় সমীকরণের লেখচিত্রে অসংখ্য বিন্দু থাকে; এরূপ কয়েকটি বিন্দু স্থাপন করে এদের পরস্পর সংযুক্ত করলেই লেখচিত্র পাওয়া যায়। সরল সহসমীকরণের প্রত্যেকটির অসংখ্য সমাধান রয়েছে; প্রত্যেকটি সমীকরণের লেখ একটি সরলরেখা; সরলরেখার প্রত্যেকটি বিন্দুর স্থানাঙ্ক সমীকরণটিকে সিদ্ধ করে। কোনো লেখ নির্দিষ্ট করতে দুই বা ততোধিক বিন্দু আবশ্যক।",
     "en": "The relation between the variables x and y of a linear equation in two variables can be shown by a figure called its graph. Such a graph has infinitely many points; plotting a few of them and joining them gives the graph. Each equation of a simultaneous system has infinitely many solutions, each equation's graph is a straight line, and every point on the line satisfies the equation. Two or more points are needed to fix a line."
+   }
+  },
+  {
+   "id": "CH12-CON011",
+   "kind": "rule",
+   "page": 226,
+   "topic": "CH12-T01",
+   "title": {
+    "bn": "নির্ভরশীল ও অসামঞ্জস্য সহসমীকরণের শর্ত",
+    "en": "Conditions for dependent and inconsistent systems"
+   },
+   "body": {
+    "bn": "a₁x + b₁y = c₁ এবং a₂x + b₂y = c₂ সহসমীকরণজোড়ার ক্ষেত্রে: যদি a₁/a₂ ≠ b₁/b₂ হয়, তবে সহসমীকরণজোড়াটি সামঞ্জস্য ও পরস্পর অনির্ভরশীল এবং এর একটি মাত্র (অনন্য) সমাধান আছে। যদি a₁/a₂ = b₁/b₂ = c₁/c₂ হয়, তবে সহসমীকরণজোড়াটি সামঞ্জস্য ও পরস্পর নির্ভরশীল এবং এর অসংখ্য সমাধান আছে। আর যদি a₁/a₂ = b₁/b₂ ≠ c₁/c₂ হয়, তবে সহসমীকরণজোড়াটি অসামঞ্জস্য ও পরস্পর অনির্ভরশীল এবং এর কোনো সমাধান নেই।",
+    "en": "For a₁x + b₁y = c₁ and a₂x + b₂y = c₂: if a₁/a₂ ≠ b₁/b₂ the pair is consistent and independent with exactly one solution; if a₁/a₂ = b₁/b₂ = c₁/c₂ it is consistent and dependent with infinitely many solutions; if a₁/a₂ = b₁/b₂ ≠ c₁/c₂ it is inconsistent and independent with no solution."
+   }
+  },
+  {
+   "id": "CH12-CON012",
+   "kind": "method",
+   "page": 229,
+   "topic": "CH12-T02",
+   "title": {
+    "bn": "সমাধানের চারটি পদ্ধতি",
+    "en": "Four methods of solution"
+   },
+   "body": {
+    "bn": "দুই চলকবিশিষ্ট সরল সহসমীকরণের সমাধানের চারটি পদ্ধতি রয়েছে: (১) প্রতিস্থাপন পদ্ধতি, (২) অপসারণ পদ্ধতি, (৩) আড়গুণন পদ্ধতি এবং (৪) লেখচিত্র পদ্ধতি। প্রতিস্থাপন পদ্ধতিতে একটি সমীকরণ থেকে একটি চলকের মান অপর চলকের মাধ্যমে প্রকাশ করে তা দ্বিতীয় সমীকরণে বসানো হয়। অপসারণ পদ্ধতিতে দুই সমীকরণকে এমনভাবে যোগ বা বিয়োগ করা হয় যাতে একটি চলক অপসারিত হয়; এরপর একটি চলকের মান পেয়ে তা যেকোনো সমীকরণে বসিয়ে অপর চলকের মান পাওয়া যায়।",
+    "en": "A pair of linear equations in two variables can be solved by (1) substitution, (2) elimination, (3) cross-multiplication and (4) graphing. In substitution one variable is expressed through the other and put into the second equation. In elimination the equations are added or subtracted so that one variable cancels, then the other is found by substitution."
+   }
+  },
+  {
+   "id": "CH12-CON013",
+   "kind": "formula",
+   "page": 232,
+   "topic": "CH12-T05",
+   "title": {
+    "bn": "আড়গুণন পদ্ধতির সূত্র",
+    "en": "The cross-multiplication formula"
+   },
+   "body": {
+    "bn": "a₁x + b₁y + c₁ = 0 এবং a₂x + b₂y + c₂ = 0 সহসমীকরণজোড়ার সমাধান (x, y) = ( (b₁c₂ − b₂c₁)/(a₁b₂ − a₂b₁) , (c₁a₂ − c₂a₁)/(a₁b₂ − a₂b₁) )। মনে রাখার চিত্র: x, y ও 1 এর নিচে যথাক্রমে b₁c₂ − b₂c₁, c₁a₂ − c₂a₁ এবং a₁b₂ − a₂b₁ বসে, যেখানে সহগগুলো আড়াআড়ি ভাবে গুণ হয়। শর্ত: a₁b₂ − a₂b₁ ≠ 0।",
+    "en": "For a₁x + b₁y + c₁ = 0 and a₂x + b₂y + c₂ = 0 the solution is (x, y) = ( (b₁c₂ − b₂c₁)/(a₁b₂ − a₂b₁) , (c₁a₂ − c₂a₁)/(a₁b₂ − a₂b₁) ). The memory diagram puts b₁c₂ − b₂c₁ under x, c₁a₂ − c₂a₁ under y and a₁b₂ − a₂b₁ under 1, the coefficients being multiplied crosswise. Condition: a₁b₂ − a₂b₁ ≠ 0."
+   }
+  },
+  {
+   "id": "CH12-CON014",
+   "kind": "note",
+   "page": 237,
+   "topic": "CH12-T05",
+   "title": {
+    "bn": "লেখচিত্র পদ্ধতি",
+    "en": "The graphical method"
+   },
+   "body": {
+    "bn": "লেখচিত্র পদ্ধতিতে প্রতিটি সমীকরণ থেকে x এর কয়েকটি মান নিয়ে y এর অনুরূপ মান বের করে ছক তৈরি করা হয় এবং প্রাপ্ত বিন্দুগুলো স্থাপন করে সরলরেখা আঁকা হয়। দুই চলকবিশিষ্ট দুইটি সরল সহসমীকরণের লেখ দুইটি যদি একটি বিন্দুতে ছেদ করে, তবে ছেদবিন্দুর স্থানাঙ্কই সমীকরণজোড়ার অনন্য সমাধান। যদি লেখ দুইটি পরস্পর সমাপতিত হয়, তবে সমাধান অসংখ্য; আর যদি লেখ দুইটি সমান্তরাল হয়, তবে কোনো সাধারণ ছেদবিন্দু থাকে না অর্থাৎ কোনো সমাধান নেই।",
+    "en": "In the graphical method a table of a few x values and the corresponding y values is made for each equation and the points are joined by a straight line. If the two lines meet at one point, the coordinates of that point are the unique solution. If the lines coincide the system has infinitely many solutions; if they are parallel there is no common point and no solution."
+   }
+  },
+  {
+   "id": "CH12-CON015",
+   "kind": "method",
+   "page": 243,
+   "topic": "CH12-T06",
+   "title": {
+    "bn": "বাস্তব সমস্যা থেকে সমীকরণ গঠন",
+    "en": "Forming equations from a real problem"
+   },
+   "body": {
+    "bn": "দৈনন্দিন জীবনের অনেক গাণিতিক সমস্যা সমীকরণ গঠনের মাধ্যমে সহজে সমাধান করা যায়। এজন্য সমস্যার শর্ত শব্দে শব্দে পড়ে অজ্ঞাত রাশি দুইটির জন্য দুইটি প্রতীক (যেমন x, y) ধরা হয়, প্রতিটি বাক্যকে একটি সমীকরণে রূপান্তর করা হয় এবং সমীকরণজোড়া সমাধান করে অজ্ঞাত রাশির মান বের করা হয়। যেমন দুই অঙ্কবিশিষ্ট সংখ্যার ক্ষেত্রে দশক স্থানীয় অঙ্ক x ও একক স্থানীয় অঙ্ক y হলে সংখ্যাটি 10x + y; অঙ্ক দুইটি স্থান বিনিময় করলে সংখ্যাটি হয় 10y + x।",
+    "en": "Many everyday problems are solved easily by forming equations. Read each condition, name the two unknowns (say x, y), turn each sentence into an equation, then solve the pair. For a two-digit number with tens digit x and units digit y the number is 10x + y; when the digits are interchanged it becomes 10y + x."
    }
   }
  ],
@@ -372,6 +492,166 @@
     "bn": "(4, 3)",
     "en": "(4, 3)"
    }
+  },
+  {
+   "id": "CH12-EX004",
+   "page": 229,
+   "source": {
+    "bn": "উদাহরণ ২ (প্রতিস্থাপন পদ্ধতি)",
+    "en": "Example 2 (substitution method)"
+   },
+   "problem": {
+    "bn": "প্রতিস্থাপন পদ্ধতিতে সমাধান করো: 2x + y = 8 এবং 3x − 2y = 5।",
+    "en": "Solve by substitution: 2x + y = 8 and 3x − 2y = 5."
+   },
+   "steps": {
+    "bn": [
+     "সমীকরণ (১) থেকে পাই y = 8 − 2x।",
+     "সমীকরণ (২) এ y এর মান বসিয়ে পাই 3x − 2(8 − 2x) = 5।",
+     "∴ 3x − 16 + 4x = 5, বা 7x = 21, ∴ x = 3।",
+     "x = 3 বসিয়ে y = 8 − 6 = 2।"
+    ],
+    "en": [
+     "From (1), y = 8 − 2x.",
+     "Put this into (2): 3x − 2(8 − 2x) = 5.",
+     "∴ 3x − 16 + 4x = 5, so 7x = 21 and x = 3.",
+     "Putting x = 3 gives y = 8 − 6 = 2."
+    ]
+   },
+   "answer": {
+    "bn": "(x, y) = (3, 2)",
+    "en": "(x, y) = (3, 2)"
+   }
+  },
+  {
+   "id": "CH12-EX005",
+   "page": 235,
+   "source": {
+    "bn": "উদাহরণ ৭ (আড়গুণন পদ্ধতি)",
+    "en": "Example 7 (cross-multiplication)"
+   },
+   "problem": {
+    "bn": "আড়গুণন পদ্ধতিতে সমাধান করো: ax − by = ab এবং bx − ay = ab।",
+    "en": "Solve by cross-multiplication: ax − by = ab and bx − ay = ab."
+   },
+   "steps": {
+    "bn": [
+     "ডানপক্ষ শূন্য করে: ax − by − ab = 0 এবং bx − ay − ab = 0।",
+     "∴ x/((−b)(−ab) − (−a)(−ab)) = y/((−ab)(b) − (−ab)(a)) = 1/(a(−a) − b(−b))।",
+     "x/(ab² − a²b) = y/(−ab² + a²b) = 1/(b² − a²)।",
+     "∴ x = ab(b − a)/((b − a)(b + a)) = ab/(a + b)।",
+     "এবং y = −ab(b − a)/((b − a)(b + a)) = −ab/(a + b)।"
+    ],
+    "en": [
+     "Make the right sides zero: ax − by − ab = 0 and bx − ay − ab = 0.",
+     "∴ x/((−b)(−ab) − (−a)(−ab)) = y/((−ab)(b) − (−ab)(a)) = 1/(a(−a) − b(−b)).",
+     "x/(ab² − a²b) = y/(−ab² + a²b) = 1/(b² − a²).",
+     "∴ x = ab(b − a)/((b − a)(b + a)) = ab/(a + b).",
+     "And y = −ab(b − a)/((b − a)(b + a)) = −ab/(a + b)."
+    ]
+   },
+   "answer": {
+    "bn": "(x, y) = (ab/(a+b), −ab/(a+b))",
+    "en": "(x, y) = (ab/(a+b), −ab/(a+b))"
+   }
+  },
+  {
+   "id": "CH12-EX006",
+   "page": 243,
+   "source": {
+    "bn": "উদাহরণ ১২ (সংখ্যা নির্ণয়)",
+    "en": "Example 12 (finding a number)"
+   },
+   "problem": {
+    "bn": "দুই অঙ্কবিশিষ্ট কোনো সংখ্যার অঙ্কদ্বয়ের সমষ্টির সাথে 5 যোগ করলে যোগফল হবে সংখ্যাটির দশক স্থানীয় অঙ্কের ত্রিগুণ। আর সংখ্যাটির অঙ্কদ্বয় স্থান বিনিময় করলে যে সংখ্যা পাওয়া যায়, তা মূল সংখ্যা থেকে 9 কম হবে। সংখ্যাটি নির্ণয় করো।",
+    "en": "Adding 5 to the sum of the digits of a two-digit number gives three times its tens digit. Interchanging the digits gives a number 9 less than the original. Find the number."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি দশক স্থানীয় অঙ্ক x এবং একক স্থানীয় অঙ্ক y; ∴ সংখ্যাটি 10x + y।",
+     "১ম শর্তানুসারে, x + y + 5 = 3x … (১)।",
+     "২য় শর্তানুসারে, 10y + x = (10x + y) − 9 … (২)।",
+     "(১) থেকে y = 2x − 5 এবং (২) থেকে 9y = 9x − 9, বা y = x − 1।",
+     "∴ 2x − 5 = x − 1, বা x = 4; তাহলে y = 3।"
+    ],
+    "en": [
+     "Let the tens digit be x and the units digit y, so the number is 10x + y.",
+     "First condition: x + y + 5 = 3x … (1).",
+     "Second condition: 10y + x = (10x + y) − 9 … (2).",
+     "(1) gives y = 2x − 5 and (2) gives 9y = 9x − 9, i.e. y = x − 1.",
+     "∴ 2x − 5 = x − 1, so x = 4 and y = 3."
+    ]
+   },
+   "answer": {
+    "bn": "সংখ্যাটি 43",
+    "en": "The number is 43"
+   }
+  },
+  {
+   "id": "CH12-EX007",
+   "page": 244,
+   "source": {
+    "bn": "উদাহরণ ১৩ (বয়সের সমস্যা)",
+    "en": "Example 13 (ages)"
+   },
+   "problem": {
+    "bn": "আট বছর পূর্বে পিতার বয়স পুত্রের বয়সের আটগুণ ছিল। দশ বছর পর পিতার বয়স পুত্রের বয়সের দ্বিগুণ হবে। বর্তমানে কার কত বয়স?",
+    "en": "Eight years ago a father was eight times as old as his son. In ten years he will be twice as old. Find their present ages."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি বর্তমানে পিতার বয়স x বছর ও পুত্রের y বছর।",
+     "১ম শর্তানুসারে, x − 8 = 8(y − 8) … (১)।",
+     "২য় শর্তানুসারে, x + 10 = 2(y + 10) … (২)।",
+     "(১) থেকে x = 8y − 56; (২) এ বসিয়ে 8y − 56 + 10 = 2y + 20।",
+     "∴ 6y = 66, y = 11; তখন x = 8 × 11 − 56 = 32।"
+    ],
+    "en": [
+     "Let the father's present age be x years and the son's y years.",
+     "First condition: x − 8 = 8(y − 8) … (1).",
+     "Second condition: x + 10 = 2(y + 10) … (2).",
+     "(1) gives x = 8y − 56; putting it in (2): 8y − 56 + 10 = 2y + 20.",
+     "∴ 6y = 66, y = 11, and then x = 8 × 11 − 56 = 32."
+    ]
+   },
+   "answer": {
+    "bn": "পিতা 32 বছর, পুত্র 11 বছর",
+    "en": "Father 32 years, son 11 years"
+   }
+  },
+  {
+   "id": "CH12-EX008",
+   "page": 244,
+   "source": {
+    "bn": "উদাহরণ ১৪ (বাগানের সমস্যা)",
+    "en": "Example 14 (the garden)"
+   },
+   "problem": {
+    "bn": "একটি আয়তাকার বাগানের প্রস্থের দ্বিগুণ, দৈর্ঘ্য অপেক্ষা 10 মিটার বেশি এবং বাগানটির পরিসীমা 100 মিটার। বাগানটির সীমানার বাইরে চারদিকে 2 মিটার চওড়া রাস্তা আছে; রাস্তাটি ইট দিয়ে তৈরি করতে প্রতি বর্গমিটারে 110 টাকা খরচ হয়। রাস্তাটি তৈরি করতে মোট কত খরচ হবে?",
+    "en": "Twice the breadth of a rectangular garden is 10 m more than its length and its perimeter is 100 m. A 2 m wide road runs round the outside; paving costs 110 taka per square metre. Find the total cost."
+   },
+   "steps": {
+    "bn": [
+     "দৈর্ঘ্য x ও প্রস্থ y ধরলে, 2y = x + 10 … (১) এবং 2(x + y) = 100 … (২)।",
+     "(২) থেকে x + y = 50; (১) থেকে x = 2y − 10 বসিয়ে 2y − 10 + y = 50।",
+     "∴ 3y = 60, y = 20 এবং x = 30।",
+     "রাস্তাসহ ক্ষেত্রফল = (30 + 4)(20 + 4) = 34 × 24 = 816 বর্গমিটার।",
+     "রাস্তার ক্ষেত্রফল = 816 − 30 × 20 = 816 − 600 = 216 বর্গমিটার।",
+     "∴ মোট খরচ = 216 × 110 = 23760 টাকা।"
+    ],
+    "en": [
+     "With length x and breadth y: 2y = x + 10 … (1) and 2(x + y) = 100 … (2).",
+     "(2) gives x + y = 50; with x = 2y − 10 from (1): 2y − 10 + y = 50.",
+     "∴ 3y = 60, y = 20 and x = 30.",
+     "Area with the road = (30 + 4)(20 + 4) = 34 × 24 = 816 square metres.",
+     "Area of the road = 816 − 30 × 20 = 816 − 600 = 216 square metres.",
+     "∴ total cost = 216 × 110 = 23760 taka."
+    ]
+   },
+   "answer": {
+    "bn": "দৈর্ঘ্য 30 মিটার, প্রস্থ 20 মিটার; রাস্তার খরচ 23760 টাকা",
+    "en": "Length 30 m, breadth 20 m; road cost 23760 taka"
+   }
   }
  ],
  "mistakes": {
@@ -380,14 +660,18 @@
    "অপনয়নে গুণ করার পর যোগ/বিয়োগের নিয়ম না মিলিয়ে চলক বাদ না দেওয়া।",
    "একটি সমীকরণের সমাধানকে সহসমীকরণের সমাধান ভেবে ফেলা — উভয় সমীকরণে বসিয়ে যাচাই করতে হবে।",
    "a₁/a₂ = b₁/b₂ = c₁/c₂ ক্ষেত্রে 'সমাধান নেই' লেখা — আসলে অসংখ্য সমাধান।",
-   "লেখচিত্র আঁকতে একটিমাত্র বিন্দু ব্যবহার করা — সরলরেখার জন্য দুইটি বিন্দু দরকার।"
+   "লেখচিত্র আঁকতে একটিমাত্র বিন্দু ব্যবহার করা — সরলরেখার জন্য দুইটি বিন্দু দরকার।",
+   "আড়গুণনে c₁a₂ − c₂a₁ এর ক্রম উল্টে ফেলা।",
+   "শব্দ সমস্যায় সংখ্যাটিকে 10x + y না লিখে x + y ধরে ফেলা।"
   ],
   "en": [
    "Putting coefficients into the cross-multiplication formula before writing both equations as ax + by + c = 0, which spoils the sign of c.",
    "Not arranging signs so that a variable actually cancels in elimination.",
    "Treating a solution of one equation as the solution of the system — it must satisfy both.",
    "Writing 'no solution' in the a₁/a₂ = b₁/b₂ = c₁/c₂ case, which in fact has infinitely many.",
-   "Using a single point to draw a line — two points are needed."
+   "Using a single point to draw a line — two points are needed.",
+   "Reversing the order in c₁a₂ − c₂a₁ of the cross-multiplication formula.",
+   "Taking a two-digit number as x + y instead of 10x + y."
   ]
  },
  "concept_check": [
@@ -854,6 +1138,614 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH12-Q0006",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ২৪৭",
+     "en": "Model question, MCQ 1, page 247"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON012"
+   ],
+   "text": {
+    "bn": "x + y = 6 এবং 2x = 4 হলে, y এর মান কত? (ক) 2 (খ) 4 (গ) 6 (ঘ) 8",
+    "en": "If x + y = 6 and 2x = 4, what is y? (a) 2 (b) 4 (c) 6 (d) 8"
+   },
+   "solution": {
+    "given": {
+     "bn": "x + y = 6, 2x = 4",
+     "en": "x + y = 6, 2x = 4"
+    },
+    "required": {
+     "bn": "y এর মান।",
+     "en": "The value of y."
+    },
+    "concept": {
+     "bn": "দ্বিতীয় সমীকরণ থেকে x পাওয়া যায়, তারপর প্রথমে বসাতে হয়।",
+     "en": "The second equation gives x; substitute it into the first."
+    },
+    "formula": {
+     "bn": "2x = 4 ⇒ x = 2 ; y = 6 − x",
+     "en": "2x = 4 ⇒ x = 2 ; y = 6 − x"
+    },
+    "steps": {
+     "bn": [
+      "2x = 4, ∴ x = 2।",
+      "x + y = 6 এ x = 2 বসিয়ে y = 4।"
+     ],
+     "en": [
+      "2x = 4, so x = 2.",
+      "Putting x = 2 in x + y = 6 gives y = 4."
+     ]
+    },
+    "answer": {
+     "bn": "4 (খ)",
+     "en": "4 (b)"
+    },
+    "check": {
+     "bn": "2 + 4 = 6 — যাচাই সম্পন্ন।",
+     "en": "2 + 4 = 6 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সরাসরি প্রতিস্থাপন",
+      "en": "Alternative: direct substitution"
+     },
+     "steps": {
+      "bn": [
+       "x = 2 জেনে প্রথম সমীকরণে বসালেই y = 4।"
+      ],
+      "en": [
+       "Knowing x = 2, the first equation gives y = 4 at once."
+      ]
+     },
+     "answer": {
+      "bn": "4",
+      "en": "4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0007",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ২, পৃষ্ঠা ২৪৮",
+     "en": "Model question, MCQ 2, page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON011"
+   ],
+   "text": {
+    "bn": "x − y − 4 = 0 এবং 3x − 3y − 10 = 0 সমীকরণদ্বয় — (i) পরস্পর নির্ভরশীল (ii) পরস্পর সামঞ্জস্য (iii) সমাধানযোগ্য নয়। কোনটি সঠিক? (ক) ii (খ) iii (গ) i ও iii (ঘ) ii ও iii",
+    "en": "The equations x − y − 4 = 0 and 3x − 3y − 10 = 0 are (i) dependent (ii) consistent (iii) not solvable. Which is correct? (a) ii (b) iii (c) i and iii (d) ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "x − y − 4 = 0, 3x − 3y − 10 = 0",
+     "en": "x − y − 4 = 0, 3x − 3y − 10 = 0"
+    },
+    "required": {
+     "bn": "সহসমীকরণজোড়ার প্রকৃতি।",
+     "en": "The nature of the pair."
+    },
+    "concept": {
+     "bn": "সহগের অনুপাত তুলনা করতে হবে।",
+     "en": "Compare the coefficient ratios."
+    },
+    "formula": {
+     "bn": "a₁/a₂ , b₁/b₂ , c₁/c₂",
+     "en": "a₁/a₂ , b₁/b₂ , c₁/c₂"
+    },
+    "steps": {
+     "bn": [
+      "a₁/a₂ = 1/3, b₁/b₂ = −1/−3 = 1/3, c₁/c₂ = −4/−10 = 2/5।",
+      "∴ a₁/a₂ = b₁/b₂ ≠ c₁/c₂ — জোড়াটি অসামঞ্জস্য ও পরস্পর অনির্ভরশীল, কোনো সমাধান নেই।",
+      "∴ (iii) সত্য, (i) ও (ii) মিথ্যা।"
+     ],
+     "en": [
+      "a₁/a₂ = 1/3, b₁/b₂ = −1/−3 = 1/3, c₁/c₂ = −4/−10 = 2/5.",
+      "∴ a₁/a₂ = b₁/b₂ ≠ c₁/c₂: the pair is inconsistent and independent with no solution.",
+      "∴ (iii) is true and (i), (ii) are false."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) iii",
+     "en": "(b) iii"
+    },
+    "check": {
+     "bn": "লেখ দুইটি সমান্তরাল হবে — ছেদবিন্দু নেই, যাচাই সম্পন্ন।",
+     "en": "The lines are parallel with no intersection — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দ্বিতীয় সমীকরণকে 3 দিয়ে ভাগ",
+      "en": "Alternative: divide the second equation by 3"
+     },
+     "steps": {
+      "bn": [
+       "3x − 3y = 10 থেকে x − y = 10/3, কিন্তু প্রথমে x − y = 4; ∴ রেখা দুইটি সমান্তরাল।"
+      ],
+      "en": [
+       "3x − 3y = 10 gives x − y = 10/3 while the first gives x − y = 4; ∴ parallel lines."
+      ]
+     },
+     "answer": {
+      "bn": "কোনো সমাধান নেই",
+      "en": "No solution"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0008",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ২৪৮",
+     "en": "Model question, MCQ 3, page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON015"
+   ],
+   "text": {
+    "bn": "আয়তাকার একটি ঘরের মেঝের দৈর্ঘ্য প্রস্থ অপেক্ষা 2 মিটার বেশি এবং পরিসীমা 20 মিটার। ঘরটির মেঝের দৈর্ঘ্য কত? (ক) 10 (খ) 8 (গ) 6 (ঘ) 4",
+    "en": "A rectangular floor is 2 m longer than it is wide and its perimeter is 20 m. What is its length? (a) 10 (b) 8 (c) 6 (d) 4"
+   },
+   "solution": {
+    "given": {
+     "bn": "দৈর্ঘ্য = প্রস্থ + 2, পরিসীমা 20",
+     "en": "length = width + 2, perimeter 20"
+    },
+    "required": {
+     "bn": "দৈর্ঘ্য।",
+     "en": "The length."
+    },
+    "concept": {
+     "bn": "দৈর্ঘ্য x ও প্রস্থ y ধরে দুইটি সমীকরণ গঠন করতে হয়।",
+     "en": "Let length be x and width y, then form two equations."
+    },
+    "formula": {
+     "bn": "x = y + 2 ; 2(x + y) = 20",
+     "en": "x = y + 2 ; 2(x + y) = 20"
+    },
+    "steps": {
+     "bn": [
+      "2(x + y) = 20 ∴ x + y = 10।",
+      "x = y + 2 বসিয়ে 2y + 2 = 10, ∴ y = 4 এবং x = 6।"
+     ],
+     "en": [
+      "2(x + y) = 20 so x + y = 10.",
+      "With x = y + 2: 2y + 2 = 10, so y = 4 and x = 6."
+     ]
+    },
+    "answer": {
+     "bn": "6 মিটার (গ)",
+     "en": "6 m (c)"
+    },
+    "check": {
+     "bn": "2(6 + 4) = 20 — যাচাই সম্পন্ন।",
+     "en": "2(6 + 4) = 20 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অর্ধ-পরিসীমা থেকে",
+      "en": "Alternative: from the semi-perimeter"
+     },
+     "steps": {
+      "bn": [
+       "দৈর্ঘ্য + প্রস্থ = 10 এবং পার্থক্য 2, ∴ দৈর্ঘ্য = (10 + 2)/2 = 6।"
+      ],
+      "en": [
+       "length + width = 10 with difference 2, so length = (10 + 2)/2 = 6."
+      ]
+     },
+     "answer": {
+      "bn": "6 মিটার",
+      "en": "6 m"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৮, পৃষ্ঠা ২৪৮",
+     "en": "Model question, MCQ 8, page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON015"
+   ],
+   "text": {
+    "bn": "ঘরটির মেঝে মোজাইক করতে প্রতি বর্গমিটারে 900 টাকা খরচ হয়। মোট কত খরচ হবে? (ক) 72000 (খ) 43200 (গ) 28800 (ঘ) 21600",
+    "en": "The mosaic costs 900 taka per square metre. What is the total cost? (a) 72000 (b) 43200 (c) 28800 (d) 21600"
+   },
+   "solution": {
+    "given": {
+     "bn": "দৈর্ঘ্য 6 মিটার, প্রস্থ 4 মিটার, প্রতি বর্গমিটারে 900 টাকা",
+     "en": "Length 6 m, width 4 m, 900 taka per square metre"
+    },
+    "required": {
+     "bn": "মোট খরচ।",
+     "en": "The total cost."
+    },
+    "concept": {
+     "bn": "মোট খরচ = ক্ষেত্রফল × প্রতি বর্গমিটারের খরচ।",
+     "en": "Total cost = area × rate per square metre."
+    },
+    "formula": {
+     "bn": "cost = (x × y) × 900",
+     "en": "cost = (x × y) × 900"
+    },
+    "steps": {
+     "bn": [
+      "ক্ষেত্রফল = 6 × 4 = 24 বর্গমিটার।",
+      "∴ মোট খরচ = 24 × 900 = 21600 টাকা।"
+     ],
+     "en": [
+      "Area = 6 × 4 = 24 square metres.",
+      "∴ total cost = 24 × 900 = 21600 taka."
+     ]
+    },
+    "answer": {
+     "bn": "21600 টাকা (ঘ)",
+     "en": "21600 taka (d)"
+    },
+    "check": {
+     "bn": "24 × 9 = 216, তারপর দুইটি শূন্য — যাচাই সম্পন্ন।",
+     "en": "24 × 9 = 216 plus two zeros — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একক খরচ ভেঙে",
+      "en": "Alternative: break up the rate"
+     },
+     "steps": {
+      "bn": [
+       "প্রতি বর্গমিটার 900 টাকা = 9 × 100; 24 × 9 = 216, ∴ 21600 টাকা।"
+      ],
+      "en": [
+       "900 taka per square metre = 9 × 100; 24 × 9 = 216, so 21600 taka."
+      ]
+     },
+     "answer": {
+      "bn": "21600 টাকা",
+      "en": "21600 taka"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0010",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ক), পৃষ্ঠা ২৪৮",
+     "en": "Model question, short answer 6(ka), page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON015"
+   ],
+   "text": {
+    "bn": "একটি নৌকা দাঁড় বেয়ে স্রোতের অনুকূলে ঘণ্টায় 15 কি.মি. যায় এবং স্রোতের প্রতিকূলে যায় ঘণ্টায় 5 কি.মি.। নৌকার বেগ নির্ণয় করো।",
+    "en": "A boat goes 15 km per hour downstream and 5 km per hour upstream. Find the speed of the boat."
+   },
+   "solution": {
+    "given": {
+     "bn": "অনুকূল 15 কি.মি./ঘণ্টা, প্রতিকূল 5 কি.মি./ঘণ্টা",
+     "en": "Downstream 15 km/h, upstream 5 km/h"
+    },
+    "required": {
+     "bn": "নৌকার বেগ।",
+     "en": "The boat's speed."
+    },
+    "concept": {
+     "bn": "নৌকার বেগ b ও স্রোতের বেগ s হলে অনুকূলে b + s এবং প্রতিকূলে b − s।",
+     "en": "With boat speed b and stream speed s, downstream is b + s and upstream is b − s."
+    },
+    "formula": {
+     "bn": "b + s = 15 ; b − s = 5",
+     "en": "b + s = 15 ; b − s = 5"
+    },
+    "steps": {
+     "bn": [
+      "যোগ করে: 2b = 20, ∴ b = 10 কি.মি./ঘণ্টা।",
+      "তাহলে s = 5 কি.মি./ঘণ্টা।"
+     ],
+     "en": [
+      "Adding: 2b = 20, so b = 10 km/h.",
+      "Then s = 5 km/h."
+     ]
+    },
+    "answer": {
+     "bn": "নৌকার বেগ 10 কি.মি./ঘণ্টা",
+     "en": "Boat speed 10 km/h"
+    },
+    "check": {
+     "bn": "10 + 5 = 15 এবং 10 − 5 = 5 — যাচাই সম্পন্ন।",
+     "en": "10 + 5 = 15 and 10 − 5 = 5 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: গড় পদ্ধতি",
+      "en": "Alternative: averaging"
+     },
+     "steps": {
+      "bn": [
+       "নৌকার বেগ = (15 + 5)/2 = 10, স্রোতের বেগ = (15 − 5)/2 = 5।"
+      ],
+      "en": [
+       "Boat speed = (15 + 5)/2 = 10 and stream speed = (15 − 5)/2 = 5."
+      ]
+     },
+     "answer": {
+      "bn": "10 কি.মি./ঘণ্টা",
+      "en": "10 km/h"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0011",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(খ), পৃষ্ঠা ২৪৮",
+     "en": "Model question, short answer 6(kha), page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON015"
+   ],
+   "text": {
+    "bn": "দুইটি বহুভুজের বাহুর সংখ্যা 17 এবং এদের কর্ণের সংখ্যা 53 হলে, প্রত্যেক বহুভুজের বাহুর সংখ্যা কত?",
+    "en": "Two polygons have 17 sides between them and 53 diagonals in all. Find the number of sides of each."
+   },
+   "solution": {
+    "given": {
+     "bn": "বাহুর সমষ্টি 17, কর্ণের সমষ্টி 53",
+     "en": "Sides sum 17, diagonals sum 53"
+    },
+    "required": {
+     "bn": "প্রত্যেক বহুভুজের বাহুর সংখ্যা।",
+     "en": "The sides of each polygon."
+    },
+    "concept": {
+     "bn": "n বাহুবিশিষ্ট বহুভুজের কর্ণের সংখ্যা = n(n − 3)/2।",
+     "en": "An n-sided polygon has n(n − 3)/2 diagonals."
+    },
+    "formula": {
+     "bn": "m + n = 17 ; m(m−3)/2 + n(n−3)/2 = 53",
+     "en": "m + n = 17 ; m(m−3)/2 + n(n−3)/2 = 53"
+    },
+    "steps": {
+     "bn": [
+      "m + n = 17 এবং m² + n² − 3(m + n) = 106, ∴ m² + n² = 157।",
+      "(m + n)² = 289 থেকে 2mn = 289 − 157 = 132, ∴ mn = 66।",
+      "∴ m, n হলো t² − 17t + 66 = 0 এর মূল: t = 11 বা 6।"
+     ],
+     "en": [
+      "m + n = 17 and m² + n² − 3(m + n) = 106, so m² + n² = 157.",
+      "From (m + n)² = 289, 2mn = 289 − 157 = 132, so mn = 66.",
+      "∴ m and n are roots of t² − 17t + 66 = 0: t = 11 or 6."
+     ]
+    },
+    "answer": {
+     "bn": "বাহুর সংখ্যা 11 ও 6",
+     "en": "The numbers of sides are 11 and 6"
+    },
+    "check": {
+     "bn": "11×8/2 + 6×3/2 = 44 + 9 = 53 — যাচাই সম্পন্ন।",
+     "en": "11×8/2 + 6×3/2 = 44 + 9 = 53 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মান বসিয়ে",
+      "en": "Alternative: trial of values"
+     },
+     "steps": {
+      "bn": [
+       "10 ও 7 হলে কর্ণ 35 + 14 = 49; 11 ও 6 হলে 44 + 9 = 53 — মিলে গেল।"
+      ],
+      "en": [
+       "10 and 7 give 35 + 14 = 49; 11 and 6 give 44 + 9 = 53 — a match."
+      ]
+     },
+     "answer": {
+      "bn": "11 ও 6",
+      "en": "11 and 6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0012",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ঘ), পৃষ্ঠা ২৪৮",
+     "en": "Model question, short answer 6(gha), page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON012"
+   ],
+   "text": {
+    "bn": "দুইটি সংখ্যার যোগফল ও বিয়োগফল যথাক্রমে 31 এবং 13 হলে, বড় সংখ্যাটি নির্ণয় করো।",
+    "en": "Two numbers have sum 31 and difference 13; find the larger number."
+   },
+   "solution": {
+    "given": {
+     "bn": "যোগফল 31, বিয়োগফল 13",
+     "en": "Sum 31, difference 13"
+    },
+    "required": {
+     "bn": "বড় সংখ্যা।",
+     "en": "The larger number."
+    },
+    "concept": {
+     "bn": "যোগ ও বিয়োগ করে দুই অজ্ঞাত রাশি পাওয়া যায়।",
+     "en": "Add and subtract to find both numbers."
+    },
+    "formula": {
+     "bn": "big = (sum + difference)/2",
+     "en": "big = (sum + difference)/2"
+    },
+    "steps": {
+     "bn": [
+      "x + y = 31 এবং x − y = 13।",
+      "যোগ করে 2x = 44, ∴ x = 22 এবং y = 9।"
+     ],
+     "en": [
+      "x + y = 31 and x − y = 13.",
+      "Adding: 2x = 44, so x = 22 and y = 9."
+     ]
+    },
+    "answer": {
+     "bn": "22",
+     "en": "22"
+    },
+    "check": {
+     "bn": "22 + 9 = 31 এবং 22 − 9 = 13 — যাচাই সম্পন্ন।",
+     "en": "22 + 9 = 31 and 22 − 9 = 13 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্রে",
+      "en": "Alternative: by formula"
+     },
+     "steps": {
+      "bn": [
+       "বড় সংখ্যা = (31 + 13)/2 = 22, ছোট = (31 − 13)/2 = 9।"
+      ],
+      "en": [
+       "Larger = (31 + 13)/2 = 22, smaller = (31 − 13)/2 = 9."
+      ]
+     },
+     "answer": {
+      "bn": "22",
+      "en": "22"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH12-Q0013",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫(খ), পৃষ্ঠা ২৪৮",
+     "en": "Model question, creative 5(kha), page 248"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH12-CON013"
+   ],
+   "text": {
+    "bn": "আড়গুণন পদ্ধতিতে x + y = 10 এবং 3x − 2y = 0 সমীকরণজোড়াটি সমাধান করো।",
+    "en": "Solve the pair x + y = 10 and 3x − 2y = 0 by cross-multiplication."
+   },
+   "solution": {
+    "given": {
+     "bn": "x + y = 10, 3x − 2y = 0",
+     "en": "x + y = 10, 3x − 2y = 0"
+    },
+    "required": {
+     "bn": "(x, y)।",
+     "en": "(x, y)."
+    },
+    "concept": {
+     "bn": "উভয় সমীকরণকে ax + by + c = 0 আকারে লিখে আড়গুণন সূত্র প্রয়োগ করতে হয়।",
+     "en": "Write both equations as ax + by + c = 0, then apply the cross-multiplication formula."
+    },
+    "formula": {
+     "bn": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)",
+     "en": "x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)"
+    },
+    "steps": {
+     "bn": [
+      "x + y − 10 = 0 ও 3x − 2y + 0 = 0 আকারে লিখি: a₁ = 1, b₁ = 1, c₁ = −10; a₂ = 3, b₂ = −2, c₂ = 0।",
+      "x/(1×0 − (−2)(−10)) = y/((−10)(3) − 0×1) = 1/(1×(−2) − 3×1)।",
+      "x/(−20) = y/(−30) = 1/(−5)।",
+      "∴ x = 4 এবং y = 6।"
+     ],
+     "en": [
+      "Write x + y − 10 = 0 and 3x − 2y + 0 = 0: a₁ = 1, b₁ = 1, c₁ = −10; a₂ = 3, b₂ = −2, c₂ = 0.",
+      "x/(1×0 − (−2)(−10)) = y/((−10)(3) − 0×1) = 1/(1×(−2) − 3×1).",
+      "x/(−20) = y/(−30) = 1/(−5).",
+      "∴ x = 4 and y = 6."
+     ]
+    },
+    "answer": {
+     "bn": "(x, y) = (4, 6)",
+     "en": "(x, y) = (4, 6)"
+    },
+    "check": {
+     "bn": "4 + 6 = 10 এবং 3(4) − 2(6) = 0 — যাচাই সম্পন্ন।",
+     "en": "4 + 6 = 10 and 3(4) − 2(6) = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অপসারণ পদ্ধতি",
+      "en": "Alternative: elimination"
+     },
+     "steps": {
+      "bn": [
+       "প্রথম সমীকরণকে 2 দিয়ে গুণ: 2x + 2y = 20; যোগ করে 5x = 20, ∴ x = 4, y = 6।"
+      ],
+      "en": [
+       "Multiply the first equation by 2: 2x + 2y = 20; adding gives 5x = 20, so x = 4, y = 6."
+      ]
+     },
+     "answer": {
+      "bn": "(4, 6)",
+      "en": "(4, 6)"
+     }
+    }
+   ]
   }
  ],
  "summary": {
@@ -863,7 +1755,9 @@
    "a₁/a₂ ≠ b₁/b₂ হলে এক সমাধান; a₁/a₂ = b₁/b₂ = c₁/c₂ হলে অসংখ্য; a₁/a₂ = b₁/b₂ ≠ c₁/c₂ হলে সমাধান নেই।",
    "প্রতিস্থাপন, অপনয়ন, আড়গুণন ও লেখিক — চারটি পদ্ধতি।",
    "আড়গুণন সূত্র: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)।",
-   "লেখচিত্রে প্রতিটি সমীকরণ একটি সরলরেখা; ছেদবিন্দুই সমাধান।"
+   "লেখচিত্রে প্রতিটি সমীকরণ একটি সরলরেখা; ছেদবিন্দুই সমাধান।",
+   "অনন্য সমাধানের শর্ত a₁/a₂ ≠ b₁/b₂; অসংখ্য সমাধানের শর্ত a₁/a₂ = b₁/b₂ = c₁/c₂।",
+   "আড়গুণন সূত্র: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)।"
   ],
   "en": [
    "A system is two linear equations in two variables taken together.",
@@ -871,7 +1765,9 @@
    "a₁/a₂ ≠ b₁/b₂ gives one solution; a₁/a₂ = b₁/b₂ = c₁/c₂ gives infinitely many; a₁/a₂ = b₁/b₂ ≠ c₁/c₂ gives none.",
    "Four methods: substitution, elimination, cross multiplication, graphical.",
    "Cross multiplication: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁).",
-   "Each equation is a straight line; the intersection point is the solution."
+   "Each equation is a straight line; the intersection point is the solution.",
+   "One solution when a₁/a₂ ≠ b₁/b₂; infinitely many when a₁/a₂ = b₁/b₂ = c₁/c₂.",
+   "Cross-multiplication: x/(b₁c₂ − b₂c₁) = y/(c₁a₂ − c₂a₁) = 1/(a₁b₂ − a₂b₁)."
   ]
  }
 }

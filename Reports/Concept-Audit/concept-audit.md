@@ -216,23 +216,24 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 12 — দুই চলকবিশিষ্ট সরল সহসমীকরণ / Simple Simultaneous Equations in Two Variables
 
-* Textbook pages: 224–248 (25 pages), pages actually read: 6 (24%)
+* Textbook pages: 224–248 (25 pages), pages actually read: 25 (100%)
 
-* Concept detail slides: 0 of 10 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 15 concepts; signs and symbols: 6
 
-* Items: 10 concepts, 4 formulas, 6 laws with reasoning, 0 theorems, 3 worked examples, 5 questions
+* Items: 15 concepts, 4 formulas, 7 laws with reasoning, 0 theorems, 8 worked examples, 13 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 226, 228, 229, 231, 232, 234, 235, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
 * note: CH12-T02 (প্রতিস্থাপন ও অপনয়ন পদ্ধতি) has no concept carrying its own id prefix
 * note: CH12-T03 (আড়গুণন পদ্ধতি) has no concept carrying its own id prefix
 * note: CH12-T04 (লেখিক পদ্ধতি) has no concept carrying its own id prefix
+* note: CH12-T05 (আড়গুণন পদ্ধতি ও লেখচিত্র পদ্ধতি) has no concept carrying its own id prefix
+* note: CH12-T06 (বাস্তব সমস্যায় সহসমীকরণ গঠন) has no concept carrying its own id prefix
+* note: CH12-T07 (অনুশীলনী ১২.৩, ১২.৪ ও নমুনা প্রশ্ন) has no concept carrying its own id prefix
 
 ### Chapter 13 — সসীম ধারা / Finite Series
 
