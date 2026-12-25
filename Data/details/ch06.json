@@ -1,57 +1,530 @@
 {
-  "chapter": 6,
-  "details": [
-    {"id": "CH06-CON001",
-     "explain": {"bn": ["বিন্দুর কোনো আকার নেই, কেবল অবস্থান আছে; রেখা অসংখ্য বিন্দুর সমষ্টি এবং দুই দিকে অসীম।", "রেখাংশের দুই প্রান্তবিন্দু থাকে, তাই এর দৈর্ঘ্য মাপা যায়।"], "en": ["A point has position only, no size; a line is a collection of points extending both ways.", "A segment has two endpoints, so its length can be measured."]},
-     "example": {"bn": "AB রেখাংশের দৈর্ঘ্য ৫ সে.মি., কিন্তু AB রেখার দৈর্ঘ্য নেই।", "en": "Segment AB is 5 cm long, while line AB has no length."},
-     "check": {"bn": "বিন্দুর কতটি মাত্রা আছে? উত্তর: শূন্য।", "en": "How many dimensions has a point? Answer: none."}},
-    {"id": "CH06-CON002",
-     "explain": {"bn": ["ইউক্লিডের স্বীকার্যগুলো প্রমাণ ছাড়াই সত্য ধরা হয়, কারণ এগুলো চিত্রে সরাসরি বোঝা যায়।", "যেমন দুই বিন্দু দিয়ে একটি রেখা আঁকা যায়, বা সব সমকোণ পরস্পর সমান।"], "en": ["Euclid's postulates are accepted without proof because a figure shows them directly.", "For example, one line passes through two points, and all right angles are equal."]},
-     "example": {"bn": "একটি সরলরেখার ওপর দাঁড়ানো দুই কোণের সমষ্টি দুই সমকোণ।", "en": "The two angles on one side of a line add to two right angles."},
-     "check": {"bn": "স্বীকার্য প্রমাণ করতে হয় কি? উত্তর: না।", "en": "Must a postulate be proved? Answer: no."}},
-    {"id": "CH06-CON003",
-     "explain": {"bn": ["স্বতঃসিদ্ধ হলো এমন সাধারণ সত্য যা থেকে অন্য সত্য অনুমান করা যায়।", "যেমন সমান রাশির সঙ্গে সমান রাশি যোগ করলে যোগফলও সমান।"], "en": ["An axiom is a general truth from which other truths are deduced.", "For instance, equals added to equals give equals."]},
-     "example": {"bn": "a = b হলে a + c = b + c।", "en": "If a = b then a + c = b + c."},
-     "check": {"bn": "স্বীকার্য ও স্বতঃসিদ্ধের পার্থক্য কী? উত্তর: স্বীকার্য জ্যামিতিক, স্বতঃসিদ্ধ সাধারণ।", "en": "How do postulates and axioms differ? Answer: postulates are geometric, axioms general."}},
-    {"id": "CH06-CON004",
-     "explain": {"bn": ["অবস্থান-সংক্রান্ত স্বীকার্য বলে দুই বিন্দু দিয়ে একটি রেখা যায় এবং দুই রেখা এক বিন্দুতেই ছেদ করে।", "দূরত্ব-সংক্রান্ত স্বীকার্য বলে রেখার ওপর বিন্দুর ক্রম ও দূরত্ব যোগ-বিয়োগ করা যায়।"], "en": ["Incidence axioms give one line through two points and one intersection of two lines.", "Distance axioms give order along a line and allow distances to be added."]},
-     "example": {"bn": "AB = ৩ ও BC = ৪, B মধ্যবর্তী হলে AC = ৭।", "en": "With AB = 3, BC = 4 and B between, AC = 7."},
-     "check": {"bn": "দুই বিন্দু দিয়ে কতটি রেখা যায়? উত্তর: একটি।", "en": "How many lines pass through two points? Answer: one."}},
-    {"id": "CH06-CON005",
-     "explain": {"bn": ["সংখ্যারেখায় প্রতিটি বিন্দু একটি বাস্তব সংখ্যা নির্দেশ করে, তাই দূরত্ব সংখ্যায় মাপা যায়।", "এই মিলের কারণেই জ্যামিতিক দৈর্ঘ্যকে বীজগণিত দিয়ে হিসাব করা সম্ভব।"], "en": ["Every point of the number line represents a real number, so distance becomes a number.", "That correspondence is why geometric length can be computed algebraically."]},
-     "example": {"bn": "−২ ও ৫-এর দূরত্ব ৭।", "en": "The distance between −2 and 5 is 7."},
-     "check": {"bn": "৩ ও ৮-এর দূরত্ব কত? উত্তর: ৫।", "en": "Distance between 3 and 8? Answer: 5."}},
-    {"id": "CH06-CON006",
-     "explain": {"bn": ["বিপরীত ধারণায় প্রথমে প্রদত্ত বিবৃতির বিপরীতটি সত্য ধরা হয়, তারপর যুক্তিতে অসঙ্গতি দেখানো হয়।", "একটি প্রমাণে প্রদত্ত তথ্য, অঙ্কন, প্রমাণের ধাপ ও সিদ্ধান্ত — চারটিই থাকে।"], "en": ["In proof by contradiction the opposite of the claim is assumed, then shown to be impossible.", "A proof contains the given, the figure, the steps and the conclusion."]},
-     "example": {"bn": "√২ অমূলদ প্রমাণে √২ মূলদ ধরে অসঙ্গতি দেখানো হয়।", "en": "Proving √2 irrational assumes it rational and reaches a contradiction."},
-     "check": {"bn": "প্রমাণের প্রথম অংশে কী লেখা হয়? উত্তর: প্রদত্ত তথ্য।", "en": "What comes first in a proof? Answer: the given."}},
-    {"id": "CH06-CON007",
-     "explain": {"bn": ["একটি রশ্মি অপর রশ্মির ওপর দাঁড়ালে দুই পাশে যে দুই কোণ হয় সেগুলো সন্নিহিত কোণ।", "তাদের সাধারণ বাহু থাকে, আর যোগফল দুই সমকোণ — এটিই সরল কোণের ধারণা।"], "en": ["A ray standing on another forms two adjacent angles sharing an arm.", "Their sum is two right angles, which is a straight angle."]},
-     "example": {"bn": "একটি কোণ ৬৫° হলে সন্নিহিত অন্যটি ১১৫°।", "en": "If one angle is 65° the adjacent one is 115°."},
-     "check": {"bn": "সন্নিহিত কোণ দুইটির যোগফল কত? উত্তর: ১৮০°।", "en": "Adjacent angles on a line add to? Answer: 180°."}},
-    {"id": "CH06-CON008",
-     "explain": {"bn": ["৯০° সমকোণ, ৯০°-এর কম সূক্ষ্ম, ৯০° থেকে ১৮০°-এর মধ্যে স্থূল, আর ১৮০°-এর বেশি প্রতিবর্ত।", "এই শ্রেণিবিন্যাস কোণের মাপ দেখেই করা হয়, আকৃতি দেখে নয়।"], "en": ["90° is right, less is acute, between 90° and 180° obtuse, more than 180° reflex.", "The classification uses the measure, not the drawing."]},
-     "example": {"bn": "৪৫° সূক্ষ্ম, ১২০° স্থূল, ২০০° প্রতিবর্ত।", "en": "45° is acute, 120° obtuse, 200° reflex."},
-     "check": {"bn": "১০০° কোন ধরনের কোণ? উত্তর: স্থূল।", "en": "What kind of angle is 100°? Answer: obtuse."}},
-    {"id": "CH06-CON009",
-     "explain": {"bn": ["একই সমতলে থাকা দুই সরলরেখা কখনো মিলিত না হলে তারা সমান্তরাল।", "সমান্তরাল রেখার মধ্যবর্তী লম্ব দূরত্ব সর্বত্র সমান — এটিই তাদের সংজ্ঞা হিসেবে ব্যবহার করা যায়।"], "en": ["Two coplanar lines that never meet are parallel.", "The perpendicular distance between them is constant, which serves as their definition."]},
-     "example": {"bn": "রেললাইনের দুই লাইন সমান্তরাল।", "en": "The two rails of a track are parallel."},
-     "check": {"bn": "সমান্তরাল রেখার মধ্যবর্তী দূরত্ব কেমন? উত্তর: সর্বত্র সমান।", "en": "What is the distance between parallel lines? Answer: the same everywhere."}},
-    {"id": "CH06-CON010",
-     "explain": {"bn": ["ছেদক রেখা দুই সমান্তরাল রেখাকে কাটলে অনুরূপ কোণ সমান, একান্তর কোণ সমান এবং একই পাশের অন্তঃস্থ কোণের যোগফল ১৮০°।", "এই তিন সম্পর্কই সমান্তরাল প্রমাণ ও কোণ নির্ণয়ের ভিত্তি।"], "en": ["A transversal cutting parallels gives equal corresponding angles, equal alternate angles, and co-interior angles summing to 180°.", "These three relations are the basis of parallel proofs and angle finding."]},
-     "example": {"bn": "একান্তর কোণ একটি ৭০° হলে অন্যটিও ৭০°, আর একই পাশের অন্তঃস্থ কোণ ১১০°।", "en": "If one alternate angle is 70° the other is 70°, and the co-interior angle is 110°."},
-     "check": {"bn": "একই পাশের অন্তঃস্থ কোণদ্বয়ের যোগফল কত? উত্তর: ১৮০°।", "en": "Co-interior angles add to? Answer: 180°."}},
-    {"id": "CH06-CON011",
-     "explain": {"bn": ["তিনটি অসমরেখ বিন্দু তিনটি রেখাংশ দিয়ে যোগ করলে ত্রিভুজ হয়, যার পরিসীমা তিন বাহুর যোগফল।", "বাহু অনুযায়ী সমবাহু, সমদ্বিবাহু ও বিষম; কোণ অনুযায়ী সূক্ষ্ম, সমকোণী ও স্থূলকোণী।"], "en": ["Three non-collinear points joined by three segments form a triangle; its perimeter is the sum of the sides.", "By sides: equilateral, isosceles, scalene; by angles: acute, right, obtuse."]},
-     "example": {"bn": "বাহু ৩, ৪, ৫ — বিষম ও সমকোণী ত্রিভুজ, পরিসীমা ১২।", "en": "Sides 3, 4, 5 give a scalene right triangle with perimeter 12."},
-     "check": {"bn": "তিন বাহু সমান হলে ত্রিভুজটি কী? উত্তর: সমবাহু।", "en": "A triangle with three equal sides is? Answer: equilateral."}},
-    {"id": "CH06-CON012",
-     "explain": {"bn": ["একটি বাহু বর্ধিত করলে যে কোণ তৈরি হয় সেটিই বহিঃকোণ।", "বহিঃকোণ = অন্তঃস্থ বিপরীত দুই কোণের যোগফল, তাই এটি দুইটির যেকোনোটির চেয়ে বড়।"], "en": ["Extending a side produces an exterior angle.", "It equals the sum of the two interior opposite angles, so it exceeds either of them."]},
-     "example": {"bn": "অন্তঃস্থ কোণ ৫০° ও ৬০° হলে বহিঃকোণ ১১০°।", "en": "Interior angles 50° and 60° give an exterior angle of 110°."},
-     "check": {"bn": "বহিঃকোণ ১২০°, এক অন্তঃস্থ বিপরীত কোণ ৫০° হলে অন্যটি কত? উত্তর: ৭০°।", "en": "Exterior 120° with one interior opposite 50° gives the other? Answer: 70°."}},
-    {"id": "CH06-CON013",
-     "explain": {"bn": ["দুই রেখাংশ সমান দৈর্ঘ্যের হলে এবং দুই কোণ সমান মাপের হলে তারা সর্বসম।", "সর্বসমতার এই ধারণাই পরে ত্রিভুজের সর্বসমতার শর্তগুলোতে ব্যবহৃত হয়।"], "en": ["Segments are congruent when their lengths are equal; angles when their measures are equal.", "This idea underlies the congruence conditions for triangles."]},
-     "example": {"bn": "AB = CD = ৫ সে.মি. হলে AB ≅ CD।", "en": "If AB = CD = 5 cm then AB ≅ CD."},
-     "check": {"bn": "সমান মাপের দুই কোণ সর্বসম কি? উত্তর: হ্যাঁ।", "en": "Are two angles of equal measure congruent? Answer: yes."}}
-  ]
+ "chapter": 6,
+ "details": [
+  {
+   "id": "CH06-CON001",
+   "explain": {
+    "bn": [
+     "বিন্দুর কোনো আকার নেই, কেবল অবস্থান আছে; রেখা অসংখ্য বিন্দুর সমষ্টি এবং দুই দিকে অসীম।",
+     "রেখাংশের দুই প্রান্তবিন্দু থাকে, তাই এর দৈর্ঘ্য মাপা যায়।"
+    ],
+    "en": [
+     "A point has position only, no size; a line is a collection of points extending both ways.",
+     "A segment has two endpoints, so its length can be measured."
+    ]
+   },
+   "example": {
+    "bn": "AB রেখাংশের দৈর্ঘ্য ৫ সে.মি., কিন্তু AB রেখার দৈর্ঘ্য নেই।",
+    "en": "Segment AB is 5 cm long, while line AB has no length."
+   },
+   "check": {
+    "bn": "বিন্দুর কতটি মাত্রা আছে? উত্তর: শূন্য।",
+    "en": "How many dimensions has a point? Answer: none."
+   }
+  },
+  {
+   "id": "CH06-CON002",
+   "explain": {
+    "bn": [
+     "ইউক্লিডের স্বীকার্যগুলো প্রমাণ ছাড়াই সত্য ধরা হয়, কারণ এগুলো চিত্রে সরাসরি বোঝা যায়।",
+     "যেমন দুই বিন্দু দিয়ে একটি রেখা আঁকা যায়, বা সব সমকোণ পরস্পর সমান।"
+    ],
+    "en": [
+     "Euclid's postulates are accepted without proof because a figure shows them directly.",
+     "For example, one line passes through two points, and all right angles are equal."
+    ]
+   },
+   "example": {
+    "bn": "একটি সরলরেখার ওপর দাঁড়ানো দুই কোণের সমষ্টি দুই সমকোণ।",
+    "en": "The two angles on one side of a line add to two right angles."
+   },
+   "check": {
+    "bn": "স্বীকার্য প্রমাণ করতে হয় কি? উত্তর: না।",
+    "en": "Must a postulate be proved? Answer: no."
+   }
+  },
+  {
+   "id": "CH06-CON003",
+   "explain": {
+    "bn": [
+     "স্বতঃসিদ্ধ হলো এমন সাধারণ সত্য যা থেকে অন্য সত্য অনুমান করা যায়।",
+     "যেমন সমান রাশির সঙ্গে সমান রাশি যোগ করলে যোগফলও সমান।"
+    ],
+    "en": [
+     "An axiom is a general truth from which other truths are deduced.",
+     "For instance, equals added to equals give equals."
+    ]
+   },
+   "example": {
+    "bn": "a = b হলে a + c = b + c।",
+    "en": "If a = b then a + c = b + c."
+   },
+   "check": {
+    "bn": "স্বীকার্য ও স্বতঃসিদ্ধের পার্থক্য কী? উত্তর: স্বীকার্য জ্যামিতিক, স্বতঃসিদ্ধ সাধারণ।",
+    "en": "How do postulates and axioms differ? Answer: postulates are geometric, axioms general."
+   }
+  },
+  {
+   "id": "CH06-CON004",
+   "explain": {
+    "bn": [
+     "অবস্থান-সংক্রান্ত স্বীকার্য বলে দুই বিন্দু দিয়ে একটি রেখা যায় এবং দুই রেখা এক বিন্দুতেই ছেদ করে।",
+     "দূরত্ব-সংক্রান্ত স্বীকার্য বলে রেখার ওপর বিন্দুর ক্রম ও দূরত্ব যোগ-বিয়োগ করা যায়।"
+    ],
+    "en": [
+     "Incidence axioms give one line through two points and one intersection of two lines.",
+     "Distance axioms give order along a line and allow distances to be added."
+    ]
+   },
+   "example": {
+    "bn": "AB = ৩ ও BC = ৪, B মধ্যবর্তী হলে AC = ৭।",
+    "en": "With AB = 3, BC = 4 and B between, AC = 7."
+   },
+   "check": {
+    "bn": "দুই বিন্দু দিয়ে কতটি রেখা যায়? উত্তর: একটি।",
+    "en": "How many lines pass through two points? Answer: one."
+   }
+  },
+  {
+   "id": "CH06-CON005",
+   "explain": {
+    "bn": [
+     "সংখ্যারেখায় প্রতিটি বিন্দু একটি বাস্তব সংখ্যা নির্দেশ করে, তাই দূরত্ব সংখ্যায় মাপা যায়।",
+     "এই মিলের কারণেই জ্যামিতিক দৈর্ঘ্যকে বীজগণিত দিয়ে হিসাব করা সম্ভব।"
+    ],
+    "en": [
+     "Every point of the number line represents a real number, so distance becomes a number.",
+     "That correspondence is why geometric length can be computed algebraically."
+    ]
+   },
+   "example": {
+    "bn": "−২ ও ৫-এর দূরত্ব ৭।",
+    "en": "The distance between −2 and 5 is 7."
+   },
+   "check": {
+    "bn": "৩ ও ৮-এর দূরত্ব কত? উত্তর: ৫।",
+    "en": "Distance between 3 and 8? Answer: 5."
+   }
+  },
+  {
+   "id": "CH06-CON006",
+   "explain": {
+    "bn": [
+     "বিপরীত ধারণায় প্রথমে প্রদত্ত বিবৃতির বিপরীতটি সত্য ধরা হয়, তারপর যুক্তিতে অসঙ্গতি দেখানো হয়।",
+     "একটি প্রমাণে প্রদত্ত তথ্য, অঙ্কন, প্রমাণের ধাপ ও সিদ্ধান্ত — চারটিই থাকে।"
+    ],
+    "en": [
+     "In proof by contradiction the opposite of the claim is assumed, then shown to be impossible.",
+     "A proof contains the given, the figure, the steps and the conclusion."
+    ]
+   },
+   "example": {
+    "bn": "√২ অমূলদ প্রমাণে √২ মূলদ ধরে অসঙ্গতি দেখানো হয়।",
+    "en": "Proving √2 irrational assumes it rational and reaches a contradiction."
+   },
+   "check": {
+    "bn": "প্রমাণের প্রথম অংশে কী লেখা হয়? উত্তর: প্রদত্ত তথ্য।",
+    "en": "What comes first in a proof? Answer: the given."
+   }
+  },
+  {
+   "id": "CH06-CON007",
+   "explain": {
+    "bn": [
+     "একটি রশ্মি অপর রশ্মির ওপর দাঁড়ালে দুই পাশে যে দুই কোণ হয় সেগুলো সন্নিহিত কোণ।",
+     "তাদের সাধারণ বাহু থাকে, আর যোগফল দুই সমকোণ — এটিই সরল কোণের ধারণা।"
+    ],
+    "en": [
+     "A ray standing on another forms two adjacent angles sharing an arm.",
+     "Their sum is two right angles, which is a straight angle."
+    ]
+   },
+   "example": {
+    "bn": "একটি কোণ ৬৫° হলে সন্নিহিত অন্যটি ১১৫°।",
+    "en": "If one angle is 65° the adjacent one is 115°."
+   },
+   "check": {
+    "bn": "সন্নিহিত কোণ দুইটির যোগফল কত? উত্তর: ১৮০°।",
+    "en": "Adjacent angles on a line add to? Answer: 180°."
+   }
+  },
+  {
+   "id": "CH06-CON008",
+   "explain": {
+    "bn": [
+     "৯০° সমকোণ, ৯০°-এর কম সূক্ষ্ম, ৯০° থেকে ১৮০°-এর মধ্যে স্থূল, আর ১৮০°-এর বেশি প্রতিবর্ত।",
+     "এই শ্রেণিবিন্যাস কোণের মাপ দেখেই করা হয়, আকৃতি দেখে নয়।"
+    ],
+    "en": [
+     "90° is right, less is acute, between 90° and 180° obtuse, more than 180° reflex.",
+     "The classification uses the measure, not the drawing."
+    ]
+   },
+   "example": {
+    "bn": "৪৫° সূক্ষ্ম, ১২০° স্থূল, ২০০° প্রতিবর্ত।",
+    "en": "45° is acute, 120° obtuse, 200° reflex."
+   },
+   "check": {
+    "bn": "১০০° কোন ধরনের কোণ? উত্তর: স্থূল।",
+    "en": "What kind of angle is 100°? Answer: obtuse."
+   }
+  },
+  {
+   "id": "CH06-CON009",
+   "explain": {
+    "bn": [
+     "একই সমতলে থাকা দুই সরলরেখা কখনো মিলিত না হলে তারা সমান্তরাল।",
+     "সমান্তরাল রেখার মধ্যবর্তী লম্ব দূরত্ব সর্বত্র সমান — এটিই তাদের সংজ্ঞা হিসেবে ব্যবহার করা যায়।"
+    ],
+    "en": [
+     "Two coplanar lines that never meet are parallel.",
+     "The perpendicular distance between them is constant, which serves as their definition."
+    ]
+   },
+   "example": {
+    "bn": "রেললাইনের দুই লাইন সমান্তরাল।",
+    "en": "The two rails of a track are parallel."
+   },
+   "check": {
+    "bn": "সমান্তরাল রেখার মধ্যবর্তী দূরত্ব কেমন? উত্তর: সর্বত্র সমান।",
+    "en": "What is the distance between parallel lines? Answer: the same everywhere."
+   }
+  },
+  {
+   "id": "CH06-CON010",
+   "explain": {
+    "bn": [
+     "ছেদক রেখা দুই সমান্তরাল রেখাকে কাটলে অনুরূপ কোণ সমান, একান্তর কোণ সমান এবং একই পাশের অন্তঃস্থ কোণের যোগফল ১৮০°।",
+     "এই তিন সম্পর্কই সমান্তরাল প্রমাণ ও কোণ নির্ণয়ের ভিত্তি।"
+    ],
+    "en": [
+     "A transversal cutting parallels gives equal corresponding angles, equal alternate angles, and co-interior angles summing to 180°.",
+     "These three relations are the basis of parallel proofs and angle finding."
+    ]
+   },
+   "example": {
+    "bn": "একান্তর কোণ একটি ৭০° হলে অন্যটিও ৭০°, আর একই পাশের অন্তঃস্থ কোণ ১১০°।",
+    "en": "If one alternate angle is 70° the other is 70°, and the co-interior angle is 110°."
+   },
+   "check": {
+    "bn": "একই পাশের অন্তঃস্থ কোণদ্বয়ের যোগফল কত? উত্তর: ১৮০°।",
+    "en": "Co-interior angles add to? Answer: 180°."
+   }
+  },
+  {
+   "id": "CH06-CON011",
+   "explain": {
+    "bn": [
+     "তিনটি অসমরেখ বিন্দু তিনটি রেখাংশ দিয়ে যোগ করলে ত্রিভুজ হয়, যার পরিসীমা তিন বাহুর যোগফল।",
+     "বাহু অনুযায়ী সমবাহু, সমদ্বিবাহু ও বিষম; কোণ অনুযায়ী সূক্ষ্ম, সমকোণী ও স্থূলকোণী।"
+    ],
+    "en": [
+     "Three non-collinear points joined by three segments form a triangle; its perimeter is the sum of the sides.",
+     "By sides: equilateral, isosceles, scalene; by angles: acute, right, obtuse."
+    ]
+   },
+   "example": {
+    "bn": "বাহু ৩, ৪, ৫ — বিষম ও সমকোণী ত্রিভুজ, পরিসীমা ১২।",
+    "en": "Sides 3, 4, 5 give a scalene right triangle with perimeter 12."
+   },
+   "check": {
+    "bn": "তিন বাহু সমান হলে ত্রিভুজটি কী? উত্তর: সমবাহু।",
+    "en": "A triangle with three equal sides is? Answer: equilateral."
+   }
+  },
+  {
+   "id": "CH06-CON012",
+   "explain": {
+    "bn": [
+     "একটি বাহু বর্ধিত করলে যে কোণ তৈরি হয় সেটিই বহিঃকোণ।",
+     "বহিঃকোণ = অন্তঃস্থ বিপরীত দুই কোণের যোগফল, তাই এটি দুইটির যেকোনোটির চেয়ে বড়।"
+    ],
+    "en": [
+     "Extending a side produces an exterior angle.",
+     "It equals the sum of the two interior opposite angles, so it exceeds either of them."
+    ]
+   },
+   "example": {
+    "bn": "অন্তঃস্থ কোণ ৫০° ও ৬০° হলে বহিঃকোণ ১১০°।",
+    "en": "Interior angles 50° and 60° give an exterior angle of 110°."
+   },
+   "check": {
+    "bn": "বহিঃকোণ ১২০°, এক অন্তঃস্থ বিপরীত কোণ ৫০° হলে অন্যটি কত? উত্তর: ৭০°।",
+    "en": "Exterior 120° with one interior opposite 50° gives the other? Answer: 70°."
+   }
+  },
+  {
+   "id": "CH06-CON013",
+   "explain": {
+    "bn": [
+     "দুই রেখাংশ সমান দৈর্ঘ্যের হলে এবং দুই কোণ সমান মাপের হলে তারা সর্বসম।",
+     "সর্বসমতার এই ধারণাই পরে ত্রিভুজের সর্বসমতার শর্তগুলোতে ব্যবহৃত হয়।"
+    ],
+    "en": [
+     "Segments are congruent when their lengths are equal; angles when their measures are equal.",
+     "This idea underlies the congruence conditions for triangles."
+    ]
+   },
+   "example": {
+    "bn": "AB = CD = ৫ সে.মি. হলে AB ≅ CD।",
+    "en": "If AB = CD = 5 cm then AB ≅ CD."
+   },
+   "check": {
+    "bn": "সমান মাপের দুই কোণ সর্বসম কি? উত্তর: হ্যাঁ।",
+    "en": "Are two angles of equal measure congruent? Answer: yes."
+   }
+  },
+  {
+   "id": "CH06-CON014",
+   "explain": {
+    "bn": [
+     "রেখা দুইদিকে অসীম, রশ্মি একদিকে অসীম।",
+     "রেখাংশের দুই প্রান্তবিন্দু নির্দিষ্ট।"
+    ],
+    "en": [
+     "A line is endless both ways; a ray is endless one way.",
+     "A segment has two fixed endpoints."
+    ]
+   },
+   "example": {
+    "bn": "A থেকে B অভিমুখে রশ্মি → AB; A ও B এর মাঝের অংশ → রেখাংশ AB।",
+    "en": "The ray from A towards B is → AB; the part between A and B is segment AB."
+   },
+   "check": {
+    "bn": "রেখাংশের দৈর্ঘ্য নির্দিষ্ট কি? উত্তর: হ্যাঁ।",
+    "en": "Does a segment have a fixed length? Answer: yes."
+   }
+  },
+  {
+   "id": "CH06-CON015",
+   "explain": {
+    "bn": [
+     "দুই রশ্মির সাধারণ প্রান্তবিন্দুই শীর্ষবিন্দু।",
+     "রশ্মি দুইটি কোণের বাহু।"
+    ],
+    "en": [
+     "The common endpoint of the two rays is the vertex.",
+     "The rays are the sides of the angle."
+    ]
+   },
+   "example": {
+    "bn": "∠POQ এ শীর্ষ O, বাহু OP ও OQ।",
+    "en": "∠POQ has vertex O and sides OP, OQ."
+   },
+   "check": {
+    "bn": "কোণের নামকরণে মাঝের অক্ষর কী বোঝায়? উত্তর: শীর্ষবিন্দু।",
+    "en": "What does the middle letter of an angle name show? Answer: the vertex."
+   }
+  },
+  {
+   "id": "CH06-CON016",
+   "explain": {
+    "bn": [
+     "পূরক: যোগফল 90°; সম্পূরক: যোগফল 180°।",
+     "বিপ্রতীপ কোণ সবসময় সমান।"
+    ],
+    "en": [
+     "Complementary: sum 90°; supplementary: sum 180°.",
+     "Vertical angles are always equal."
+    ]
+   },
+   "example": {
+    "bn": "35° এর পূরক 55°, সম্পূরক 145°।",
+    "en": "35° has complement 55° and supplement 145°."
+   },
+   "check": {
+    "bn": "60° এর পূরক কত? উত্তর: 30°।",
+    "en": "What is the complement of 60°? Answer: 30°."
+   }
+  },
+  {
+   "id": "CH06-CON017",
+   "explain": {
+    "bn": [
+     "ছেদক সমান্তরাল রেখাকে ছেদ করলে অনুরূপ ও একান্তর কোণ সমান।",
+     "একই পাশের অন্তঃস্থ কোণ সম্পূরক।"
+    ],
+    "en": [
+     "A transversal across parallel lines makes corresponding and alternate angles equal.",
+     "Same-side interior angles are supplementary."
+    ]
+   },
+   "example": {
+    "bn": "একান্তর কোণ 65° হলে অপরটিও 65°।",
+    "en": "If one alternate angle is 65°, the other is 65°."
+   },
+   "check": {
+    "bn": "একই পাশের অন্তঃস্থ কোণ 110° হলে অপরটি? উত্তর: 70°।",
+    "en": "If a same-side interior angle is 110°, what is the other? Answer: 70°."
+   }
+  },
+  {
+   "id": "CH06-CON018",
+   "explain": {
+    "bn": [
+     "বাহুর সমতা অনুযায়ী সমদ্বিবাহু ও বিষমবাহু।",
+     "কোণের ধরন অনুযায়ী সূক্ষ্ম, সমকোণী ও স্থূলকোণী।"
+    ],
+    "en": [
+     "By sides: isosceles and scalene.",
+     "By angles: acute, right and obtuse."
+    ]
+   },
+   "example": {
+    "bn": "AB = AC = 5, BC = 6 → সমদ্বিবাহু।",
+    "en": "AB = AC = 5, BC = 6 → isosceles."
+   },
+   "check": {
+    "bn": "90° কোণ থাকলে ত্রিভুজটি কী? উত্তর: সমকোণী।",
+    "en": "A triangle with a 90° angle is what? Answer: right-angled."
+   }
+  },
+  {
+   "id": "CH06-CON019",
+   "explain": {
+    "bn": [
+     "বাহু বর্ধিত করলে বহিঃস্থ কোণ পাওয়া যায়।",
+     "বহিঃস্থ কোণ = বিপরীত অন্তঃস্থ দুই কোণের সমষ্টি।"
+    ],
+    "en": [
+     "Extending a side gives an exterior angle.",
+     "Exterior angle = sum of the two opposite interior angles."
+    ]
+   },
+   "example": {
+    "bn": "অন্তঃস্থ 50° ও 60° হলে বহিঃস্থ 110°।",
+    "en": "Interior 50° and 60° give exterior 110°."
+   },
+   "check": {
+    "bn": "বহিঃস্থ কোণ 120°, এক বিপরীত অন্তঃস্থ 70° হলে অপরটি? উত্তর: 50°।",
+    "en": "Exterior 120° with one opposite interior 70° gives the other? Answer: 50°."
+   }
+  },
+  {
+   "id": "CH06-CON020",
+   "explain": {
+    "bn": [
+     "সর্বসম ত্রিভুজের সব অনুরূপ বাহু ও কোণ সমান।",
+     "SAS, SSS, ASA ও RHS — এই চারটি মানদণ্ড।"
+    ],
+    "en": [
+     "Congruent triangles have all corresponding sides and angles equal.",
+     "The criteria are SAS, SSS, ASA and RHS."
+    ]
+   },
+   "example": {
+    "bn": "AB = DE, ∠B = ∠E, BC = EF → △ABC ≅ △DEF (SAS)।",
+    "en": "AB = DE, ∠B = ∠E, BC = EF → △ABC ≅ △DEF (SAS)."
+   },
+   "check": {
+    "bn": "দুই বাহু ও একটি অনন্তর্ভুক্ত কোণ সমান হলে কোন মানদণ্ড? উত্তর: SAS।",
+    "en": "Two sides and the included angle equal — which criterion? Answer: SAS."
+   }
+  },
+  {
+   "id": "CH06-CON021",
+   "explain": {
+    "bn": [
+     "বড় বাহুর বিপরীতে বড় কোণ।",
+     "বড় কোণের বিপরীতে বড় বাহু।"
+    ],
+    "en": [
+     "The greater side faces the greater angle.",
+     "The greater angle faces the greater side."
+    ]
+   },
+   "example": {
+    "bn": "AC > AB হলে ∠ABC > ∠ACB।",
+    "en": "If AC > AB then ∠ABC > ∠ACB."
+   },
+   "check": {
+    "bn": "∠A > ∠B হলে কোন বাহু বড়? উত্তর: BC।",
+    "en": "If ∠A > ∠B, which side is longer? Answer: BC."
+   }
+  },
+  {
+   "id": "CH06-CON022",
+   "explain": {
+    "bn": [
+     "যেকোনো দুই বাহুর যোগফল তৃতীয়টির চেয়ে বড়।",
+     "তাই 2, 3, 6 দিয়ে ত্রিভুজ হয় না (2+3<6)।"
+    ],
+    "en": [
+     "Any two sides sum to more than the third.",
+     "So 2, 3, 6 cannot form a triangle (2+3<6)."
+    ]
+   },
+   "example": {
+    "bn": "3, 4, 5 ত্রিভুজ গঠন করে; 1, 2, 5 করে না।",
+    "en": "3, 4, 5 form a triangle; 1, 2, 5 do not."
+   },
+   "check": {
+    "bn": "5, 6, 7 দিয়ে ত্রিভুজ হবে কি? উত্তর: হ্যাঁ, 5+6>7।",
+    "en": "Do 5, 6, 7 form a triangle? Answer: yes, 5+6>7."
+   }
+  },
+  {
+   "id": "CH06-CON023",
+   "explain": {
+    "bn": [
+     "মধ্যবিন্দুদ্বয় যোগ করলে তৃতীয় বাহুর সমান্তরাল হয়।",
+     "দৈর্ঘ্য তৃতীয় বাহুর অর্ধেক।"
+    ],
+    "en": [
+     "Joining the midpoints gives a line parallel to the third side.",
+     "Its length is half the third side."
+    ]
+   },
+   "example": {
+    "bn": "BC = 10 হলে DE = 5 এবং DE ∥ BC।",
+    "en": "BC = 10 gives DE = 5 with DE ∥ BC."
+   },
+   "check": {
+    "bn": "DE = 7 হলে BC কত? উত্তর: 14।",
+    "en": "If DE = 7, what is BC? Answer: 14."
+   }
+  },
+  {
+   "id": "CH06-CON024",
+   "explain": {
+    "bn": [
+     "সমকোণী ত্রিভুজে অতিভুজ² = বাহু² + বাহু²।",
+     "3-4-5 ও 5-12-13 পরিচিত ত্রয়ী।"
+    ],
+    "en": [
+     "In a right triangle hypotenuse² = side² + side².",
+     "3-4-5 and 5-12-13 are familiar triples."
+    ]
+   },
+   "example": {
+    "bn": "AB = 3, BC = 4 → AC = 5।",
+    "en": "AB = 3, BC = 4 → AC = 5."
+   },
+   "check": {
+    "bn": "AB = 6, BC = 8 হলে AC? উত্তর: 10।",
+    "en": "If AB = 6, BC = 8, what is AC? Answer: 10."
+   }
+  },
+  {
+   "id": "CH06-CON025",
+   "explain": {
+    "bn": [
+     "প্রমাণে সংজ্ঞা, স্বীকার্য ও আগের উপপাদ্য ব্যবহার হয়।",
+     "আরোহ, অবরোহ ও বিরোধ — তিন পদ্ধতি।"
+    ],
+    "en": [
+     "Proofs use definitions, axioms and earlier theorems.",
+     "Induction, deduction and contradiction are the three methods."
+    ]
+   },
+   "example": {
+    "bn": "√2 অমূলদ — বিরোধ পদ্ধতিতে প্রমাণিত।",
+    "en": "√2 is irrational — proved by contradiction."
+   },
+   "check": {
+    "bn": "বিরোধ পদ্ধতিতে প্রথমে কী ধরা হয়? উত্তর: বিবৃতিটির বিপরীত।",
+    "en": "In proof by contradiction, what is assumed first? Answer: the negation."
+   }
+  }
+ ]
 }

@@ -50,10 +50,10 @@
    "file": "Bangla/Chapter-06-Bangla.pptx",
    "chapter": 6,
    "language": "Bangla",
-   "slides": 66,
-   "text_slides": 66,
-   "sha256": "6a5ffbc5db710ef95077ce74ad262abef160c6cf72a8471e8e7f0a16ebb60876",
-   "bytes": 249033
+   "slides": 128,
+   "text_slides": 128,
+   "sha256": "548b3cef7d867e54901a03b24b180f76fc95bc2a5a4ace0496e62aea82e38751",
+   "bytes": 443944
   },
   {
    "file": "Bangla/Chapter-07-Bangla.pptx",
@@ -203,10 +203,10 @@
    "file": "English/Chapter-06-English.pptx",
    "chapter": 6,
    "language": "English",
-   "slides": 66,
-   "text_slides": 66,
-   "sha256": "75b79d840d619301542134edc538bdd27a212103385dbdcc11b743d837889e37",
-   "bytes": 205693
+   "slides": 128,
+   "text_slides": 128,
+   "sha256": "2cc42df7edacecadd05e4ba23ad74929608b7d7d6134068808052249d2a109bb",
+   "bytes": 371366
   },
   {
    "file": "English/Chapter-07-English.pptx",
@@ -308,8 +308,8 @@
    "bytes": 316728
   }
  ],
- "slides_indexed": 3534,
- "lexical_terms": 6847,
+ "slides_indexed": 3658,
+ "lexical_terms": 6918,
  "symbols": 36,
  "files": [
   "corpus.jsonl",

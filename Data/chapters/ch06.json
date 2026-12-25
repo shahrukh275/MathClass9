@@ -10,18 +10,35 @@
  ],
  "pages_inspected": [
   111,
+  112,
   113,
+  114,
   115,
+  116,
   117,
+  118,
   119,
+  120,
   121,
+  122,
   123,
-  125
+  124,
+  125,
+  126,
+  127,
+  128,
+  129,
+  130,
+  131,
+  132,
+  133,
+  134,
+  135
  ],
  "coverage": {
   "pages_total": 25,
-  "inspected": 8,
-  "status": "PARTIAL"
+  "inspected": 25,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -59,18 +76,40 @@
     123,
     125
    ]
+  },
+  {
+   "id": "CH06-T05",
+   "bn": "সর্বসমতা, অসমতা ও পিথাগোরাসের উপপাদ্য",
+   "en": "Congruence, Inequalities and the Pythagorean Theorem",
+   "pages": [
+    126,
+    132
+   ]
+  },
+  {
+   "id": "CH06-T06",
+   "bn": "নমুনা প্রশ্ন ও অনুশীলনী ৬.৩",
+   "en": "Model Questions and Exercise 6.3",
+   "pages": [
+    132,
+    135
+   ]
   }
  ],
  "outcomes": {
   "bn": [
    "সমতলীয় জ্যামিতির মৌলিক স্বীকার্যগুলো বর্ণনা করতে পারবে।",
    "ত্রিভুজ সংক্রান্ত উপপাদ্যগুলো প্রমাণ করতে পারবে।",
-   "ত্রিভুজ সংক্রান্ত উপপাদ্য ও অনুসিদ্ধান্তগুলো প্রয়োগ করে সমস্যা সমাধান করতে পারবে।"
+   "ত্রিভুজ সংক্রান্ত উপপাদ্য ও অনুসিদ্ধান্তগুলো প্রয়োগ করে সমস্যা সমাধান করতে পারবে।",
+   "সর্বসমতার মানদণ্ড ও ত্রিভুজ অসমতা প্রয়োগ করতে পারবে।",
+   "মধ্যবিন্দু ও পিথাগোরাসের উপপাদ্য ব্যবহার করে অঙ্কন ও প্রমাণ করতে পারবে।"
   ],
   "en": [
    "State the fundamental postulates of plane geometry.",
    "Prove theorems about triangles.",
-   "Apply the theorems and corollaries about triangles to solve problems."
+   "Apply the theorems and corollaries about triangles to solve problems.",
+   "Apply the congruence criteria and the triangle inequality.",
+   "Use the midpoint theorem and Pythagoras in constructions and proofs."
   ]
  },
  "prerequisites": {
@@ -532,6 +571,174 @@
     "bn": "দুইটি রেখাংশের দৈর্ঘ্য সমান হলে রেখাংশ দুইটি সর্বসম; আবার বিপরীতভাবে, দুইটি রেখাংশ সর্বসম হলে এদের দৈর্ঘ্য সমান। দুইটি কোণের পরিমাণ সমান হলে কোণ দুইটি সর্বসম; আবার বিপরীতভাবে, দুইটি কোণ সর্বসম হলে এদের পরিমাপও সমান।",
     "en": "Two segments are congruent when their lengths are equal, and equal in length when congruent. Two angles are congruent when their measures are equal, and equal in measure when congruent."
    }
+  },
+  {
+   "id": "CH06-CON014",
+   "kind": "definition",
+   "page": 118,
+   "topic": "CH06-T01",
+   "title": {
+    "bn": "রেখা, রশ্মি ও রেখাংশ",
+    "en": "Line, ray and line segment"
+   },
+   "body": {
+    "bn": "সমতলে AB একটি সরলরেখা এবং রেখাটির উপর অবস্থিত একটি বিন্দু C; C বিন্দুকে A ও B বিন্দুর অন্তর্বর্তী বলা হয় যদি A, C ও B একই সরলরেখার ভিন্ন ভিন্ন বিন্দু হয় এবং AC + CB = AB হয়। A বিন্দু এবং C বিন্দু থেকে AB সরলরেখা বরাবর কোনো একদিকে অসীম পর্যন্ত বিন্দুর সেটকে রশ্মি বলা হয়। আবার C বিন্দু এবং C বিন্দু থেকে AB সরলরেখা বরাবর কোনো একদিকে অসীম পর্যন্ত বিন্দুর সেটকে রেখাংশ বলা হয়।",
+    "en": "In the plane let AB be a line and C a point on it; C is between A and B when A, C, B are distinct points of the same line and AC + CB = AB. The set of points starting at A and going without end in one direction along AB is a ray; the set between C and going without end in one direction is a half-line."
+   }
+  },
+  {
+   "id": "CH06-CON015",
+   "kind": "definition",
+   "page": 120,
+   "topic": "CH06-T02",
+   "title": {
+    "bn": "কোণ ও কোণের অংশ",
+    "en": "Angle and its parts"
+   },
+   "body": {
+    "bn": "একই সমতলে দুইটি রশ্মির প্রান্তবিন্দু একই হলে কোণ তৈরি হয়। রশ্মি দুইটিকে কোণের বাহু এবং এদের সাধারণ প্রান্তবিন্দুকে শীর্ষবিন্দু বলে। চিত্রে OP ও OQ রশ্মিদ্বয়ের সাধারণ প্রান্তবিন্দু O তে ∠POQ উৎপন্ন করেছে; O বিন্দুটি ∠POQ এর শীর্ষবিন্দু। O এর যে পাশে OQ আছে সেই পাশে এবং OQ এর যে পাশে OP আছে সেই পাশে অবস্থিত সকল বিন্দুর সেটকে ∠POQ এর অভ্যন্তর বলা হয়; কোণটির অভ্যন্তরে অথবা কোণে বর্তিত অবস্থিত নয় এমন সকল বিন্দুর সেটকে এর বহিঃভাগ বলা হয়।",
+    "en": "Two rays with a common end point in a plane form an angle. The rays are its sides and the common end point is its vertex. In the figure OP and OQ form ∠POQ with vertex O. The points on the same side of O as OQ and of OQ as OP form the interior of ∠POQ; points neither inside nor on the angle form its exterior."
+   }
+  },
+  {
+   "id": "CH06-CON016",
+   "kind": "definition",
+   "page": 120,
+   "topic": "CH06-T02",
+   "title": {
+    "bn": "পূরক, সম্পূরক ও বিপ্রতীপ কোণ",
+    "en": "Complementary, supplementary and vertical angles"
+   },
+   "body": {
+    "bn": "দুইটি কোণের পরিমাপের যোগফল এক সমকোণ হলে কোণ দুইটির একটি অপরটির পূরক কোণ। দুইটি কোণের পরিমাপের যোগফল দুই সমকোণ হলে কোণ দুইটি পরস্পর সম্পূরক কোণ। কোনো কোণের বাহুদ্বয়ের বিপরীত রশ্মিদ্বয়ে যে কোণ তৈরি হয় তা ঐ কোণের বিপ্রতীপ কোণ; দুইটি সরলরেখা কোনো বিন্দুতে পরস্পরকে ছেদ করলে ছেদবিন্দুতে দুই জোড়া বিপ্রতীপ কোণ উৎপন্ন হয় এবং বিপ্রতীপ কোণদ্বয় সমান।",
+    "en": "Two angles whose measures add to one right angle are complementary; whose measures add to two right angles are supplementary. The angle formed by the rays opposite to the sides of an angle is its vertical angle; two intersecting lines form two pairs of vertical angles, and vertical angles are equal."
+   }
+  },
+  {
+   "id": "CH06-CON017",
+   "kind": "note",
+   "page": 122,
+   "topic": "CH06-T03",
+   "title": {
+    "bn": "সমান্তরাল রেখা ও ছেদক",
+    "en": "Parallel lines and a transversal"
+   },
+   "body": {
+    "bn": "একই সমতলে অবস্থিত দুইটি সরলরেখা একে অপরকে ছেদ না করলে সেগুলো সমান্তরাল সরলরেখা। দুইটি সমান্তরাল সরলরেখাকে একটি ছেদক ছেদ করলে (ক) প্রত্যেক অনুরূপ কোণ জোড়া সমান হয়, (খ) প্রত্যেক একান্তর কোণ জোড়া সমান হয় এবং (গ) ছেদকের একই পাশের অন্তঃস্থ কোণ দুইটি পরস্পর সম্পূরক হয়। চিত্রে AB ∥ CD এবং PQ ছেদক এদের যথাক্রমে E ও F বিন্দুতে ছেদ করেছে; সুতরাং ∠PEB = অনুরূপ ∠EFD, ∠AEF = একান্তর ∠EFD এবং ∠BEF + ∠EFD = দুই সমকোণ।",
+    "en": "Two lines in the same plane that never meet are parallel. A transversal cutting two parallel lines makes (a) every pair of corresponding angles equal, (b) every pair of alternate angles equal, and (c) the two interior angles on the same side supplementary. In the figure AB ∥ CD and the transversal PQ meets them at E and F, so ∠PEB = corresponding ∠EFD, ∠AEF = alternate ∠EFD, and ∠BEF + ∠EFD = two right angles."
+   }
+  },
+  {
+   "id": "CH06-CON018",
+   "kind": "definition",
+   "page": 124,
+   "topic": "CH06-T04",
+   "title": {
+    "bn": "ত্রিভুজের শ্রেণিবিভাগ",
+    "en": "Classification of triangles"
+   },
+   "body": {
+    "bn": "যে ত্রিভুজের দুইটি বাহু সমান তাকে সমদ্বিবাহু ত্রিভুজ বলে; যেমন ABC ত্রিভুজে AB = AC ≠ BC। যে ত্রিভুজের তিনটি বাহুই পরস্পর অসমান তাকে বিষমবাহু ত্রিভুজ বলে। যে ত্রিভুজের প্রত্যেকটি কোণ সূক্ষ্মকোণ তাকে সূক্ষ্মকোণী ত্রিভুজ বলে; যে ত্রিভুজের একটি কোণ সমকোণ তাকে সমকোণী ত্রিভুজ বলে; আর যে ত্রিভুজের একটি কোণ স্থূলকোণ তাকে স্থূলকোণী ত্রিভুজ বলে।",
+    "en": "A triangle with two equal sides is isosceles, e.g. AB = AC ≠ BC. A triangle with three unequal sides is scalene. A triangle all of whose angles are acute is acute-angled; one with a right angle is right-angled; one with an obtuse angle is obtuse-angled."
+   }
+  },
+  {
+   "id": "CH06-CON019",
+   "kind": "definition",
+   "page": 124,
+   "topic": "CH06-T04",
+   "title": {
+    "bn": "ত্রিভুজের বহিঃস্থ ও অন্তঃস্থ কোণ",
+    "en": "Exterior and interior angles of a triangle"
+   },
+   "body": {
+    "bn": "কোনো ত্রিভুজের একটি বাহু বর্ধিত করলে যে কোণ উৎপন্ন হয় তা ত্রিভুজের একটি বহিঃস্থ কোণ। এই কোণের সন্নিহিত কোণটি ছাড়া ত্রিভুজের অপর দুইটি কোণকে এই বহিঃস্থ কোণের বিপরীত অন্তঃস্থ কোণ বলে। ত্রিভুজের কোনো একটি বহিঃস্থ কোণ তার বিপরীত অন্তঃস্থ কোণদ্বয়ের সমষ্টির সমান।",
+    "en": "Extending a side of a triangle produces an exterior angle. The other two angles, apart from the adjacent one, are the opposite interior angles of that exterior angle. An exterior angle of a triangle equals the sum of its two opposite interior angles."
+   }
+  },
+  {
+   "id": "CH06-CON020",
+   "kind": "note",
+   "page": 126,
+   "topic": "CH06-T05",
+   "title": {
+    "bn": "ত্রিভুজের সর্বসমতা ও মানদণ্ড",
+    "en": "Congruence of triangles and its criteria"
+   },
+   "body": {
+    "bn": "একটি ত্রিভুজকে অপর একটি ত্রিভুজের উপর স্থাপন করলে যদি ত্রিভুজ দুইটি সর্বতোভাবে মিলে যায়, তবে ত্রিভুজ দুইটি সর্বসম। সর্বসম ত্রিভুজের অনুরূপ বাহু ও অনুরূপ কোণগুলো সমান। সর্বসমতার মানদণ্ড: বাহু-কোণ-বাহু (উপপাদ্য ৫), বাহু-বাহু-বাহু (উপপাদ্য ৮), কোণ-বাহু-কোণ (উপপাদ্য ৯) এবং সমকোণী ত্রিভুজের অতিভুজ-বাহু (উপপাদ্য ১০)।",
+    "en": "If one triangle can be placed on another so that they coincide completely, they are congruent; corresponding sides and angles of congruent triangles are equal. The criteria are side-angle-side (Theorem 5), side-side-side (Theorem 8), angle-side-angle (Theorem 9) and, for right triangles, hypotenuse-side (Theorem 10)."
+   }
+  },
+  {
+   "id": "CH06-CON021",
+   "kind": "note",
+   "page": 128,
+   "topic": "CH06-T05",
+   "title": {
+    "bn": "বাহু ও কোণের তুলনা",
+    "en": "Comparing sides and angles"
+   },
+   "body": {
+    "bn": "কোনো ত্রিভুজের একটি বাহু অপর একটি বাহু অপেক্ষা বৃহত্তর হলে, বৃহত্তর বাহুর বিপরীত কোণ ক্ষুদ্রতর বাহুর বিপরীত কোণ অপেক্ষা বৃহত্তর (উপপাদ্য ১১)। এর বিপরীত প্রতিজ্ঞাও সত্য: কোনো ত্রিভুজের একটি কোণ অপর একটি কোণ অপেক্ষা বৃহত্তর হলে, বৃহত্তর কোণের বিপরীত বাহু ক্ষুদ্রতর কোণের বিপরীত বাহু অপেক্ষা বৃহত্তর (উপপাদ্য ১২)।",
+    "en": "If one side of a triangle is greater than another, the angle opposite the greater side is greater than the angle opposite the smaller (Theorem 11). The converse is also true: if one angle is greater than another, the side opposite the greater angle is greater (Theorem 12)."
+   }
+  },
+  {
+   "id": "CH06-CON022",
+   "kind": "theorem",
+   "page": 129,
+   "topic": "CH06-T05",
+   "title": {
+    "bn": "ত্রিভুজ অসমতা",
+    "en": "Triangle inequality"
+   },
+   "body": {
+    "bn": "ত্রিভুজের যেকোনো দুই বাহুর দৈর্ঘ্যের সমষ্টি এর তৃতীয় বাহুর দৈর্ঘ্য অপেক্ষা বৃহত্তর (উপপাদ্য ১৩)। অর্থাৎ ABC ত্রিভুজে AB + AC > BC। এর অনুসিদ্ধান্ত: ত্রিভুজের যেকোনো দুই বাহুর দৈর্ঘ্যের অন্তর এর তৃতীয় বাহুর দৈর্ঘ্য অপেক্ষা ক্ষুদ্রতর, অর্থাৎ AB − AC < BC।",
+    "en": "The sum of the lengths of any two sides of a triangle is greater than the third side (Theorem 13), i.e. AB + AC > BC. Corollary: the difference of any two sides is less than the third, i.e. AB − AC < BC."
+   }
+  },
+  {
+   "id": "CH06-CON023",
+   "kind": "theorem",
+   "page": 129,
+   "topic": "CH06-T05",
+   "title": {
+    "bn": "মধ্যবিন্দু উপপাদ্য",
+    "en": "Midpoint theorem"
+   },
+   "body": {
+    "bn": "ত্রিভুজের যেকোনো দুই বাহুর মধ্যবিন্দুর সংযোজক রেখাংশ তৃতীয় বাহুর সমান্তরাল এবং দৈর্ঘ্যে তার অর্ধেক (উপপাদ্য ১৪)। অর্থাৎ ABC ত্রিভুজে D ও E যথাক্রমে AB ও AC এর মধ্যবিন্দু হলে DE ∥ BC এবং DE = ½ BC।",
+    "en": "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half of it (Theorem 14). That is, if D and E are the midpoints of AB and AC then DE ∥ BC and DE = ½ BC."
+   }
+  },
+  {
+   "id": "CH06-CON024",
+   "kind": "theorem",
+   "page": 130,
+   "topic": "CH06-T05",
+   "title": {
+    "bn": "পিথাগোরাসের উপপাদ্য",
+    "en": "Pythagorean theorem"
+   },
+   "body": {
+    "bn": "সমকোণী ত্রিভুজের অতিভুজের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল অপর দুই বাহুর উপর অঙ্কিত বর্গক্ষেত্রদ্বয়ের ক্ষেত্রফলের সমষ্টির সমান (উপপাদ্য ১৫)। ABC সমকোণী ত্রিভুজে ∠ABC সমকোণ এবং AC অতিভুজ হলে AC² = AB² + BC²।",
+    "en": "In a right triangle the square on the hypotenuse equals the sum of the squares on the other two sides (Theorem 15). If ∠ABC is a right angle and AC the hypotenuse, then AC² = AB² + BC²."
+   }
+  },
+  {
+   "id": "CH06-CON025",
+   "kind": "note",
+   "page": 116,
+   "topic": "CH06-T01",
+   "title": {
+    "bn": "গাণিতিক উক্তির প্রমাণ",
+    "en": "Proof of mathematical statements"
+   },
+   "body": {
+    "bn": "যেকোনো গাণিতিক তত্ত্ব কতিপয় প্রাথমিক ধারণা, সংজ্ঞা এবং স্বীকার্যের উপর ভিত্তি করে ধাপে ধাপে ও তত্ত্বসম্পর্কিত বিবৃতি যৌক্তিকভাবে প্রমাণ করা হয়। এভাবে উৎপন্ন সিদ্ধান্তকে সাধারণত প্রতিজ্ঞা বলা হয়। প্রতিজ্ঞার যৌক্তিকতা প্রমাণের জন্য যুক্তিবিদ্যার কিছু নিয়ম প্রয়োগ করা হয়: আরোহ পদ্ধতি, অবরোহ পদ্ধতি এবং বিরোধ পদ্ধতি।",
+    "en": "A mathematical theory is built step by step on primitive ideas, definitions and axioms, and the statements proved from them are theorems. Proofs use the rules of logic: mathematical induction, deduction and proof by contradiction."
+   }
   }
  ],
  "formulas": [
@@ -850,6 +1057,102 @@
      }
     ]
    }
+  },
+  {
+   "id": "CH06-TH003",
+   "page": 129,
+   "number": {
+    "bn": "উপপাদ্য ১৩",
+    "en": "Theorem 13"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের যেকোনো দুই বাহুর দৈর্ঘ্যের সমষ্টি এর তৃতীয় বাহুর দৈর্ঘ্য অপেক্ষা বৃহত্তর।",
+    "en": "The sum of any two sides of a triangle is greater than the third side."
+   },
+   "given": {
+    "bn": "ABC একটি ত্রিভুজ এবং BC ত্রিভুজটির বৃহত্তম বাহু; প্রমাণ করতে হবে যে, AB + AC > BC।",
+    "en": "ABC is a triangle and BC its longest side. To prove AB + AC > BC."
+   },
+   "proof": {
+    "bn": [
+     "ধরি, BC ত্রিভুজের বৃহত্তম বাহু; তাহলে AB < BC এবং AC < BC।",
+     "BA কে D পর্যন্ত বর্ধিত করি যেন AD = AC হয়; C, D যোগ করি।",
+     "△ACD সমদ্বিবাহু, ∴ ∠ACD = ∠ADC।",
+     "∠BCD = ∠BCA + ∠ACD > ∠ACD = ∠ADC = ∠BDC।",
+     "△BCD এ ∠BCD > ∠BDC, ∴ BD > BC [উপপাদ্য ১২]।",
+     "কিন্তু BD = AB + AD = AB + AC; ∴ AB + AC > BC। (প্রমাণিত)"
+    ],
+    "en": [
+     "Let BC be the longest side, so AB < BC and AC < BC.",
+     "Produce BA to D with AD = AC; join C, D.",
+     "△ACD is isosceles, so ∠ACD = ∠ADC.",
+     "∠BCD = ∠BCA + ∠ACD > ∠ACD = ∠ADC = ∠BDC.",
+     "In △BCD, ∠BCD > ∠BDC, so BD > BC [Theorem 12].",
+     "But BD = AB + AD = AB + AC; ∴ AB + AC > BC. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH06-TH004",
+   "page": 129,
+   "number": {
+    "bn": "উপপাদ্য ১৪",
+    "en": "Theorem 14"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের যেকোনো দুই বাহুর মধ্যবিন্দুর সংযোজক রেখাংশ তৃতীয় বাহুর সমান্তরাল এবং দৈর্ঘ্যে তার অর্ধেক।",
+    "en": "The segment joining the midpoints of two sides of a triangle is parallel to the third side and half of it."
+   },
+   "given": {
+    "bn": "ABC একটি ত্রিভুজ; D ও E যথাক্রমে AB ও AC বাহুর মধ্যবিন্দু; প্রমাণ করতে হবে যে, DE ∥ BC এবং DE = ½BC।",
+    "en": "In △ABC, D and E are the midpoints of AB and AC. To prove DE ∥ BC and DE = ½BC."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: D ও E যোগ করি এবং বর্ধিত করি যেন EF = DE হয়; C, F যোগ করি।",
+     "ধাপ ১: △ADE ও △CEF এ AE = EC, DE = EF এবং ∠AED = ∠CEF (বিপ্রতীপ); ∴ △ADE ≅ △CEF [বাহু-কোণ-বাহু]।",
+     "ধাপ ২: ∴ ∠ADE = ∠EFC (একান্তর), ∴ AD ∥ CF; আবার BD = AD = CF এবং BD ∥ CF।",
+     "ধাপ ৩: ∴ BDFC একটি সামান্তরিক; ∴ DF ∥ BC অর্থাৎ DE ∥ BC।",
+     "ধাপ ৪: DF = BC; কিন্তু DF = DE + EF = 2DE; ∴ 2DE = BC, ∴ DE = ½BC। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: join D, E, produce to F with EF = DE, and join C, F.",
+     "Step 1: In △ADE and △CEF, AE = EC, DE = EF and ∠AED = ∠CEF (vertical); ∴ △ADE ≅ △CEF [SAS].",
+     "Step 2: ∴ ∠ADE = ∠EFC (alternate), so AD ∥ CF; also BD = AD = CF with BD ∥ CF.",
+     "Step 3: ∴ BDFC is a parallelogram, so DF ∥ BC, i.e. DE ∥ BC.",
+     "Step 4: DF = BC; but DF = 2DE, so 2DE = BC and DE = ½BC. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH06-TH005",
+   "page": 130,
+   "number": {
+    "bn": "উপপাদ্য ১৫",
+    "en": "Theorem 15"
+   },
+   "statement": {
+    "bn": "সমকোণী ত্রিভুজের অতিভুজের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফল অপর দুই বাহুর উপর অঙ্কিত বর্গক্ষেত্রদ্বয়ের ক্ষেত্রফলের সমষ্টির সমান।",
+    "en": "In a right triangle, the square on the hypotenuse equals the sum of the squares on the other two sides."
+   },
+   "given": {
+    "bn": "ABC সমকোণী ত্রিভুজের ∠ABC সমকোণ এবং AC অতিভুজ; প্রমাণ করতে হবে যে, AC² = AB² + BC²।",
+    "en": "△ABC has a right angle at B and hypotenuse AC. To prove AC² = AB² + BC²."
+   },
+   "proof": {
+    "bn": [
+     "B থেকে AC-এর উপর লম্ব BD অঙ্কন করি; তাহলে △ABD ∼ △ABC এবং △BDC ∼ △ABC।",
+     "প্রথম সদৃশতা থেকে AB/AC = AD/AB, ∴ AB² = AC · AD।",
+     "দ্বিতীয় সদৃশতা থেকে BC/AC = DC/BC, ∴ BC² = AC · DC।",
+     "যোগ করে: AB² + BC² = AC(AD + DC) = AC · AC = AC²। (প্রমাণিত)"
+    ],
+    "en": [
+     "Draw BD ⊥ AC; then △ABD ∼ △ABC and △BDC ∼ △ABC.",
+     "From the first similarity AB/AC = AD/AB, so AB² = AC · AD.",
+     "From the second BC/AC = DC/BC, so BC² = AC · DC.",
+     "Adding: AB² + BC² = AC(AD + DC) = AC · AC = AC². (Proved)"
+    ]
+   }
   }
  ],
  "examples": [
@@ -906,6 +1209,130 @@
     "bn": "১১০°",
     "en": "110°"
    }
+  },
+  {
+   "id": "CH06-EX003",
+   "page": 130,
+   "source": {
+    "bn": "উদাহরণ ১(খ)",
+    "en": "Example 1(kha)"
+   },
+   "problem": {
+    "bn": "△ABC এর AB = AC; BA কে D পর্যন্ত এমনভাবে বর্ধিত করা হলো যেন AD = AC হয়। প্রমাণ করো যে, BC + CD > 2AC।",
+    "en": "In △ABC, AB = AC; BA is produced to D with AD = AC. Prove BC + CD > 2AC."
+   },
+   "steps": {
+    "bn": [
+     "△BCD এ ত্রিভুজ অসমতা: BC + CD > BD।",
+     "BD = BA + AD = AC + AC = 2AC [কারণ AB = AC এবং AD = AC]।",
+     "∴ BC + CD > 2AC।"
+    ],
+    "en": [
+     "Triangle inequality in △BCD: BC + CD > BD.",
+     "BD = BA + AD = AC + AC = 2AC [since AB = AC and AD = AC].",
+     "∴ BC + CD > 2AC."
+    ]
+   },
+   "answer": {
+    "bn": "BC + CD > 2AC (প্রমাণিত)",
+    "en": "BC + CD > 2AC (proved)"
+   }
+  },
+  {
+   "id": "CH06-EX004",
+   "page": 131,
+   "source": {
+    "bn": "উদাহরণ ১(গ)",
+    "en": "Example 1(ga)"
+   },
+   "problem": {
+    "bn": "উপরের চিত্রে প্রমাণ করো যে, ∠BCD = এক সমকোণ।",
+    "en": "In the same figure prove that ∠BCD = one right angle."
+   },
+   "steps": {
+    "bn": [
+     "AB = AC, ∴ ∠ABC = ∠ACB অর্থাৎ ∠DBC = ∠ACB।",
+     "AD = AC, ∴ ∠ADC = ∠ACD অর্থাৎ ∠BDC = ∠ACD।",
+     "△BCD এ ∠BDC + ∠DBC + ∠BCD = দুই সমকোণ।",
+     "∠ACD + ∠ACB + ∠BCD = দুই সমকোণ, অর্থাৎ ∠BCD + ∠BCD = দুই সমকোণ।",
+     "∴ ∠BCD = এক সমকোণ।"
+    ],
+    "en": [
+     "AB = AC, so ∠ABC = ∠ACB, that is ∠DBC = ∠ACB.",
+     "AD = AC, so ∠ADC = ∠ACD, that is ∠BDC = ∠ACD.",
+     "In △BCD, ∠BDC + ∠DBC + ∠BCD = two right angles.",
+     "So ∠ACD + ∠ACB + ∠BCD = two right angles, i.e. 2∠BCD = two right angles.",
+     "∴ ∠BCD = one right angle."
+    ]
+   },
+   "answer": {
+    "bn": "∠BCD = এক সমকোণ (প্রমাণিত)",
+    "en": "∠BCD = one right angle (proved)"
+   }
+  },
+  {
+   "id": "CH06-EX005",
+   "page": 131,
+   "source": {
+    "bn": "উদাহরণ ২(খ)",
+    "en": "Example 2(kha)"
+   },
+   "problem": {
+    "bn": "PQR একটি ত্রিভুজ; PA, QB ও RC তিনটি মধ্যমা O বিন্দুতে ছেদ করেছে। প্রমাণ করো যে, PQ + PR > QO + RO।",
+    "en": "In △PQR the medians PA, QB, RC meet at O. Prove PQ + PR > QO + RO."
+   },
+   "steps": {
+    "bn": [
+     "△PQB এ ত্রিভুজ অসমতা: PQ + PB > QB।",
+     "△BOR এ: BR + BO > RO।",
+     "যোগ করে: PQ + PB + BR + BO > QB + RO।",
+     "PB + BR = PR এবং QB = QO + OB; ∴ PQ + PR + BO > QO + OB + RO।",
+     "উভয় পক্ষ থেকে BO বাদ দিলে PQ + PR > QO + RO।"
+    ],
+    "en": [
+     "Triangle inequality in △PQB: PQ + PB > QB.",
+     "In △BOR: BR + BO > RO.",
+     "Adding: PQ + PB + BR + BO > QB + RO.",
+     "PB + BR = PR and QB = QO + OB; ∴ PQ + PR + BO > QO + OB + RO.",
+     "Subtracting BO gives PQ + PR > QO + RO."
+    ]
+   },
+   "answer": {
+    "bn": "PQ + PR > QO + RO (প্রমাণিত)",
+    "en": "PQ + PR > QO + RO (proved)"
+   }
+  },
+  {
+   "id": "CH06-EX006",
+   "page": 132,
+   "source": {
+    "bn": "উদাহরণ ২(গ)",
+    "en": "Example 2(ga)"
+   },
+   "problem": {
+    "bn": "প্রমাণ করো যে, PA + QB + RC < PQ + QR + PR।",
+    "en": "Prove that PA + QB + RC < PQ + QR + PR."
+   },
+   "steps": {
+    "bn": [
+     "PA কে D পর্যন্ত বর্ধিত করি যেন PA = AD; Q, D যোগ করি।",
+     "△QAD ও △PAR এ QA = AR, AD = PA এবং ∠QAD = ∠PAR (বিপ্রতীপ); ∴ △QAD ≅ △PAR, ∴ QD = PR।",
+     "△PQD এ: PQ + QD > PD, অর্থাৎ PQ + PR > 2PA।",
+     "একইভাবে PQ + QR > 2QB এবং PR + QR > 2RC।",
+     "তিনটি যোগ করে 2(PQ + QR + PR) > 2(PA + QB + RC), ∴ PA + QB + RC < PQ + QR + PR।"
+    ],
+    "en": [
+     "Produce PA to D with PA = AD; join Q, D.",
+     "In △QAD and △PAR, QA = AR, AD = PA and ∠QAD = ∠PAR (vertical); ∴ △QAD ≅ △PAR, so QD = PR.",
+     "In △PQD: PQ + QD > PD, i.e. PQ + PR > 2PA.",
+     "Similarly PQ + QR > 2QB and PR + QR > 2RC.",
+     "Adding: 2(PQ + QR + PR) > 2(PA + QB + RC), so PA + QB + RC < PQ + QR + PR."
+    ]
+   },
+   "answer": {
+    "bn": "PA + QB + RC < PQ + QR + PR (প্রমাণিত)",
+    "en": "PA + QB + RC < PQ + QR + PR (proved)"
+   }
   }
  ],
  "mistakes": {
@@ -913,13 +1340,17 @@
    "বিপ্রতীপ কোণ আর সন্নিহিত কোণ গুলিয়ে ফেলা — বিপ্রতীপ কোণ শীর্ষবিন্দুর বিপরীত দিকে, সন্নিহিত কোণ একই সরলরেখার উপর।",
    "বহিঃস্থ কোণ = ১৮০° − সন্নিহিত অন্তঃস্থ কোণ — এভাবে লিখলে ত্রিভুজের কোণসমষ্টি ব্যবহার করতে হয়; সরাসরি অনুসিদ্ধান্ত ২ ব্যবহার করাই সহজ।",
    "একান্তর ও অনুরূপ কোণ চেনার সময় ছেদকের সাপেক্ষে কোণটি কোন পাশে তা না দেখা।",
-   "মধ্যমা ও উচ্চতা একই বলে ধরে নেওয়া — সমদ্বিবাহু ত্রিভুজ ছাড়া এরা সাধারণত ভিন্ন রেখাংশ।"
+   "মধ্যমা ও উচ্চতা একই বলে ধরে নেওয়া — সমদ্বিবাহু ত্রিভুজ ছাড়া এরা সাধারণত ভিন্ন রেখাংশ।",
+   "সর্বসমতার মানদণ্ডে অনুরূপ ও অনন্তর্ভুক্ত কোণ গুলিয়ে ফেলা।",
+   "পিথাগোরাসের উপপাদ্যে অতিভুজ ছাড়া অন্য বাহুকে অতিভুজ ধরা।"
   ],
   "en": [
    "Confusing vertically opposite with adjacent angles — one lies across the vertex, the other on the same straight line.",
    "Writing the exterior angle as 180° minus the adjacent interior angle forces use of the angle sum; Corollary 2 is the shorter route.",
    "Mistaking alternate for corresponding angles by ignoring which side of the transversal the angle lies on.",
-   "Assuming the median and the altitude coincide — they generally do not except in special triangles."
+   "Assuming the median and the altitude coincide — they generally do not except in special triangles.",
+   "Confusing corresponding and included angles in a congruence criterion.",
+   "Taking a leg as the hypotenuse in the Pythagorean theorem."
   ]
  },
  "concept_check": [
@@ -965,7 +1396,9 @@
    "জ্যামিতিক প্রমাণের ধাপ: সাধারণ নির্বচন, চিত্র ও বিশেষ নির্বচন, অঙ্কন, যৌক্তিক ধাপ।",
    "কোণ: সরল ১৮০°, সমকোণ ৯০°, সূক্ষ্ম < ৯০°, স্থূল ৯০°–১৮০°, প্রবৃদ্ধ ১৮০°–৩৬০°।",
    "সমান্তরাল রেখায় অনুরূপ কোণ সমান, একান্তর কোণ সমান, একই পাশের অন্তঃস্থ কোণদ্বয় সম্পূরক।",
-   "উপপাদ্য ২: বিপ্রতীপ কোণ সমান। উপপাদ্য ৮: ত্রিভুজের কোণসমষ্টি ১৮০°; বহিঃস্থ কোণ = দুই অন্তঃস্থ বিপরীত কোণের সমষ্টি।"
+   "উপপাদ্য ২: বিপ্রতীপ কোণ সমান। উপপাদ্য ৮: ত্রিভুজের কোণসমষ্টি ১৮০°; বহিঃস্থ কোণ = দুই অন্তঃস্থ বিপরীত কোণের সমষ্টি।",
+   "বহিঃস্থ কোণ = বিপরীত অন্তঃস্থ কোণদ্বয়ের সমষ্টি; ত্রিভুজ অসমতা: যেকোনো দুই বাহুর সমষ্টি তৃতীয়টির চেয়ে বড়।",
+   "মধ্যবিন্দু সংযোজক রেখাংশ তৃতীয় বাহুর সমান্তরাল ও অর্ধেক; সমকোণী ত্রিভুজে অতিভুজ² = বাহু² + বাহু²।"
   ],
   "en": [
    "A point has zero dimension; a line has length only; a straight line has no end point.",
@@ -973,7 +1406,9 @@
    "A geometric proof has: general enunciation, figure and particular enunciation, construction, logical steps.",
    "Angles: straight 180°, right 90°, acute < 90°, obtuse 90°–180°, reflex 180°–360°.",
    "With parallel lines: corresponding angles equal, alternate angles equal, co-interior angles supplementary.",
-   "Theorem 2: vertically opposite angles are equal. Theorem 8: angle sum 180°, exterior angle = sum of the two interior opposite angles."
+   "Theorem 2: vertically opposite angles are equal. Theorem 8: angle sum 180°, exterior angle = sum of the two interior opposite angles.",
+   "An exterior angle equals the sum of the two opposite interior angles; any two sides exceed the third.",
+   "The midpoint segment is parallel to and half the third side; in a right triangle hypotenuse² = side² + side²."
   ]
  },
  "questions": [
@@ -1222,6 +1657,464 @@
      "answer": {
       "bn": "৬৫° ও ১১৫°",
       "en": "65° and 115°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0004",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ১৩৪",
+     "en": "Model question, MCQ 1, page 134"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON019"
+   ],
+   "text": {
+    "bn": "সমবাহু ত্রিভুজের একটি বাহুকে উভয়দিকে বর্ধিত করলে উৎপন্ন বহিঃস্থ কোণদ্বয়ের বিয়োগফল কত? (ক) 0° (খ) 120° (গ) 180° (ঘ) 240°",
+    "en": "If a side of an equilateral triangle is produced both ways, what is the difference of the two exterior angles formed? (a) 0° (b) 120° (c) 180° (d) 240°"
+   },
+   "solution": {
+    "given": {
+     "bn": "সমবাহু ত্রিভুজ, বাহু উভয়দিকে বর্ধিত",
+     "en": "An equilateral triangle with a side produced both ways"
+    },
+    "required": {
+     "bn": "বহিঃস্থ কোণদ্বয়ের বিয়োগফল।",
+     "en": "The difference of the exterior angles."
+    },
+    "concept": {
+     "bn": "সমবাহু ত্রিভুজের প্রতিটি কোণ 60°; বহিঃস্থ কোণ = 180° − অন্তঃস্থ কোণ।",
+     "en": "Each angle of an equilateral triangle is 60°; exterior = 180° − interior."
+    },
+    "formula": {
+     "bn": "exterior = 180° − 60° = 120°",
+     "en": "exterior = 180° − 60° = 120°"
+    },
+    "steps": {
+     "bn": [
+      "প্রতিটি অন্তঃস্থ কোণ 60°, ∴ প্রতিটি বহিঃস্থ কোণ 180° − 60° = 120°।",
+      "উভয় দিকের বহিঃস্থ কোণ সমান, ∴ বিয়োগফল = 120° − 120° = 0°।"
+     ],
+     "en": [
+      "Each interior angle is 60°, so each exterior angle is 180° − 60° = 120°.",
+      "Both exterior angles are equal, so the difference is 120° − 120° = 0°."
+     ]
+    },
+    "answer": {
+     "bn": "0° (ক)",
+     "en": "0° (a)"
+    },
+    "check": {
+     "bn": "120° + 60° = 180° — সরলরেখার কোণ, যাচাই সম্পন্ন।",
+     "en": "120° + 60° = 180° — a straight angle, verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমকোণী ত্রিভুজের মধ্যমা",
+      "en": "Alternative: sketch it"
+     },
+     "steps": {
+      "bn": [
+       "বাহু AB উভয়দিকে বর্ধিত; A ও B তে বহিঃস্থ কোণ দুইটিই 120°।",
+       "∴ পার্থক্য 0°।"
+      ],
+      "en": [
+       "Produce AB both ways; both exterior angles at A and B are 120°.",
+       "∴ the difference is 0°."
+      ]
+     },
+     "answer": {
+      "bn": "0°",
+      "en": "0°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0005",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ১৩৫",
+     "en": "Model question, MCQ 3, page 135"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON017"
+   ],
+   "text": {
+    "bn": "চিত্রে AB ∥ EF ∥ CD এবং BD ⊥ CD; ∠A = 120° হলে ∠AEF এর মান কত? (ক) 30° (খ) 60° (গ) 240° (ঘ) 270°",
+    "en": "In the figure AB ∥ EF ∥ CD and BD ⊥ CD; if ∠A = 120°, what is ∠AEF? (a) 30° (b) 60° (c) 240° (d) 270°"
+   },
+   "solution": {
+    "given": {
+     "bn": "AB ∥ EF, ∠A = 120°",
+     "en": "AB ∥ EF, ∠A = 120°"
+    },
+    "required": {
+     "bn": "∠AEF।",
+     "en": "∠AEF."
+    },
+    "concept": {
+     "bn": "সমান্তরাল রেখায় ছেদকের একই পাশের অন্তঃস্থ কোণ সম্পূরক।",
+     "en": "On parallel lines, same-side interior angles are supplementary."
+    },
+    "formula": {
+     "bn": "same-side interior: sum = 180°",
+     "en": "same-side interior: sum = 180°"
+    },
+    "steps": {
+     "bn": [
+      "AB ∥ EF এবং AE ছেদক; ∠A ও ∠AEF একই পাশের অন্তঃস্থ কোণ।",
+      "∴ ∠AEF = 180° − 120° = 60°।"
+     ],
+     "en": [
+      "AB ∥ EF with transversal AE; ∠A and ∠AEF are same-side interior angles.",
+      "∴ ∠AEF = 180° − 120° = 60°."
+     ]
+    },
+    "answer": {
+     "bn": "60° (খ)",
+     "en": "60° (b)"
+    },
+    "check": {
+     "bn": "120° + 60° = 180° — যাচাই সম্পন্ন।",
+     "en": "120° + 60° = 180° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুরূপ কোণ দিয়ে",
+      "en": "Alternative: via corresponding angles"
+     },
+     "steps": {
+      "bn": [
+       "∠A এর অনুরূপ কোণ EF-এর নিচে 120°; ∠AEF তার সম্পূরক 60°।"
+      ],
+      "en": [
+       "The corresponding angle to ∠A below EF is 120°; ∠AEF is its supplement, 60°."
+      ]
+     },
+     "answer": {
+      "bn": "60°",
+      "en": "60°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0006",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৮, পৃষ্ঠা ১৩৫",
+     "en": "Model question, MCQ 8, page 135"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON017"
+   ],
+   "text": {
+    "bn": "উপরের চিত্রে ∠BFE এর মান নিচের কোনটি? (ক) 30° (খ) 60° (গ) 90° (ঘ) 120°",
+    "en": "In the same figure, what is ∠BFE? (a) 30° (b) 60° (c) 90° (d) 120°"
+   },
+   "solution": {
+    "given": {
+     "bn": "AB ∥ EF ∥ CD, BD ⊥ CD",
+     "en": "AB ∥ EF ∥ CD, BD ⊥ CD"
+    },
+    "required": {
+     "bn": "∠BFE।",
+     "en": "∠BFE."
+    },
+    "concept": {
+     "bn": "EF ∥ CD এবং BD ⊥ CD হলে BD ⊥ EF।",
+     "en": "If EF ∥ CD and BD ⊥ CD then BD ⊥ EF."
+    },
+    "formula": {
+     "bn": "perpendicular to one of two parallels ⇒ perpendicular to the other",
+     "en": "perpendicular to one of two parallels ⇒ perpendicular to the other"
+    },
+    "steps": {
+     "bn": [
+      "BD ⊥ CD এবং EF ∥ CD; ∴ BD ⊥ EF।",
+      "F বিন্দু EF-এর উপর এবং B বিন্দু BD-এর উপর; ∴ ∠BFE = 90°।"
+     ],
+     "en": [
+      "BD ⊥ CD and EF ∥ CD, so BD ⊥ EF.",
+      "F lies on EF and B on BD, so ∠BFE = 90°."
+     ]
+    },
+    "answer": {
+     "bn": "90° (গ)",
+     "en": "90° (c)"
+    },
+    "check": {
+     "bn": "লম্ব কোণ = 90° — যাচাই সম্পন্ন।",
+     "en": "A perpendicular angle is 90° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোণ হিসাব করে",
+      "en": "Alternative: by angle chasing"
+     },
+     "steps": {
+      "bn": [
+       "∠BFE = 90° কারণ FB ⊥ FE; ∠C = 150° এর সূত্রে অপর কোণও মিলে যায়।"
+      ],
+      "en": [
+       "∠BFE = 90° since FB ⊥ FE; the 150° at C is consistent with it."
+      ]
+     },
+     "answer": {
+      "bn": "90°",
+      "en": "90°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0007",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৭(ক), পৃষ্ঠা ১৩৫",
+     "en": "Model question, short answer 7(ka), page 135"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON019"
+   ],
+   "text": {
+    "bn": "△ABC-এ AB = AC, ∠BAC = 80° এবং BC-কে D পর্যন্ত বর্ধিত করা হলে ∠ACD নির্ণয় করো।",
+    "en": "In △ABC, AB = AC and ∠BAC = 80°; BC is produced to D. Find ∠ACD."
+   },
+   "solution": {
+    "given": {
+     "bn": "AB = AC, ∠BAC = 80°",
+     "en": "AB = AC, ∠BAC = 80°"
+    },
+    "required": {
+     "bn": "∠ACD।",
+     "en": "∠ACD."
+    },
+    "concept": {
+     "bn": "সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণ সমান; বহিঃস্থ কোণ = দুই অন্তঃস্থ কোণের সমষ্টি।",
+     "en": "Base angles of an isosceles triangle are equal; exterior angle = sum of two interior angles."
+    },
+    "formula": {
+     "bn": "∠ACB = (180° − ∠A)/2 ; ∠ACD = 180° − ∠ACB",
+     "en": "∠ACB = (180° − ∠A)/2 ; ∠ACD = 180° − ∠ACB"
+    },
+    "steps": {
+     "bn": [
+      "∠ABC = ∠ACB = (180° − 80°)/2 = 50°।",
+      "∴ ∠ACD = 180° − 50° = 130°।"
+     ],
+     "en": [
+      "∠ABC = ∠ACB = (180° − 80°)/2 = 50°.",
+      "∴ ∠ACD = 180° − 50° = 130°."
+     ]
+    },
+    "answer": {
+     "bn": "130°",
+     "en": "130°"
+    },
+    "check": {
+     "bn": "বহিঃস্থ কোণ = 80° + 50° = 130° — একই ফল, যাচাই সম্পন্ন।",
+     "en": "Exterior angle = 80° + 50° = 130° — same result, verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বহিঃস্থ কোণের সূত্রে",
+      "en": "Alternative: exterior angle rule"
+     },
+     "steps": {
+      "bn": [
+       "∠ACD = ∠BAC + ∠ABC = 80° + 50° = 130°।"
+      ],
+      "en": [
+       "∠ACD = ∠BAC + ∠ABC = 80° + 50° = 130°."
+      ]
+     },
+     "answer": {
+      "bn": "130°",
+      "en": "130°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0008",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৭(গ), পৃষ্ঠা ১৩৫",
+     "en": "Model question, short answer 7(ga), page 135"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON016"
+   ],
+   "text": {
+    "bn": "∠C ও ∠D পরস্পর সম্পূরক এবং ∠C − ∠D = 60° হলে ∠C-এর মান নির্ণয় করো।",
+    "en": "∠C and ∠D are supplementary and ∠C − ∠D = 60°; find ∠C."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠C + ∠D = 180°, ∠C − ∠D = 60°",
+     "en": "∠C + ∠D = 180°, ∠C − ∠D = 60°"
+    },
+    "required": {
+     "bn": "∠C।",
+     "en": "∠C."
+    },
+    "concept": {
+     "bn": "দুই সমীকরণ যোগ করে ∠D বাদ দেওয়া যায়।",
+     "en": "Adding the two equations eliminates ∠D."
+    },
+    "formula": {
+     "bn": "∠C = (180° + 60°)/2",
+     "en": "∠C = (180° + 60°)/2"
+    },
+    "steps": {
+     "bn": [
+      "∠C + ∠D = 180° এবং ∠C − ∠D = 60°।",
+      "যোগ করে: 2∠C = 240°, ∴ ∠C = 120°।",
+      "তাহলে ∠D = 60°।"
+     ],
+     "en": [
+      "∠C + ∠D = 180° and ∠C − ∠D = 60°.",
+      "Adding: 2∠C = 240°, so ∠C = 120°.",
+      "Then ∠D = 60°."
+     ]
+    },
+    "answer": {
+     "bn": "∠C = 120°",
+     "en": "∠C = 120°"
+    },
+    "check": {
+     "bn": "120° + 60° = 180° এবং 120° − 60° = 60° — যাচাই সম্পন্ন।",
+     "en": "120° + 60° = 180° and 120° − 60° = 60° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ∠D বাদ দিয়ে",
+      "en": "Alternative: express ∠D"
+     },
+     "steps": {
+      "bn": [
+       "∠D = 180° − ∠C বসিয়ে ∠C − (180° − ∠C) = 60° → 2∠C = 240° → 120°।"
+      ],
+      "en": [
+       "Put ∠D = 180° − ∠C: ∠C − (180° − ∠C) = 60° → 2∠C = 240° → 120°."
+      ]
+     },
+     "answer": {
+      "bn": "120°",
+      "en": "120°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0009",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫(খ), পৃষ্ঠা ১৩৫",
+     "en": "Model question, creative 5(kha), page 135"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH06-CON022"
+   ],
+   "text": {
+    "bn": "ABC ত্রিভুজের ∠A = এক সমকোণ এবং BC বাহুর মধ্যবিন্দু D; দেখাও যে, AB + AC > 2AD।",
+    "en": "In △ABC, ∠A is a right angle and D is the midpoint of BC. Show that AB + AC > 2AD."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠A = 90°, D মধ্যবিন্দু",
+     "en": "∠A = 90°, D is the midpoint"
+    },
+    "required": {
+     "bn": "AB + AC > 2AD।",
+     "en": "AB + AC > 2AD."
+    },
+    "concept": {
+     "bn": "AD কে E পর্যন্ত বর্ধিত করে সামান্তরিক তৈরি করে ত্রিভুজ অসমতা প্রয়োগ করতে হয়।",
+     "en": "Produce AD to E to form a parallelogram, then apply the triangle inequality."
+    },
+    "formula": {
+     "bn": "AB + AC > BC/… via △ABE",
+     "en": "AB + AC > BC/… via △ABE"
+    },
+    "steps": {
+     "bn": [
+      "AD কে E পর্যন্ত বর্ধিত করি যেন AD = DE; B, E এবং C, E যোগ করি।",
+      "△ADB ≅ △EDC [AD = DE, BD = DC, বিপ্রতীপ কোণ], ∴ AB = CE।",
+      "△ACE এ: AC + CE > AE, অর্থাৎ AC + AB > 2AD।"
+     ],
+     "en": [
+      "Produce AD to E with AD = DE; join B, E and C, E.",
+      "△ADB ≅ △EDC [AD = DE, BD = DC, vertical angles], so AB = CE.",
+      "In △ACE: AC + CE > AE, i.e. AC + AB > 2AD."
+     ]
+    },
+    "answer": {
+     "bn": "AB + AC > 2AD (প্রমাণিত)",
+     "en": "AB + AC > 2AD (proved)"
+    },
+    "check": {
+     "bn": "AE = 2AD এবং CE = AB — প্রতিস্থাপন সঠিক, যাচাই সম্পন্ন।",
+     "en": "AE = 2AD and CE = AB — the substitution is correct, verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমকোণী ত্রিভুজের মধ্যমা",
+      "en": "Alternative: median of a right triangle"
+     },
+     "steps": {
+      "bn": [
+       "সমকোণী ত্রিভুজে AD = ½BC, ∴ 2AD = BC।",
+       "ত্রিভুজ অসমতা: AB + AC > BC = 2AD।"
+      ],
+      "en": [
+       "In a right triangle AD = ½BC, so 2AD = BC.",
+       "Triangle inequality: AB + AC > BC = 2AD."
+      ]
+     },
+     "answer": {
+      "bn": "AB + AC > 2AD",
+      "en": "AB + AC > 2AD"
      }
     }
    ]

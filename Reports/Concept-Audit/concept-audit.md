@@ -101,23 +101,22 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 06 — রেখা, কোণ ও ত্রিভুজ / Lines, Angles and Triangles
 
-* Textbook pages: 111–135 (25 pages), pages actually read: 8 (32%)
+* Textbook pages: 111–135 (25 pages), pages actually read: 25 (100%)
 
-* Concept detail slides: 0 of 13 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 25 concepts; signs and symbols: 6
 
-* Items: 13 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 2 worked examples, 3 questions
+* Items: 25 concepts, 5 formulas, 9 laws with reasoning, 5 theorems, 6 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 112, 114, 116, 118, 120, 122, 124, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH06-T02 (কোণের প্রকারভেদ) has no concept carrying its own id prefix
 * note: CH06-T03 (সমান্তরাল সরলরেখা ও ছেদক) has no concept carrying its own id prefix
 * note: CH06-T04 (ত্রিভুজ, বহিঃস্থ কোণ ও সর্বসমতা) has no concept carrying its own id prefix
+* note: CH06-T05 (সর্বসমতা, অসমতা ও পিথাগোরাসের উপপাদ্য) has no concept carrying its own id prefix
+* note: CH06-T06 (নমুনা প্রশ্ন ও অনুশীলনী ৬.৩) has no concept carrying its own id prefix
 
 ### Chapter 07 — ব্যবহারিক জ্যামিতি / Practical Geometry
 
