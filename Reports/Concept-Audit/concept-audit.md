@@ -255,23 +255,23 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 14 — অনুপাত, সদৃশতা ও প্রতিসমতা / Ratio, Similarity and Symmetry
 
-* Textbook pages: 266–284 (19 pages), pages actually read: 4 (21%)
+* Textbook pages: 266–284 (19 pages), pages actually read: 19 (100%)
 
-* Concept detail slides: 0 of 5 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 15 concepts; signs and symbols: 6
 
-* Items: 5 concepts, 5 formulas, 5 laws with reasoning, 2 theorems, 3 worked examples, 3 questions
+* Items: 15 concepts, 5 formulas, 8 laws with reasoning, 7 theorems, 7 worked examples, 10 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH14-T01 (অনুপাত ও সমানুপাতের ধর্ম) has no concept carrying its own id prefix
 * note: CH14-T02 (জ্যামিতিক সমানুপাত) has no concept carrying its own id prefix
 * note: CH14-T03 (সমান্তরাল রেখা ও সমানুপাতিক ভাগ) has no concept carrying its own id prefix
+* note: CH14-T04 (সদৃশ ত্রিভুজ ও সদৃশতার মানদণ্ড) has no concept carrying its own id prefix
+* note: CH14-T05 (রেখাংশকে নির্দিষ্ট অনুপাতে ভাগ করা) has no concept carrying its own id prefix
+* note: CH14-T06 (প্রতিসমতা: রেখা প্রতিসমতা ও ঘূর্ণন প্রতিসমতা) has no concept carrying its own id prefix
 
 ### Chapter 15 — ক্ষেত্রফল সম্পর্কিত উপপাদ্য ও সম্পাদ্য / Area Related Theorems and Constructions
 

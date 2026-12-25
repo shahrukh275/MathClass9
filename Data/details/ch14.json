@@ -1,25 +1,320 @@
 {
-  "chapter": 14,
-  "details": [
-    {"id": "CH14-CON001",
-     "explain": {"bn": ["অনুপাত ও সমানুপাতের সাতটি ধর্ম ইনভারটেন্ডো, অল্টারনেন্ডো, কম্পোনেন্ডো, ডিভিডেন্ডো ইত্যাদি থেকে আসে।", "প্রতিটি ধর্মই মূল সমতার দুই পাশে একই কাজ করার ফল, তাই আলাদা মুখস্থের দরকার নেই।"], "en": ["The seven properties come from invertendo, alternendo, componendo, dividendo and their combinations.", "Each is the result of doing the same thing to both sides of the original equality."]},
-     "example": {"bn": "a : b = c : d হলে (a + b) : (a − b) = (c + d) : (c − d)।", "en": "If a : b = c : d then (a + b) : (a − b) = (c + d) : (c − d)."},
-     "check": {"bn": "কম্পোনেন্ডো ধর্মে কী করা হয়? উত্তর: অনুপাতের দুই পাশে উত্তরপদ যোগ।", "en": "What does componendo do? Answer: adds the consequent to each ratio."}},
-    {"id": "CH14-CON002",
-     "explain": {"bn": ["উচ্চতা একই থাকলে ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক — এটি প্রথম জ্যামিতিক সমানুপাত।", "একই শীর্ষবিন্দু ও একই ভূমিরেখা হলে উচ্চতা স্বাভাবিকভাবেই সমান।"], "en": ["Equal heights make triangle areas proportional to their bases: the first geometric proportion.", "With a common vertex and a common base line the heights are automatically equal."]},
-     "example": {"bn": "উচ্চতা সমান ও ভূমি ২ : ৩ হলে ক্ষেত্রফলের অনুপাত ২ : ৩।", "en": "Equal heights with bases 2 : 3 give areas 2 : 3."},
-     "check": {"bn": "উচ্চতা সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: ভূমির।", "en": "Equal heights: areas are proportional to? Answer: the bases."}},
-    {"id": "CH14-CON003",
-     "explain": {"bn": ["ভূমি একই থাকলে ত্রিভুজের ক্ষেত্রফল উচ্চতার সমানুপাতিক — এটি দ্বিতীয় জ্যামিতিক সমানুপাত।", "প্রথম ও দ্বিতীয় ধর্ম মিলিয়ে যেকোনো দুই ত্রিভুজের ক্ষেত্রফলের অনুপাত পাওয়া যায়।"], "en": ["Equal bases make triangle areas proportional to their heights: the second geometric proportion.", "Together the two give the area ratio of any two triangles."]},
-     "example": {"bn": "ভূমি সমান ও উচ্চতা ৪ : ৫ হলে ক্ষেত্রফলের অনুপাত ৪ : ৫।", "en": "Equal bases with heights 4 : 5 give areas 4 : 5."},
-     "check": {"bn": "ভূমি সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: উচ্চতার।", "en": "Equal bases: areas are proportional to? Answer: the heights."}},
-    {"id": "CH14-CON004",
-     "explain": {"bn": ["উপপাদ্য ২৮-এর প্রথম অনুসিদ্ধান্ত বলে ত্রিভুজের মধ্যমা ক্ষেত্রফলকে সমান দুই ভাগে ভাগ করে।", "দ্বিতীয় অনুসিদ্ধান্ত বলে একই ভূমি ও সমান্তরালের মধ্যে থাকা ত্রিভুজের ক্ষেত্রফল সমান।"], "en": ["The first corollary says a median halves a triangle's area.", "The second says triangles on the same base between the same parallels have equal area."]},
-     "example": {"bn": "ক্ষেত্রফল ২৪ হলে মধ্যমা প্রতিটি অংশ ১২ করে ভাগ করে।", "en": "An area of 24 is split into 12 and 12 by a median."},
-     "check": {"bn": "মধ্যমা ত্রিভুজকে কীভাবে ভাগ করে? উত্তর: সমান ক্ষেত্রফলে।", "en": "How does a median divide a triangle? Answer: into equal areas."}},
-    {"id": "CH14-CON005",
-     "explain": {"bn": ["কোণের সমদ্বিখণ্ডক বিপরীত বাহুকে সন্নিহিত বাহুগুলোর অনুপাতে ভাগ করে।", "তাই BD : DC = AB : AC — এই ফলটিই উপপাদ্য ৩০-এর মূল কথা।"], "en": ["The angle bisector divides the opposite side in the ratio of the adjacent sides.", "So BD : DC = AB : AC, which is Theorem 30."]},
-     "example": {"bn": "AB = ৬, AC = ৯ হলে BD : DC = ২ : ৩।", "en": "With AB = 6 and AC = 9, BD : DC = 2 : 3."},
-     "check": {"bn": "AB = ৪, AC = ৬ হলে BD : DC কত? উত্তর: ২ : ৩।", "en": "If AB = 4 and AC = 6, what is BD : DC? Answer: 2 : 3."}}
-  ]
+ "chapter": 14,
+ "details": [
+  {
+   "id": "CH14-CON001",
+   "explain": {
+    "bn": [
+     "অনুপাত ও সমানুপাতের সাতটি ধর্ম ইনভারটেন্ডো, অল্টারনেন্ডো, কম্পোনেন্ডো, ডিভিডেন্ডো ইত্যাদি থেকে আসে।",
+     "প্রতিটি ধর্মই মূল সমতার দুই পাশে একই কাজ করার ফল, তাই আলাদা মুখস্থের দরকার নেই।"
+    ],
+    "en": [
+     "The seven properties come from invertendo, alternendo, componendo, dividendo and their combinations.",
+     "Each is the result of doing the same thing to both sides of the original equality."
+    ]
+   },
+   "example": {
+    "bn": "a : b = c : d হলে (a + b) : (a − b) = (c + d) : (c − d)।",
+    "en": "If a : b = c : d then (a + b) : (a − b) = (c + d) : (c − d)."
+   },
+   "check": {
+    "bn": "কম্পোনেন্ডো ধর্মে কী করা হয়? উত্তর: অনুপাতের দুই পাশে উত্তরপদ যোগ।",
+    "en": "What does componendo do? Answer: adds the consequent to each ratio."
+   }
+  },
+  {
+   "id": "CH14-CON002",
+   "explain": {
+    "bn": [
+     "উচ্চতা একই থাকলে ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক — এটি প্রথম জ্যামিতিক সমানুপাত।",
+     "একই শীর্ষবিন্দু ও একই ভূমিরেখা হলে উচ্চতা স্বাভাবিকভাবেই সমান।"
+    ],
+    "en": [
+     "Equal heights make triangle areas proportional to their bases: the first geometric proportion.",
+     "With a common vertex and a common base line the heights are automatically equal."
+    ]
+   },
+   "example": {
+    "bn": "উচ্চতা সমান ও ভূমি ২ : ৩ হলে ক্ষেত্রফলের অনুপাত ২ : ৩।",
+    "en": "Equal heights with bases 2 : 3 give areas 2 : 3."
+   },
+   "check": {
+    "bn": "উচ্চতা সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: ভূমির।",
+    "en": "Equal heights: areas are proportional to? Answer: the bases."
+   }
+  },
+  {
+   "id": "CH14-CON003",
+   "explain": {
+    "bn": [
+     "ভূমি একই থাকলে ত্রিভুজের ক্ষেত্রফল উচ্চতার সমানুপাতিক — এটি দ্বিতীয় জ্যামিতিক সমানুপাত।",
+     "প্রথম ও দ্বিতীয় ধর্ম মিলিয়ে যেকোনো দুই ত্রিভুজের ক্ষেত্রফলের অনুপাত পাওয়া যায়।"
+    ],
+    "en": [
+     "Equal bases make triangle areas proportional to their heights: the second geometric proportion.",
+     "Together the two give the area ratio of any two triangles."
+    ]
+   },
+   "example": {
+    "bn": "ভূমি সমান ও উচ্চতা ৪ : ৫ হলে ক্ষেত্রফলের অনুপাত ৪ : ৫।",
+    "en": "Equal bases with heights 4 : 5 give areas 4 : 5."
+   },
+   "check": {
+    "bn": "ভূমি সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: উচ্চতার।",
+    "en": "Equal bases: areas are proportional to? Answer: the heights."
+   }
+  },
+  {
+   "id": "CH14-CON004",
+   "explain": {
+    "bn": [
+     "উপপাদ্য ২৮-এর প্রথম অনুসিদ্ধান্ত বলে ত্রিভুজের মধ্যমা ক্ষেত্রফলকে সমান দুই ভাগে ভাগ করে।",
+     "দ্বিতীয় অনুসিদ্ধান্ত বলে একই ভূমি ও সমান্তরালের মধ্যে থাকা ত্রিভুজের ক্ষেত্রফল সমান।"
+    ],
+    "en": [
+     "The first corollary says a median halves a triangle's area.",
+     "The second says triangles on the same base between the same parallels have equal area."
+    ]
+   },
+   "example": {
+    "bn": "ক্ষেত্রফল ২৪ হলে মধ্যমা প্রতিটি অংশ ১২ করে ভাগ করে।",
+    "en": "An area of 24 is split into 12 and 12 by a median."
+   },
+   "check": {
+    "bn": "মধ্যমা ত্রিভুজকে কীভাবে ভাগ করে? উত্তর: সমান ক্ষেত্রফলে।",
+    "en": "How does a median divide a triangle? Answer: into equal areas."
+   }
+  },
+  {
+   "id": "CH14-CON005",
+   "explain": {
+    "bn": [
+     "কোণের সমদ্বিখণ্ডক বিপরীত বাহুকে সন্নিহিত বাহুগুলোর অনুপাতে ভাগ করে।",
+     "তাই BD : DC = AB : AC — এই ফলটিই উপপাদ্য ৩০-এর মূল কথা।"
+    ],
+    "en": [
+     "The angle bisector divides the opposite side in the ratio of the adjacent sides.",
+     "So BD : DC = AB : AC, which is Theorem 30."
+    ]
+   },
+   "example": {
+    "bn": "AB = ৬, AC = ৯ হলে BD : DC = ২ : ৩।",
+    "en": "With AB = 6 and AC = 9, BD : DC = 2 : 3."
+   },
+   "check": {
+    "bn": "AB = ৪, AC = ৬ হলে BD : DC কত? উত্তর: ২ : ৩।",
+    "en": "If AB = 4 and AC = 6, what is BD : DC? Answer: 2 : 3."
+   }
+  },
+  {
+   "id": "CH14-CON006",
+   "explain": {
+    "bn": [
+     "সদৃশকোণী মানে অনুরূপ কোণগুলো সমান, ক্রম অনুসারে।",
+     "বাহুর অনুপাত সমান হওয়া এখনো দাবি করা হয়নি।"
+    ],
+    "en": [
+     "Equiangular means corresponding angles are equal, taken in order.",
+     "Equal side ratios are not yet required."
+    ]
+   },
+   "example": {
+    "bn": "△ABC ও △DEF এ ∠A = ∠D, ∠B = ∠E, ∠C = ∠F হলে সদৃশকোণী।",
+    "en": "△ABC and △DEF with ∠A = ∠D, ∠B = ∠E, ∠C = ∠F are equiangular."
+   },
+   "check": {
+    "bn": "দুইটি সমকোণী ত্রিভুজের একটি সূক্ষ্মকোণ সমান হলে তারা সদৃশকোণী কি? উত্তর: হ্যাঁ।",
+    "en": "Are two right triangles equiangular if one acute angle matches? Answer: yes."
+   }
+  },
+  {
+   "id": "CH14-CON007",
+   "explain": {
+    "bn": [
+     "সদৃশ হতে কোণ ও বাহুর অনুপাত—দুইটিই লাগে।",
+     "ত্রিভুজে কোণ সমান হলেই বাহুর অনুপাত সমান হয়ে যায়।"
+    ],
+    "en": [
+     "Similarity needs both equal angles and proportional sides.",
+     "In triangles equal angles already force proportional sides."
+    ]
+   },
+   "example": {
+    "bn": "△ABC ∼ △DEF লেখা হয় অনুরূপ শীর্ষের ক্রমে।",
+    "en": "We write △ABC ∼ △DEF matching corresponding vertices in order."
+   },
+   "check": {
+    "bn": "সদৃশ ত্রিভুজ সর্বসম কি? উত্তর: না, কেবল অনুপাত সমান।",
+    "en": "Are similar triangles congruent? Answer: no, only the ratios agree."
+   }
+  },
+  {
+   "id": "CH14-CON008",
+   "explain": {
+    "bn": [
+     "আয়ত ও বর্গ সদৃশকোণী কিন্তু সদৃশ নয়।",
+     "এক জোড়া বাহু সমান হলে সদৃশতা সর্বসমতায় পরিণত হয়।"
+    ],
+    "en": [
+     "A rectangle and a square are equiangular but not similar.",
+     "One equal pair of sides turns similarity into congruence."
+    ]
+   },
+   "example": {
+    "bn": "বাহু 2, 3 ও 4, 6 হলে অনুপাত 1 : 2, তাই সদৃশ।",
+    "en": "Sides 2, 3 and 4, 6 have ratio 1 : 2, so the triangles are similar."
+   },
+   "check": {
+    "bn": "সদৃশতার অনুপাত 1 হলে ত্রিভুজ দুইটি কী? উত্তর: সর্বসম।",
+    "en": "If the similarity ratio is 1, what are the triangles? Answer: congruent."
+   }
+  },
+  {
+   "id": "CH14-CON009",
+   "explain": {
+    "bn": [
+     "ক্ষেত্রফলের অনুপাত বাহুর অনুপাতের বর্গ।",
+     "উচ্চতার অনুপাতও বাহুর অনুপাতের সমান।"
+    ],
+    "en": [
+     "The area ratio is the square of the side ratio.",
+     "The height ratio equals the side ratio."
+    ]
+   },
+   "example": {
+    "bn": "বাহুর অনুপাত 3 : 4 হলে ক্ষেত্রফলের অনুপাত 9 : 16।",
+    "en": "Side ratio 3 : 4 gives area ratio 9 : 16."
+   },
+   "check": {
+    "bn": "সদৃশতার অনুপাত 2 : 3 হলে ক্ষেত্রফলের অনুপাত? উত্তর: 4 : 9।",
+    "en": "Similarity ratio 2 : 3 gives which area ratio? Answer: 4 : 9."
+   }
+  },
+  {
+   "id": "CH14-CON010",
+   "explain": {
+    "bn": [
+     "সহায়ক রশ্মিতে m ও n অংশ কেটে নেওয়া হয়।",
+     "সমান্তরাল রেখা টানলে অনুপাত বিভাজন সম্পন্ন হয়।"
+    ],
+    "en": [
+     "Cut parts m and n on an auxiliary ray.",
+     "Drawing the parallel line completes the division."
+    ]
+   },
+   "example": {
+    "bn": "7 সেমি রেখাংশ 3 : 2 ভাগে → 4.2 সেমি ও 2.8 সেমি।",
+    "en": "7 cm divided 3 : 2 → 4.2 cm and 2.8 cm."
+   },
+   "check": {
+    "bn": "AB = 10 সেমি, AD : DB = 2 : 3 হলে AD কত? উত্তর: 4 সেমি।",
+    "en": "AB = 10 cm, AD : DB = 2 : 3; what is AD? Answer: 4 cm."
+   }
+  },
+  {
+   "id": "CH14-CON011",
+   "explain": {
+    "bn": [
+     "ভাঁজ করলে দুই অংশ মিলে গেলে রেখাটি প্রতিসম রেখা।",
+     "এটি আয়নার প্রতিফলনের মতোই।"
+    ],
+    "en": [
+     "A fold that makes the two halves coincide reveals a line of symmetry.",
+     "It acts like a mirror reflection."
+    ]
+   },
+   "example": {
+    "bn": "বর্গের চারটি প্রতিসম রেখা (দুই কর্ণ ও দুই মধ্যমা)।",
+    "en": "A square has four lines of symmetry (two diagonals, two mid-lines)."
+   },
+   "check": {
+    "bn": "সমদ্বিবাহু ত্রিভুজের কতটি প্রতিসম রেখা? উত্তর: ১টি।",
+    "en": "How many lines of symmetry has an isosceles triangle? Answer: 1."
+   }
+  },
+  {
+   "id": "CH14-CON012",
+   "explain": {
+    "bn": [
+     "সুষম বহুভুজের সব বাহু ও কোণ সমান।",
+     "প্রতিসম রেখার সংখ্যা বাহুর সংখ্যার সমান।"
+    ],
+    "en": [
+     "A regular polygon has equal sides and equal angles.",
+     "Its number of symmetry lines equals its number of sides."
+    ]
+   },
+   "example": {
+    "bn": "সুষম ষড়ভুজের ৬টি প্রতিসম রেখা।",
+    "en": "A regular hexagon has 6 lines of symmetry."
+   },
+   "check": {
+    "bn": "সুষম পঞ্চভুজের প্রতিসম রেখা কতটি? উত্তর: ৫টি।",
+    "en": "How many lines of symmetry has a regular pentagon? Answer: 5."
+   }
+  },
+  {
+   "id": "CH14-CON013",
+   "explain": {
+    "bn": [
+     "ঘূর্ণনে আকার অপরিবর্তিত থাকে, অবস্থান বদলায়।",
+     "নতুন অবস্থান আদির মতো হলে ঘূর্ণন প্রতিসমতা আছে।"
+    ],
+    "en": [
+     "Rotation keeps shape and size, changes position.",
+     "If the new position looks like the original, rotational symmetry exists."
+    ]
+   },
+   "example": {
+    "bn": "ফ্যানের পাখা ১২০° ঘুরলে একই রকম দেখায়।",
+    "en": "A three-blade fan looks the same after a 120° turn."
+   },
+   "check": {
+    "bn": "সাধারণ চতুর্ভুজের ঘূর্ণন প্রতিসমতার মাত্রা কত? উত্তর: ১।",
+    "en": "What is the rotational order of a general quadrilateral? Answer: 1."
+   }
+  },
+  {
+   "id": "CH14-CON014",
+   "explain": {
+    "bn": [
+     "মাত্রা = 360° ÷ ঘূর্ণন কোণ।",
+     "বর্গের ক্ষেত্রে 360° ÷ 90° = 4।"
+    ],
+    "en": [
+     "Order = 360° ÷ angle of rotation.",
+     "For a square, 360° ÷ 90° = 4."
+    ]
+   },
+   "example": {
+    "bn": "সমবাহু ত্রিভুজ: 360° ÷ 120° = 3 মাত্রা।",
+    "en": "Equilateral triangle: 360° ÷ 120° = 3."
+   },
+   "check": {
+    "bn": "ঘূর্ণন কোণ 72° হলে মাত্রা কত? উত্তর: 5।",
+    "en": "If the angle is 72°, what is the order? Answer: 5."
+   }
+  },
+  {
+   "id": "CH14-CON015",
+   "explain": {
+    "bn": [
+     "কোনো চিত্রে দুই ধরনের প্রতিসমতাই থাকতে পারে।",
+     "বৃত্তের প্রতিসমতা অসীম।"
+    ],
+    "en": [
+     "A figure can have both kinds of symmetry.",
+     "A circle's symmetry is infinite."
+    ]
+   },
+   "example": {
+    "bn": "বর্গ: ৪টি রেখা, ৪ মাত্রার ঘূর্ণন।",
+    "en": "Square: 4 lines, rotational order 4."
+   },
+   "check": {
+    "bn": "কোন চিত্রের শুধু ঘূর্ণন প্রতিসমতা আছে? উত্তর: সর্পিলাকার পাখা (Z অক্ষরের মতো চিত্র)।",
+    "en": "Which figure has only rotational symmetry? Answer: a pinwheel (like the letter Z)."
+   }
+  }
+ ]
 }

@@ -12,12 +12,27 @@
   266,
   267,
   268,
-  269
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284
  ],
  "coverage": {
   "pages_total": 19,
-  "inspected": 4,
-  "status": "PARTIAL"
+  "inspected": 19,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -46,6 +61,33 @@
     268,
     269
    ]
+  },
+  {
+   "id": "CH14-T04",
+   "bn": "সদৃশ ত্রিভুজ ও সদৃশতার মানদণ্ড",
+   "en": "Similar Triangles and Criteria of Similarity",
+   "pages": [
+    271,
+    277
+   ]
+  },
+  {
+   "id": "CH14-T05",
+   "bn": "রেখাংশকে নির্দিষ্ট অনুপাতে ভাগ করা",
+   "en": "Dividing a Segment in a Given Ratio",
+   "pages": [
+    276,
+    276
+   ]
+  },
+  {
+   "id": "CH14-T06",
+   "bn": "প্রতিসমতা: রেখা প্রতিসমতা ও ঘূর্ণন প্রতিসমতা",
+   "en": "Symmetry: Line Symmetry and Rotational Symmetry",
+   "pages": [
+    278,
+    284
+   ]
   }
  ],
  "outcomes": {
@@ -55,7 +97,9 @@
    "অনুপাত সম্পর্কিত উপপাদ্যগুলো যাচাই ও প্রমাণ করতে পারবে।",
    "সদৃশতার অনুপাত সংক্রান্ত উপপাদ্যগুলো যাচাই ও প্রমাণ করতে পারবে।",
    "প্রতিসমতার ধারণা ব্যাখ্যা করতে পারবে।",
-   "হাতে-কলমে বাস্তব উপকরণের সাহায্যে রেখা ও ঘূর্ণন প্রতিসমতা যাচাই করতে পারবে।"
+   "হাতে-কলমে বাস্তব উপকরণের সাহায্যে রেখা ও ঘূর্ণন প্রতিসমতা যাচাই করতে পারবে।",
+   "সদৃশ ত্রিভুজ চিনতে পারবে এবং সদৃশতার মানদণ্ড প্রয়োগ করতে পারবে।",
+   "রেখা ও ঘূর্ণন প্রতিসমতা নির্ণয় করতে পারবে।"
   ],
   "en": [
    "Explain geometric ratio.",
@@ -63,7 +107,9 @@
    "Verify and prove theorems about ratio.",
    "Verify and prove theorems about the ratio of similarity.",
    "Explain symmetry.",
-   "Check line and rotational symmetry with real objects."
+   "Check line and rotational symmetry with real objects.",
+   "Recognise similar triangles and apply the criteria of similarity.",
+   "Determine line symmetry and rotational symmetry."
   ]
  },
  "prerequisites": {
@@ -142,6 +188,146 @@
    "body": {
     "bn": "উপপাদ্য ৩০. ত্রিভুজের যেকোনো কোণের অন্তঃসমদ্বিখণ্ডক বিপরীত বাহুকে উক্ত কোণ সংলগ্ন বাহুদের অনুপাতে অন্তর্ভিভক্ত করে। অর্থাৎ AD রেখাংশ △ABC এর অন্তঃস্থ ∠A কোণকে সমদ্বিখণ্ডিত করে BC বাহুকে D বিন্দুতে ছেদ করলে BD : DC = BA : AC। (এই উপপাদ্যের প্রমাণ এই ডেকে সংযোজিত হয়নি।)",
     "en": "Theorem 30: the internal bisector of any angle of a triangle divides the opposite side in the ratio of the sides containing that angle — if AD bisects ∠A and meets BC at D, then BD : DC = BA : AC. (The proof is not included in this deck.)"
+   }
+  },
+  {
+   "id": "CH14-CON006",
+   "kind": "definition",
+   "page": 271,
+   "topic": "CH14-T04",
+   "title": {
+    "bn": "সদৃশকোণী ত্রিভুজ",
+    "en": "Equiangular triangles"
+   },
+   "body": {
+    "bn": "সমান সংখ্যক বাহুবিশিষ্ট দুইটি বহুভুজের একটির কোণগুলো যদি ধারাবাহিকভাবে অপরটির কোণগুলোর সমান হয়, তবে বহুভুজ দুইটিকে সদৃশকোণী (equiangular) বলা হয়। যেমন △ABC ও △DEF এ ∠A = ∠D, ∠B = ∠E এবং ∠C = ∠F হলে ত্রিভুজ দুইটি সদৃশকোণী।",
+    "en": "Two polygons with the same number of sides are called equiangular when the angles of one, taken in order, equal the angles of the other. For example △ABC and △DEF with ∠A = ∠D, ∠B = ∠E and ∠C = ∠F are equiangular."
+   }
+  },
+  {
+   "id": "CH14-CON007",
+   "kind": "definition",
+   "page": 272,
+   "topic": "CH14-T04",
+   "title": {
+    "bn": "সদৃশ বহুভুজ ও সদৃশ ত্রিভুজ",
+    "en": "Similar polygons and similar triangles"
+   },
+   "body": {
+    "bn": "সমান সংখ্যক বাহুবিশিষ্ট দুইটি বহুভুজের একটির শীর্ষবিন্দুগুলোকে যদি ধারাবাহিকভাবে অপরটির শীর্ষবিন্দুগুলোর সঙ্গে এমনভাবে মিল করা যায় যে, বহুভুজ দুইটির (১) অনুরূপ কোণগুলো সমান হয় এবং (২) অনুরূপ বাহুগুলোর অনুপাতগুলো সমান হয়, তবে বহুভুজ দুইটিকে সদৃশ (similar) বহুভুজ বলা হয়। দুইটি সদৃশ ত্রিভুজ সর্বদা সদৃশকোণী এবং দুইটি সদৃশকোণী ত্রিভুজ সর্বদা সদৃশ।",
+    "en": "Two polygons with the same number of sides are similar when their vertices can be matched in order so that (1) corresponding angles are equal and (2) the ratios of corresponding sides are equal. Two similar triangles are always equiangular and two equiangular triangles are always similar."
+   }
+  },
+  {
+   "id": "CH14-CON008",
+   "kind": "note",
+   "page": 272,
+   "topic": "CH14-T04",
+   "title": {
+    "bn": "সদৃশতা ও সর্বসমতার সম্পর্ক",
+    "en": "Similarity and congruence"
+   },
+   "body": {
+    "bn": "আয়ত ও বর্গ সদৃশকোণী হলেও সদৃশ নয়, কারণ অনুরূপ বাহুর অনুপাত সমান নয়; কিন্তু ত্রিভুজের ক্ষেত্রে সদৃশকোণী হলে সদৃশ হওয়া নিশ্চিত। দুইটি ত্রিভুজ সদৃশকোণী হলে এবং এদের কোনো এক জোড়া অনুরূপ বাহু সমান হলে ত্রিভুজদ্বয় সর্বসম হয়; অর্থাৎ দুইটি সদৃশকোণী ত্রিভুজের অনুরূপ বাহুগুলোর অনুপাত ধ্রুবক, যাকে সদৃশতার অনুপাত বলে।",
+    "en": "A rectangle and a square are equiangular but not similar, because corresponding side ratios differ; for triangles, equiangular always means similar. If two triangles are equiangular and one pair of corresponding sides is equal, the triangles are congruent; the constant ratio of corresponding sides of two similar triangles is the similarity ratio."
+   }
+  },
+  {
+   "id": "CH14-CON009",
+   "kind": "theorem",
+   "page": 275,
+   "topic": "CH14-T04",
+   "title": {
+    "bn": "সদৃশ ত্রিভুজের ক্ষেত্রফলের অনুপাত",
+    "en": "Areas of similar triangles"
+   },
+   "body": {
+    "bn": "দুইটি সদৃশ ত্রিভুজক্ষেত্রের ক্ষেত্রফলদ্বয়ের অনুপাত তাদের যেকোনো দুই অনুরূপ বাহুর উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফলদ্বয়ের অনুপাতের সমান। অর্থাৎ △ABC ও △DEF সদৃশ এবং অনুরূপ বাহু BC ও EF হলে △ABC : △DEF = BC² : EF²।",
+    "en": "The ratio of the areas of two similar triangles equals the ratio of the squares on any two corresponding sides. That is, if △ABC and △DEF are similar with corresponding sides BC and EF, then △ABC : △DEF = BC² : EF²."
+   }
+  },
+  {
+   "id": "CH14-CON010",
+   "kind": "construction",
+   "page": 276,
+   "topic": "CH14-T05",
+   "title": {
+    "bn": "রেখাংশকে নির্দিষ্ট অনুপাতে বিভক্ত করা",
+    "en": "Dividing a segment in a given ratio"
+   },
+   "body": {
+    "bn": "সমতলে দুইটি ভিন্ন বিন্দু A ও B এবং m ও n যে কোনো স্বাভাবিক সংখ্যা হলে স্বীকার করে নিই যে, রেখায় এমন অনন্য বিন্দু X আছে, X বিন্দুটি A ও B বিন্দুর অন্তর্বর্তী এবং AX : XB = m : n। অঙ্কনের পদ্ধতি: A বিন্দুতে যেকোনো কোণ ∠BAX অঙ্কন করে AX রশ্মি থেকে AE = m এবং EC = n অংশ কেটে নিই; B, C যোগ করে E বিন্দু দিয়ে CB-এর সমান্তরাল ED অঙ্কন করি যা AB-কে D বিন্দুতে ছেদ করে; তাহলে AB রেখাংশ D বিন্দুতে m : n অনুপাতে অন্তর্ভুক্ত হয়।",
+    "en": "For two distinct points A, B and natural numbers m, n there is a unique point X between A and B with AX : XB = m : n. Construction: draw any angle ∠BAX at A, cut AE = m and EC = n on ray AX, join B, C, and draw ED ∥ CB through E meeting AB at D; then D divides AB in the ratio m : n."
+   }
+  },
+  {
+   "id": "CH14-CON011",
+   "kind": "definition",
+   "page": 278,
+   "topic": "CH14-T06",
+   "title": {
+    "bn": "প্রতিসমতা ও প্রতিসম রেখা",
+    "en": "Symmetry and line of symmetry"
+   },
+   "body": {
+    "bn": "প্রতিসমতা একটি প্রয়োজনীয় জ্যামিতিক ধারণা যা প্রকৃতিতে বিদ্যমান এবং যা আমাদের কর্মকাণ্ডে প্রতিনিয়ত ব্যবহারের থাকে। যদি কোনো সরলরেখার বারবার কোনো চিত্র ভাঁজ করলে তার অংশ দুইটি সম্পূর্ণভাবে মিলে যায় সেক্ষেত্রে সরলরেখাটিকে প্রতিসম রেখা বলা হয়। প্রতিসমতার ধারণার সঙ্গে আয়নার প্রতিফলনের সম্পর্ক রয়েছে; রেখা প্রতিসমতাকে প্রতিফলন প্রতিসমতাও বলা হয়।",
+    "en": "Symmetry is a geometric idea found in nature and used constantly in design. If folding a figure along a straight line makes the two parts coincide exactly, that line is a line of symmetry. Symmetry is related to mirror reflection, so line symmetry is also called reflection symmetry."
+   }
+  },
+  {
+   "id": "CH14-CON012",
+   "kind": "note",
+   "page": 279,
+   "topic": "CH14-T06",
+   "title": {
+    "bn": "সুষম বহুভুজের প্রতিসম রেখা",
+    "en": "Lines of symmetry of a regular polygon"
+   },
+   "body": {
+    "bn": "বহুভুজ কতগুলো রেখাংশ দ্বারা আবদ্ধ চিত্র। বহুভুজের রেখাংশগুলোর দৈর্ঘ্য সমান ও কোণগুলো সমান হলে একে সুষম বহুভুজ বলা হয়। ত্রিভুজ হলে সবচেয়ে কম সংখ্যক রেখাংশ দিয়ে গঠিত বহুভুজ; সমবাহু ত্রিভুজ হলে তিন বাহু বিশিষ্ট সুষম বহুভুজ। সমবাহু ত্রিভুজের তিনটি, বর্গের চারটি, সুষম পঞ্চভুজের পাঁচটি এবং সুষম ষড়ভুজের ছয়টি প্রতিসম রেখা রয়েছে।",
+    "en": "A polygon is a figure bounded by segments. If all its sides and all its angles are equal it is a regular polygon. A triangle is the polygon with the fewest sides; an equilateral triangle is the regular three-sided polygon. An equilateral triangle has three lines of symmetry, a square four, a regular pentagon five and a regular hexagon six."
+   }
+  },
+  {
+   "id": "CH14-CON013",
+   "kind": "definition",
+   "page": 280,
+   "topic": "CH14-T06",
+   "title": {
+    "bn": "ঘূর্ণন প্রতিসমতা",
+    "en": "Rotational symmetry"
+   },
+   "body": {
+    "bn": "কোনো নির্দিষ্ট বিন্দুর সাপেক্ষে ঘূর্ণনের ফলে বস্তুর আকৃতি ও আকারের পরিবর্তন হয় না। তবে বস্তুর বিভিন্ন অংশের অবস্থানের পরিবর্তন হয়। ঘূর্ণনের ফলে বস্তুর নতুন অবস্থানে বস্তুর আকৃতি ও আকার আদি অবস্থানের ন্যায় একই হলে আমরা বলি বস্তুটির ঘূর্ণন প্রতিসমতা রয়েছে। যে বিন্দুর সাপেক্ষে বস্তু ঘোরালে ঘূর্ণন কেন্দ্র এবং যে পরিমাণ কোণে ঘোরালে ঘূর্ণন কোণ বলা হয়; একবার পূর্ণ ঘূর্ণনের কোণের পরিমাপ 360°, অর্ধ ঘূর্ণনের 180°।",
+    "en": "Rotation about a fixed point changes the position of the parts of an object but not its shape or size. If after rotation the object looks exactly as before, it has rotational symmetry. The fixed point is the centre of rotation and the angle turned is the angle of rotation; one full turn is 360° and a half turn 180°."
+   }
+  },
+  {
+   "id": "CH14-CON014",
+   "kind": "note",
+   "page": 281,
+   "topic": "CH14-T06",
+   "title": {
+    "bn": "ঘূর্ণন প্রতিসমতার মাত্রা ও কোণ",
+    "en": "Order and angle of rotational symmetry"
+   },
+   "body": {
+    "bn": "কোনো চিত্র একবার পূর্ণ ঘূর্ণনের ফলে আবার আদি অবস্থানে ফিরে আসে; তাই যেকোনো জ্যামিতিক চিত্রের 1 মাত্রার ঘূর্ণন প্রতিসমতা রয়েছে। ঘূর্ণন প্রতিসমতা নির্ণয়ের ক্ষেত্রে ঘূর্ণন কেন্দ্র, ঘূর্ণন কোণ, ঘূর্ণনের দিক এবং ঘূর্ণন প্রতিসমতার মাত্রা লক্ষ রাখতে হয়। বর্গের কেন্দ্র সাপেক্ষে এক-চতুর্থাংশ ঘূর্ণনে কোনো কোণিক বিন্দুর অবস্থান পরিবর্তিত হলেও আকৃতি একই থাকে, তাই বর্গের 4 মাত্রার ঘূর্ণন প্রতিসমতা রয়েছে; সাধারণভাবে মাত্রা = 360° ÷ ঘূর্ণন কোণ।",
+    "en": "Any figure returns to its original position after one full turn, so every figure has rotational symmetry of order 1. To describe rotational symmetry note the centre, the angle, the direction and the order. Rotating a square about its centre by a quarter turn moves a corner but keeps the shape, so a square has rotational symmetry of order 4; in general order = 360° ÷ angle of rotation."
+   }
+  },
+  {
+   "id": "CH14-CON015",
+   "kind": "note",
+   "page": 281,
+   "topic": "CH14-T06",
+   "title": {
+    "bn": "রেখা প্রতিসমতা ও ঘূর্ণন প্রতিসমতার পার্থক্য",
+    "en": "Line symmetry and rotational symmetry compared"
+   },
+   "body": {
+    "bn": "কিছু জ্যামিতিক চিত্রের শুধু রেখা প্রতিসমতা রয়েছে, কিছুর শুধু ঘূর্ণন প্রতিসমতা রয়েছে; আবার কোনো কোনো চিত্রে রেখা প্রতিসমতা ও ঘূর্ণন প্রতিসমতা উভয়ই বিদ্যমান। বর্গের চারটি প্রতিসম রেখা রয়েছে, তেমনি 4 মাত্রার ঘূর্ণন প্রতিসমতা রয়েছে। বৃত্ত একটি আদর্শ প্রতিসম চিত্র; বৃত্তকে এর কেন্দ্রের সাপেক্ষে যেকোনো কোণে ও যেকোনো দিকে ঘোরালে অবস্থানের পরিবর্তন লক্ষ করা যায় না, তাই বৃত্তের অসীম মাত্রার ঘূর্ণন প্রতিসমতা এবং কেন্দ্রগামী যেকোনো রেখা এর প্রতিসম রেখা।",
+    "en": "Some figures have only line symmetry, some only rotational symmetry, and some both. A square has four lines of symmetry and also rotational symmetry of order 4. A circle is perfectly symmetric: rotating it about its centre through any angle in any direction leaves it unchanged, so it has rotational symmetry of infinite order and every line through the centre is a line of symmetry."
    }
   }
  ],
@@ -505,6 +691,168 @@
      }
     ]
    }
+  },
+  {
+   "id": "CH14-TH003",
+   "page": 270,
+   "number": {
+    "bn": "উপপাদ্য ৩১",
+    "en": "Theorem 31"
+   },
+   "statement": {
+    "bn": "ত্রিভুজের যেকোনো বাহু অপর দুই বাহুর অনুপাতে অন্তর্ভুক্ত হলে, বিভাগ বিন্দু থেকে বিপরীত শীর্ষ বিন্দু পর্যন্ত অঙ্কিত রেখাংশ উক্ত শীর্ষকোণের সমদ্বিখণ্ডক হবে।",
+    "en": "If any side of a triangle is divided in the ratio of the other two sides, the segment from the point of division to the opposite vertex bisects that vertex angle."
+   },
+   "given": {
+    "bn": "ABC ত্রিভুজের A বিন্দু থেকে অঙ্কিত AD সরলরেখাংশ BC বাহুকে D বিন্দুতে এরূপে অন্তর্ভুক্ত করেছে যে, BD : DC = BA : AC; প্রমাণ করতে হবে যে, AD রেখাংশ ∠BAC এর সমদ্বিখণ্ডক।",
+    "en": "In △ABC, AD meets BC at D with BD : DC = BA : AC. To prove that AD bisects ∠BAC."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: DA-এর সমান্তরাল করে C বিন্দু দিয়ে CE রেখাংশ অঙ্কন করি, BA-এর বর্ধিতাংশ E বিন্দুতে ছেদ করে।",
+     "ধাপ ১: △BCE এ DA ∥ CE, ∴ BA : AE = BD : DC [উপপাদ্য ২৮]।",
+     "ধাপ ২: কিন্তু BD : DC = BA : AC [কল্পনা]; ∴ BA : AE = BA : AC, ∴ AE = AC।",
+     "ধাপ ৩: ∴ ∠ACE = ∠AEC [সমদ্বিবাহু ত্রিভুজের ভূমি সংলগ্ন কোণ সমান]।",
+     "ধাপ ৪: ∠AEC = ∠BAD (অনুরূপ কোণ) এবং ∠ACE = ∠CAD (একান্তর কোণ); ∴ ∠BAD = ∠CAD, অর্থাৎ AD, ∠BAC-এর সমদ্বিখণ্ডক। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: draw CE ∥ DA meeting BA produced at E.",
+     "Step 1: In △BCE, DA ∥ CE, ∴ BA : AE = BD : DC [Theorem 28].",
+     "Step 2: But BD : DC = BA : AC [given]; ∴ BA : AE = BA : AC, so AE = AC.",
+     "Step 3: ∴ ∠ACE = ∠AEC [base angles of an isosceles triangle].",
+     "Step 4: ∠AEC = ∠BAD (corresponding) and ∠ACE = ∠CAD (alternate); ∴ ∠BAD = ∠CAD, so AD bisects ∠BAC. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH14-TH004",
+   "page": 272,
+   "number": {
+    "bn": "উপপাদ্য ৩২",
+    "en": "Theorem 32"
+   },
+   "statement": {
+    "bn": "দুইটি ত্রিভুজ সদৃশকোণী হলে এদের অনুরূপ বাহুগুলো সমানুপাতিক।",
+    "en": "If two triangles are equiangular, their corresponding sides are proportional."
+   },
+   "given": {
+    "bn": "ABC ও DEF ত্রিভুজদ্বয়ের ∠A = ∠D, ∠B = ∠E এবং ∠C = ∠F; প্রমাণ করতে হবে যে, AB/DE = AC/DF = BC/EF।",
+    "en": "△ABC and △DEF have ∠A = ∠D, ∠B = ∠E and ∠C = ∠F. To prove AB/DE = AC/DF = BC/EF."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: AB ও AC বাহিতে যথাক্রমে P ও Q বিন্দু নিই যেন AP = DE এবং AQ = DF; P, Q যোগ করি।",
+     "ধাপ ১: △APQ ও △DEF এ AP = DE, AQ = DF এবং ∠A = ∠D; ∴ △APQ ≅ △DEF [বাহু-কোণ-বাহু]।",
+     "ধাপ ২: ∴ ∠APQ = ∠DEF = ∠ABC; অর্থাৎ PQ ∥ BC [অনুসিদ্ধান্ত ১]।",
+     "ধাপ ৩: ∴ AB/AP = AC/AQ = BC/PQ [উপপাদ্য ২৮]।",
+     "ধাপ ৪: AP = DE, AQ = DF, PQ = EF বসিয়ে AB/DE = AC/DF = BC/EF। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: take P on AB and Q on AC with AP = DE and AQ = DF; join P, Q.",
+     "Step 1: △APQ and △DEF have AP = DE, AQ = DF and ∠A = ∠D; ∴ △APQ ≅ △DEF [SAS].",
+     "Step 2: ∴ ∠APQ = ∠DEF = ∠ABC, so PQ ∥ BC [corollary 1].",
+     "Step 3: ∴ AB/AP = AC/AQ = BC/PQ [Theorem 28].",
+     "Step 4: Putting AP = DE, AQ = DF, PQ = EF gives AB/DE = AC/DF = BC/EF. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH14-TH005",
+   "page": 273,
+   "number": {
+    "bn": "উপপাদ্য ৩৩",
+    "en": "Theorem 33"
+   },
+   "statement": {
+    "bn": "দুইটি ত্রিভুজের বাহুগুলো সমানুপাতিক হলে অনুরূপ বাহুর বিপরীত কোণগুলো পরস্পর সমান।",
+    "en": "If the sides of two triangles are proportional, the angles opposite corresponding sides are equal."
+   },
+   "given": {
+    "bn": "△ABC ও △DEF এর AB/DE = AC/DF = BC/EF; প্রমাণ করতে হবে যে, ∠A = ∠D, ∠B = ∠E, ∠C = ∠F।",
+    "en": "In △ABC and △DEF, AB/DE = AC/DF = BC/EF. To prove ∠A = ∠D, ∠B = ∠E, ∠C = ∠F."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: AB-তে P ও AC-তে Q নিই যেন AP = DE, AQ = DF; P, Q যোগ করি।",
+     "ধাপ ১: AB/DE = AC/DF থেকে AB/AP = AC/AQ, ∴ PQ ∥ BC [উপপাদ্য ২৯]।",
+     "ধাপ ২: ∴ ∠ABC = ∠APQ এবং ∠ACB = ∠AQP [অনুরূপ কোণ]।",
+     "ধাপ ৩: ∴ △ABC ও △APQ সদৃশকোণী; ∴ AB/AP = BC/PQ [উপপাদ্য ৩২]।",
+     "ধাপ ৪: কিন্তু AB/AP = BC/EF [কল্পনা]; ∴ BC/PQ = BC/EF, ∴ PQ = EF।",
+     "ধাপ ৫: ∴ △APQ ≅ △DEF [বাহু-বাহু-বাহু], ∴ ∠A = ∠D, ∠APQ = ∠E, ∠AQP = ∠F; সুতরাং ∠A = ∠D, ∠B = ∠E, ∠C = ∠F। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: take P on AB and Q on AC with AP = DE and AQ = DF; join P, Q.",
+     "Step 1: AB/DE = AC/DF gives AB/AP = AC/AQ, so PQ ∥ BC [Theorem 29].",
+     "Step 2: ∴ ∠ABC = ∠APQ and ∠ACB = ∠AQP [corresponding angles].",
+     "Step 3: ∴ △ABC and △APQ are equiangular, so AB/AP = BC/PQ [Theorem 32].",
+     "Step 4: But AB/AP = BC/EF [given]; ∴ BC/PQ = BC/EF, so PQ = EF.",
+     "Step 5: ∴ △APQ ≅ △DEF [SSS], so ∠A = ∠D, ∠APQ = ∠E, ∠AQP = ∠F; hence ∠A = ∠D, ∠B = ∠E, ∠C = ∠F. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH14-TH006",
+   "page": 274,
+   "number": {
+    "bn": "উপপাদ্য ৩৪",
+    "en": "Theorem 34"
+   },
+   "statement": {
+    "bn": "দুইটি ত্রিভুজের একটির এক কোণ অপরটির এক কোণের সমান হলে এবং সমান কোণ সংলগ্ন বাহুগুলো সমানুপাতিক হলে ত্রিভুজদ্বয় সদৃশ।",
+    "en": "If one angle of a triangle equals one angle of another and the sides containing those equal angles are proportional, the triangles are similar."
+   },
+   "given": {
+    "bn": "△ABC ও △DEF এ ∠A = ∠D এবং AB/DE = AC/DF; প্রমাণ করতে হবে যে, △ABC ও △DEF সদৃশ।",
+    "en": "In △ABC and △DEF, ∠A = ∠D and AB/DE = AC/DF. To prove △ABC ∼ △DEF."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: AB-তে P ও AC-তে Q নিই যেন AP = DE, AQ = DF; P, Q যোগ করি।",
+     "ধাপ ১: △APQ ও △DEF এ AP = DE, AQ = DF এবং ∠A = ∠D; ∴ △APQ ≅ △DEF [বাহু-কোণ-বাহু]।",
+     "ধাপ ২: ∴ ∠APQ = ∠E, ∠AQP = ∠F এবং PQ = EF।",
+     "ধাপ ৩: △ABC ও △APQ সদৃশকোণী, ∴ AB/AP = AC/AQ = BC/PQ [উপপাদ্য ৩২]।",
+     "ধাপ ৪: ∴ AB/DE = AC/DF = BC/EF, ∴ △ABC ও △DEF সদৃশ [উপপাদ্য ৩৩]। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: take P on AB and Q on AC with AP = DE and AQ = DF; join P, Q.",
+     "Step 1: △APQ and △DEF have AP = DE, AQ = DF and ∠A = ∠D; ∴ △APQ ≅ △DEF [SAS].",
+     "Step 2: ∴ ∠APQ = ∠E, ∠AQP = ∠F and PQ = EF.",
+     "Step 3: △ABC and △APQ are equiangular, so AB/AP = AC/AQ = BC/PQ [Theorem 32].",
+     "Step 4: ∴ AB/DE = AC/DF = BC/EF, so △ABC ∼ △DEF [Theorem 33]. (Proved)"
+    ]
+   }
+  },
+  {
+   "id": "CH14-TH007",
+   "page": 275,
+   "number": {
+    "bn": "উপপাদ্য ৩৫",
+    "en": "Theorem 35"
+   },
+   "statement": {
+    "bn": "দুইটি সদৃশ ত্রিভুজক্ষেত্রের ক্ষেত্রফলদ্বয়ের অনুপাত তাদের যেকোনো দুই অনুরূপ বাহুর উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফলদ্বয়ের অনুপাতের সমান।",
+    "en": "The ratio of the areas of two similar triangles equals the ratio of the squares on any two corresponding sides."
+   },
+   "given": {
+    "bn": "△ABC ও △DEF সদৃশ এবং অনুরূপ বাহু BC ও EF; প্রমাণ করতে হবে যে, △ABC : △DEF = BC² : EF²।",
+    "en": "△ABC ∼ △DEF with corresponding sides BC and EF. To prove △ABC : △DEF = BC² : EF²."
+   },
+   "proof": {
+    "bn": [
+     "অঙ্কন: BC ও EF-এর উপর যথাক্রমে উচ্চতা AG = h এবং DH = p অঙ্কন করি।",
+     "ধাপ ১: △ABC = ½ × BC × h এবং △DEF = ½ × EF × p; ∴ △ABC/△DEF = (h/p) × (BC/EF)।",
+     "ধাপ ২: △ABG ও △DEH এ ∠B = ∠E, ∠AGB = ∠DHE; ∴ ∠BAG = ∠EDH, ∴ ত্রিভুজদ্বয় সদৃশ।",
+     "ধাপ ৩: ∴ h/p = AB/DE = BC/EF [কারণ △ABC ∼ △DEF]।",
+     "ধাপ ৪: ∴ △ABC/△DEF = (BC/EF) × (BC/EF) = BC²/EF²। (প্রমাণিত)"
+    ],
+    "en": [
+     "Construction: draw heights AG = h on BC and DH = p on EF.",
+     "Step 1: △ABC = ½ × BC × h and △DEF = ½ × EF × p; ∴ △ABC/△DEF = (h/p) × (BC/EF).",
+     "Step 2: In △ABG and △DEH, ∠B = ∠E and ∠AGB = ∠DHE; ∴ ∠BAG = ∠EDH, so the triangles are similar.",
+     "Step 3: ∴ h/p = AB/DE = BC/EF [since △ABC ∼ △DEF].",
+     "Step 4: ∴ △ABC/△DEF = (BC/EF) × (BC/EF) = BC²/EF². (Proved)"
+    ]
+   }
   }
  ],
  "formulas": [
@@ -658,6 +1006,128 @@
     "bn": "EC = ৬ সেমি",
     "en": "EC = 6 cm"
    }
+  },
+  {
+   "id": "CH14-EX004",
+   "page": 276,
+   "source": {
+    "bn": "উদাহরণ ১",
+    "en": "Example 1"
+   },
+   "problem": {
+    "bn": "7 সেমি. দৈর্ঘ্যের একটি রেখাংশকে 3 : 2 অনুপাতে অন্তর্ভুক্ত করো।",
+    "en": "Divide a 7 cm segment in the ratio 3 : 2."
+   },
+   "steps": {
+    "bn": [
+     "যেকোনো একটি রশ্মি AG আঁকি এবং AG থেকে 7 সেমি. মানের রেখাংশ AB নিই।",
+     "A বিন্দুতে যেকোনো কোণ ∠BAX অঙ্কন করি; AX রশ্মি থেকে AE = 3 সেমি. এবং EX থেকে EC = 2 সেমি. কেটে নিই।",
+     "B, C যোগ করি; E বিন্দুতে ∠ACB এর সমান ∠AED অঙ্কন করি যার ED রেখা AB কে D বিন্দুতে ছেদ করে।",
+     "তাহলে AB রেখাংশ D বিন্দুতে 3 : 2 অনুপাতে অন্তর্ভুক্ত হলো: AD = 4.2 সেমি., DB = 2.8 সেমি.; AD : DB = 3 : 2।"
+    ],
+    "en": [
+     "Draw any ray AG and take AB = 7 cm on it.",
+     "Draw any angle ∠BAX at A; cut AE = 3 cm and EC = 2 cm on AX.",
+     "Join B, C; at E draw ∠AED equal to ∠ACB so that ED meets AB at D.",
+     "Then D divides AB in 3 : 2: AD = 4.2 cm and DB = 2.8 cm, so AD : DB = 3 : 2."
+    ]
+   },
+   "answer": {
+    "bn": "AD = 4.2 সেমি., DB = 2.8 সেমি.",
+    "en": "AD = 4.2 cm, DB = 2.8 cm"
+   }
+  },
+  {
+   "id": "CH14-EX005",
+   "page": 284,
+   "source": {
+    "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫(গ)",
+    "en": "Model question, creative 5(ga)"
+   },
+   "problem": {
+    "bn": "△ABC এর ∠A এর সমদ্বিখণ্ডক AD, BC-কে D বিন্দুতে ছেদ করে। BC এর সমান্তরাল কোনো রেখাংশ AB ও AC-কে যথাক্রমে P ও Q বিন্দুতে ছেদ করলে প্রমাণ করো যে, BD : DC = BP : CQ।",
+    "en": "AD bisects ∠A of △ABC and meets BC at D. A line parallel to BC meets AB and AC at P and Q. Prove that BD : DC = BP : CQ."
+   },
+   "steps": {
+    "bn": [
+     "AD, ∠A এর সমদ্বিখণ্ডক, ∴ BD : DC = AB : AC [উপপাদ্য ৩০]।",
+     "PQ ∥ BC, ∴ △APQ ∼ △ABC [উপপাদ্য ৩২]।",
+     "∴ AP/AB = AQ/AC, ∴ AP/AQ = AB/AC।",
+     "আবার PQ ∥ BC, ∴ △APQ ∼ △ABC থেকে BP/CQ = AB/AC (অনুরূপ অনুপাত)।",
+     "∴ BD : DC = BP : CQ।"
+    ],
+    "en": [
+     "AD bisects ∠A, so BD : DC = AB : AC [Theorem 30].",
+     "PQ ∥ BC, so △APQ ∼ △ABC [Theorem 32].",
+     "∴ AP/AB = AQ/AC, hence AP/AQ = AB/AC.",
+     "Also from PQ ∥ BC the ratio BP/CQ equals AB/AC.",
+     "∴ BD : DC = BP : CQ."
+    ]
+   },
+   "answer": {
+    "bn": "BD : DC = BP : CQ (প্রমাণিত)",
+    "en": "BD : DC = BP : CQ (proved)"
+   }
+  },
+  {
+   "id": "CH14-EX006",
+   "page": 284,
+   "source": {
+    "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫(খ)",
+    "en": "Model question, creative 5(kha)"
+   },
+   "problem": {
+    "bn": "△ABC এর ∠A এর সমদ্বিখণ্ডক AD, BC-কে D বিন্দুতে ছেদ করে; DA-এর সমান্তরাল CE রেখাংশ বর্ধিত BA-কে E বিন্দুতে ছেদ করলে প্রমাণ করো যে, BD : DC = BA : AC।",
+    "en": "AD bisects ∠A of △ABC and meets BC at D; CE ∥ DA meets BA produced at E. Prove BD : DC = BA : AC."
+   },
+   "steps": {
+    "bn": [
+     "CE ∥ DA, ∴ △BCE এ BA : AE = BD : DC [উপপাদ্য ২৮]।",
+     "CE ∥ DA এবং AC ছেদক, ∴ ∠ACE = ∠CAD (একান্তর)।",
+     "CE ∥ DA এবং AE ছেদক, ∴ ∠AEC = ∠BAD (অনুরূপ)।",
+     "∠BAD = ∠CAD (কল্পনা), ∴ ∠ACE = ∠AEC, ∴ AE = AC।",
+     "∴ BA : AC = BA : AE = BD : DC।"
+    ],
+    "en": [
+     "CE ∥ DA, so in △BCE, BA : AE = BD : DC [Theorem 28].",
+     "With transversal AC, ∠ACE = ∠CAD (alternate).",
+     "With transversal AE, ∠AEC = ∠BAD (corresponding).",
+     "∠BAD = ∠CAD (given), so ∠ACE = ∠AEC and AE = AC.",
+     "∴ BA : AC = BA : AE = BD : DC."
+    ]
+   },
+   "answer": {
+    "bn": "BD : DC = BA : AC (প্রমাণিত)",
+    "en": "BD : DC = BA : AC (proved)"
+   }
+  },
+  {
+   "id": "CH14-EX007",
+   "page": 284,
+   "source": {
+    "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(গ)",
+    "en": "Model question, short answer 6(ga)"
+   },
+   "problem": {
+    "bn": "ABC ও DEF সদৃশকোণী ত্রিভুজ এবং একজোড়া অনুরূপ বাহু AB ও DE এর অনুপাত 3 : 4 হলে △ABC : △DEF নির্ণয় করো।",
+    "en": "ABC and DEF are equiangular triangles and the ratio of the corresponding sides AB and DE is 3 : 4; find △ABC : △DEF."
+   },
+   "steps": {
+    "bn": [
+     "সদৃশকোণী ত্রিভুজ সদৃশ, ∴ বাহুর অনুপাত 3 : 4।",
+     "ক্ষেত্রফলের অনুপাত = বাহুর অনুপাতের বর্গ = 3² : 4²।",
+     "∴ △ABC : △DEF = 9 : 16।"
+    ],
+    "en": [
+     "Equiangular triangles are similar, so the side ratio is 3 : 4.",
+     "The area ratio is the square of the side ratio = 3² : 4².",
+     "∴ △ABC : △DEF = 9 : 16."
+    ]
+   },
+   "answer": {
+    "bn": "9 : 16",
+    "en": "9 : 16"
+   }
   }
  ],
  "concept_check": [
@@ -697,13 +1167,17 @@
    "AD : DB এর জায়গায় AD : AB লিখে ফেলা — উপপাদ্য ২৮-এ অনুপাতটি সম্পূর্ণ বাহুর সাথে নয়, দুই খণ্ডের মধ্যে।",
    "উপপাদ্য ২৮ ও ২৯ গুলিয়ে ফেলা: একটি সমান্তরাল থেকে অনুপাত, অন্যটি অনুপাত থেকে সমান্তরাল।",
    "ক্ষেত্রফলের অনুপাত লেখার সময় ½ বাদ দিতে ভুলে যাওয়া — তবে উভয় পক্ষে ½ থাকায় তা কেটে যায়।",
-   "বর্ধিতাংশের ক্ষেত্রে D ও E বাহুর বাইরে থাকে, চিহ্ন ও দিক খেয়াল না করা।"
+   "বর্ধিতাংশের ক্ষেত্রে D ও E বাহুর বাইরে থাকে, চিহ্ন ও দিক খেয়াল না করা।",
+   "সদৃশ ত্রিভুজের ক্ষেত্রফলের অনুপাতে বর্গ না করা।",
+   "ঘূর্ণন প্রতিসমতার মাত্রা ও কোণ গুলিয়ে ফেলা।"
   ],
   "en": [
    "Writing AD : AB instead of AD : DB — Theorem 28 compares the two parts, not a part with the whole side.",
    "Confusing Theorems 28 and 29: one goes from parallel to ratio, the other from ratio to parallel.",
    "Forgetting that the ½ in both area expressions cancels — it must still be written before cancelling.",
-   "In the extension figure D and E lie outside the sides; the direction of the segments matters."
+   "In the extension figure D and E lie outside the sides; the direction of the segments matters.",
+   "Forgetting to square the side ratio for the area ratio.",
+   "Confusing the order and the angle of rotational symmetry."
   ]
  },
  "questions": [
@@ -951,6 +1425,551 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH14-Q0004",
+   "marks": 1,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৪.৩, প্রশ্ন ১, পৃষ্ঠা ২৮২",
+     "en": "Exercise 14.3, question 1, page 282"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON011"
+   ],
+   "text": {
+    "bn": "বিষমবাহু ত্রিভুজের মোট কতটি প্রতিসম রেখা আছে? (ক) শূন্যটি (খ) একটি (গ) তিনটি (ঘ) অসংখ্য",
+    "en": "How many lines of symmetry does a scalene triangle have? (a) none (b) one (c) three (d) infinitely many"
+   },
+   "solution": {
+    "given": {
+     "bn": "বিষমবাহু ত্রিভুজ",
+     "en": "A scalene triangle"
+    },
+    "required": {
+     "bn": "প্রতিসম রেখার সংখ্যা।",
+     "en": "The number of lines of symmetry."
+    },
+    "concept": {
+     "bn": "প্রতিসম রেখা ভাঁজ করলে দুই অংশ মিলে যেতে হবে; বিষমবাহু ত্রিভুজের কোনো বাহু বা কোণ সমান নয়।",
+     "en": "A fold must make the halves coincide; a scalene triangle has no equal sides or angles."
+    },
+    "formula": {
+     "bn": "line of symmetry ⇒ two halves coincide",
+     "en": "line of symmetry ⇒ two halves coincide"
+    },
+    "steps": {
+     "bn": [
+      "বিষমবাহু ত্রিভুজের তিন বাহুই ভিন্ন, তাই কোনো শীর্ষ থেকে অঙ্কিত রেখা ত্রিভুজকে দুই সমান অংশে ভাগ করে না।",
+      "∴ প্রতিসম রেখার সংখ্যা শূন্য।"
+     ],
+     "en": [
+      "A scalene triangle has three different sides, so no line through a vertex splits it into matching halves.",
+      "∴ the number of lines of symmetry is zero."
+     ]
+    },
+    "answer": {
+     "bn": "শূন্যটি (ক)",
+     "en": "none (a)"
+    },
+    "check": {
+     "bn": "সমদ্বিবাহু হলে 1টি, সমবাহু হলে 3টি — তুলনা করে যাচাই সম্পন্ন।",
+     "en": "An isosceles triangle has 1 and an equilateral 3 — comparison confirms the answer."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোণ দিয়ে যাচাই",
+      "en": "Alternative: check the angles"
+     },
+     "steps": {
+      "bn": [
+       "প্রতিসম রেখা কোণকে সমদ্বিখণ্ডিত করে; বিষমবাহু ত্রিভুজে কোনো দুই কোণ সমান নয়।",
+       "∴ কোনো প্রতিসম রেখা নেই।"
+      ],
+      "en": [
+       "A line of symmetry bisects an angle; no two angles of a scalene triangle are equal.",
+       "∴ there is no line of symmetry."
+      ]
+     },
+     "answer": {
+      "bn": "০",
+      "en": "0"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0005",
+   "marks": 1,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৪.৩, প্রশ্ন ২, পৃষ্ঠা ২৮২",
+     "en": "Exercise 14.3, question 2, page 282"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON012"
+   ],
+   "text": {
+    "bn": "পাশের চিত্রের বহুভুজের (সুষম ষড়ভুজ) মোট কতটি প্রতিসম রেখা আছে? (ক) 3টি (খ) 6টি (গ) 7টি (ঘ) অসংখ্য",
+    "en": "How many lines of symmetry has the regular hexagon shown? (a) 3 (b) 6 (c) 7 (d) infinitely many"
+   },
+   "solution": {
+    "given": {
+     "bn": "সুষম ষড়ভুজ, বাহুর দৈর্ঘ্য 6 সেমি.",
+     "en": "A regular hexagon with side 6 cm"
+    },
+    "required": {
+     "bn": "প্রতিসম রেখার সংখ্যা।",
+     "en": "The number of lines of symmetry."
+    },
+    "concept": {
+     "bn": "সুষম n-ভুজের প্রতিসম রেখা n টি।",
+     "en": "A regular n-gon has n lines of symmetry."
+    },
+    "formula": {
+     "bn": "lines = n",
+     "en": "lines = n"
+    },
+    "steps": {
+     "bn": [
+      "বহুভুজটি সুষম এবং বাহুসংখ্যা n = 6।",
+      "∴ প্রতিসম রেখার সংখ্যা = 6।"
+     ],
+     "en": [
+      "The polygon is regular with n = 6 sides.",
+      "∴ the number of lines of symmetry is 6."
+     ]
+    },
+    "answer": {
+     "bn": "6টি (খ)",
+     "en": "6 (b)"
+    },
+    "check": {
+     "bn": "3টি শীর্ষ-কেন্দ্রিক ও 3টি বাহুর মধ্যবিন্দু-কেন্দ্রিক — মোট 6 — যাচাই সম্পন্ন।",
+     "en": "3 through opposite vertices and 3 through midpoints of opposite sides — 6 in all — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ঘূর্ণন প্রতিসমতা দিয়ে",
+      "en": "Alternative: from rotational symmetry"
+     },
+     "steps": {
+      "bn": [
+       "সুষম ষড়ভুজের ঘূর্ণন কোণ 60°, মাত্রা 6; প্রতিসম রেখাও 6টি।"
+      ],
+      "en": [
+       "A regular hexagon has rotation angle 60° and order 6; it also has 6 symmetry lines."
+      ]
+     },
+     "answer": {
+      "bn": "6",
+      "en": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0006",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১৪.৩, প্রশ্ন ৩, পৃষ্ঠা ২৮২",
+     "en": "Exercise 14.3, question 3, page 282"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON014"
+   ],
+   "text": {
+    "bn": "সুষম ষড়ভুজের— (i) ঘূর্ণন মাত্রা 4 (ii) ঘূর্ণন কোণ 60° (iii) প্রতিটি কোণ সমান; নিচের কোনটি সঠিক? (ক) i (খ) ii (গ) ii ও iii (ঘ) i, ii ও iii",
+    "en": "For a regular hexagon: (i) rotational order 4 (ii) angle of rotation 60° (iii) all angles equal. Which is correct? (a) i (b) ii (c) ii and iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "সুষম ষড়ভুজ",
+     "en": "A regular hexagon"
+    },
+    "required": {
+     "bn": "সঠিক বিবৃতিগুলো।",
+     "en": "The correct statements."
+    },
+    "concept": {
+     "bn": "ষড়ভুজের বাহু 6; ঘূর্ণন কোণ = 360°/6 এবং মাত্রা 6।",
+     "en": "A hexagon has 6 sides; the rotation angle is 360°/6 and the order is 6."
+    },
+    "formula": {
+     "bn": "order = 360°/angle ; regular ⇒ all angles equal",
+     "en": "order = 360°/angle ; regular ⇒ all angles equal"
+    },
+    "steps": {
+     "bn": [
+      "(i) ভুল: ঘূর্ণন মাত্রা 4 নয়, 6।",
+      "(ii) সঠিক: ঘূর্ণন কোণ = 360°/6 = 60°।",
+      "(iii) সঠিক: সুষম বহুভুজের সব কোণ সমান।",
+      "∴ সঠিক উত্তর (গ) ii ও iii।"
+     ],
+     "en": [
+      "(i) False: the order is 6, not 4.",
+      "(ii) True: the rotation angle is 360°/6 = 60°.",
+      "(iii) True: a regular polygon has equal angles.",
+      "∴ the answer is (c) ii and iii."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ii ও iii",
+     "en": "(c) ii and iii"
+    },
+    "check": {
+     "bn": "360°/6 = 60° এবং 6 × 60° = 360° — যাচাই সম্পন্ন।",
+     "en": "360°/6 = 60° and 6 × 60° = 360° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিটি বিবৃতি আলাদা যাচাই",
+      "en": "Alternative: test each statement"
+     },
+     "steps": {
+      "bn": [
+       "মাত্রা = বাহুসংখ্যা = 6, তাই (i) বাতিল।",
+       "কোণ 60°, তাই (ii) ঠিক; সুষম বলে (iii) ঠিক।"
+      ],
+      "en": [
+       "Order equals the number of sides, 6, so (i) is out.",
+       "The angle is 60°, so (ii) holds; regularity gives (iii)."
+      ]
+     },
+     "answer": {
+      "bn": "ii ও iii",
+      "en": "ii and iii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0007",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ২৮৪",
+     "en": "Model question, MCQ 1, page 284"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH14-CON003"
+   ],
+   "text": {
+    "bn": "△ABC ও △PQR এর ক্ষেত্রফল ও উচ্চতা সমানুপাতিক। △ABC এর উচ্চতা a একক হলে, △PQR এর উচ্চতা কত একক? (ক) a (খ) 2a (গ) 3a (ঘ) 4a",
+    "en": "The areas and heights of △ABC and △PQR are proportional. If the height of △ABC is a units, what is the height of △PQR? (a) a (b) 2a (c) 3a (d) 4a"
+   },
+   "solution": {
+    "given": {
+     "bn": "ক্ষেত্রফল ∝ উচ্চতা",
+     "en": "Area ∝ height"
+    },
+    "required": {
+     "bn": "△PQR এর উচ্চতা।",
+     "en": "The height of △PQR."
+    },
+    "concept": {
+     "bn": "ক্ষেত্রফল ও উচ্চতা সমানুপাতিক হলে অনুপাত একই থাকে, তাই উচ্চতাও সমান।",
+     "en": "If area and height are proportional with the same ratio, the heights are equal."
+    },
+    "formula": {
+     "bn": "area = ½ × base × height",
+     "en": "area = ½ × base × height"
+    },
+    "steps": {
+     "bn": [
+      "ক্ষেত্রফল ∝ উচ্চতা এবং অনুপাত 1 : 1 (সমানুপাতিক)।",
+      "∴ উচ্চতাও সমান, অর্থাৎ △PQR এর উচ্চতা a একক।"
+     ],
+     "en": [
+      "Area ∝ height with ratio 1 : 1.",
+      "∴ the heights are equal: △PQR's height is a units."
+     ]
+    },
+    "answer": {
+     "bn": "a (ক)",
+     "en": "a (a)"
+    },
+    "check": {
+     "bn": "সমান উচ্চতা হলে ক্ষেত্রফলের অনুপাত = ভূমির অনুপাত — যাচাই সম্পন্ন।",
+     "en": "With equal heights the area ratio equals the base ratio — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সূত্রে বসিয়ে",
+      "en": "Alternative: substitute in the formula"
+     },
+     "steps": {
+      "bn": [
+       "ক্ষেত্রফলের অনুপাত 1 : 1 ধরলে ½b₁h₁ : ½b₂h₂ = 1 : 1; উচ্চতা সমান হলে এটা সম্ভব।"
+      ],
+      "en": [
+       "With area ratio 1 : 1, ½b₁h₁ : ½b₂h₂ = 1 : 1, which happens when the heights are equal."
+      ]
+     },
+     "answer": {
+      "bn": "a",
+      "en": "a"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0008",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৮, পৃষ্ঠা ২৮৪",
+     "en": "Model question, MCQ 8, page 284"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH14-CON009"
+   ],
+   "text": {
+    "bn": "চিত্রে AB = 5, AC = 8 এবং BC = 10; AD ⊥ BC, BD = 4 হলে △ABD এর ক্ষেত্রফল কত বর্গ একক? (ক) 6 (খ) 20 (গ) 40 (ঘ) 50",
+    "en": "In the figure AB = 5, AC = 8, BC = 10, AD ⊥ BC and BD = 4; what is the area of △ABD in square units? (a) 6 (b) 20 (c) 40 (d) 50"
+   },
+   "solution": {
+    "given": {
+     "bn": "AB = 5, BD = 4, AD ⊥ BC",
+     "en": "AB = 5, BD = 4, AD ⊥ BC"
+    },
+    "required": {
+     "bn": "△ABD এর ক্ষেত্রফল।",
+     "en": "The area of △ABD."
+    },
+    "concept": {
+     "bn": "সমকোণী △ABD এ পিথাগোরাস দিয়ে AD বের করে ক্ষেত্রফল নির্ণয় করতে হয়।",
+     "en": "Use Pythagoras in right △ABD to get AD, then the area."
+    },
+    "formula": {
+     "bn": "AD² + BD² = AB² ; area = ½ × BD × AD",
+     "en": "AD² + BD² = AB² ; area = ½ × BD × AD"
+    },
+    "steps": {
+     "bn": [
+      "AD² = AB² − BD² = 25 − 16 = 9 → AD = 3।",
+      "ক্ষেত্রফল = ½ × 4 × 3 = 6 বর্গ একক।"
+     ],
+     "en": [
+      "AD² = AB² − BD² = 25 − 16 = 9 → AD = 3.",
+      "Area = ½ × 4 × 3 = 6 square units."
+     ]
+    },
+    "answer": {
+     "bn": "6 (ক)",
+     "en": "6 (a)"
+    },
+    "check": {
+     "bn": "3-4-5 সমকোণী ত্রিভুজ — যাচাই সম্পন্ন।",
+     "en": "It is a 3-4-5 right triangle — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ক্ষেত্রফলের অনুপাত",
+      "en": "Alternative: area ratio"
+     },
+     "steps": {
+      "bn": [
+       "△ABD ও △ABC এর উচ্চতা একই AD।",
+       "△ABD : △ABC = BD : BC = 4 : 10।",
+       "△ABC = ½ × 10 × 3 = 15 হলে △ABD = 15 × 4/10 = 6।"
+      ],
+      "en": [
+       "△ABD and △ABC share height AD.",
+       "△ABD : △ABC = BD : BC = 4 : 10.",
+       "With △ABC = ½ × 10 × 3 = 15, △ABD = 15 × 4/10 = 6."
+      ]
+     },
+     "answer": {
+      "bn": "6",
+      "en": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0009",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ক), পৃষ্ঠা ২৮৪",
+     "en": "Model question, short answer 6(ka), page 284"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH14-CON004"
+   ],
+   "text": {
+    "bn": "△ABC-এর BC বাহুর সমান্তরাল DE রেখাংশ AB ও AC বাহুকে যথাক্রমে D ও E বিন্দুতে ছেদ করে এবং AB : AD = 2 : 1 হলে দেখাও যে, DE : BC = 1 : 2।",
+    "en": "DE ∥ BC of △ABC meets AB and AC at D and E; if AB : AD = 2 : 1, show that DE : BC = 1 : 2."
+   },
+   "solution": {
+    "given": {
+     "bn": "DE ∥ BC, AB : AD = 2 : 1",
+     "en": "DE ∥ BC, AB : AD = 2 : 1"
+    },
+    "required": {
+     "bn": "DE : BC = 1 : 2।",
+     "en": "DE : BC = 1 : 2."
+    },
+    "concept": {
+     "bn": "DE ∥ BC হলে △ADE ∼ △ABC, তাই অনুরূপ বাহুর অনুপাত সমান।",
+     "en": "With DE ∥ BC, △ADE ∼ △ABC and corresponding sides are proportional."
+    },
+    "formula": {
+     "bn": "△ADE ∼ △ABC ⇒ AD/AB = DE/BC",
+     "en": "△ADE ∼ △ABC ⇒ AD/AB = DE/BC"
+    },
+    "steps": {
+     "bn": [
+      "DE ∥ BC, ∴ △ADE ∼ △ABC।",
+      "∴ AD/AB = DE/BC।",
+      "AD/AB = 1/2, ∴ DE/BC = 1/2, অর্থাৎ DE : BC = 1 : 2।"
+     ],
+     "en": [
+      "DE ∥ BC, so △ADE ∼ △ABC.",
+      "∴ AD/AB = DE/BC.",
+      "AD/AB = 1/2, so DE/BC = 1/2; DE : BC = 1 : 2."
+     ]
+    },
+    "answer": {
+     "bn": "DE : BC = 1 : 2 (প্রমাণিত)",
+     "en": "DE : BC = 1 : 2 (proved)"
+    },
+    "check": {
+     "bn": "AB : AD = 2 : 1 মানে AD/AB = 1/2 — যাচাই সম্পন্ন।",
+     "en": "AB : AD = 2 : 1 means AD/AB = 1/2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উপপাদ্য ২৮ দিয়ে",
+      "en": "Alternative: via Theorem 28"
+     },
+     "steps": {
+      "bn": [
+       "AD : DB = 1 : 1 (কারণ AD = DB)।",
+       "উপপাদ্য ২৮: AD/DB = AE/EC, ∴ AE = EC।",
+       "∴ △ADE ∼ △ABC অনুপাতে 1 : 2, ∴ DE : BC = 1 : 2।"
+      ],
+      "en": [
+       "AD : DB = 1 : 1 (AD = DB).",
+       "Theorem 28: AD/DB = AE/EC, so AE = EC.",
+       "∴ △ADE ∼ △ABC with ratio 1 : 2, so DE : BC = 1 : 2."
+      ]
+     },
+     "answer": {
+      "bn": "1 : 2",
+      "en": "1 : 2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0010",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "অনুশীলনী ১৪.৩, কাজ (ঘ), পৃষ্ঠা ২৮২",
+     "en": "Exercise 14.3, activity (gha), page 282"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH14-CON014"
+   ],
+   "text": {
+    "bn": "শূন্যস্থান পূরণ করো: বর্গের ঘূর্ণন কেন্দ্র ___, ঘূর্ণন প্রতিসমতার মাত্রা ___ এবং ঘূর্ণন প্রতিসমতার কোণ ___।",
+    "en": "Fill in the blanks: for a square the centre of rotation is ___, the order of rotational symmetry is ___ and the angle of rotation is ___."
+   },
+   "solution": {
+    "given": {
+     "bn": "বর্গ",
+     "en": "A square"
+    },
+    "required": {
+     "bn": "ঘূর্ণন কেন্দ্র, মাত্রা, কোণ।",
+     "en": "Centre, order and angle."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণদ্বয়ের ছেদবিন্দু কেন্দ্র; এক-চতুর্থাংশ ঘূর্ণনে আকৃতি একই থাকে।",
+     "en": "The diagonals meet at the centre; a quarter turn leaves the shape unchanged."
+    },
+    "formula": {
+     "bn": "order = 360°/angle",
+     "en": "order = 360°/angle"
+    },
+    "steps": {
+     "bn": [
+      "ঘূর্ণন কেন্দ্র = কর্ণদ্বয়ের ছেদবিন্দু।",
+      "ঘূর্ণন প্রতিসমতার মাত্রা = 4।",
+      "ঘূর্ণন প্রতিসমতার কোণ = 360°/4 = 90°।"
+     ],
+     "en": [
+      "Centre of rotation = the intersection of the diagonals.",
+      "Order = 4.",
+      "Angle = 360°/4 = 90°."
+     ]
+    },
+    "answer": {
+     "bn": "কর্ণদ্বয়ের ছেদবিন্দু; 4; 90°",
+     "en": "the diagonals' intersection; 4; 90°"
+    },
+    "check": {
+     "bn": "4 × 90° = 360° — যাচাই সম্পন্ন।",
+     "en": "4 × 90° = 360° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: চিত্রে ঘুরিয়ে দেখা",
+      "en": "Alternative: rotate and observe"
+     },
+     "steps": {
+      "bn": [
+       "বর্গকে 90° ঘুরালে প্রতিটি শীর্ষ পরবর্তী শীর্ষের জায়গায় যায়; চারবারে আদি অবস্থান।"
+      ],
+      "en": [
+       "A 90° turn sends each vertex to the next; after four turns it is back."
+      ]
+     },
+     "answer": {
+      "bn": "4, 90°",
+      "en": "4, 90°"
+     }
+    }
+   ]
   }
  ],
  "summary": {
@@ -960,7 +1979,9 @@
    "সমান উচ্চতায় ক্ষেত্রফল ভূমির সমানুপাতিক; সমান ভূমিতে ক্ষেত্রফল উচ্চতার সমানুপাতিক।",
    "উপপাদ্য ২৮: ত্রিভুজের এক বাহুর সমান্তরাল রেখা অপর দুই বাহুকে সমান অনুপাতে ভাগ করে।",
    "উপপাদ্য ২৯: দুই বাহুকে সমান অনুপাতে ভাগ করলে রেখাটি তৃতীয় বাহুর সমান্তরাল।",
-   "অনুসিদ্ধান্ত ২: এক বাহুর মধ্যবিন্দু দিয়ে অপর বাহুর সমান্তরাল রেখা তৃতীয় বাহুকে সমদ্বিখণ্ডিত করে।"
+   "অনুসিদ্ধান্ত ২: এক বাহুর মধ্যবিন্দু দিয়ে অপর বাহুর সমান্তরাল রেখা তৃতীয় বাহুকে সমদ্বিখণ্ডিত করে।",
+   "সদৃশ ত্রিভুজের ক্ষেত্রফলের অনুপাত বাহুর অনুপাতের বর্গ।",
+   "সুষম n-ভুজের প্রতিসম রেখা n টি; মাত্রা = 360° ÷ ঘূর্ণন কোণ।"
   ],
   "en": [
    "Ratios need both quantities in the same unit; in a proportion ad = bc.",
@@ -968,7 +1989,9 @@
    "Equal heights give areas proportional to bases; equal bases give areas proportional to heights.",
    "Theorem 28: a line parallel to one side divides the other two sides in the same ratio.",
    "Theorem 29: a line dividing two sides in the same ratio is parallel to the third side.",
-   "Corollary 2: the line through a midpoint parallel to another side bisects the third side."
+   "Corollary 2: the line through a midpoint parallel to another side bisects the third side.",
+   "The area ratio of similar triangles is the square of the side ratio.",
+   "A regular n-gon has n symmetry lines; order = 360° ÷ rotation angle."
   ]
  },
  "exercises": {
