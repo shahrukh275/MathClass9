@@ -1128,10 +1128,10 @@
      "en": "Udvash SSC 2026 question bank, p. 83, MCQ 2 — [Rajshahi, Chattogram, Mymensingh 2025]"
     },
     "board": {
-     "bn": "রাজশাহী, চট্টগ্রাম ও ময়মনসিংহ বোর্ড",
-     "en": "Rajshahi, Chattogram and Mymensingh Boards"
+     "bn": "রাজশাহী, চট্টগ্রাম ও ময়মনসিংহ ২০২৫; দিনাজপুর ২০২৩, ২০১৬; রাজশাহী ২০২০, ২০১৭, ২০১৫; বরিশাল ২০১৭; সিলেট, যশোর ও কুমিল্লা ২০১৪",
+     "en": "Rajshahi, Chattogram and Mymensingh 2025; Dinajpur 2023, 2016; Rajshahi 2020, 2017, 2015; Barishal 2017; Sylhet, Jashore and Cumilla 2014"
     },
-    "year": "2025",
+    "year": null,
     "verified": true,
     "book_page": 83,
     "pdf_page": 89
@@ -1208,14 +1208,14 @@
    "source": {
     "type": "board",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — [সি.বো. '২৫]",
-     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — [Cumilla Board 2025]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — [সি.বো. '২৪]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — [Sylhet Board 2024]"
     },
     "board": {
-     "bn": "কুমিল্লা বোর্ড",
-     "en": "Cumilla Board"
+     "bn": "সিলেট বোর্ড",
+     "en": "Sylhet Board"
     },
-    "year": "2025",
+    "year": "2024",
     "verified": true,
     "book_page": 83,
     "pdf_page": 89
@@ -1292,14 +1292,14 @@
    "source": {
     "type": "board",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — [সি.বো. '২৫]",
-     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — [Cumilla Board 2025]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — [সি.বো. '২৪]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — [Sylhet Board 2024]"
     },
     "board": {
-     "bn": "কুমিল্লা বোর্ড",
-     "en": "Cumilla Board"
+     "bn": "সিলেট বোর্ড",
+     "en": "Sylhet Board"
     },
-    "year": "2025",
+    "year": "2024",
     "verified": true,
     "book_page": 83,
     "pdf_page": 89

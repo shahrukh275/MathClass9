@@ -1462,16 +1462,11 @@
    "id": "CH17-Q0010",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৫ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 75 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৫ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 75 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 266,
     "pdf_page": 272
@@ -1544,16 +1539,11 @@
    "id": "CH17-Q0011",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৭ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 77 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৭ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 77 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 266,
     "pdf_page": 272
@@ -1626,16 +1616,11 @@
    "id": "CH17-Q0012",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৮ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 78 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৮ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 78 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 266,
     "pdf_page": 272

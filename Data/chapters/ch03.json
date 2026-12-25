@@ -1703,16 +1703,11 @@
    "id": "CH03-Q0012",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৬ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 136 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৬ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 136 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 67,
     "pdf_page": 73
@@ -1787,16 +1782,11 @@
    "id": "CH03-Q0013",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৭ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 137 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৭ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 137 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 67,
     "pdf_page": 73
@@ -1871,16 +1861,11 @@
    "id": "CH03-Q0014",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৮ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 138 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৮ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 138 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 67,
     "pdf_page": 73
@@ -1955,16 +1940,11 @@
    "id": "CH03-Q0015",
    "marks": 1,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৯ — [সকল বোর্ড]",
-     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 139 — [all boards]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৭, MCQ ১৩৯ — [সম্ভাব্য প্রশ্ন / probable question]",
+     "en": "Udvash SSC 2026 question bank, p. 67, MCQ 139 — [সম্ভাব্য প্রশ্ন / probable question]"
     },
-    "board": {
-     "bn": "সকল বোর্ড",
-     "en": "all boards"
-    },
-    "year": null,
     "verified": true,
     "book_page": 67,
     "pdf_page": 73
@@ -2037,19 +2017,12 @@
    "id": "CH03-Q0016",
    "marks": 4,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৩০, CQ ১৮(গ) — [রা.বো. '২২]",
-     "en": "Udvash SSC 2026 question bank, p. 30, CQ 18(c) — [Rajshahi Board 2022]"
+     "bn": "মডেল প্রশ্ন — উদ্ধৃত বোর্ড সূত্র প্রত্যাহৃত (উদ্ধৃত পৃ. ৩০-এ আইটেমটি নেই)",
+     "en": "Model question — board attribution withdrawn (item is not on the cited p. 30)"
     },
-    "board": {
-     "bn": "রাজশাহী বোর্ড",
-     "en": "Rajshahi Board"
-    },
-    "year": "2022",
-    "verified": true,
-    "book_page": 30,
-    "pdf_page": 51
+    "verified": false
    },
    "concept_ids": [
     "CH03-CON010"
@@ -2121,19 +2094,12 @@
    "id": "CH03-Q0017",
    "marks": 4,
    "source": {
-    "type": "board",
+    "type": "model_question",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৩০, CQ ১৯(গ) — [সি.বো. '২২]",
-     "en": "Udvash SSC 2026 question bank, p. 30, CQ 19(c) — [Cumilla 2022]"
+     "bn": "মডেল প্রশ্ন — উদ্ধৃত বোর্ড সূত্র প্রত্যাহৃত (উদ্ধৃত পৃ. ৩০-এ আইটেমটি নেই)",
+     "en": "Model question — board attribution withdrawn (item is not on the cited p. 30)"
     },
-    "board": {
-     "bn": "সি.বো. ও ম.বো. ২০২২, ২০২০; য.বো. ২০২০; দি.বো. ২০১৯; ঢা.বো. ২০১৭",
-     "en": "Cumilla and Mymensingh 2022/2020, Jashore 2020, Dinajpur 2019, Dhaka 2017"
-    },
-    "year": "2017-2022",
-    "verified": true,
-    "book_page": 30,
-    "pdf_page": 51
+    "verified": false
    },
    "concept_ids": [
     "CH03-CON010"

@@ -120,6 +120,36 @@ def L(obj, lang):
     return obj
 
 
+BN_DIGITS = "০১২৩৪৫৬৭৮৯"
+
+
+def bn_num(n):
+    """Bengali digits for ASCII digits; anything else (e.g. a '2+4+4' mark split
+    or an em dash) passes through unchanged."""
+    return "".join(BN_DIGITS[int(d)] if d in "0123456789" else d for d in str(n))
+
+
+def assessment_items(ch, lang, limit=5, maxlen=130):
+    """End-of-chapter self test taken from the chapter's own questions, so the
+    slide can never show another chapter's subject matter."""
+    pool = [q for q in ch.get("questions", [])
+            if len(L(q["text"], lang)) <= maxlen]
+    if len(pool) < 3:
+        return [f"{bn_num(i) if lang == 'bn' else i}. {L(x['q'], lang)}"
+                for i, x in enumerate(ch.get("concept_check", [])[:limit], 1)]
+    picked = pool[-limit:]
+    out = []
+    for i, q in enumerate(picked, 1):
+        head = bn_num(i) if lang == "bn" else i
+        marks = q.get("marks")
+        if marks in (None, "", "—", "-"):
+            out.append(f"{head}. {L(q['text'], lang)}")
+        else:
+            tag = bn_num(marks) if lang == "bn" else marks
+            out.append(f"{head}. {L(q['text'], lang)} ({tag})")
+    return out
+
+
 def paginate(text, limit=560):
     parts = re.split(r"(?<=[।;])\s+|(?<=\.)\s+(?=[A-Z(])", text)
     chunks, cur = [], ""
@@ -807,21 +837,15 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     s = d.blank()
     slide_map["sections"]["assessment"] = d.n
     d.header(s, t["assessment"], t["assessment"], accent=T.AMBER)
-    tf = textbox(s, 0.6, 1.3, 12.1, 5.2)
-    if lang == "bn":
-        qs = ["১. বাস্তব সংখ্যার শ্রেণিবিন্যাস চিত্র এঁকে মূলদ ও অমূলদের অবস্থান দেখাও। (৩)",
-              "২. 0.3̇6̇ কে সাধারণ ভগ্নাংশে প্রকাশ করো। (২)",
-              "৩. প্রমাণ কর: √5 অমূলদ। (৪)",
-              "৪. 2.1̇7̇ এর মান ভগ্নাংশে লেখো এবং যাচাই করো। (৩)",
-              "৫. দুইটি ক্রমিক স্বাভাবিক সংখ্যার গুণফলের সাথে 1 যোগ করলে পূর্ণবর্গ হয় — সত্য/মিথ্যা যাচাই করো। (২)"]
-    else:
-        qs = ["1. Draw the classification tree of real numbers and mark where rational and irrational numbers sit. (3)",
-              "2. Express 0.3̇6̇ as a common fraction. (2)",
-              "3. Prove that √5 is irrational. (4)",
-              "4. Write 2.1̇7̇ as a fraction and verify it. (3)",
-              "5. The product of two consecutive natural numbers increased by 1 is a perfect square — test whether this is true. (2)"]
+    qs = assessment_items(ch, lang)
+    tf = textbox(s, 0.6, 1.3, 12.1, 4.3)
     for i, q in enumerate(qs):
         write(tf, q, size=14, color=T.DARK, font=f, first=(i == 0), space_after=14)
+    note = ("এই প্রশ্নগুলো এই অধ্যায়ের নিজস্ব প্রশ্ন থেকেই নেওয়া — সমাধান আগের স্লাইডে আছে, আগে বই বন্ধ রেখে চেষ্টা করো।"
+            if lang == "bn" else
+            "These come from this chapter's own question set — the solutions are on the earlier slides, so try them closed-book first.")
+    tf = textbox(s, 0.6, 5.75, 12.1, 0.7)
+    write(tf, note, size=11, color=T.GRAY, italic=True, font=f, first=True)
     d.footer(s)
 
     # ---------------------------------------------------------------- references
@@ -847,14 +871,23 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     tf = textbox(s, 8.2, 1.42, 4.4, 2.4)
     write(tf, ("প্রশ্নের ধরন" if lang == "bn" else "Question provenance"), size=11,
           color=T.AMBER, bold=True, font=f, first=True)
-    for line_txt in (
-            (["“যাচাইকৃত” = পাঠ্যপুস্তকের কাজ/উদাহরণ থেকে নেওয়া।",
-              "“বোর্ড-ধাঁচ” = এসএসসি বোর্ডের প্রশ্নধরনে তৈরি অনুশীলন, মূল বোর্ড প্রশ্ন নয়।",
-              "বোর্ড প্রশ্নের বছর/বোর্ড উল্লেখ করা হয়নি কারণ তা যাচাই করা যায়নি।"]
-             if lang == "bn" else
-             ["“verified” = taken from a textbook activity or worked example.",
-              "“board pattern” = practice written in SSC board question style, not an actual past paper item.",
-              "Board/year attribution is omitted because it could not be verified."])):
+    n_board = sum(1 for q in ch.get("questions", [])
+                  if (q.get("source") or {}).get("type") == "board")
+    if lang == "bn":
+        prov = ["“যাচাইকৃত” = পাঠ্যপুস্তকের কাজ/উদাহরণ থেকে নেওয়া।",
+                "“বোর্ড প্যাটার্ন” = এসএসসি বোর্ডের প্রশ্নধরনে তৈরি অনুশীলন, মূল বোর্ড প্রশ্ন নয়।"]
+        prov.append(
+            f"এই অধ্যায়ে {bn_num(n_board)}টি বোর্ড প্রশ্ন আছে; প্রতিটির বোর্ড ও বছর প্রশ্নব্যাংকে ছাপা ট্যাগ অনুযায়ী লেখা।"
+            if n_board else
+            "এই অধ্যায়ের জন্য উদ্ধৃত প্রশ্নব্যাংকে কোনো বোর্ড-ট্যাগ পাওয়া যায়নি, তাই কোনো বোর্ড/বছর লেখা হয়নি।")
+    else:
+        prov = ["“verified” = taken from a textbook activity or worked example.",
+                "“board pattern” = practice written in SSC board question style, not an actual past paper item."]
+        prov.append(
+            f"This chapter carries {n_board} board questions; each board and year is written exactly as the printed tag in the question bank."
+            if n_board else
+            "No printed board tag was found in the question bank for this chapter, so no board or year is claimed.")
+    for line_txt in prov:
         write(tf, line_txt, size=10.5, color=T.DARK, font=f, bullet="•", space_after=3)
     tf = textbox(s, 0.6, 4.2, 12.1, 2.2)
     write(tf, ("অফিসিয়াল বই ডাউনলোড" if lang == "bn" else "Official book downloads"), size=11,

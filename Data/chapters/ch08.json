@@ -1508,11 +1508,11 @@
     "type": "board",
     "ref": {
      "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০২ — [ঢা.বো., সি.বো. '২৫]",
-     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 2 — [Dhaka, Cumilla 2025]"
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 2 — [Dhaka, Sylhet 2025]"
     },
     "board": {
-     "bn": "ঢাকা ও কুমিল্লা বোর্ড",
-     "en": "Dhaka and Cumilla Boards"
+     "bn": "ঢাকা ও সিলেট বোর্ড",
+     "en": "Dhaka and Sylhet Boards"
     },
     "year": "2025",
     "verified": true,

@@ -16,58 +16,92 @@ field is unknown, it says `unknown` rather than a guess.
 | Publisher | উড়্যাশ / Udvash Academic & Admission Care (stated on the cover) |
 | Edition | SSC 2026, শর্ট সিলেবাস; copyright date সেপ্টেম্বর ২০২৫ |
 | Watermark | Educationblog24.com |
-| Board tags printed | Yes — e.g. `[সকল বোর্ড]`, `[ঢাকা.বো. '17]`, `[সি.বো. '২২]`, `[রা.বো. '২২]` |
+| Board tags printed | Yes — e.g. `[সকল বোর্ড]`, `[ঢাকা.বো. '১৭]`, `[সি.বো. '২২]`, `[রা.বো. '২২]`; plus the non-board tags `[সম্ভাব্য প্রশ্ন]`, `[মূল বইয়ের প্রশ্ন]` and school/olympiad names |
 | Years printed | Yes, as two-digit suffixes (`'17` … `'24`) |
 | Chapter mapping | Read from the printed সূচিপত্র on book pages iii–iv (PDF pages 5–6) |
-| Tag legibility | Board tags need **230 dpi** crops; at 95–165 dpi `সি.বো.` reads as `সি.বা.` and years blur |
-| Page offset | book page = PDF page − 6 (verified on book 24/27/30/67/171/266) |
+| Tag legibility | Board tags need **250 dpi or higher** crops; at 95–165 dpi `সি.বো.` reads as `সি.বা.`, `'২৪` blurs into `'২৫`, and `কু.বো.` cannot be told from `সি.বো.` |
+| Page offset | book page = PDF page − 6 (re-verified 2026-12-25 on book 27, 30, 52, 54, 66, 67, 68, 83, 111, 149, 171, 266) |
 
-### Chapter map read from the সূচিপত্র (book page → PDF page = book page + 6)
+### Chapter map, re-read from the সূচিপত্র (PDF page 5, folio iii) on 2026-12-25
 
-| Chapter | Topics (T-xx) and book pages | Question sections (book pages) |
+| Chapter (Udvash numbering) | Topics and book pages | Question sections (book pages) |
 |---|---|---|
-| 1 Real numbers | T-01 p. 1 … T-09 p. 23 | সংক্ষিপ্ত p. 45, MCQ p. 46, প্র্যাকটিস p. 48 |
-| 2 Sets and functions | T-01 p. 33 … T-09 p. 45 | সংক্ষিপ্ত p. 57, MCQ p. 66, প্র্যাকটিস p. 68 |
-| 3 Algebraic expressions | T-01 p. 36 … T-06 p. 52 | সংক্ষিপ্ত p. 64, MCQ p. 67, প্র্যাকটিস p. 68, CQ p. 68 |
-| 4 Practical geometry | T-01 p. 71, T-02 p. 75 | সংক্ষিপ্ত p. 81, MCQ p. 83, প্র্যাকটিস p. 87 |
-| 8 Circle | T-01 p. 90 … T-05 p. 105 | সংক্ষিপ্ত p. 110, MCQ p. 111, প্র্যাকটিস p. 122 |
-| 10 Trigonometric ratios | T-01 p. 126, T-02 p. 152, T-03 p. 160 | সংক্ষিপ্ত p. 161, MCQ p. 166 |
-| 11 Ratio and proportion | T-01 p. 168, T-02 p. 168, T-03 p. 171 | সংক্ষিপ্ত p. 174, MCQ p. 171 |
-| 16 Mensuration | T-01 p. 183 … T-08 p. 210 | সংক্ষিপ্ত p. 212, MCQ p. 214 |
-| 17 Statistics | T-01 p. 238 … T-04 p. 244 | সংক্ষিপ্ত p. 259, MCQ p. 266 |
-| Model tests | — | মডেল টেস্ট-০১ p. 273, মডেল টেস্ট-০২ p. 277 |
+| চ্যাপ্টার হাইলাইটস (০১–০৯) | pp. 1–9 — formula/highlight pages only | **none** — the book has no chapter-1 question section |
+| 2 সেট ও ফাংশন (10–35) | T-01 10, T-02 12, T-03 14, T-04 15, T-05 17, T-06 18, T-07 19, T-08 21, T-09 23 | সংক্ষিপ্ত 24, MCQ 25, প্র্যাকটিস 33 |
+| 3 বীজগাণিতিক রাশি (36–70) | T-01 36, T-02 38, T-03 41, T-04 49, T-05 51, T-06 52 | সংক্ষিপ্ত 54, MCQ 57, প্র্যাকটিস 68 (CQ set on 52–54) |
+| 7 ব্যবহারিক জ্যামিতি (71–89) | T-01 71, T-02 75 | সংক্ষিপ্ত 81, MCQ 83, প্র্যাকটিস 87 |
+| 8 বৃত্ত (90–125) | T-01 90, T-02 96, T-03 101, T-04 102, T-05 105 | সংক্ষিপ্ত 110, MCQ 111, প্র্যাকটিস 122 |
+| 9 ত্রিকোণমিতিক অনুপাত (126–163) | T-01 126, T-02 135, T-03 140 | সংক্ষিপ্ত 147, MCQ 149, প্র্যাকটিস 161 |
+| 10 বীজগাণিতিক অনুপাত ও সমানুপাত (164–182) | T-01 164, T-02 166, T-03 171 | সংক্ষিপ্ত 173, MCQ 175, প্র্যাকটিস 180 |
+| 16 পরিমিতি (183–233) | T-01 183, T-02 188, T-03 194, T-04 197, T-05 198, T-06 205, T-07 208, T-08 210 | সংক্ষিপ্ত 212, MCQ 214, প্র্যাকটিস 230 |
+| 17 পরিসংখ্যান (234–270) | T-01 234, T-02 238, T-03 241, T-04 244, T-05 247, T-06 250, T-07 255 | সংক্ষিপ্ত 259, MCQ 260, প্র্যাকটিস 266 |
+| Model tests | — | মডেল টেস্ট-০১ 271, মডেল টেস্ট-০২ 274 |
 
-**Its chapter numbers are not NCTB chapter numbers.** The book follows the short
-syllabus sequence, so its `অধ্যায়-০৪ ব্যবহারিক জ্যামিতি` is NCTB chapter **7**, its
-`অধ্যায়-১০ ত্রিকোণমিতিক অনুপাত` is NCTB chapter **9**, and its mensuration chapter
-(printed `অধ্যায়-১৪`, topics ত্রিভুজের ক্ষেত্রফল … পরিমিতি) is NCTB chapter **16**.
-Map by topic, never by number. Chapters 1, 2, 3, 8, 11 and 17 happen to coincide.
+**The numbering mostly coincides, but check each chapter, never assume.** In this
+SSC 2026 edition the printed chapter numbers equal the NCTB numbers for 2, 3, 7,
+8, 9, 16 and 17; only `অধ্যায়-১০ বীজগাণিতিক অনুপাত ও সমানুপাত` is NCTB **11**.
+Earlier notes in this repository claimed "its ch 4 is practical geometry (NCTB 7)"
+and "its ch 10 is trigonometric ratios (NCTB 9)". The printed সূচিপত্র and the
+page headers (`গণিত : অধ্যায়-০৭` above book p. 83, `অধ্যায়-০৯` above p. 149)
+disprove both; that claim was withdrawn on 2026-12-25.
 
-The book covers the **SSC 2026 short syllabus**, so NCTB chapters 5, 6, 12, 13,
-14 and 15 have no question section here at all. Those chapters still carry only
-textbook-exercise and model questions.
+The book covers the **SSC 2026 short syllabus**, so NCTB chapters 1 (highlights
+only), 4, 5, 6, 10, 12, 13, 14 and 15 have no question section here at all. Those
+chapters still carry only textbook-exercise and model questions.
 
 ### Extracted so far
 
-| Chapter | Items | Where they are | Board/year attribution |
+| NCTB chapter | Items | Where they are | Printed tag → attribution |
 |---|---|---|---|
-| 3 | 4 MCQ + 2 CQ | `Data/chapters/ch03.json` ids `CH03-Q0012` … `CH03-Q0017` | copied from the printed tags (e.g. `[সকল বোর্ড]`, `[রা.বো. '২২]`, `[সি.বো/ম.বো/য.বো/দি.বো/ঢা.বো]`) |
-| 11 | 1 CQ | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
-| 3 | 2 MCQ | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` → Rajshahi Board 2017 |
-| 17 | 3 MCQ | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সকল বোর্ড]` → all boards, no year printed |
-| 2 | 2 MCQ | `Data/chapters/ch02.json` ids `CH02-Q0013`, `CH02-Q0014` | `[দি.বো. '২৪]` Dinajpur 2024, `[ম.বো. '২৪]` Mymensingh 2024 |
-| 7 (Udvash ch 4) | 3 MCQ | `Data/chapters/ch07.json` ids `CH07-Q0009` … `CH07-Q0011` | `'২৫` tags: Rajshahi/Chattogram/Mymensingh, Cumilla ×2 |
-| 8 | 2 MCQ | `Data/chapters/ch08.json` ids `CH08-Q0010`, `CH08-Q0011` | `'২৫` tags: Dhaka/Cumilla, Rajshahi/Chattogram/Barishal |
+| 2 | 2 MCQ (bank p. 27, MCQ 27–28) | `Data/chapters/ch02.json` ids `CH02-Q0013`, `CH02-Q0014` | `[দি.বো. '২৪]` Dinajpur 2024; `[ম.বো. '২৪]` Mymensingh 2024 |
+| 3 | 2 MCQ (bank p. 66, MCQ 122–123) | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` Rajshahi Board 2017 |
+| 3 | 4 MCQ (bank p. 67, MCQ 136–139) | ids `CH03-Q0012` … `CH03-Q0015` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
+| 3 | 2 CQ | ids `CH03-Q0016`, `CH03-Q0017` | **attribution withdrawn 2026-12-25** — the cited p. 30 holds chapter-2 MCQ 59–71 and chapter 3 has only five CQs (pp. 52–54) |
+| 7 | 3 MCQ (bank p. 83, MCQ 2, 4, 5) | `Data/chapters/ch07.json` ids `CH07-Q0009` … `CH07-Q0011` | MCQ 2 prints nine board-years (Rajshahi/Chattogram/Mymensingh 2025, Dinajpur 2023 & 2016, Rajshahi 2020/2017/2015, Barishal 2017, Sylhet/Jashore/Cumilla 2014); MCQ 4 and 5 print `[সি.বো. '২৪]` = **Sylhet 2024** |
+| 8 | 2 MCQ (bank p. 111, MCQ 2–3) | `Data/chapters/ch08.json` ids `CH08-Q0010`, `CH08-Q0011` | `[ঢা.বো., সি.বো. '২৫]` Dhaka + Sylhet 2025; `[রা.বো., চ.বো., ব.বো. '২৫]` Rajshahi/Chattogram/Barishal 2025 |
+| 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
+| 11 | 1 short item (bank p. 171, item 13(a)) | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
+| 17 | 3 MCQ (bank p. 266, MCQ 75, 77, 78) | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 
-Each extracted item stores `source.type = "board"`, `source.board`,
-`source.year`, `source.book_page` and `source.pdf_page`, and its solution was
-recomputed with SymPy before it was written.
+Every item stores `source.book_page` and `source.pdf_page`, and its solution was
+recomputed with SymPy before it was written. `source.type` is `"board"` only when
+the printed tag names a board; a `[সম্ভাব্য প্রশ্ন]` item is stored as
+`"model_question"` with the tag quoted verbatim in `source.ref`.
+
+### Board-abbreviation key (what the printed tags actually mean)
+
+The bank prints both `সি.বো.` and `কু.বো.` in one tag on book p. 83 (MCQ 02), and
+its chapter-analysis headers use `DB RB Ctg.B BB SB JB CB Din.B MB`. That gives one
+unambiguous reading, which is what these decks use:
+
+| Tag | Board | Tag | Board |
+|---|---|---|---|
+| `ঢা.বো.` | Dhaka | `সি.বো.` | **Sylhet** |
+| `রা.বো.` | Rajshahi | `ব.বো.` | Barishal |
+| `চ.বো.` | Chattogram | `য.বো.` | Jashore |
+| `কু.বো.` | Cumilla | `দি.বো.` | Dinajpur |
+| `ম.বো.` | Mymensingh | `সকল বোর্ড` | all boards, no year |
+
+`সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
+were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
+`CH03-Q0017`).
+
+### Corrections applied on 2026-12-25 (each one after re-reading the page)
+
+| Item | Was recorded | Printed page shows | Action |
+|---|---|---|---|
+| `CH03-Q0012` … `CH03-Q0015` | `[সকল বোর্ড]` | p. 67, MCQ 136–139: `[সম্ভাব্য প্রশ্ন]` | reclassified as model questions, tag quoted |
+| `CH03-Q0016`, `CH03-Q0017` | p. 30, CQ 18(c) / 19(c), Rajshahi/Cumilla 2022 | p. 30 is chapter 2 MCQ 59–71; chapter 3's CQ set is five items on pp. 52–54 | board attribution withdrawn, kept as model questions (answers re-checked: −20 and ±58√2) |
+| `CH07-Q0009` | three boards, year 2025 | p. 83, MCQ 02 prints nine board-year entries | full list recorded in `source.board`, `year` set to null |
+| `CH07-Q0010`, `CH07-Q0011` | Cumilla 2025 | p. 83, MCQ 04/05: `[সি.বো. '২৪]` | → Sylhet Board 2024 |
+| `CH08-Q0010` | Dhaka + Cumilla 2025 | p. 111, MCQ 02: `[ঢা.বো., সি.বো. '২৫]` | → Dhaka + Sylhet 2025 |
+| `CH17-Q0010` … `CH17-Q0012` | `[সকল বোর্ড]` | p. 266, MCQ 75/77/78: `[সম্ভাব্য প্রশ্ন]` | reclassified as model questions, tag quoted |
 
 ### Items rejected after reading them
 
 | Where | Why |
 |---|---|
-| Udvash p. 67, MCQ 135 | Denominator unreadable at 95 dpi; the printed answer 1/6 only works if it is x² + x + 1, not x⁴ + x² + 1 |
+| Udvash p. 67, MCQ 135 | Read at 400 dpi the denominator is x⁴ + x² + 1, which gives 1/(24x), not a constant; the printed solution silently divides by x² + x + 1 (= 6x) to reach 1/6. The item and its key disagree, so it was not used |
 | Udvash p. 27, MCQ 25 | Its own key says i, ii, but (ii) claims n(P(A∪B)) = 16 while the true value is 8, and (iii) is false too — no option is correct |
 | Udvash p. 111, MCQ 1 | Data conflict: PQ = 30 with radius 17 forces ∠POQ ≈ 123.8°, yet the key and the inscribed angle both give 120° |
 | Udvash p. 266, MCQ 77 (first read) | The word জোড় was lost in the scan; kept only in the correct "even numbers" form, mean 510 |
@@ -87,4 +121,8 @@ recomputed with SymPy before it was written.
 2. A year is recorded only when the source prints one.
 3. `[সকল বোর্ড]` is recorded as "all boards" with no year, never narrowed to one
    board.
-4. No question is copied from a source that was not opened.
+4. `[সম্ভাব্য প্রশ্ন]` and `[মূল বইয়ের প্রশ্ন]` are **not** board attributions; such
+   items are stored as `model_question` with the tag quoted in `source.ref`.
+5. `সি.বো.` means Sylhet Education Board, `কু.বো.` means Cumilla — read the tag at
+   250 dpi or higher, because at lower resolutions the two look alike.
+6. No question is copied from a source that was not opened.

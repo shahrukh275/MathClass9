@@ -296,12 +296,13 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 
 ## Notes added after the practical-geometry and circle wave (2026-12-25)
 
-* **The Udvash book numbers chapters by the short syllabus, not by NCTB.** Its
-  `অধ্যায়-০৪ ব্যবহারিক জ্যামিতি` is NCTB **7**, its `অধ্যায়-১০ ত্রিকোণমিতিক অনুপাত`
-  is NCTB **9**, its mensuration chapter is NCTB **16**. Always map by topic; only
-  1, 2, 3, 8, 11, 17 coincide.
+* ~~**The Udvash book numbers chapters by the short syllabus, not by NCTB.**~~ **This
+  was wrong and is withdrawn (2026-12-25).** The printed সূচিপত্র and the page
+  headers (`গণিত : অধ্যায়-০৭` above book p. 83, `অধ্যায়-০৯` above p. 149) show the
+  SSC 2026 edition uses the NCTB numbers for 2, 3, 7, 8, 9, 16 and 17; only its
+  `অধ্যায়-১০ বীজগাণিতিক অনুপাত ও সমানুপাত` is NCTB **11**. Verify per chapter anyway.
 * **Defective printed items exist in that bank.** Found so far: p. 27 MCQ 25 (key
-  impossible), p. 67 MCQ 135 (unreadable denominator), p. 111 MCQ 1 (chord 30 with
+  impossible), p. 67 MCQ 135 (denominator x⁴ + x² + 1 contradicts its own key 1/6), p. 111 MCQ 1 (chord 30 with
   r = 17 forces ∠POQ ≈ 123.8°, yet the key says 120°). They are listed in
   `QUESTION_BANK_INDEX.md` and none of them entered a deck.
 * **`SYLLABUS_PROGRESS.md` is generated**, by
@@ -310,3 +311,45 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **The environment loses packages between sessions.** `pymupdf`, `Pillow`,
   `sympy` and `python-pptx` all had to be reinstalled with `pip install` before
   any render or build would run.
+
+## Notes added after the board-attribution audit (2026-12-25)
+
+* **A board tag is three facts to read at once: board, year and page.** Re-checking
+  all 19 stored board items against their printed pages found six that were wrong.
+  Read the tag from a **250–450 dpi crop**; at 95–165 dpi `'২৪` looks like `'২৫` and
+  `কু.বো.` looks like `সি.বো.`. `QUESTION_BANK_INDEX.md` now carries the full
+  abbreviation key and a per-item correction log.
+* **`সি.বো.` is Sylhet, `কু.বো.` is Cumilla.** Book p. 83 MCQ 02 prints both in one
+  tag, and the chapter-analysis headers use `DB RB Ctg.B BB SB JB CB Din.B MB`. Four
+  records had `সি.বো.` stored as Cumilla.
+* **`[সম্ভাব্য প্রশ্ন]` and `[মূল বইয়ের প্রশ্ন]` are not board tags.** Seven items
+  stored as "board / all boards" were author-written practice (`সম্ভাব্য প্রশ্ন`).
+  Store them as `model_question` with the tag quoted in `source.ref`.
+* **Chapter 1 of the Udvash book has no question section at all.** The সূচিপত্র
+  starts with `চ্যাপ্টার হাইলাইটস (০১-০৯) | ০১`, i.e. pp. 1–9 are formula highlights,
+  and `অধ্যায়-০২` opens on p. 10. A chapter-1 row in an older index was a misreading.
+* **A cited page can be checked in one render and is worth checking.** Two chapter-3
+  "CQ 18(c)/19(c)" citations pointed at p. 30, which holds chapter-2 MCQ 59–71;
+  chapter 3's CQ set is five items on pp. 52–54. Both were demoted rather than
+  rewritten, because no page could be found that carries them.
+* **Extraction completed for NCTB chapter 9** from bank p. 149 (MCQ 1–11): seven
+  `[রা.বো. '২৩]` and four `[সি.বো. '২৫]`, with `[ঢা.বো. '২৪]` and
+  `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats. That is 11 items × 4 slides = 44 slides per
+  language; parity holds because both languages use the same question/alt structure.
+
+## Notes added after the assessment-slide fix (2026-12-25)
+
+* **The "Check yourself" slide was hardcoded and wrong in all 17 decks.** It listed
+  five *Real Numbers* questions regardless of chapter. It now comes from
+  `assessment_items(ch, lang)` in `chapter_builder.py`: the last five of the
+  chapter's own questions whose text is ≤ 130 characters (falling back to
+  `concept_check` when fewer than three qualify), with marks appended only when the
+  item has real marks. Any builder change like this needs a full
+  `build_all.py` rebuild, not `--chapters N`.
+* **The sources slide now counts the chapter's own board items.** It used to say
+  "board/year attribution is omitted because it could not be verified" on every
+  deck, which became false once chapter 9 carried 11 verified board questions. It
+  now prints "this chapter carries N board questions…" or the no-tag sentence,
+  whichever is true for that chapter.
+* **`bn_num()` passes non-digits through.** `marks` is sometimes `—` or `2+4+4`, so
+  the digit converter must not call `int()` on every character.

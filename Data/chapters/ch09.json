@@ -1598,6 +1598,938 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH09-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০১ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 1 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON009"
+   ],
+   "text": {
+    "bn": "cos²θ − sin²θ = 1 হলে, θ এর মান কত? (ক) 0° (খ) 45° (গ) 60° (ঘ) 90°",
+    "en": "If cos²θ − sin²θ = 1, what is θ? (a) 0° (b) 45° (c) 60° (d) 90°"
+   },
+   "solution": {
+    "given": {
+     "bn": "cos²θ − sin²θ = 1",
+     "en": "cos²θ − sin²θ = 1"
+    },
+    "required": {
+     "bn": "θ এর মান।",
+     "en": "The value of θ."
+    },
+    "concept": {
+     "bn": "cos²θ − sin²θ হলো cos 2θ, তাই সমীকরণটি cos 2θ = 1-এ নামে।",
+     "en": "cos²θ − sin²θ is cos 2θ, so the equation becomes cos 2θ = 1."
+    },
+    "formula": {
+     "bn": "cos 2θ = cos²θ − sin²θ",
+     "en": "cos 2θ = cos²θ − sin²θ"
+    },
+    "steps": {
+     "bn": [
+      "cos²θ − sin²θ = cos 2θ; ∴ cos 2θ = 1।",
+      "cos 2θ = 1 হলে 2θ = 0° (0°–90° পরিসরে), ∴ θ = 0°।",
+      "যাচাই: θ = 0° বসালে cos²0° − sin²0° = 1 − 0 = 1, সুতরাং (ক) সঠিক।"
+     ],
+     "en": [
+      "cos²θ − sin²θ = cos 2θ; ∴ cos 2θ = 1.",
+      "cos 2θ = 1 gives 2θ = 0° in the 0°–90° range, ∴ θ = 0°.",
+      "Check: at θ = 0°, cos²0° − sin²0° = 1 − 0 = 1, so (a) holds."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) 0°",
+     "en": "(a) 0°"
+    },
+    "check": {
+     "bn": "45°, 60°, 90° বসিয়ে পাই 0, −1/2, −1 — কেবল 0° -এ 1 হয় (SymPy যাচাইকৃত)।",
+     "en": "At 45°, 60°, 90° the left side is 0, −1/2, −1; only 0° gives 1 (checked with SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পদের সীমা দিয়ে",
+      "en": "Alternative: use the bound"
+     },
+     "steps": {
+      "bn": [
+       "cos²θ = 1 + sin²θ ≥ 1, কিন্তু cos²θ ≤ 1; ∴ sin θ = 0 এবং cos²θ = 1, ∴ θ = 0°।"
+      ],
+      "en": [
+       "cos²θ = 1 + sin²θ ≥ 1, but cos²θ ≤ 1; ∴ sin θ = 0 and cos²θ = 1, so θ = 0°."
+      ]
+     },
+     "answer": {
+      "bn": "0°",
+      "en": "0°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০২ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 2 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON010"
+   ],
+   "text": {
+    "bn": "tan x = 5/2 হলে, cos²x এর মান কত? (ক) 4/25 (খ) 25/29 (গ) 21/29 (ঘ) 4/29",
+    "en": "If tan x = 5/2, what is cos²x? (a) 4/25 (b) 25/29 (c) 21/29 (d) 4/29"
+   },
+   "solution": {
+    "given": {
+     "bn": "tan x = 5/2",
+     "en": "tan x = 5/2"
+    },
+    "required": {
+     "bn": "cos²x এর মান।",
+     "en": "The value of cos²x."
+    },
+    "concept": {
+     "bn": "sec²x = 1 + tan²x থেকে cos²x পাওয়া যায়, কারণ cos x = 1/sec x।",
+     "en": "sec²x = 1 + tan²x gives cos²x, because cos x = 1/sec x."
+    },
+    "formula": {
+     "bn": "cos²x = 1/(1 + tan²x)",
+     "en": "cos²x = 1/(1 + tan²x)"
+    },
+    "steps": {
+     "bn": [
+      "tan²x = (5/2)² = 25/4।",
+      "sec²x = 1 + 25/4 = 29/4, ∴ cos²x = 4/29।",
+      "∴ সঠিক উত্তর (ঘ) 4/29।"
+     ],
+     "en": [
+      "tan²x = (5/2)² = 25/4.",
+      "sec²x = 1 + 25/4 = 29/4, ∴ cos²x = 4/29.",
+      "∴ the answer is (d) 4/29."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) 4/29",
+     "en": "(d) 4/29"
+    },
+    "check": {
+     "bn": "SymPy: tan = 5/2 ধরে 1/(1 + tan²) = 4/29।",
+     "en": "SymPy: with tan = 5/2, 1/(1 + tan²) = 4/29."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমকোণী ত্রিভুজ এঁকে",
+      "en": "Alternative: draw the right triangle"
+     },
+     "steps": {
+      "bn": [
+       "বিপরীত বাহু 5, সন্নিহিত বাহু 2 ⇒ অতিভুজ = √(25 + 4) = √29।",
+       "∴ cos²x = (2/√29)² = 4/29।"
+      ],
+      "en": [
+       "Take opposite 5 and adjacent 2, so the hypotenuse is √(25 + 4) = √29.",
+       "∴ cos²x = (2/√29)² = 4/29."
+      ]
+     },
+     "answer": {
+      "bn": "4/29",
+      "en": "4/29"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৩ — [রা.বো. '২৩; ঢা.বো. '২৪]",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 3 — [Rajshahi 2023; Dhaka 2024]"
+    },
+    "board": {
+     "bn": "রাজশাহী ২০২৩ ও ঢাকা ২০২৪",
+     "en": "Rajshahi 2023 and Dhaka 2024"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON014"
+   ],
+   "text": {
+    "bn": "sin(90° − θ) = √3/2 হলে θ = কত? (ক) 30° (খ) 45° (গ) 60° (ঘ) 90°",
+    "en": "If sin(90° − θ) = √3/2, what is θ? (a) 30° (b) 45° (c) 60° (d) 90°"
+   },
+   "solution": {
+    "given": {
+     "bn": "sin(90° − θ) = √3/2",
+     "en": "sin(90° − θ) = √3/2"
+    },
+    "required": {
+     "bn": "θ এর মান।",
+     "en": "The value of θ."
+    },
+    "concept": {
+     "bn": "পূরক কোণের সূত্রে sin(90° − θ) = cos θ, তাই সমীকরণটি cos θ = √3/2।",
+     "en": "For complementary angles sin(90° − θ) = cos θ, so the equation is cos θ = √3/2."
+    },
+    "formula": {
+     "bn": "sin(90° − θ) = cos θ",
+     "en": "sin(90° − θ) = cos θ"
+    },
+    "steps": {
+     "bn": [
+      "sin(90° − θ) = cos θ, ∴ cos θ = √3/2।",
+      "0° ≤ θ ≤ 90° এ cos 30° = √3/2, ∴ θ = 30°।",
+      "∴ (ক) 30° সঠিক।"
+     ],
+     "en": [
+      "sin(90° − θ) = cos θ, ∴ cos θ = √3/2.",
+      "In 0° ≤ θ ≤ 90°, cos 30° = √3/2, ∴ θ = 30°.",
+      "∴ (a) 30° is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) 30°",
+     "en": "(a) 30°"
+    },
+    "check": {
+     "bn": "SymPy: cos 30° − √3/2 = 0 — যাচাইকৃত।",
+     "en": "SymPy: cos 30° − √3/2 = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: 90° থেকে বিয়োগ করে",
+      "en": "Alternative: subtract from 90°"
+     },
+     "steps": {
+      "bn": [
+       "sin 60° = √3/2, তাই 90° − θ = 60° ⇒ θ = 30°।"
+      ],
+      "en": [
+       "sin 60° = √3/2, so 90° − θ = 60° ⇒ θ = 30°."
+      ]
+     },
+     "answer": {
+      "bn": "30°",
+      "en": "30°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0013",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৪ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 4 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON011",
+    "CH09-CON009"
+   ],
+   "text": {
+    "bn": "(1 + cot²A)/(1 − cos²A) = কোনটি? (ক) cosec⁴A (খ) sin⁴A (গ) cot⁴A (ঘ) cos⁴A",
+    "en": "(1 + cot²A)/(1 − cos²A) equals which one? (a) cosec⁴A (b) sin⁴A (c) cot⁴A (d) cos⁴A"
+   },
+   "solution": {
+    "given": {
+     "bn": "(1 + cot²A)/(1 − cos²A)",
+     "en": "(1 + cot²A)/(1 − cos²A)"
+    },
+    "required": {
+     "bn": "রাশিটির সরল রূপ।",
+     "en": "The simplified form."
+    },
+    "concept": {
+     "bn": "লবটি তৃতীয় অভেদ cosec²A − cot²A = 1 দিয়ে, হরটি প্রথম অভেদ sin²A + cos²A = 1 দিয়ে সরল হয়।",
+     "en": "The numerator follows cosec²A − cot²A = 1 and the denominator sin²A + cos²A = 1."
+    },
+    "formula": {
+     "bn": "1 + cot²A = cosec²A; 1 − cos²A = sin²A",
+     "en": "1 + cot²A = cosec²A; 1 − cos²A = sin²A"
+    },
+    "steps": {
+     "bn": [
+      "1 + cot²A = cosec²A এবং 1 − cos²A = sin²A।",
+      "∴ রাশি = cosec²A/sin²A = cosec²A × cosec²A = cosec⁴A।",
+      "∴ (ক) cosec⁴A সঠিক।"
+     ],
+     "en": [
+      "1 + cot²A = cosec²A and 1 − cos²A = sin²A.",
+      "∴ the expression = cosec²A/sin²A = cosec²A × cosec²A = cosec⁴A.",
+      "∴ (a) cosec⁴A is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) cosec⁴A",
+     "en": "(a) cosec⁴A"
+    },
+    "check": {
+     "bn": "SymPy: (1 + cot²A)/(1 − cos²A) − cosec⁴A সরল করলে 0।",
+     "en": "SymPy: (1 + cot²A)/(1 − cos²A) − cosec⁴A simplifies to 0."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: A = 30° বসিয়ে",
+      "en": "Alternative: put A = 30°"
+     },
+     "steps": {
+      "bn": [
+       "(1 + 3)/(1 − 3/4) = 4/(1/4) = 16 এবং cosec⁴30° = 2⁴ = 16 — মিলে যায়।"
+      ],
+      "en": [
+       "(1 + 3)/(1 − 3/4) = 4/(1/4) = 16 and cosec⁴30° = 2⁴ = 16 — they agree."
+      ]
+     },
+     "answer": {
+      "bn": "cosec⁴A",
+      "en": "cosec⁴A"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৫ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 5 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON010"
+   ],
+   "text": {
+    "bn": "tanθ = √3 হলে secθ = কত? (ক) 1/2 (খ) 2/√3 (গ) √2 (ঘ) 2",
+    "en": "If tanθ = √3, what is secθ? (a) 1/2 (b) 2/√3 (c) √2 (d) 2"
+   },
+   "solution": {
+    "given": {
+     "bn": "tanθ = √3",
+     "en": "tanθ = √3"
+    },
+    "required": {
+     "bn": "secθ এর মান।",
+     "en": "The value of secθ."
+    },
+    "concept": {
+     "bn": "দ্বিতীয় অভেদ sec²θ = 1 + tan²θ সরাসরি secθ দেয়।",
+     "en": "The second identity sec²θ = 1 + tan²θ gives secθ directly."
+    },
+    "formula": {
+     "bn": "sec²θ = 1 + tan²θ",
+     "en": "sec²θ = 1 + tan²θ"
+    },
+    "steps": {
+     "bn": [
+      "sec²θ = 1 + tan²θ = 1 + (√3)² = 1 + 3 = 4।",
+      "θ সূক্ষ্মকোণ বলে secθ = 2 (ঋণাত্মক মান নয়)।",
+      "∴ (ঘ) 2 সঠিক।"
+     ],
+     "en": [
+      "sec²θ = 1 + tan²θ = 1 + (√3)² = 1 + 3 = 4.",
+      "θ is acute, so secθ = 2 (not the negative root).",
+      "∴ (d) 2 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) 2",
+     "en": "(d) 2"
+    },
+    "check": {
+     "bn": "SymPy: √(1 + 3) = 2 — যাচাইকৃত।",
+     "en": "SymPy: √(1 + 3) = 2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সারণি থেকে কোণ",
+      "en": "Alternative: read the angle off the table"
+     },
+     "steps": {
+      "bn": [
+       "tan 60° = √3, ∴ θ = 60° এবং sec 60° = 2।"
+      ],
+      "en": [
+       "tan 60° = √3, ∴ θ = 60° and sec 60° = 2."
+      ]
+     },
+     "answer": {
+      "bn": "2",
+      "en": "2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৬ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 6 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON011"
+   ],
+   "text": {
+    "bn": "cosecθ = 2 হলে cotθ = কত? (ক) 1/√3 (খ) 1/√2 (গ) √3/2 (ঘ) √3",
+    "en": "If cosecθ = 2, what is cotθ? (a) 1/√3 (b) 1/√2 (c) √3/2 (d) √3"
+   },
+   "solution": {
+    "given": {
+     "bn": "cosecθ = 2",
+     "en": "cosecθ = 2"
+    },
+    "required": {
+     "bn": "cotθ এর মান।",
+     "en": "The value of cotθ."
+    },
+    "concept": {
+     "bn": "তৃতীয় অভেদ cosec²θ − cot²θ = 1 থেকে cotθ পাওয়া যায়।",
+     "en": "The third identity cosec²θ − cot²θ = 1 gives cotθ."
+    },
+    "formula": {
+     "bn": "cot²θ = cosec²θ − 1",
+     "en": "cot²θ = cosec²θ − 1"
+    },
+    "steps": {
+     "bn": [
+      "cosec²θ = 4, ∴ cot²θ = 4 − 1 = 3।",
+      "θ সূক্ষ্মকোণ বলে cotθ = √3।",
+      "∴ (ঘ) √3 সঠিক।"
+     ],
+     "en": [
+      "cosec²θ = 4, ∴ cot²θ = 4 − 1 = 3.",
+      "θ is acute, so cotθ = √3.",
+      "∴ (d) √3 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) √3",
+     "en": "(d) √3"
+    },
+    "check": {
+     "bn": "SymPy: cosec = 2 ⇒ sin = 1/2 ⇒ cot = √(1 − 1/4)/(1/2) = √3।",
+     "en": "SymPy: cosec = 2 ⇒ sin = 1/2 ⇒ cot = √(1 − 1/4)/(1/2) = √3."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোণ বের করে",
+      "en": "Alternative: find the angle first"
+     },
+     "steps": {
+      "bn": [
+       "cosecθ = 2 ⇒ sinθ = 1/2 ⇒ θ = 30°, ∴ cot 30° = √3।"
+      ],
+      "en": [
+       "cosecθ = 2 ⇒ sinθ = 1/2 ⇒ θ = 30°, ∴ cot 30° = √3."
+      ]
+     },
+     "answer": {
+      "bn": "√3",
+      "en": "√3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0016",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৭ — রা.বো. '২৩",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 7 — Rajshahi Board 2023"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON005"
+   ],
+   "text": {
+    "bn": "sin5A = cos5A হলে, A এর মান কত? (ক) 45° (খ) 30° (গ) 9° (ঘ) 6°",
+    "en": "If sin5A = cos5A, what is A? (a) 45° (b) 30° (c) 9° (d) 6°"
+   },
+   "solution": {
+    "given": {
+     "bn": "sin5A = cos5A",
+     "en": "sin5A = cos5A"
+    },
+    "required": {
+     "bn": "A এর মান।",
+     "en": "The value of A."
+    },
+    "concept": {
+     "bn": "উভয় পক্ষকে cos5A দিয়ে ভাগ করলে tan5A = 1 পাওয়া যায়।",
+     "en": "Dividing both sides by cos5A gives tan5A = 1."
+    },
+    "formula": {
+     "bn": "tan5A = 1 ⇒ 5A = 45°",
+     "en": "tan5A = 1 ⇒ 5A = 45°"
+    },
+    "steps": {
+     "bn": [
+      "sin5A = cos5A ⇒ sin5A/cos5A = 1 ⇒ tan5A = 1।",
+      "∴ 5A = 45°, অর্থাৎ A = 9°।",
+      "∴ (গ) 9° সঠিক।"
+     ],
+     "en": [
+      "sin5A = cos5A ⇒ sin5A/cos5A = 1 ⇒ tan5A = 1.",
+      "∴ 5A = 45°, that is A = 9°.",
+      "∴ (c) 9° is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) 9°",
+     "en": "(c) 9°"
+    },
+    "check": {
+     "bn": "SymPy: tan 45° = 1, ∴ 5A = 45° এবং A = 9°।",
+     "en": "SymPy: tan 45° = 1, ∴ 5A = 45° and A = 9°."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পূরক কোণ দিয়ে",
+      "en": "Alternative: use complementary angles"
+     },
+     "steps": {
+      "bn": [
+       "sin5A = cos(90° − 5A), ∴ 5A = 90° − 5A ⇒ 10A = 90° ⇒ A = 9°।"
+      ],
+      "en": [
+       "sin5A = cos(90° − 5A), ∴ 5A = 90° − 5A ⇒ 10A = 90° ⇒ A = 9°."
+      ]
+     },
+     "answer": {
+      "bn": "9°",
+      "en": "9°"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0017",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৮ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 8 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড",
+     "en": "Sylhet Board"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON016"
+   ],
+   "text": {
+    "bn": "sin(30° − θ) = 0 হলে cosθ এর মান কত? (ক) √3/2 (খ) 1/2 (গ) 1 (ঘ) 0",
+    "en": "If sin(30° − θ) = 0, what is cosθ? (a) √3/2 (b) 1/2 (c) 1 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "sin(30° − θ) = 0",
+     "en": "sin(30° − θ) = 0"
+    },
+    "required": {
+     "bn": "cosθ এর মান।",
+     "en": "The value of cosθ."
+    },
+    "concept": {
+     "bn": "sin x = 0 হলে x = 0°; এখান থেকে θ পাওয়া যায়, তারপর cosθ।",
+     "en": "sin x = 0 gives x = 0°; that fixes θ and then cosθ."
+    },
+    "formula": {
+     "bn": "sin x = 0 ⇒ x = 0°",
+     "en": "sin x = 0 ⇒ x = 0°"
+    },
+    "steps": {
+     "bn": [
+      "sin(30° − θ) = 0 ⇒ 30° − θ = 0 ⇒ θ = 30°।",
+      "∴ cosθ = cos 30° = √3/2।",
+      "∴ (ক) √3/2 সঠিক।"
+     ],
+     "en": [
+      "sin(30° − θ) = 0 ⇒ 30° − θ = 0 ⇒ θ = 30°.",
+      "∴ cosθ = cos 30° = √3/2.",
+      "∴ (a) √3/2 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) √3/2",
+     "en": "(a) √3/2"
+    },
+    "check": {
+     "bn": "SymPy: cos 30° = √3/2 — যাচাইকৃত।",
+     "en": "SymPy: cos 30° = √3/2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাতের তালিকা দিয়ে",
+      "en": "Alternative: use the ratio table"
+     },
+     "steps": {
+      "bn": [
+       "sin 0° = 0, তাই 30° − θ = 0°, ∴ θ = 30° এবং cos 30° = √3/2।"
+      ],
+      "en": [
+       "sin 0° = 0, so 30° − θ = 0°, ∴ θ = 30° and cos 30° = √3/2."
+      ]
+     },
+     "answer": {
+      "bn": "√3/2",
+      "en": "√3/2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0018",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ০৯ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 9 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড",
+     "en": "Sylhet Board"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON012",
+    "CH09-CON009"
+   ],
+   "text": {
+    "bn": "চিত্রে ∠C = 90°, BC = 1 সে.মি., AC = √3 সে.মি. — (i) AB = 2 (ii) cosecA = 2 (iii) cos(A + B) = 1; কোনটি সঠিক? (ক) i, ii (খ) i, iii (গ) ii, iii (ঘ) i, ii, iii",
+    "en": "In the figure ∠C = 90°, BC = 1 cm, AC = √3 cm — (i) AB = 2 (ii) cosecA = 2 (iii) cos(A + B) = 1; which are true? (a) i, ii (b) i, iii (c) ii, iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "∠C = 90°, BC = 1, AC = √3",
+     "en": "∠C = 90°, BC = 1, AC = √3"
+    },
+    "required": {
+     "bn": "সত্য বিবৃতিগুলো।",
+     "en": "The true statements."
+    },
+    "concept": {
+     "bn": "পিথাগোরাসের উপপাদ্যে অতিভুজ পাওয়া যায়, তারপর A ও B কোণের অনুপাত।",
+     "en": "Pythagoras gives the hypotenuse, then the ratios of angles A and B."
+    },
+    "formula": {
+     "bn": "AB² = AC² + BC²",
+     "en": "AB² = AC² + BC²"
+    },
+    "steps": {
+     "bn": [
+      "AB² = (√3)² + 1² = 4, ∴ AB = 2 — (i) সত্য।",
+      "cosecA = AB/BC = 2/1 = 2 — (ii) সত্য।",
+      "tanA = BC/AC = 1/√3 ⇒ A = 30°, ∴ B = 60° এবং cos(A + B) = cos 90° = 0 ≠ 1 — (iii) মিথ্যা।"
+     ],
+     "en": [
+      "AB² = (√3)² + 1² = 4, ∴ AB = 2 — (i) true.",
+      "cosecA = AB/BC = 2/1 = 2 — (ii) true.",
+      "tanA = BC/AC = 1/√3 ⇒ A = 30°, ∴ B = 60° and cos(A + B) = cos 90° = 0 ≠ 1 — (iii) false."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) i, ii",
+     "en": "(a) i, ii"
+    },
+    "check": {
+     "bn": "SymPy: AB = 2, A = 30°, cos(A + B) = cos 90° = 0 — যাচাইকৃত।",
+     "en": "SymPy: AB = 2, A = 30°, cos(A + B) = cos 90° = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (iii) না মিলেই বাদ",
+      "en": "Alternative: eliminate (iii) first"
+     },
+     "steps": {
+      "bn": [
+       "∠C = 90° হওয়ায় A + B = 90°, ∴ cos(A + B) = 0, কখনোই 1 নয়।",
+       "∴ (iii) থাকা অপশন (খ), (ঘ) বাদ; (গ)-তে (i) নেই, তাই উত্তর (ক)।"
+      ],
+      "en": [
+       "∠C = 90° forces A + B = 90°, ∴ cos(A + B) = 0, never 1.",
+       "∴ options (b) and (d) containing (iii) drop out; (c) lacks (i), so the answer is (a)."
+      ]
+     },
+     "answer": {
+      "bn": "i, ii",
+      "en": "i, ii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0019",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ১০ — [সি.বো. '২৫; রা.বো. '২৪; ব.বো. '২৩, '১৭]",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 10 — [Sylhet 2025; Rajshahi 2024; Barishal 2023, 2017]"
+    },
+    "board": {
+     "bn": "সিলেট ২০২৫; রাজশাহী ২০২৪; বরিশাল ২০২৩ ও ২০১৭",
+     "en": "Sylhet 2025; Rajshahi 2024; Barishal 2023 and 2017"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON012"
+   ],
+   "text": {
+    "bn": "একই চিত্রে (∠C = 90°, BC = 1, AC = √3) sin B এর মান কোনটি? (ক) 1/√2 (খ) √2 (গ) √3/2 (ঘ) 1",
+    "en": "In the same figure (∠C = 90°, BC = 1, AC = √3), what is sin B? (a) 1/√2 (b) √2 (c) √3/2 (d) 1"
+   },
+   "solution": {
+    "given": {
+     "bn": "∠C = 90°, BC = 1, AC = √3",
+     "en": "∠C = 90°, BC = 1, AC = √3"
+    },
+    "required": {
+     "bn": "sin B এর মান।",
+     "en": "The value of sin B."
+    },
+    "concept": {
+     "bn": "B কোণের বিপরীত বাহু AC, অতিভুজ AB; তাই sin B = AC/AB।",
+     "en": "For angle B the opposite side is AC and the hypotenuse is AB, so sin B = AC/AB."
+    },
+    "formula": {
+     "bn": "sinB = বিপরীত বাহু/অতিভুজ",
+     "en": "sinB = opposite/hypotenuse"
+    },
+    "steps": {
+     "bn": [
+      "AB = √(AC² + BC²) = √(3 + 1) = 2।",
+      "sinB = AC/AB = √3/2।",
+      "∴ (গ) √3/2 সঠিক।"
+     ],
+     "en": [
+      "AB = √(AC² + BC²) = √(3 + 1) = 2.",
+      "sinB = AC/AB = √3/2.",
+      "∴ (c) √3/2 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) √3/2",
+     "en": "(c) √3/2"
+    },
+    "check": {
+     "bn": "SymPy: B = 60° এবং sin 60° = √3/2 — যাচাইকৃত।",
+     "en": "SymPy: B = 60° and sin 60° = √3/2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: B এর মান আগে",
+      "en": "Alternative: find B first"
+     },
+     "steps": {
+      "bn": [
+       "tanA = 1/√3 ⇒ A = 30°, ∴ B = 60° এবং sin 60° = √3/2।"
+      ],
+      "en": [
+       "tanA = 1/√3 ⇒ A = 30°, ∴ B = 60° and sin 60° = √3/2."
+      ]
+     },
+     "answer": {
+      "bn": "√3/2",
+      "en": "√3/2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0020",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৪৯, MCQ ১১ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 149, MCQ 11 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড",
+     "en": "Sylhet Board"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 149,
+    "pdf_page": 155
+   },
+   "concept_ids": [
+    "CH09-CON012"
+   ],
+   "text": {
+    "bn": "ABC সমকোণী ত্রিভুজে ∠A = ∠B + ∠C, ∠B = 2x°, ∠C = x° হলে x এর মান কত? (ক) 15° (খ) 30° (গ) 45° (ঘ) 60°",
+    "en": "In right triangle ABC, ∠A = ∠B + ∠C, ∠B = 2x°, ∠C = x°. What is x? (a) 15° (b) 30° (c) 45° (d) 60°"
+   },
+   "solution": {
+    "given": {
+     "bn": "∠A = ∠B + ∠C, ∠B = 2x°, ∠C = x°",
+     "en": "∠A = ∠B + ∠C, ∠B = 2x°, ∠C = x°"
+    },
+    "required": {
+     "bn": "x এর মান।",
+     "en": "The value of x."
+    },
+    "concept": {
+     "bn": "ত্রিভুজের তিন কোণের সমষ্টি 180°; এখানে ∠A = 3x°।",
+     "en": "The three angles of a triangle add to 180°, and here ∠A = 3x°."
+    },
+    "formula": {
+     "bn": "∠A + ∠B + ∠C = 180°",
+     "en": "∠A + ∠B + ∠C = 180°"
+    },
+    "steps": {
+     "bn": [
+      "∠A = ∠B + ∠C = 3x°।",
+      "∴ 3x + 2x + x = 180 ⇒ 6x = 180 ⇒ x = 30।",
+      "∴ (খ) 30° সঠিক; তখন ∠A = 90°, ∠B = 60°, ∠C = 30°।"
+     ],
+     "en": [
+      "∠A = ∠B + ∠C = 3x°.",
+      "∴ 3x + 2x + x = 180 ⇒ 6x = 180 ⇒ x = 30.",
+      "∴ (b) 30° is correct; then ∠A = 90°, ∠B = 60°, ∠C = 30°."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) 30°",
+     "en": "(b) 30°"
+    },
+    "check": {
+     "bn": "SymPy: 3x + 2x + x = 180 এর সমাধান x = 30 — যাচাইকৃত।",
+     "en": "SymPy: 3x + 2x + x = 180 solves to x = 30 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমকোণটি আগে চিনে",
+      "en": "Alternative: spot the right angle first"
+     },
+     "steps": {
+      "bn": [
+       "∠A = ∠B + ∠C এবং ∠A + ∠B + ∠C = 180° ⇒ 2∠A = 180° ⇒ ∠A = 90°।",
+       "∴ ∠B + ∠C = 90° ⇒ 3x = 90 ⇒ x = 30।"
+      ],
+      "en": [
+       "∠A = ∠B + ∠C with ∠A + ∠B + ∠C = 180° ⇒ 2∠A = 180° ⇒ ∠A = 90°.",
+       "∴ ∠B + ∠C = 90° ⇒ 3x = 90 ⇒ x = 30."
+      ]
+     },
+     "answer": {
+      "bn": "30",
+      "en": "30"
+     }
+    }
+   ]
   }
  ],
  "summary": {
