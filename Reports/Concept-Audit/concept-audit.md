@@ -156,24 +156,24 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 09 — ত্রিকোণমিতিক অনুপাত / Trigonometric Ratios
 
-* Textbook pages: 174–196 (23 pages), pages actually read: 5 (22%)
+* Textbook pages: 174–196 (23 pages), pages actually read: 23 (100%)
 
-* Concept detail slides: 0 of 7 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 16 concepts; signs and symbols: 6
 
-* Items: 7 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 3 worked examples, 3 questions
+* Items: 16 concepts, 6 formulas, 6 laws with reasoning, 1 theorems, 7 worked examples, 9 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 176, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH09-T01 (সমকোণী ত্রিভুজের বাহুর নামকরণ) has no concept carrying its own id prefix
 * note: CH09-T02 (অনুপাতসমূহের ধ্রুবতা) has no concept carrying its own id prefix
 * note: CH09-T03 (সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত) has no concept carrying its own id prefix
 * note: CH09-T04 (অনুপাতগুলোর পারস্পরিক সম্পর্ক) has no concept carrying its own id prefix
+* note: CH09-T05 (ত্রিকোণমিতিক অভেদাবলি) has no concept carrying its own id prefix
+* note: CH09-T06 (বিশেষ কোণের অনুপাত ও পূরক কোণ) has no concept carrying its own id prefix
+* note: CH09-T07 (অনুশীলনী ও নমুনা প্রশ্ন) has no concept carrying its own id prefix
 
 ### Chapter 10 — দূরত্ব ও উচ্চতা / Distance and Elevation
 

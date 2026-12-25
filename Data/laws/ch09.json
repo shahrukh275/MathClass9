@@ -1,77 +1,233 @@
 {
-  "chapter": 9,
-  "laws": [
-    {
-      "id": "CH09-L001",
-      "page": 177,
-      "topic": "CH09-T02",
-      "title": {"bn": "সদৃশ সমকোণী ত্রিভুজে অনুপাত অপরিবর্তিত", "en": "The ratios stay the same in similar right triangles"},
-      "statement": {"bn": "কোণ এক থাকলে সমকোণী ত্রিভুজ ছোট-বড় যা-ই হোক, বাহুগুলোর অনুপাত একই থাকে।", "en": "For a fixed acute angle the ratios of the sides stay the same whatever the size of the right triangle."},
-      "expr": "সদৃশ ত্রিভুজে বাহুর অনুপাত = ধ্রুবক",
-      "why": {"bn": ["একই কোণবিশিষ্ট সমকোণী ত্রিভুজগুলো সদৃশ, তাই তাদের অনুরূপ বাহুগুলো সমানুপাতিক।", "লম্ব/অতিভুজ, ভূমি/অতিভুজ — প্রতিটি জোড়ার অনুপাত সদৃশতার কারণে অপরিবর্তিত থাকে।", "এই ধ্রুবক অনুপাতগুলোই কোণের নাম অনুযায়ী sin, cos, tan নাম পায়।"], "en": ["Right triangles with the same acute angle are similar, so their corresponding sides are proportional.", "Opposite over hypotenuse, adjacent over hypotenuse, and so on all keep the same ratio by similarity.", "Those constant ratios are what we name sin, cos and tan of the angle."]},
-      "condition": {"bn": "ত্রিভুজগুলো সমকোণী এবং নির্দিষ্ট সূক্ষ্মকোণটি সমান হতে হবে।", "en": "The triangles must be right-angled and share the same acute angle."},
-      "example": {"bn": "৩-৪-৫ ও ৬-৮-১০ ত্রিভুজে sin θ = ৩/৫ = ৬/১০।", "en": "In the 3-4-5 and 6-8-10 triangles sin θ = 3/5 = 6/10."},
-      "pitfall": {"bn": "কোণ না মিলিয়ে অনুপাত তুলনা করা — তখন সদৃশতাই থাকে না।", "en": "Comparing ratios of triangles whose angles differ; then similarity fails."}
-    },
-    {
-      "id": "CH09-L002",
-      "page": 177,
-      "topic": "CH09-T03",
-      "title": {"bn": "sin ও cos-এর সংজ্ঞা", "en": "Definition of sine and cosine"},
-      "statement": {"bn": "সূক্ষ্মকোণের সাইন হলো বিপরীত বাহু ও অতিভুজের অনুপাত, আর কোসাইন হলো সন্নিহিত বাহু ও অতিভুজের অনুপাত।", "en": "The sine of an acute angle is the opposite side over the hypotenuse, and the cosine is the adjacent side over the hypotenuse."},
-      "expr": "sin θ = বিপরীত বাহু/অতিভুজ ;   cos θ = সন্নিহিত বাহু/অতিভুজ",
-      "why": {"bn": ["সমকোণী ত্রিভুজে অতিভুজই বৃহত্তম বাহু, তাই এই দুই অনুপাত কখনো ১-এর বেশি হয় না।", "কোণ বাড়লে বিপরীত বাহু বাড়ে, তাই sin θ বাড়ে এবং cos θ কমে।", "কোণ ঠিক থাকলে ত্রিভুজের আকার বদলালেও অনুপাত একই থাকে।"], "en": ["The hypotenuse is the longest side, so both ratios stay at most 1.", "As the angle grows the opposite side grows, so sin θ rises while cos θ falls.", "For a fixed angle the ratios do not change when the triangle is redrawn larger or smaller."]},
-      "condition": {"bn": "কোণটি সূক্ষ্মকোণ (০° < θ < ৯০°) এবং ত্রিভুজ সমকোণী হতে হবে।", "en": "θ is an acute angle, 0° < θ < 90°, in a right triangle."},
-      "example": {"bn": "৩-৪-৫ ত্রিভুজে θ-এর বিপরীতে ৩ হলে sin θ = ৩/৫, cos θ = ৪/৫।", "en": "In a 3-4-5 triangle with 3 opposite θ, sin θ = 3/5 and cos θ = 4/5."},
-      "pitfall": {"bn": "কোন বাহু ‘বিপরীত’ আর কোনটি ‘সন্নিহিত’ তা নির্ধারিত কোণের সাপেক্ষে না দেখা।", "en": "Naming opposite and adjacent without reference to the angle being used."}
-    },
-    {
-      "id": "CH09-L003",
-      "page": 178,
-      "topic": "CH09-T04",
-      "title": {"bn": "tan ও তিনটি বিপরীত অনুপাত", "en": "Tangent and the three reciprocal ratios"},
-      "statement": {"bn": "ট্যানজেন্ট হলো বিপরীত ও সন্নিহিত বাহুর অনুপাত; কোট্যানজেন্ট, সিক্যান্ট ও কোসিক্যান্ট যথাক্রমে এর ও sin ও cos-এর বিপরীত।", "en": "The tangent is opposite over adjacent; cotangent, secant and cosecant are the reciprocals of tangent, cosine and sine."},
-      "expr": "tan θ = বিপরীত/সন্নিহিত ;   cosec θ = 1/sin θ ;   sec θ = 1/cos θ ;   cot θ = 1/tan θ",
-      "why": {"bn": ["tan θ = (বিপরীত/অতিভুজ) ÷ (সন্নিহিত/অতিভুজ) = বিপরীত/সন্নিহিত।", "বিপরীত অনুপাতগুলো সংজ্ঞার উল্টো ভগ্নাংশ, তাই cosec θ = অতিভুজ/বিপরীত এবং sec θ = অতিভুজ/সন্নিহিত।", "cot θ = সন্নিহিত/বিপরীত, অর্থাৎ tan θ-এর বিপরীত।"], "en": ["tan θ = (opposite/hypotenuse) ÷ (adjacent/hypotenuse) = opposite/adjacent.", "The reciprocal ratios invert those fractions, so cosec θ = hypotenuse/opposite and sec θ = hypotenuse/adjacent.", "cot θ = adjacent/opposite, the reciprocal of tan θ."]},
-      "condition": {"bn": "যে অনুপাত দিয়ে ভাগ করা হচ্ছে সেটি শূন্য হলে বিপরীত অনুপাতটি অসংজ্ঞাত; θ = ০° বা ৯০° এ সতর্কতা দরকার।", "en": "A reciprocal is undefined when the original ratio is zero, so θ = 0° or θ = 90° needs care."},
-      "example": {"bn": "sin θ = ৩/৫ হলে cosec θ = ৫/৩ এবং tan θ = ৩/৪ হলে cot θ = ৪/৩।", "en": "If sin θ = 3/5 then cosec θ = 5/3, and if tan θ = 3/4 then cot θ = 4/3."},
-      "pitfall": {"bn": "cosec θ-কে cos θ-এর বিপরীত ভাবা — cosec হলো sin-এর বিপরীত, sec হলো cos-এর।", "en": "cosec pairs with sin and sec with cos; do not swap them."}
-    },
-    {
-      "id": "CH09-L004",
-      "page": 178,
-      "topic": "CH09-T04",
-      "title": {"bn": "tan θ = sin θ/cos θ কেন", "en": "Why tan θ = sin θ / cos θ"},
-      "statement": {"bn": "সাইনকে কোসাইন দিয়ে ভাগ করলে ট্যানজেন্ট পাওয়া যায়, কারণ ভাগে অতিভুজ কেটে যায়।", "en": "Dividing sine by cosine gives the tangent, because the hypotenuse cancels."},
-      "expr": "tan θ = sin θ/cos θ ;   cot θ = cos θ/sin θ",
-      "why": {"bn": ["sin θ/cos θ = (বিপরীত/অতিভুজ) ÷ (সন্নিহিত/অতিভুজ)।", "দুই ভগ্নাংশের ভাগে অতিভুজ দুইবার কেটে যায়।", "ফলে বিপরীত/সন্নিহিত থাকে, যা tan θ-এর সংজ্ঞা।"], "en": ["sin θ/cos θ is (opposite/hypotenuse) divided by (adjacent/hypotenuse).", "The hypotenuse cancels once in the division.", "What remains is opposite/adjacent, which is the definition of tan θ."]},
-      "condition": {"bn": "cos θ ≠ 0, অর্থাৎ θ ≠ ৯০°; নাহলে ভাগটি অসংজ্ঞাত।", "en": "cos θ ≠ 0, that is θ ≠ 90°; otherwise the division is undefined."},
-      "example": {"bn": "sin θ = ৩/৫, cos θ = ৪/৫ হলে tan θ = (৩/৫)/(৪/৫) = ৩/৪।", "en": "With sin θ = 3/5 and cos θ = 4/5, tan θ = (3/5)/(4/5) = 3/4."},
-      "pitfall": {"bn": "θ = ৯০°-তে tan θ-এর মান শূন্য ভাবা — সেখানে tan অসংজ্ঞাত।", "en": "tan 90° is not zero; it is undefined."}
-    },
-    {
-      "id": "CH09-L005",
-      "page": 180,
-      "topic": "CH09-T04",
-      "title": {"bn": "মূল অভেদ sin²θ + cos²θ = 1", "en": "The basic identity sin²θ + cos²θ = 1"},
-      "statement": {"bn": "একই কোণের সাইন ও কোসাইনের বর্গের সমষ্টি সর্বদা ১।", "en": "The squares of the sine and cosine of the same angle always add to 1."},
-      "expr": "sin²θ + cos²θ = 1",
-      "why": {"bn": ["সমকোণী ত্রিভুজে পিথাগোরাসের সূত্র: বিপরীত² + সন্নিহিত² = অতিভুজ²।", "উভয় পাশে অতিভুজ² দিয়ে ভাগ করলে (বিপরীত/অতিভুজ)² + (সন্নিহিত/অতিভুজ)² = ১।", "সংজ্ঞা বসালে sin²θ + cos²θ = ১ পাওয়া যায়।"], "en": ["Pythagoras in the right triangle: opposite² + adjacent² = hypotenuse².", "Divide both sides by hypotenuse²: (opposite/hypotenuse)² + (adjacent/hypotenuse)² = 1.", "Substituting the definitions gives sin²θ + cos²θ = 1."]},
-      "condition": {"bn": "সব সূক্ষ্মকোণের জন্য সত্য; বৃত্তের একক সংজ্ঞা ব্যবহার করলে সব কোণের জন্যই খাটে।", "en": "True for every acute angle, and for all angles when the unit-circle definition is used."},
-      "example": {"bn": "sin θ = ৩/৫ হলে cos²θ = ১ − ৯/২৫ = ১৬/২৫, তাই cos θ = ৪/৫।", "en": "With sin θ = 3/5, cos²θ = 1 − 9/25 = 16/25, so cos θ = 4/5."},
-      "pitfall": {"bn": "(sin θ + cos θ)² = ১ ভাবা; অভেদটি বর্গের যোগফলের জন্য, যোগফলের বর্গের জন্য নয়।", "en": "(sin θ + cos θ)² is not 1; the identity is about the sum of the squares."}
-    },
-    {
-      "id": "CH09-L006",
-      "page": 180,
-      "topic": "CH09-T04",
-      "title": {"bn": "sec ও cosec-এর অভেদ", "en": "The secant and cosecant identities"},
-      "statement": {"bn": "প্রথম অভেদকে cos²θ দিয়ে ভাগ করলে sec²θ = 1 + tan²θ, আর sin²θ দিয়ে ভাগ করলে cosec²θ = 1 + cot²θ পাওয়া যায়।", "en": "Dividing the basic identity by cos²θ gives sec²θ = 1 + tan²θ, and dividing by sin²θ gives cosec²θ = 1 + cot²θ."},
-      "expr": "sec²θ = 1 + tan²θ ;   cosec²θ = 1 + cot²θ",
-      "why": {"bn": ["sin²θ + cos²θ = ১-কে cos²θ দিয়ে ভাগ করলে tan²θ + ১ = sec²θ।", "একই অভেদকে sin²θ দিয়ে ভাগ করলে ১ + cot²θ = cosec²θ।", "দুই সূত্রই মূল অভেদের রূপান্তর, তাই আলাদা প্রমাণ লাগে না।"], "en": ["Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ.", "Dividing the same identity by sin²θ gives 1 + cot²θ = cosec²θ.", "Both are restatements of the basic identity, so no separate proof is needed."]},
-      "condition": {"bn": "sec-এর সূত্রে cos θ ≠ 0 এবং cosec-এর সূত্রে sin θ ≠ 0 হতে হবে।", "en": "The secant form needs cos θ ≠ 0 and the cosecant form needs sin θ ≠ 0."},
-      "example": {"bn": "tan θ = ৩/৪ হলে sec²θ = ১ + ৯/১৬ = ২৫/১৬, তাই sec θ = ৫/৪।", "en": "With tan θ = 3/4, sec²θ = 1 + 9/16 = 25/16, so sec θ = 5/4."},
-      "pitfall": {"bn": "sec²θ = 1 + cot²θ লেখা; জোড়াটি হলো sec-tan এবং cosec-cot।", "en": "Keep the pairs right: sec goes with tan and cosec goes with cot."}
-    }
-  ]
+ "chapter": 9,
+ "laws": [
+  {
+   "id": "CH09-L001",
+   "page": 177,
+   "topic": "CH09-T02",
+   "title": {
+    "bn": "সদৃশ সমকোণী ত্রিভুজে অনুপাত অপরিবর্তিত",
+    "en": "The ratios stay the same in similar right triangles"
+   },
+   "statement": {
+    "bn": "কোণ এক থাকলে সমকোণী ত্রিভুজ ছোট-বড় যা-ই হোক, বাহুগুলোর অনুপাত একই থাকে।",
+    "en": "For a fixed acute angle the ratios of the sides stay the same whatever the size of the right triangle."
+   },
+   "expr": "সদৃশ ত্রিভুজে বাহুর অনুপাত = ধ্রুবক",
+   "why": {
+    "bn": [
+     "একই কোণবিশিষ্ট সমকোণী ত্রিভুজগুলো সদৃশ, তাই তাদের অনুরূপ বাহুগুলো সমানুপাতিক।",
+     "লম্ব/অতিভুজ, ভূমি/অতিভুজ — প্রতিটি জোড়ার অনুপাত সদৃশতার কারণে অপরিবর্তিত থাকে।",
+     "এই ধ্রুবক অনুপাতগুলোই কোণের নাম অনুযায়ী sin, cos, tan নাম পায়।"
+    ],
+    "en": [
+     "Right triangles with the same acute angle are similar, so their corresponding sides are proportional.",
+     "Opposite over hypotenuse, adjacent over hypotenuse, and so on all keep the same ratio by similarity.",
+     "Those constant ratios are what we name sin, cos and tan of the angle."
+    ]
+   },
+   "condition": {
+    "bn": "ত্রিভুজগুলো সমকোণী এবং নির্দিষ্ট সূক্ষ্মকোণটি সমান হতে হবে।",
+    "en": "The triangles must be right-angled and share the same acute angle."
+   },
+   "example": {
+    "bn": "৩-৪-৫ ও ৬-৮-১০ ত্রিভুজে sin θ = ৩/৫ = ৬/১০।",
+    "en": "In the 3-4-5 and 6-8-10 triangles sin θ = 3/5 = 6/10."
+   },
+   "pitfall": {
+    "bn": "কোণ না মিলিয়ে অনুপাত তুলনা করা — তখন সদৃশতাই থাকে না।",
+    "en": "Comparing ratios of triangles whose angles differ; then similarity fails."
+   }
+  },
+  {
+   "id": "CH09-L002",
+   "page": 177,
+   "topic": "CH09-T03",
+   "title": {
+    "bn": "sin ও cos-এর সংজ্ঞা",
+    "en": "Definition of sine and cosine"
+   },
+   "statement": {
+    "bn": "সূক্ষ্মকোণের সাইন হলো বিপরীত বাহু ও অতিভুজের অনুপাত, আর কোসাইন হলো সন্নিহিত বাহু ও অতিভুজের অনুপাত।",
+    "en": "The sine of an acute angle is the opposite side over the hypotenuse, and the cosine is the adjacent side over the hypotenuse."
+   },
+   "expr": "sin θ = বিপরীত বাহু/অতিভুজ ;   cos θ = সন্নিহিত বাহু/অতিভুজ",
+   "why": {
+    "bn": [
+     "সমকোণী ত্রিভুজে অতিভুজই বৃহত্তম বাহু, তাই এই দুই অনুপাত কখনো ১-এর বেশি হয় না।",
+     "কোণ বাড়লে বিপরীত বাহু বাড়ে, তাই sin θ বাড়ে এবং cos θ কমে।",
+     "কোণ ঠিক থাকলে ত্রিভুজের আকার বদলালেও অনুপাত একই থাকে।"
+    ],
+    "en": [
+     "The hypotenuse is the longest side, so both ratios stay at most 1.",
+     "As the angle grows the opposite side grows, so sin θ rises while cos θ falls.",
+     "For a fixed angle the ratios do not change when the triangle is redrawn larger or smaller."
+    ]
+   },
+   "condition": {
+    "bn": "কোণটি সূক্ষ্মকোণ (০° < θ < ৯০°) এবং ত্রিভুজ সমকোণী হতে হবে।",
+    "en": "θ is an acute angle, 0° < θ < 90°, in a right triangle."
+   },
+   "example": {
+    "bn": "৩-৪-৫ ত্রিভুজে θ-এর বিপরীতে ৩ হলে sin θ = ৩/৫, cos θ = ৪/৫।",
+    "en": "In a 3-4-5 triangle with 3 opposite θ, sin θ = 3/5 and cos θ = 4/5."
+   },
+   "pitfall": {
+    "bn": "কোন বাহু ‘বিপরীত’ আর কোনটি ‘সন্নিহিত’ তা নির্ধারিত কোণের সাপেক্ষে না দেখা।",
+    "en": "Naming opposite and adjacent without reference to the angle being used."
+   }
+  },
+  {
+   "id": "CH09-L003",
+   "page": 178,
+   "topic": "CH09-T04",
+   "title": {
+    "bn": "tan ও তিনটি বিপরীত অনুপাত",
+    "en": "Tangent and the three reciprocal ratios"
+   },
+   "statement": {
+    "bn": "ট্যানজেন্ট হলো বিপরীত ও সন্নিহিত বাহুর অনুপাত; কোট্যানজেন্ট, সিক্যান্ট ও কোসিক্যান্ট যথাক্রমে এর ও sin ও cos-এর বিপরীত।",
+    "en": "The tangent is opposite over adjacent; cotangent, secant and cosecant are the reciprocals of tangent, cosine and sine."
+   },
+   "expr": "tan θ = বিপরীত/সন্নিহিত ;   cosec θ = 1/sin θ ;   sec θ = 1/cos θ ;   cot θ = 1/tan θ",
+   "why": {
+    "bn": [
+     "tan θ = (বিপরীত/অতিভুজ) ÷ (সন্নিহিত/অতিভুজ) = বিপরীত/সন্নিহিত।",
+     "বিপরীত অনুপাতগুলো সংজ্ঞার উল্টো ভগ্নাংশ, তাই cosec θ = অতিভুজ/বিপরীত এবং sec θ = অতিভুজ/সন্নিহিত।",
+     "cot θ = সন্নিহিত/বিপরীত, অর্থাৎ tan θ-এর বিপরীত।"
+    ],
+    "en": [
+     "tan θ = (opposite/hypotenuse) ÷ (adjacent/hypotenuse) = opposite/adjacent.",
+     "The reciprocal ratios invert those fractions, so cosec θ = hypotenuse/opposite and sec θ = hypotenuse/adjacent.",
+     "cot θ = adjacent/opposite, the reciprocal of tan θ."
+    ]
+   },
+   "condition": {
+    "bn": "যে অনুপাত দিয়ে ভাগ করা হচ্ছে সেটি শূন্য হলে বিপরীত অনুপাতটি অসংজ্ঞাত; θ = ০° বা ৯০° এ সতর্কতা দরকার।",
+    "en": "A reciprocal is undefined when the original ratio is zero, so θ = 0° or θ = 90° needs care."
+   },
+   "example": {
+    "bn": "sin θ = ৩/৫ হলে cosec θ = ৫/৩ এবং tan θ = ৩/৪ হলে cot θ = ৪/৩।",
+    "en": "If sin θ = 3/5 then cosec θ = 5/3, and if tan θ = 3/4 then cot θ = 4/3."
+   },
+   "pitfall": {
+    "bn": "cosec θ-কে cos θ-এর বিপরীত ভাবা — cosec হলো sin-এর বিপরীত, sec হলো cos-এর।",
+    "en": "cosec pairs with sin and sec with cos; do not swap them."
+   }
+  },
+  {
+   "id": "CH09-L004",
+   "page": 178,
+   "topic": "CH09-T04",
+   "title": {
+    "bn": "tan θ = sin θ/cos θ কেন",
+    "en": "Why tan θ = sin θ / cos θ"
+   },
+   "statement": {
+    "bn": "সাইনকে কোসাইন দিয়ে ভাগ করলে ট্যানজেন্ট পাওয়া যায়, কারণ ভাগে অতিভুজ কেটে যায়।",
+    "en": "Dividing sine by cosine gives the tangent, because the hypotenuse cancels."
+   },
+   "expr": "tan θ = sin θ/cos θ ;   cot θ = cos θ/sin θ",
+   "why": {
+    "bn": [
+     "sin θ/cos θ = (বিপরীত/অতিভুজ) ÷ (সন্নিহিত/অতিভুজ)।",
+     "দুই ভগ্নাংশের ভাগে অতিভুজ দুইবার কেটে যায়।",
+     "ফলে বিপরীত/সন্নিহিত থাকে, যা tan θ-এর সংজ্ঞা।"
+    ],
+    "en": [
+     "sin θ/cos θ is (opposite/hypotenuse) divided by (adjacent/hypotenuse).",
+     "The hypotenuse cancels once in the division.",
+     "What remains is opposite/adjacent, which is the definition of tan θ."
+    ]
+   },
+   "condition": {
+    "bn": "cos θ ≠ 0, অর্থাৎ θ ≠ ৯০°; নাহলে ভাগটি অসংজ্ঞাত।",
+    "en": "cos θ ≠ 0, that is θ ≠ 90°; otherwise the division is undefined."
+   },
+   "example": {
+    "bn": "sin θ = ৩/৫, cos θ = ৪/৫ হলে tan θ = (৩/৫)/(৪/৫) = ৩/৪।",
+    "en": "With sin θ = 3/5 and cos θ = 4/5, tan θ = (3/5)/(4/5) = 3/4."
+   },
+   "pitfall": {
+    "bn": "θ = ৯০°-তে tan θ-এর মান শূন্য ভাবা — সেখানে tan অসংজ্ঞাত।",
+    "en": "tan 90° is not zero; it is undefined."
+   }
+  },
+  {
+   "id": "CH09-L005",
+   "page": 180,
+   "topic": "CH09-T04",
+   "title": {
+    "bn": "মূল অভেদ sin²θ + cos²θ = 1",
+    "en": "The basic identity sin²θ + cos²θ = 1"
+   },
+   "statement": {
+    "bn": "একই কোণের সাইন ও কোসাইনের বর্গের সমষ্টি সর্বদা ১।",
+    "en": "The squares of the sine and cosine of the same angle always add to 1."
+   },
+   "expr": "sin²θ + cos²θ = 1",
+   "why": {
+    "bn": [
+     "সমকোণী ত্রিভুজে পিথাগোরাসের সূত্র: বিপরীত² + সন্নিহিত² = অতিভুজ²।",
+     "উভয় পাশে অতিভুজ² দিয়ে ভাগ করলে (বিপরীত/অতিভুজ)² + (সন্নিহিত/অতিভুজ)² = ১।",
+     "সংজ্ঞা বসালে sin²θ + cos²θ = ১ পাওয়া যায়।"
+    ],
+    "en": [
+     "Pythagoras in the right triangle: opposite² + adjacent² = hypotenuse².",
+     "Divide both sides by hypotenuse²: (opposite/hypotenuse)² + (adjacent/hypotenuse)² = 1.",
+     "Substituting the definitions gives sin²θ + cos²θ = 1."
+    ]
+   },
+   "condition": {
+    "bn": "সব সূক্ষ্মকোণের জন্য সত্য; বৃত্তের একক সংজ্ঞা ব্যবহার করলে সব কোণের জন্যই খাটে।",
+    "en": "True for every acute angle, and for all angles when the unit-circle definition is used."
+   },
+   "example": {
+    "bn": "sin θ = ৩/৫ হলে cos²θ = ১ − ৯/২৫ = ১৬/২৫, তাই cos θ = ৪/৫।",
+    "en": "With sin θ = 3/5, cos²θ = 1 − 9/25 = 16/25, so cos θ = 4/5."
+   },
+   "pitfall": {
+    "bn": "(sin θ + cos θ)² = ১ ভাবা; অভেদটি বর্গের যোগফলের জন্য, যোগফলের বর্গের জন্য নয়।",
+    "en": "(sin θ + cos θ)² is not 1; the identity is about the sum of the squares."
+   }
+  },
+  {
+   "id": "CH09-L006",
+   "page": 180,
+   "topic": "CH09-T04",
+   "title": {
+    "bn": "sec ও cosec-এর অভেদ",
+    "en": "The secant and cosecant identities"
+   },
+   "statement": {
+    "bn": "প্রথম অভেদকে cos²θ দিয়ে ভাগ করলে sec²θ = 1 + tan²θ, আর sin²θ দিয়ে ভাগ করলে cosec²θ = 1 + cot²θ পাওয়া যায়।",
+    "en": "Dividing the basic identity by cos²θ gives sec²θ = 1 + tan²θ, and dividing by sin²θ gives cosec²θ = 1 + cot²θ."
+   },
+   "expr": "sec²θ = 1 + tan²θ ;   cosec²θ = 1 + cot²θ",
+   "why": {
+    "bn": [
+     "sin²θ + cos²θ = ১-কে cos²θ দিয়ে ভাগ করলে tan²θ + ১ = sec²θ।",
+     "একই অভেদকে sin²θ দিয়ে ভাগ করলে ১ + cot²θ = cosec²θ।",
+     "দুই সূত্রই মূল অভেদের রূপান্তর, তাই আলাদা প্রমাণ লাগে না।"
+    ],
+    "en": [
+     "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ.",
+     "Dividing the same identity by sin²θ gives 1 + cot²θ = cosec²θ.",
+     "Both are restatements of the basic identity, so no separate proof is needed."
+    ]
+   },
+   "condition": {
+    "bn": "sec-এর সূত্রে cos θ ≠ 0 এবং cosec-এর সূত্রে sin θ ≠ 0 হতে হবে।",
+    "en": "The secant form needs cos θ ≠ 0 and the cosecant form needs sin θ ≠ 0."
+   },
+   "example": {
+    "bn": "tan θ = ৩/৪ হলে sec²θ = ১ + ৯/১৬ = ২৫/১৬, তাই sec θ = ৫/৪।",
+    "en": "With tan θ = 3/4, sec²θ = 1 + 9/16 = 25/16, so sec θ = 5/4."
+   },
+   "pitfall": {
+    "bn": "sec²θ = 1 + cot²θ লেখা; জোড়াটি হলো sec-tan এবং cosec-cot।",
+    "en": "Keep the pairs right: sec goes with tan and cosec goes with cot."
+   }
+  }
+ ]
 }

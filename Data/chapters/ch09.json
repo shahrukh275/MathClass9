@@ -11,14 +11,32 @@
  "pages_inspected": [
   174,
   175,
+  176,
   177,
   178,
-  180
+  179,
+  180,
+  181,
+  182,
+  183,
+  184,
+  185,
+  186,
+  187,
+  188,
+  189,
+  190,
+  191,
+  192,
+  193,
+  194,
+  195,
+  196
  ],
  "coverage": {
   "pages_total": 23,
-  "inspected": 5,
-  "status": "PARTIAL"
+  "inspected": 23,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -56,6 +74,33 @@
     178,
     180
    ]
+  },
+  {
+   "id": "CH09-T05",
+   "bn": "ত্রিকোণমিতিক অভেদাবলি",
+   "en": "Trigonometric Identities",
+   "pages": [
+    179,
+    185
+   ]
+  },
+  {
+   "id": "CH09-T06",
+   "bn": "বিশেষ কোণের অনুপাত ও পূরক কোণ",
+   "en": "Ratios of Special Angles and Complementary Angles",
+   "pages": [
+    186,
+    190
+   ]
+  },
+  {
+   "id": "CH09-T07",
+   "bn": "অনুশীলনী ও নমুনা প্রশ্ন",
+   "en": "Exercises and Model Questions",
+   "pages": [
+    184,
+    196
+   ]
   }
  ],
  "outcomes": {
@@ -65,7 +110,9 @@
    "সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাতগুলোর ধ্রুবতা যাচাই করে প্রমাণ ও গাণিতিক সমস্যা সমাধান করতে পারবে।",
    "জ্যামিতিক পদ্ধতিতে ৩০°, ৪৫°, ৬০° কোণের ত্রিকোণমিতিক অনুপাতের মান নির্ণয় ও প্রয়োগ করতে পারবে।",
    "০° ও ৯০° কোণের অর্থপূর্ণ ত্রিকোণমিতিক অনুপাতগুলোর মান নির্ণয় করে প্রয়োগ করতে পারবে।",
-   "ত্রিকোণমিতিক অভেদাবলি প্রমাণ করতে পারবে এবং প্রয়োগ করতে পারবে।"
+   "ত্রিকোণমিতিক অভেদাবলি প্রমাণ করতে পারবে এবং প্রয়োগ করতে পারবে।",
+   "ত্রিকোণমিতিক অভেদ প্রমাণ ও প্রয়োগ করতে পারবে।",
+   "0°, 30°, 45°, 60° ও 90° কোণের অনুপাত এবং পূরক কোণের নিয়ম ব্যবহার করতে পারবে।"
   ],
   "en": [
    "Describe the trigonometric ratios of an acute angle.",
@@ -73,7 +120,9 @@
    "Verify the constancy of the ratios and use them in proofs and problems.",
    "Find and apply the ratios of 30°, 45° and 60° geometrically.",
    "Find and apply the meaningful ratios at 0° and 90°.",
-   "Prove and apply trigonometric identities."
+   "Prove and apply trigonometric identities.",
+   "Prove and apply trigonometric identities.",
+   "Use the ratios of 0°, 30°, 45°, 60°, 90° and the complementary-angle rule."
   ]
  },
  "prerequisites": {
@@ -178,6 +227,132 @@
    "body": {
     "bn": "পাঠ্যবইয়ের ‘কাজ’ বাক্সে দেওয়া সূত্রতালিকা: cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ, cot θ = 1 ⁄ tan θ; tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ; এবং অভেদ sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ।",
     "en": "The textbook's own summary box: cosec θ = 1 ⁄ sin θ, sec θ = 1 ⁄ cos θ, cot θ = 1 ⁄ tan θ; tan θ = sin θ ⁄ cos θ, cot θ = cos θ ⁄ sin θ; and the identities sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ."
+   }
+  },
+  {
+   "id": "CH09-CON008",
+   "kind": "note",
+   "page": 176,
+   "topic": "CH09-T01",
+   "title": {
+    "bn": "কোণ অনুযায়ী বাহুর নাম নির্ধারণ",
+    "en": "Naming the sides for a chosen angle"
+   },
+   "body": {
+    "bn": "সমকোণী ত্রিভুজে যে সূক্ষ্মকোণের ত্রিকোণমিতিক অনুপাত নির্ণয় করতে হয়, তার সাপেক্ষে সমকোণের বিপরীত বাহুটিকে অতিভুজ, কোণটির বিপরীত বাহুটিকে বিপরীত বাহু এবং কোণটির সঙ্গে সংলগ্ন (অতিভুজ ছাড়া) বাহুটিকে সন্নিহিত বাহু বলা হয়। একই ত্রিভুজে কোণ পরিবর্তন করলে বিপরীত ও সন্নিহিত বাহুর নামও বদলে যায়। যেমন 7-24-25 ত্রিভুজে α কোণের জন্য বিপরীত বাহু 24, সন্নিহিত বাহু 7; β কোণের জন্য বিপরীত বাহু 7, সন্নিহিত বাহু 24।",
+    "en": "For the acute angle whose ratios are wanted, the side opposite the right angle is the hypotenuse, the side opposite that angle is the opposite side, and the side next to it (other than the hypotenuse) is the adjacent side. Changing the angle swaps the opposite and adjacent names: in the 7-24-25 triangle, for α the opposite side is 24 and the adjacent 7, while for β the opposite side is 7 and the adjacent 24."
+   }
+  },
+  {
+   "id": "CH09-CON009",
+   "kind": "identity",
+   "page": 179,
+   "topic": "CH09-T05",
+   "title": {
+    "bn": "প্রথম অভেদ: sin²θ + cos²θ = 1",
+    "en": "First identity: sin²θ + cos²θ = 1"
+   },
+   "body": {
+    "bn": "সমকোণী ত্রিভুজ POM এ PM = বিপরীত বাহু, OM = সন্নিহিত বাহু ও OP = অতিভুজ নিয়ে (sin θ)² + (cos θ)² = (PM/OP)² + (OM/OP)² = (PM² + OM²)/OP² = OP²/OP² = 1 [পিথাগোরাসের সূত্র]। অর্থাৎ sin²θ + cos²θ = 1। মন্তব্য: পূর্ণসংখ্যা সূচক n এর জন্য (sin θ)ⁿ কে sinⁿθ এবং (cos θ)ⁿ কে cosⁿθ ইত্যাদি লেখা হয়।",
+    "en": "In right triangle POM with PM the opposite side, OM the adjacent side and OP the hypotenuse, (sin θ)² + (cos θ)² = (PM/OP)² + (OM/OP)² = (PM² + OM²)/OP² = OP²/OP² = 1 by Pythagoras. So sin²θ + cos²θ = 1. Note: for a positive integer n, (sin θ)ⁿ is written sinⁿθ and (cos θ)ⁿ as cosⁿθ."
+   }
+  },
+  {
+   "id": "CH09-CON010",
+   "kind": "identity",
+   "page": 179,
+   "topic": "CH09-T05",
+   "title": {
+    "bn": "দ্বিতীয় অভেদ: sec²θ − tan²θ = 1",
+    "en": "Second identity: sec²θ − tan²θ = 1"
+   },
+   "body": {
+    "bn": "sec²θ = (OP/OM)² = OP²/OM² = (OM² + PM²)/OM² [OP সমকোণী △POM এর অতিভুজ বলে] = OM²/OM² + PM²/OM² = 1 + (PM/OM)² = 1 + tan²θ। ∴ sec²θ − tan²θ = 1 এবং tan²θ = sec²θ − 1।",
+    "en": "sec²θ = (OP/OM)² = OP²/OM² = (OM² + PM²)/OM² (OP is the hypotenuse of right △POM) = 1 + (PM/OM)² = 1 + tan²θ. ∴ sec²θ − tan²θ = 1 and tan²θ = sec²θ − 1."
+   }
+  },
+  {
+   "id": "CH09-CON011",
+   "kind": "identity",
+   "page": 179,
+   "topic": "CH09-T05",
+   "title": {
+    "bn": "তৃতীয় অভেদ: cosec²θ − cot²θ = 1",
+    "en": "Third identity: cosec²θ − cot²θ = 1"
+   },
+   "body": {
+    "bn": "cosec²θ = (OP/PM)² = OP²/PM² = (PM² + OM²)/PM² = 1 + (OM/PM)² = 1 + cot²θ। ∴ cosec²θ − cot²θ = 1 এবং cot²θ = cosec²θ − 1। তিনটি অভেদই θ এর এমন মানের জন্য প্রযোজ্য যেখানে অনুপাতগুলো সংজ্ঞায়িত।",
+    "en": "cosec²θ = (OP/PM)² = OP²/PM² = (PM² + OM²)/PM² = 1 + (OM/PM)² = 1 + cot²θ. ∴ cosec²θ − cot²θ = 1 and cot²θ = cosec²θ − 1. All three identities hold wherever the ratios are defined."
+   }
+  },
+  {
+   "id": "CH09-CON012",
+   "kind": "method",
+   "page": 186,
+   "topic": "CH09-T06",
+   "title": {
+    "bn": "30° ও 60° কোণের অনুপাত নির্ণয়",
+    "en": "Deriving the ratios of 30° and 60°"
+   },
+   "body": {
+    "bn": "∠XOZ = 30° এবং OZ বাহুর উপর P একটি বিন্দু নিই; PM ⊥ OX আঁকি এবং PM কে Q পর্যন্ত বর্ধিত করি যেন MQ = PM হয়। △POM ও △QOM এ PM = QM, OM সাধারণ বাহু এবং ∠PMO = ∠QMO = 90°, ∴ △POM ≅ △QOM। তাই ∠QOM = ∠POM = 30° এবং ∠POQ = 60°, ∴ △OPQ সমবাহু। OP = 2a ধরলে PM = a এবং OM = √(4a² − a²) = √3a। এ থেকে sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3 এবং sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3 পাওয়া যায়।",
+    "en": "Take ∠XOZ = 30° and a point P on OZ; draw PM ⊥ OX and produce PM to Q with MQ = PM. In △POM and △QOM, PM = QM, OM is common and ∠PMO = ∠QMO = 90°, so △POM ≅ △QOM. Hence ∠QOM = ∠POM = 30° and ∠POQ = 60°, making △OPQ equilateral. With OP = 2a, PM = a and OM = √(4a² − a²) = √3a. This gives sin 30° = 1/2, cos 30° = √3/2, tan 30° = 1/√3 and sin 60° = √3/2, cos 60° = 1/2, tan 60° = √3."
+   }
+  },
+  {
+   "id": "CH09-CON013",
+   "kind": "method",
+   "page": 187,
+   "topic": "CH09-T06",
+   "title": {
+    "bn": "45° কোণের অনুপাত নির্ণয়",
+    "en": "Deriving the ratios of 45°"
+   },
+   "body": {
+    "bn": "∠XOZ = 45° এবং OZ এর উপরস্থ P বিন্দুতে PM ⊥ OX আঁকি। △OPM সমকোণী ত্রিভুজে ∠POM = 45°, তাই ∠OPM = 45°; ∴ PM = OM = a ধরা যায়। তখন OP² = OM² + PM² = 2a², ∴ OP = √2 a। এ থেকে sin 45° = 1/√2, cos 45° = 1/√2, tan 45° = 1, cosec 45° = √2, sec 45° = √2 এবং cot 45° = 1।",
+    "en": "With ∠XOZ = 45° and PM ⊥ OX at M, △OPM has ∠POM = 45°, so ∠OPM = 45° and PM = OM = a. Then OP² = 2a², OP = √2 a. Hence sin 45° = 1/√2, cos 45° = 1/√2, tan 45° = 1, cosec 45° = sec 45° = √2 and cot 45° = 1."
+   }
+  },
+  {
+   "id": "CH09-CON014",
+   "kind": "property",
+   "page": 188,
+   "topic": "CH09-T06",
+   "title": {
+    "bn": "পূরক কোণের ত্রিকোণমিতিক অনুপাত",
+    "en": "Ratios of complementary angles"
+   },
+   "body": {
+    "bn": "দুইটি সূক্ষ্মকোণের পরিমাপের সমষ্টি 90° হলে, এদের একটিকে অপরটির পূরক কোণ বলা হয়; যেমন 30° ও 60° অথবা 15° ও 75°। ∠XOY = θ এবং P কোণের OY বাহুর উপর একটি বিন্দু নিয়ে PM ⊥ OX আঁকলে ∠OPM = 90° − θ। এ থেকে পাওয়া যায় sin (90° − θ) = cos θ, cos (90° − θ) = sin θ, tan (90° − θ) = cot θ, cot (90° − θ) = tan θ, sec (90° − θ) = cosec θ এবং cosec (90° − θ) = sec θ। সংক্ষেপে: পূরক কোণের sine = কোণের cosine, পূরক কোণের tangent = কোণের cotangent ইত্যাদি।",
+    "en": "Two acute angles summing to 90° are complementary, e.g. 30° and 60° or 15° and 75°. With ∠XOY = θ, P on OY and PM ⊥ OX, ∠OPM = 90° − θ. This gives sin (90° − θ) = cos θ, cos (90° − θ) = sin θ, tan (90° − θ) = cot θ, cot (90° − θ) = tan θ, sec (90° − θ) = cosec θ and cosec (90° − θ) = sec θ. In short: the sine of a complementary angle is the cosine of the angle, the tangent is the cotangent, and so on."
+   }
+  },
+  {
+   "id": "CH09-CON015",
+   "kind": "note",
+   "page": 189,
+   "topic": "CH09-T06",
+   "title": {
+    "bn": "0° ও 90° কোণের অনুপাত",
+    "en": "Ratios at 0° and 90°"
+   },
+   "body": {
+    "bn": "θ কোণটি 0° এর খুব নিকটে আসলে PN রেখাংশের দৈর্ঘ্য শূন্যের কোটায় নেমে আসে এবং OP প্রায় ON এর সমান হয়; তাই sin θ এর মান প্রায় শূন্য এবং cos θ এর মান প্রায় 1। ফলে 0° কোণের জন্য cos 0° = 1, sin 0° = 0, tan 0° = 0/1 = 0 এবং sec 0° = 1/1 = 1। আবার θ কোণটি 90° এর খুব নিকটে আসলে OP প্রায় PN এর সমান হয়; তাই sin θ প্রায় 1 এবং cos θ প্রায় 0, ∴ cos 90° = 0, sin 90° = 1, cot 90° = 0/1 = 0 এবং cosec 90° = 1। 0 দিয়ে ভাগ করা যায় না বিধায় tan 90°, sec 90°, cosec 0° ও cot 0° সংজ্ঞায়িত নয়।",
+    "en": "As θ approaches 0°, PN shrinks to zero and OP nearly equals ON, so sin θ ≈ 0 and cos θ ≈ 1; hence cos 0° = 1, sin 0° = 0, tan 0° = 0 and sec 0° = 1. As θ approaches 90°, OP nearly equals PN, so sin θ ≈ 1 and cos θ ≈ 0; hence cos 90° = 0, sin 90° = 1, cot 90° = 0 and cosec 90° = 1. Division by zero is undefined, so tan 90°, sec 90°, cosec 0° and cot 0° are not defined."
+   }
+  },
+  {
+   "id": "CH09-CON016",
+   "kind": "note",
+   "page": 190,
+   "topic": "CH09-T06",
+   "title": {
+    "bn": "0°–90° মানের সারণি মনে রাখার কৌশল",
+    "en": "Remembering the 0°–90° table"
+   },
+   "body": {
+    "bn": "0°, 30°, 45°, 60° ও 90° কোণের sine এর মান যথাক্রমে 0, 1/2, 1/√2, √3/2, 1; cosine এর মান উল্টো ক্রমে 1, √3/2, 1/√2, 1/2, 0। মনে রাখার সহজ উপায়: 0, 1, 2, 3, 4 কে 4 দিয়ে ভাগ করে ভাগফলের বর্গমূল নিলে যথাক্রমে sin 0°, sin 30°, sin 45°, sin 60° ও sin 90° পাওয়া যায়; আর 4, 3, 2, 1, 0 কে 4 দিয়ে ভাগ করে বর্গমূল নিলে cos 0° থেকে cos 90° পাওয়া যায়। tan ও cot এর মান sine ও cosine এর ভাগফল থেকে পাওয়া যায়।",
+    "en": "The sines of 0°, 30°, 45°, 60° and 90° are 0, 1/2, 1/√2, √3/2 and 1; the cosines are the same list reversed: 1, √3/2, 1/√2, 1/2, 0. To remember: divide 0, 1, 2, 3, 4 by 4 and take square roots to get sin 0°, sin 30°, sin 45°, sin 60° and sin 90°; divide 4, 3, 2, 1, 0 by 4 and take square roots to get the cosines. The tangent and cotangent follow as quotients of sine and cosine."
    }
   }
  ],
@@ -556,6 +731,126 @@
     "bn": "উক্তিটি সত্য; 2 sin A · cos A = 1",
     "en": "The statement holds: 2 sin A · cos A = 1"
    }
+  },
+  {
+   "id": "CH09-EX004",
+   "page": 179,
+   "source": {
+    "bn": "উদাহরণ ৩",
+    "en": "Example 3"
+   },
+   "problem": {
+    "bn": "tan A = 4/3 হলে, A কোণের অন্যান্য ত্রিকোণমিতিক অনুপাতসমূহ নির্ণয় করো।",
+    "en": "If tan A = 4/3, find the other trigonometric ratios of angle A."
+   },
+   "steps": {
+    "bn": [
+     "tan A = 4/3 = বিপরীত বাহু/সন্নিহিত বাহু; ∴ বিপরীত = 4k, সন্নিহিত = 3k।",
+     "অতিভুজ = √(16k² + 9k²) = 5k।",
+     "sin A = 4/5, cos A = 3/5, cot A = 3/4।",
+     "cosec A = 5/4, sec A = 5/3।"
+    ],
+    "en": [
+     "tan A = 4/3 = opposite/adjacent, so opposite = 4k and adjacent = 3k.",
+     "Hypotenuse = √(16k² + 9k²) = 5k.",
+     "sin A = 4/5, cos A = 3/5, cot A = 3/4.",
+     "cosec A = 5/4, sec A = 5/3."
+    ]
+   },
+   "answer": {
+    "bn": "sin A = 4/5, cos A = 3/5, cot A = 3/4, cosec A = 5/4, sec A = 5/3",
+    "en": "sin A = 4/5, cos A = 3/5, cot A = 3/4, cosec A = 5/4, sec A = 5/3"
+   }
+  },
+  {
+   "id": "CH09-EX005",
+   "page": 183,
+   "source": {
+    "bn": "উদাহরণ ১০",
+    "en": "Example 10"
+   },
+   "problem": {
+    "bn": "প্রমাণ করো: √((1 − sin A)/(1 + sin A)) = sec A − tan A।",
+    "en": "Prove that √((1 − sin A)/(1 + sin A)) = sec A − tan A."
+   },
+   "steps": {
+    "bn": [
+     "লব ও হরকে √(1 − sin A) দিয়ে গুণ করি।",
+     "∴ বামপক্ষ = √((1 − sin A)²/(1 − sin²A)) = √((1 − sin A)²/cos²A)।",
+     "= (1 − sin A)/cos A = 1/cos A − sin A/cos A।",
+     "= sec A − tan A = ডানপক্ষ।"
+    ],
+    "en": [
+     "Multiply numerator and denominator by √(1 − sin A).",
+     "∴ LHS = √((1 − sin A)²/(1 − sin²A)) = √((1 − sin A)²/cos²A).",
+     "= (1 − sin A)/cos A = 1/cos A − sin A/cos A.",
+     "= sec A − tan A = RHS."
+    ]
+   },
+   "answer": {
+    "bn": "√((1 − sin A)/(1 + sin A)) = sec A − tan A (প্রমাণিত)",
+    "en": "√((1 − sin A)/(1 + sin A)) = sec A − tan A (proved)"
+   }
+  },
+  {
+   "id": "CH09-EX006",
+   "page": 184,
+   "source": {
+    "bn": "উদাহরণ ১২",
+    "en": "Example 12"
+   },
+   "problem": {
+    "bn": "sec A + tan A = 5/2 হলে, sec A − tan A এর মান নির্ণয় করো।",
+    "en": "If sec A + tan A = 5/2, find sec A − tan A."
+   },
+   "steps": {
+    "bn": [
+     "আমরা জানি, sec²A = 1 + tan²A, ∴ sec²A − tan²A = 1।",
+     "∴ (sec A + tan A)(sec A − tan A) = 1।",
+     "(5/2)(sec A − tan A) = 1।",
+     "∴ sec A − tan A = 2/5।"
+    ],
+    "en": [
+     "We know sec²A = 1 + tan²A, so sec²A − tan²A = 1.",
+     "∴ (sec A + tan A)(sec A − tan A) = 1.",
+     "(5/2)(sec A − tan A) = 1.",
+     "∴ sec A − tan A = 2/5."
+    ]
+   },
+   "answer": {
+    "bn": "2/5",
+    "en": "2/5"
+   }
+  },
+  {
+   "id": "CH09-EX007",
+   "page": 192,
+   "source": {
+    "bn": "উদাহরণ ১৪(ক)",
+    "en": "Example 14(ka)"
+   },
+   "problem": {
+    "bn": "√2 cos (A − B) = 1, 2 sin (A + B) = √3 এবং A, B সূক্ষ্মকোণ হলে, A ও B এর মান নির্ণয় করো।",
+    "en": "If √2 cos (A − B) = 1 and 2 sin (A + B) = √3 with A, B acute, find A and B."
+   },
+   "steps": {
+    "bn": [
+     "√2 cos (A − B) = 1 → cos (A − B) = 1/√2 = cos 45°; ∴ A − B = 45°।",
+     "2 sin (A + B) = √3 → sin (A + B) = √3/2 = sin 60°; ∴ A + B = 60°।",
+     "যোগ করে: 2A = 105°, ∴ A = 52.5° (= 52°30′)।",
+     "বিয়োগ করে: 2B = 15°, ∴ B = 7.5° (= 7°30′)।"
+    ],
+    "en": [
+     "√2 cos (A − B) = 1 → cos (A − B) = 1/√2 = cos 45°, so A − B = 45°.",
+     "2 sin (A + B) = √3 → sin (A + B) = √3/2 = sin 60°, so A + B = 60°.",
+     "Adding: 2A = 105°, so A = 52.5°.",
+     "Subtracting: 2B = 15°, so B = 7.5°."
+    ]
+   },
+   "answer": {
+    "bn": "A = 52.5°, B = 7.5°",
+    "en": "A = 52.5°, B = 7.5°"
+   }
   }
  ],
  "concept_check": [
@@ -595,13 +890,17 @@
    "বিপরীত ও সন্নিহিত বাহু গুলিয়ে ফেলা — কোন কোণের সাপেক্ষে নামকরণ হচ্ছে তা আগে ঠিক করতে হবে।",
    "sin θ-কে sin × θ ধরে নিয়ে ভুল করা; sin একা কোনো মান নয়।",
    "অতিভুজ সবসময় শীর্ষে থাকে ধরে নেওয়া — অতিভুজ হলো সমকোণের বিপরীত, সবচেয়ে বড় বাহু।",
-   "tan A = 1 থেকে A = ৪৫° বের করে হিসাব না করে 2 sinA cosA-তে সরাসরি θ বসিয়ে ফেলা; দুই পদ্ধতিই বৈধ, তবে ধাপ লিখতে হবে।"
+   "tan A = 1 থেকে A = ৪৫° বের করে হিসাব না করে 2 sinA cosA-তে সরাসরি θ বসিয়ে ফেলা; দুই পদ্ধতিই বৈধ, তবে ধাপ লিখতে হবে।",
+   "অভেদে চিহ্ন উল্টে ফেলা, যেমন sec²θ + tan²θ = 1 লেখা।",
+   "tan 90° ও cot 0° কে সংজ্ঞায়িত ধরে গণনা করা।"
   ],
   "en": [
    "Mixing up the opposite and adjacent sides — decide first which angle the naming is relative to.",
    "Treating sin θ as sin × θ; sin alone has no value.",
    "Assuming the hypotenuse is always drawn on top — it is the side opposite the right angle, the longest one.",
-   "Jumping from tan A = 1 to a substitution without writing the step; either method is valid, but the working must be shown."
+   "Jumping from tan A = 1 to a substitution without writing the step; either method is valid, but the working must be shown.",
+   "Reversing a sign in an identity, e.g. writing sec²θ + tan²θ = 1.",
+   "Treating tan 90° and cot 0° as defined."
   ]
  },
  "questions": [
@@ -841,6 +1140,464 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH09-Q0004",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ১৯৬",
+     "en": "Model question, MCQ 1, page 196"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH09-CON016"
+   ],
+   "text": {
+    "bn": "0° ≤ θ ≤ 90° এর জন্য, sin θ এর সর্বোচ্চ মান কত? (ক) −1 (খ) 0 (গ) 1/2 (ঘ) 1",
+    "en": "For 0° ≤ θ ≤ 90°, what is the greatest value of sin θ? (a) −1 (b) 0 (c) 1/2 (d) 1"
+   },
+   "solution": {
+    "given": {
+     "bn": "0° ≤ θ ≤ 90°",
+     "en": "0° ≤ θ ≤ 90°"
+    },
+    "required": {
+     "bn": "sin θ এর সর্বোচ্চ মান।",
+     "en": "The maximum of sin θ."
+    },
+    "concept": {
+     "bn": "0° থেকে 90° পর্যন্ত sin θ এর মান 0 থেকে 1 পর্যন্ত বৃদ্ধি পায়।",
+     "en": "From 0° to 90° the value of sin θ rises from 0 to 1."
+    },
+    "formula": {
+     "bn": "sin 0° = 0, sin 90° = 1",
+     "en": "sin 0° = 0, sin 90° = 1"
+    },
+    "steps": {
+     "bn": [
+      "sin 0° = 0, sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, sin 90° = 1।",
+      "∴ সর্বোচ্চ মান 1।"
+     ],
+     "en": [
+      "sin 0° = 0, sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, sin 90° = 1.",
+      "∴ the maximum is 1."
+     ]
+    },
+    "answer": {
+     "bn": "1 (ঘ)",
+     "en": "1 (d)"
+    },
+    "check": {
+     "bn": "sin θ = 1 কেবল θ = 90° এ — যাচাই সম্পন্ন।",
+     "en": "sin θ = 1 only at θ = 90° — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ত্রিভুজে অতিভুজ সবচেয়ে বড়",
+      "en": "Alternative: hypotenuse is the longest"
+     },
+     "steps": {
+      "bn": [
+       "sin θ = বিপরীত/অতিভুজ; লব হর অপেক্ষা বড় হতে পারে না, তাই sin θ ≤ 1।"
+      ],
+      "en": [
+       "sin θ = opposite/hypotenuse; the numerator cannot exceed the denominator, so sin θ ≤ 1."
+      ]
+     },
+     "answer": {
+      "bn": "1",
+      "en": "1"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0005",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ১৯৬",
+     "en": "Model question, MCQ 3, page 196"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH09-CON008"
+   ],
+   "text": {
+    "bn": "ABC সমকোণী ত্রিভুজের AC = 2 একক, AB = 1 একক; tan C = কত? (ক) 2 (খ) √3 (গ) 1 (ঘ) 1/√3",
+    "en": "In right triangle ABC, AC = 2 units and AB = 1 unit; what is tan C? (a) 2 (b) √3 (c) 1 (d) 1/√3"
+   },
+   "solution": {
+    "given": {
+     "bn": "AC = 2, AB = 1, ∠B = 90°",
+     "en": "AC = 2, AB = 1, ∠B = 90°"
+    },
+    "required": {
+     "bn": "tan C।",
+     "en": "tan C."
+    },
+    "concept": {
+     "bn": "C কোণের জন্য বিপরীত বাহু AB এবং সন্নিহিত বাহু BC।",
+     "en": "For angle C the opposite side is AB and the adjacent side is BC."
+    },
+    "formula": {
+     "bn": "tan C = AB/BC",
+     "en": "tan C = AB/BC"
+    },
+    "steps": {
+     "bn": [
+      "BC = √(AC² − AB²) = √(4 − 1) = √3।",
+      "tan C = AB/BC = 1/√3।"
+     ],
+     "en": [
+      "BC = √(AC² − AB²) = √(4 − 1) = √3.",
+      "tan C = AB/BC = 1/√3."
+     ]
+    },
+    "answer": {
+     "bn": "1/√3 (ঘ)",
+     "en": "1/√3 (d)"
+    },
+    "check": {
+     "bn": "1² + (√3)² = 4 = 2² — পিথাগোরাস মেলে, যাচাই সম্পন্ন।",
+     "en": "1² + (√3)² = 4 = 2² — Pythagoras agrees, verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: 30°-60°-90° ত্রিভুজ",
+      "en": "Alternative: 30°-60°-90° triangle"
+     },
+     "steps": {
+      "bn": [
+       "বাহু 1, √3, 2 — অর্থাৎ ∠C = 30°, ∴ tan C = 1/√3।"
+      ],
+      "en": [
+       "Sides 1, √3, 2 mean ∠C = 30°, so tan C = 1/√3."
+      ]
+     },
+     "answer": {
+      "bn": "1/√3",
+      "en": "1/√3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0006",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৮, পৃষ্ঠা ১৯৬",
+     "en": "Model question, MCQ 8, page 196"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH09-CON009"
+   ],
+   "text": {
+    "bn": "উপরের চিত্রে sin²A − cos²A এর মান কত? (ক) 1/2 (খ) √3/2 (গ) 1 (ঘ) 0",
+    "en": "In the same figure, what is sin²A − cos²A? (a) 1/2 (b) √3/2 (c) 1 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "AC = 2, AB = 1, ∠B = 90°",
+     "en": "AC = 2, AB = 1, ∠B = 90°"
+    },
+    "required": {
+     "bn": "sin²A − cos²A।",
+     "en": "sin²A − cos²A."
+    },
+    "concept": {
+     "bn": "A কোণের জন্য বিপরীত বাহু BC = √3, সন্নিহিত বাহু AB = 1।",
+     "en": "For angle A the opposite side is BC = √3 and the adjacent side AB = 1."
+    },
+    "formula": {
+     "bn": "sin A = BC/AC ; cos A = AB/AC",
+     "en": "sin A = BC/AC ; cos A = AB/AC"
+    },
+    "steps": {
+     "bn": [
+      "sin A = √3/2 এবং cos A = 1/2।",
+      "sin²A − cos²A = 3/4 − 1/4 = 1/2।"
+     ],
+     "en": [
+      "sin A = √3/2 and cos A = 1/2.",
+      "sin²A − cos²A = 3/4 − 1/4 = 1/2."
+     ]
+    },
+    "answer": {
+     "bn": "1/2 (ক)",
+     "en": "1/2 (a)"
+    },
+    "check": {
+     "bn": "sin²A + cos²A = 1 থেকেও মিলে যায় — যাচাই সম্পন্ন।",
+     "en": "sin²A + cos²A = 1 is consistent — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অভেদ দিয়ে",
+      "en": "Alternative: use an identity"
+     },
+     "steps": {
+      "bn": [
+       "sin²A − cos²A = −(cos²A − sin²A) = −cos 2A।",
+       "A = 60°, ∴ −cos 120° = −(−1/2) = 1/2।"
+      ],
+      "en": [
+       "sin²A − cos²A = −(cos²A − sin²A) = −cos 2A.",
+       "A = 60°, so −cos 120° = −(−1/2) = 1/2."
+      ]
+     },
+     "answer": {
+      "bn": "1/2",
+      "en": "1/2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0007",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(খ), পৃষ্ঠা ১৯৬",
+     "en": "Model question, short answer 6(kha), page 196"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH09-CON008"
+   ],
+   "text": {
+    "bn": "△ABC-এর ∠B = 90°, BC = 6 সেমি এবং AB = 8 সেমি হলে, sin A এর মান নির্ণয় করো।",
+    "en": "In △ABC, ∠B = 90°, BC = 6 cm and AB = 8 cm; find sin A."
+   },
+   "solution": {
+    "given": {
+     "bn": "∠B = 90°, BC = 6, AB = 8",
+     "en": "∠B = 90°, BC = 6, AB = 8"
+    },
+    "required": {
+     "bn": "sin A।",
+     "en": "sin A."
+    },
+    "concept": {
+     "bn": "sin A = A কোণের বিপরীত বাহু / অতিভুজ।",
+     "en": "sin A = side opposite A / hypotenuse."
+    },
+    "formula": {
+     "bn": "AC = √(AB² + BC²) ; sin A = BC/AC",
+     "en": "AC = √(AB² + BC²) ; sin A = BC/AC"
+    },
+    "steps": {
+     "bn": [
+      "AC = √(8² + 6²) = √100 = 10 সেমি।",
+      "sin A = BC/AC = 6/10 = 3/5।"
+     ],
+     "en": [
+      "AC = √(8² + 6²) = √100 = 10 cm.",
+      "sin A = BC/AC = 6/10 = 3/5."
+     ]
+    },
+    "answer": {
+     "bn": "3/5",
+     "en": "3/5"
+    },
+    "check": {
+     "bn": "6-8-10 ত্রিভুজ; 3-4-5 এর দ্বিগুণ — যাচাই সম্পন্ন।",
+     "en": "It is a 6-8-10 triangle, twice 3-4-5 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাত থেকে",
+      "en": "Alternative: from the ratio"
+     },
+     "steps": {
+      "bn": [
+       "AB : BC : AC = 4 : 3 : 5, ∴ sin A = 3/5।"
+      ],
+      "en": [
+       "AB : BC : AC = 4 : 3 : 5, so sin A = 3/5."
+      ]
+     },
+     "answer": {
+      "bn": "3/5",
+      "en": "3/5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0008",
+   "marks": 2,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(গ), পৃষ্ঠা ১৯৬",
+     "en": "Model question, short answer 6(ga), page 196"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH09-CON009"
+   ],
+   "text": {
+    "bn": "sin²A = 1 + cos²A হলে, A এর মান নির্ণয় করো; যখন A সূক্ষ্মকোণ।",
+    "en": "If sin²A = 1 + cos²A, find A when A is acute."
+   },
+   "solution": {
+    "given": {
+     "bn": "sin²A = 1 + cos²A, A সূক্ষ্মকোণ",
+     "en": "sin²A = 1 + cos²A, A acute"
+    },
+    "required": {
+     "bn": "A এর মান।",
+     "en": "The value of A."
+    },
+    "concept": {
+     "bn": "sin²A + cos²A = 1 ব্যবহার করে সমীকরণ সরল করতে হয়।",
+     "en": "Use sin²A + cos²A = 1 to simplify the equation."
+    },
+    "formula": {
+     "bn": "sin²A = 1 − cos²A",
+     "en": "sin²A = 1 − cos²A"
+    },
+    "steps": {
+     "bn": [
+      "1 − cos²A = 1 + cos²A → −2cos²A = 0 → cos A = 0।",
+      "cos A = 0 হলে A = 90°, যা সূক্ষ্মকোণ নয়।",
+      "∴ সূক্ষ্মকোণ A এর কোনো সমাধান নেই।"
+     ],
+     "en": [
+      "1 − cos²A = 1 + cos²A → −2cos²A = 0 → cos A = 0.",
+      "cos A = 0 gives A = 90°, which is not acute.",
+      "∴ there is no acute solution for A."
+     ]
+    },
+    "answer": {
+     "bn": "কোনো সূক্ষ্ম সমাধান নেই; সমীকরণ সিদ্ধ করে কেবল A = 90°",
+     "en": "no acute solution; only A = 90° satisfies the equation"
+    },
+    "check": {
+     "bn": "A = 90° বসিয়ে: 1 = 1 + 0 — সত্য, কিন্তু A সূক্ষ্ম নয়।",
+     "en": "Putting A = 90°: 1 = 1 + 0 — true, but A is not acute."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অভেদ প্রতিস্থাপন",
+      "en": "Alternative: substitute the identity"
+     },
+     "steps": {
+      "bn": [
+       "sin²A − cos²A = 1 → −cos 2A = 1 → cos 2A = −1 → 2A = 180° → A = 90°।"
+      ],
+      "en": [
+       "sin²A − cos²A = 1 → −cos 2A = 1 → cos 2A = −1 → 2A = 180° → A = 90°."
+      ]
+     },
+     "answer": {
+      "bn": "A = 90° (সূক্ষ্মকোণ নয়)",
+      "en": "A = 90° (not acute)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH09-Q0009",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ৯.২, প্রশ্ন ৫, পৃষ্ঠা ১৯৪",
+     "en": "Exercise 9.2, question 5, page 194"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH09-CON016"
+   ],
+   "text": {
+    "bn": "মান নির্ণয় করো: (1 − cot²60°)/(1 + cot²60°)।",
+    "en": "Evaluate (1 − cot²60°)/(1 + cot²60°)."
+   },
+   "solution": {
+    "given": {
+     "bn": "cot 60° = 1/√3",
+     "en": "cot 60° = 1/√3"
+    },
+    "required": {
+     "bn": "রাশিটির মান।",
+     "en": "The value of the expression."
+    },
+    "concept": {
+     "bn": "প্রথমে cot²60° এর মান নির্ণয় করে বসাতে হয়।",
+     "en": "First compute cot²60° and substitute."
+    },
+    "formula": {
+     "bn": "cot 60° = 1/√3 ⇒ cot²60° = 1/3",
+     "en": "cot 60° = 1/√3 ⇒ cot²60° = 1/3"
+    },
+    "steps": {
+     "bn": [
+      "cot²60° = (1/√3)² = 1/3।",
+      "রাশি = (1 − 1/3)/(1 + 1/3) = (2/3)/(4/3)।",
+      "= 2/3 × 3/4 = 1/2।"
+     ],
+     "en": [
+      "cot²60° = (1/√3)² = 1/3.",
+      "Expression = (1 − 1/3)/(1 + 1/3) = (2/3)/(4/3).",
+      "= 2/3 × 3/4 = 1/2."
+     ]
+    },
+    "answer": {
+     "bn": "1/2",
+     "en": "1/2"
+    },
+    "check": {
+     "bn": "অভেদ cosec²θ = 1 + cot²θ দিয়ে: (1 − 1/3)/(4/3) = 1/2 — মিলে যায়।",
+     "en": "Using cosec²θ = 1 + cot²θ: (1 − 1/3)/(4/3) = 1/2 — agrees."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অভেদ প্রয়োগ",
+      "en": "Alternative: apply an identity"
+     },
+     "steps": {
+      "bn": [
+       "1 + cot²60° = cosec²60° = 4/3 এবং 1 − cot²60° = 2/3।",
+       "∴ মান = (2/3)/(4/3) = 1/2।"
+      ],
+      "en": [
+       "1 + cot²60° = cosec²60° = 4/3 and 1 − cot²60° = 2/3.",
+       "∴ value = (2/3)/(4/3) = 1/2."
+      ]
+     },
+     "answer": {
+      "bn": "1/2",
+      "en": "1/2"
+     }
+    }
+   ]
   }
  ],
  "summary": {
@@ -850,7 +1607,9 @@
    "sin θ = বিপরীত ⁄ অতিভুজ, cos θ = সন্নিহিত ⁄ অতিভুজ, tan θ = বিপরীত ⁄ সন্নিহিত।",
    "cosec, sec, cot যথাক্রমে sin, cos, tan এর বিপরীত অনুপাত।",
    "tan θ = sin θ ⁄ cos θ এবং cot θ = cos θ ⁄ sin θ।",
-   "অভেদ: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ।"
+   "অভেদ: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ।",
+   "sin²θ + cos²θ = 1, sec²θ − tan²θ = 1, cosec²θ − cot²θ = 1।",
+   "sin (90° − θ) = cos θ; 30°-60°-90° ত্রিভুজের বাহুর অনুপাত 1 : √3 : 2।"
   ],
   "en": [
    "In a right triangle the hypotenuse faces the right angle; the opposite and adjacent sides are fixed relative to the angle.",
@@ -858,7 +1617,9 @@
    "sin θ = opposite ⁄ hypotenuse, cos θ = adjacent ⁄ hypotenuse, tan θ = opposite ⁄ adjacent.",
    "cosec, sec and cot are the reciprocals of sin, cos and tan.",
    "tan θ = sin θ ⁄ cos θ and cot θ = cos θ ⁄ sin θ.",
-   "Identities: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ."
+   "Identities: sin²θ + cos²θ = 1, sec²θ = 1 + tan²θ, cosec²θ = 1 + cot²θ.",
+   "sin²θ + cos²θ = 1, sec²θ − tan²θ = 1, cosec²θ − cot²θ = 1.",
+   "sin (90° − θ) = cos θ; a 30°-60°-90° triangle has sides in the ratio 1 : √3 : 2."
   ]
  },
  "exercises": {
