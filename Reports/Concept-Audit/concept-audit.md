@@ -198,23 +198,22 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 11 — বীজগাণিতিক অনুপাত ও সমানুপাত / Algebraic Ratio and Proportion
 
-* Textbook pages: 205–223 (19 pages), pages actually read: 6 (32%)
+* Textbook pages: 205–223 (19 pages), pages actually read: 19 (100%)
 
-* Concept detail slides: 0 of 13 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 22 concepts; signs and symbols: 6
 
-* Items: 13 concepts, 8 formulas, 8 laws with reasoning, 2 theorems, 2 worked examples, 5 questions
+* Items: 22 concepts, 8 formulas, 12 laws with reasoning, 2 theorems, 8 worked examples, 12 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 208, 209, 211, 212, 214, 216, 217, 218, 219, 220, 221, 222, 223
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH11-T02 (সমানুপাত ও ক্রমিক সমানুপাতী) has no concept carrying its own id prefix
 * note: CH11-T03 (অনুপাতের রূপান্তর) has no concept carrying its own id prefix
 * note: CH11-T04 (k পদ্ধতি ও বীজগাণিতিক প্রয়োগ) has no concept carrying its own id prefix
+* note: CH11-T05 (ধারাবাহিক অনুপাত) has no concept carrying its own id prefix
+* note: CH11-T06 (সমানুপাতিক ভাগ ও অনুশীলনী) has no concept carrying its own id prefix
 
 ### Chapter 12 — দুই চলকবিশিষ্ট সরল সহসমীকরণ / Simple Simultaneous Equations in Two Variables
 

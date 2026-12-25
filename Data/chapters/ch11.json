@@ -1,232 +1,1871 @@
 {
  "chapter": 11,
- "title": {"bn": "বীজগাণিতিক অনুপাত ও সমানুপাত", "en": "Algebraic Ratio and Proportion"},
- "book_pages": [205, 223],
- "pages_inspected": [205, 206, 207, 210, 213, 215],
- "coverage": {"pages_total": 19, "inspected": 6, "status": "PARTIAL"},
+ "title": {
+  "bn": "বীজগাণিতিক অনুপাত ও সমানুপাত",
+  "en": "Algebraic Ratio and Proportion"
+ },
+ "book_pages": [
+  205,
+  223
+ ],
+ "pages_inspected": [
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223
+ ],
+ "coverage": {
+  "pages_total": 19,
+  "inspected": 19,
+  "status": "COMPLETE"
+ },
  "topics": [
-  {"id": "CH11-T01", "bn": "অনুপাত", "en": "Ratio", "pages": [205, 206]},
-  {"id": "CH11-T02", "bn": "সমানুপাত ও ক্রমিক সমানুপাতী", "en": "Proportion and Continued Proportion", "pages": [206, 210]},
-  {"id": "CH11-T03", "bn": "অনুপাতের রূপান্তর", "en": "Transformations of Ratio", "pages": [207, 215]},
-  {"id": "CH11-T04", "bn": "k পদ্ধতি ও বীজগাণিতিক প্রয়োগ", "en": "The k-Method and Algebraic Applications", "pages": [210, 215]}
+  {
+   "id": "CH11-T01",
+   "bn": "অনুপাত",
+   "en": "Ratio",
+   "pages": [
+    205,
+    206
+   ]
+  },
+  {
+   "id": "CH11-T02",
+   "bn": "সমানুপাত ও ক্রমিক সমানুপাতী",
+   "en": "Proportion and Continued Proportion",
+   "pages": [
+    206,
+    210
+   ]
+  },
+  {
+   "id": "CH11-T03",
+   "bn": "অনুপাতের রূপান্তর",
+   "en": "Transformations of Ratio",
+   "pages": [
+    207,
+    215
+   ]
+  },
+  {
+   "id": "CH11-T04",
+   "bn": "k পদ্ধতি ও বীজগাণিতিক প্রয়োগ",
+   "en": "The k-Method and Algebraic Applications",
+   "pages": [
+    210,
+    215
+   ]
+  },
+  {
+   "id": "CH11-T05",
+   "bn": "ধারাবাহিক অনুপাত",
+   "en": "Continued Ratio",
+   "pages": [
+    217,
+    219
+   ]
+  },
+  {
+   "id": "CH11-T06",
+   "bn": "সমানুপাতিক ভাগ ও অনুশীলনী",
+   "en": "Proportional Division and the Exercise",
+   "pages": [
+    219,
+    223
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["বীজগাণিতিক অনুপাত ও সমানুপাত ব্যাখ্যা করতে পারবে।", "সমানুপাত সংক্রান্ত বিভিন্ন রূপান্তর বিধি প্রয়োগ করতে পারবে।", "ধারাবাহিক অনুপাত বর্ণনা করতে পারবে।", "বাস্তব সমস্যা সমাধানে অনুপাত, সমানুপাত ও ধারাবাহিক অনুপাত ব্যবহার করতে পারবে।"],
-  "en": ["Explain algebraic ratio and proportion.", "Apply the transformation rules of proportion.", "Describe continued proportion.", "Use ratio, proportion and continued proportion to solve real problems."]
+  "bn": [
+   "বীজগাণিতিক অনুপাত ও সমানুপাত ব্যাখ্যা করতে পারবে।",
+   "সমানুপাত সংক্রান্ত বিভিন্ন রূপান্তর বিধি প্রয়োগ করতে পারবে।",
+   "ধারাবাহিক অনুপাত বর্ণনা করতে পারবে।",
+   "বাস্তব সমস্যা সমাধানে অনুপাত, সমানুপাত ও ধারাবাহিক অনুপাত ব্যবহার করতে পারবে।",
+   "ধারাবাহিক অনুপাত গঠন করতে পারবে এবং রাশিকে নির্দিষ্ট অনুপাতে ভাগ করতে পারবে।",
+   "শতকরা পরিবর্তন থেকে ক্ষেত্রফলের পরিবর্তন নির্ণয় করতে পারবে।"
+  ],
+  "en": [
+   "Explain algebraic ratio and proportion.",
+   "Apply the transformation rules of proportion.",
+   "Describe continued proportion.",
+   "Use ratio, proportion and continued proportion to solve real problems.",
+   "Build a continued ratio and divide a quantity in a given ratio.",
+   "Find the change in area from a percentage change in length."
+  ]
  },
  "prerequisites": {
-  "bn": ["ভগ্নাংশের সরলীকরণ ও সমীকরণ সমাধান।", "উৎপাদকে বিশ্লেষণ ও বর্গের সূত্র (a ± b)² = a² ± 2ab + b²।", "পাটিগণিতের অনুপাত ও সমানুপাতের ধারণা (সপ্তম শ্রেণি)।"],
-  "en": ["Simplifying fractions and solving equations.", "Factorisation and the identity (a ± b)² = a² ± 2ab + b².", "Arithmetic ratio and proportion (Class 7)."]
+  "bn": [
+   "ভগ্নাংশের সরলীকরণ ও সমীকরণ সমাধান।",
+   "উৎপাদকে বিশ্লেষণ ও বর্গের সূত্র (a ± b)² = a² ± 2ab + b²।",
+   "পাটিগণিতের অনুপাত ও সমানুপাতের ধারণা (সপ্তম শ্রেণি)।"
+  ],
+  "en": [
+   "Simplifying fractions and solving equations.",
+   "Factorisation and the identity (a ± b)² = a² ± 2ab + b².",
+   "Arithmetic ratio and proportion (Class 7)."
+  ]
  },
  "concepts": [
-  {"id": "CH11-CON001", "kind": "definition", "page": 205,
-   "title": {"bn": "অনুপাত (Ratio)", "en": "Ratio"},
-   "body": {"bn": "একই এককে সমজাতীয় দুইটি রাশির পরিমাপের একটি অপরটির কত গুণ বা কত অংশ তা একটি ভগ্নাংশ দ্বারা প্রকাশ করা হয়। এই ভগ্নাংশটিকে রাশি দুইটির অনুপাত বলে। দুইটি রাশি p ও q এর অনুপাতকে p : q = p/q লেখা হয়। p ও q রাশি দুইটি সমজাতীয় ও একই এককে প্রকাশিত হতে হবে।",
-            "en": "The comparison that says how many times, or what part, one quantity of the same kind and unit is of another is expressed by a fraction. That fraction is the ratio of the two quantities. The ratio of p to q is written p : q = p/q, and p and q must be of the same kind and in the same unit."}},
-  {"id": "CH11-CON002", "kind": "definition", "page": 205,
-   "title": {"bn": "পূর্ব রাশি ও উত্তর রাশি", "en": "Antecedent and consequent"},
-   "body": {"bn": "অনুপাতে p কে পূর্ব রাশি এবং q কে উত্তর রাশি বলা হয়। অনুপাতের রাশিগুলো একই এককের হতে হয়, তাই অনুপাত এককবিহীন একটি সংখ্যা — একই অনুপাত প্রকাশের জন্য বাস্তব বস্তুর প্রকৃত সংখ্যা জানার প্রয়োজন হয় না। যেমন বলা যায়, তোমার ঘরের আয়তন আমার ঘরের আয়তনের তিনগুণ হবে।",
-            "en": "In the ratio p : q, p is the antecedent and q the consequent. The quantities must share a unit, so a ratio is a pure number — the actual counts need not be known. One may simply say that the area of your room is three times the area of mine."}},
-  {"id": "CH11-CON003", "kind": "definition", "page": 206,
-   "title": {"bn": "সমানুপাত (Proportion)", "en": "Proportion"},
-   "body": {"bn": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে ঐ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়। a, b, c, d রাশি হলে a : b = c : d, অর্থাৎ a/b = c/d লেখা হয়। সমানুপাতে চারটি রাশির একজাতীয় হওয়ার প্রয়োজন হয় না; প্রতিটি অনুপাতের রাশি দুইটি একজাতীয় হলেই চলে।",
-            "en": "If four quantities are such that the ratio of the first to the second equals the ratio of the third to the fourth, they form a proportion, written a : b = c : d, that is a/b = c/d. The four quantities need not be of one kind; it is enough that the two quantities of each ratio are of the same kind."}},
-  {"id": "CH11-CON004", "kind": "property", "page": 206,
-   "title": {"bn": "আড়গুণন (ad = bc)", "en": "Cross multiplication"},
-   "body": {"bn": "a : b = c : d থেকে আড়গুণন করে পাওয়া যায় ad = bc। এটি সমানুপাতের মৌলিক শর্ত: চারটি রাশি সমানুপাতী হবে যদি ও কেবল যদি ad = bc হয় (b, d ≠ 0)।",
-            "en": "From a : b = c : d, cross multiplication gives ad = bc. This is the fundamental test of a proportion: four quantities are proportional if and only if ad = bc (b, d ≠ 0)."}},
-  {"id": "CH11-CON005", "kind": "definition", "page": 206,
-   "title": {"bn": "ক্রমিক সমানুপাতী (Continued proportion)", "en": "Continued proportion"},
-   "body": {"bn": "a, b, c ক্রমিক সমানুপাতী বলতে বোঝায় a : b = b : c। a, b, c ক্রমিক সমানুপাতী হবে যদি ও কেবল যদি b² = ac হয়। ক্রমিক সমানুপাতের ক্ষেত্রে সবগুলো রাশি একজাতীয় হতে হবে। এক্ষেত্রে c কে a ও b এর তৃতীয় সমানুপাতী এবং b কে a ও c এর মধ্যসমানুপাতী বলা হয়।",
-            "en": "a, b, c are in continued proportion means a : b = b : c, and this holds if and only if b² = ac. In a continued proportion all the quantities must be of the same kind. Here c is the third proportional to a and b, and b is the mean proportional between a and c."}},
-  {"id": "CH11-CON006", "kind": "example", "page": 206,
-   "title": {"bn": "সমউচ্চ ত্রিভুজের ক্ষেত্রফলের অনুপাত", "en": "Ratio of areas of triangles with equal height"},
-   "body": {"bn": "দুইটি ত্রিভুজের ভূমি যথাক্রমে a ও b এবং প্রত্যেকের উচ্চতা h একক। ক্ষেত্রফল A ও B বর্গ একক হলে A/B = (½ah)/(½bh) = a/b, অর্থাৎ A : B = a : b। অর্থাৎ, সমউচ্চ ত্রিভুজদ্বয়ের ক্ষেত্রফলের অনুপাত ভূমিদ্বয়ের অনুপাতের সমান।",
-            "en": "Two triangles have bases a and b and the same height h. With areas A and B, A/B = (½ah)/(½bh) = a/b, so A : B = a : b — the areas of triangles of equal height are as their bases."}},
-  {"id": "CH11-CON007", "kind": "rule", "page": 207,
-   "title": {"bn": "ব্যস্তকরণ (Invertendo)", "en": "Invertendo"},
-   "body": {"bn": "a : b = c : d হলে b : a = d : c। প্রমাণ: a/b = c/d থেকে উভয়পক্ষকে bd দ্বারা গুণ করলে ad = bc; আবার উভয়পক্ষকে ac দ্বারা ভাগ করলে (যেখানে a, c এর কোনোটি শূন্য নয়) d/c = b/a, অর্থাৎ b : a = d : c।",
-            "en": "If a : b = c : d then b : a = d : c. Proof: from a/b = c/d, multiply both sides by bd to get ad = bc; divide both sides by ac (neither a nor c being zero) to get d/c = b/a, that is b : a = d : c."}},
-  {"id": "CH11-CON008", "kind": "rule", "page": 207,
-   "title": {"bn": "একান্তরকরণ (Alternendo)", "en": "Alternendo"},
-   "body": {"bn": "a : b = c : d হলে a : c = b : d। প্রমাণ: a/b = c/d থেকে bd দ্বারা গুণ করলে ad = bc; উভয়পক্ষকে cd দ্বারা ভাগ করলে (c, d এর কোনোটি শূন্য নয়) a/c = b/d, অর্থাৎ a : c = b : d।",
-            "en": "If a : b = c : d then a : c = b : d. Proof: multiply a/b = c/d by bd to get ad = bc, then divide both sides by cd (neither c nor d zero) to get a/c = b/d."}},
-  {"id": "CH11-CON009", "kind": "rule", "page": 207,
-   "title": {"bn": "যোগকরণ (Componendo)", "en": "Componendo"},
-   "body": {"bn": "a : b = c : d হলে (a + b)/b = (c + d)/d। প্রমাণ: a/b = c/d থেকে উভয়পক্ষে 1 যোগ করলে a/b + 1 = c/d + 1, অর্থাৎ (a + b)/b = (c + d)/d।",
-            "en": "If a : b = c : d then (a + b)/b = (c + d)/d. Proof: adding 1 to both sides of a/b = c/d gives (a + b)/b = (c + d)/d."}},
-  {"id": "CH11-CON010", "kind": "rule", "page": 215,
-   "title": {"bn": "যোগাজ-বিয়াজন (Componendo-Dividendo)", "en": "Componendo and dividendo"},
-   "body": {"bn": "পাঠ্যপুস্তকের গাণিতিক উদাহরণে যোগাজ ও বিয়াজন একসাথে প্রয়োগ করা হয়: x/(5p) = 2q/(p + q) থেকে যোগাজ-বিয়াজন করে পাওয়া যায় (x + 5p)/(x − 5p) = (2q + p + q)/(2q − p − q) = (p + 3q)/(q − p)। অর্থাৎ লব-হরে যোগ ও বিয়োগ করে অনুপাত দুইটি একসাথে রূপান্তর করা যায়।",
-            "en": "The textbook applies addition and subtraction of the terms together: from x/(5p) = 2q/(p + q), componendo-dividendo gives (x + 5p)/(x − 5p) = (2q + p + q)/(2q − p − q) = (p + 3q)/(q − p). Both ratios are transformed at once by adding and subtracting the numerator and denominator."}},
-  {"id": "CH11-CON011", "kind": "method", "page": 210,
-   "title": {"bn": "k পদ্ধতি (সমান অনুপাতকে ধ্রুবক ধরা)", "en": "The k-method"},
-   "body": {"bn": "কয়েকটি অনুপাত পরস্পর সমান হলে তাদের সাধারণ মানকে k ধরা হয়। যেমন a/b = c/d হলে মনে করি a/b = c/d = k; তাই a = bk এবং c = dk। এরপর রাশিগুলোতে k বসিয়ে সরল করলেই প্রমাণ বা মান নির্ণয় সহজ হয়।",
-            "en": "When several ratios are equal, name their common value k. If a/b = c/d, let a/b = c/d = k, so a = bk and c = dk. Substituting these makes the required simplification or proof straightforward."}},
-  {"id": "CH11-CON012", "kind": "method", "page": 213,
-   "title": {"bn": "তিনটি সমান অনুপাতের ক্ষেত্রে বিয়োগ ও যোগ", "en": "Subtracting and adding three equal ratios"},
-   "body": {"bn": "x/(y + z) = y/(z + x) = z/(x + y) = k হলে প্রতিটি থেকে সমীকরণ লেখা হয়: x = k(y + z), y = k(z + x), z = k(x + y)। প্রথম থেকে দ্বিতীয় বিয়োগ করলে x − y = k(y − x), অর্থাৎ k = −1; আবার তিনটি যোগ করলে x + y + z = 2k(x + y + z), অর্থাৎ k = 1/2।",
-            "en": "With x/(y + z) = y/(z + x) = z/(x + y) = k, write x = k(y + z), y = k(z + x), z = k(x + y). Subtracting the second from the first gives x − y = k(y − x), so k = −1; adding all three gives x + y + z = 2k(x + y + z), so k = 1/2."}},
-  {"id": "CH11-CON013", "kind": "method", "page": 210,
-   "title": {"bn": "বর্গ করে চলকমুক্ত করা", "en": "Clearing a radical by squaring"},
-   "body": {"bn": "সমীকরণে বর্গমূল থাকলে উভয়পক্ষকে বর্গ করে চলককে মূলের বাইরে আনা হয়; এরপর প্রাপ্ত মূলগুলোকে মূল সমীকরণে বসিয়ে যাচাই করতে হয়। পাঠ্যপুস্তকের উদাহরণে (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1 সমীকরণে বর্গ করে x নির্ণয় করা হয়েছে, যেখানে 0 < b < 2a < 2b শর্ত দেওয়া আছে।",
-            "en": "When a square root appears, square both sides to free the variable, then test the roots in the original equation. In the textbook's example (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, the equation is solved by squaring under the condition 0 < b < 2a < 2b."}}
+  {
+   "id": "CH11-CON001",
+   "kind": "definition",
+   "page": 205,
+   "title": {
+    "bn": "অনুপাত (Ratio)",
+    "en": "Ratio"
+   },
+   "body": {
+    "bn": "একই এককে সমজাতীয় দুইটি রাশির পরিমাপের একটি অপরটির কত গুণ বা কত অংশ তা একটি ভগ্নাংশ দ্বারা প্রকাশ করা হয়। এই ভগ্নাংশটিকে রাশি দুইটির অনুপাত বলে। দুইটি রাশি p ও q এর অনুপাতকে p : q = p/q লেখা হয়। p ও q রাশি দুইটি সমজাতীয় ও একই এককে প্রকাশিত হতে হবে।",
+    "en": "The comparison that says how many times, or what part, one quantity of the same kind and unit is of another is expressed by a fraction. That fraction is the ratio of the two quantities. The ratio of p to q is written p : q = p/q, and p and q must be of the same kind and in the same unit."
+   }
+  },
+  {
+   "id": "CH11-CON002",
+   "kind": "definition",
+   "page": 205,
+   "title": {
+    "bn": "পূর্ব রাশি ও উত্তর রাশি",
+    "en": "Antecedent and consequent"
+   },
+   "body": {
+    "bn": "অনুপাতে p কে পূর্ব রাশি এবং q কে উত্তর রাশি বলা হয়। অনুপাতের রাশিগুলো একই এককের হতে হয়, তাই অনুপাত এককবিহীন একটি সংখ্যা — একই অনুপাত প্রকাশের জন্য বাস্তব বস্তুর প্রকৃত সংখ্যা জানার প্রয়োজন হয় না। যেমন বলা যায়, তোমার ঘরের আয়তন আমার ঘরের আয়তনের তিনগুণ হবে।",
+    "en": "In the ratio p : q, p is the antecedent and q the consequent. The quantities must share a unit, so a ratio is a pure number — the actual counts need not be known. One may simply say that the area of your room is three times the area of mine."
+   }
+  },
+  {
+   "id": "CH11-CON003",
+   "kind": "definition",
+   "page": 206,
+   "title": {
+    "bn": "সমানুপাত (Proportion)",
+    "en": "Proportion"
+   },
+   "body": {
+    "bn": "যদি চারটি রাশি এরূপ হয় যে, প্রথম ও দ্বিতীয় রাশির অনুপাত তৃতীয় ও চতুর্থ রাশির অনুপাতের সমান হয়, তবে ঐ চারটি রাশি নিয়ে একটি সমানুপাত উৎপন্ন হয়। a, b, c, d রাশি হলে a : b = c : d, অর্থাৎ a/b = c/d লেখা হয়। সমানুপাতে চারটি রাশির একজাতীয় হওয়ার প্রয়োজন হয় না; প্রতিটি অনুপাতের রাশি দুইটি একজাতীয় হলেই চলে।",
+    "en": "If four quantities are such that the ratio of the first to the second equals the ratio of the third to the fourth, they form a proportion, written a : b = c : d, that is a/b = c/d. The four quantities need not be of one kind; it is enough that the two quantities of each ratio are of the same kind."
+   }
+  },
+  {
+   "id": "CH11-CON004",
+   "kind": "property",
+   "page": 206,
+   "title": {
+    "bn": "আড়গুণন (ad = bc)",
+    "en": "Cross multiplication"
+   },
+   "body": {
+    "bn": "a : b = c : d থেকে আড়গুণন করে পাওয়া যায় ad = bc। এটি সমানুপাতের মৌলিক শর্ত: চারটি রাশি সমানুপাতী হবে যদি ও কেবল যদি ad = bc হয় (b, d ≠ 0)।",
+    "en": "From a : b = c : d, cross multiplication gives ad = bc. This is the fundamental test of a proportion: four quantities are proportional if and only if ad = bc (b, d ≠ 0)."
+   }
+  },
+  {
+   "id": "CH11-CON005",
+   "kind": "definition",
+   "page": 206,
+   "title": {
+    "bn": "ক্রমিক সমানুপাতী (Continued proportion)",
+    "en": "Continued proportion"
+   },
+   "body": {
+    "bn": "a, b, c ক্রমিক সমানুপাতী বলতে বোঝায় a : b = b : c। a, b, c ক্রমিক সমানুপাতী হবে যদি ও কেবল যদি b² = ac হয়। ক্রমিক সমানুপাতের ক্ষেত্রে সবগুলো রাশি একজাতীয় হতে হবে। এক্ষেত্রে c কে a ও b এর তৃতীয় সমানুপাতী এবং b কে a ও c এর মধ্যসমানুপাতী বলা হয়।",
+    "en": "a, b, c are in continued proportion means a : b = b : c, and this holds if and only if b² = ac. In a continued proportion all the quantities must be of the same kind. Here c is the third proportional to a and b, and b is the mean proportional between a and c."
+   }
+  },
+  {
+   "id": "CH11-CON006",
+   "kind": "example",
+   "page": 206,
+   "title": {
+    "bn": "সমউচ্চ ত্রিভুজের ক্ষেত্রফলের অনুপাত",
+    "en": "Ratio of areas of triangles with equal height"
+   },
+   "body": {
+    "bn": "দুইটি ত্রিভুজের ভূমি যথাক্রমে a ও b এবং প্রত্যেকের উচ্চতা h একক। ক্ষেত্রফল A ও B বর্গ একক হলে A/B = (½ah)/(½bh) = a/b, অর্থাৎ A : B = a : b। অর্থাৎ, সমউচ্চ ত্রিভুজদ্বয়ের ক্ষেত্রফলের অনুপাত ভূমিদ্বয়ের অনুপাতের সমান।",
+    "en": "Two triangles have bases a and b and the same height h. With areas A and B, A/B = (½ah)/(½bh) = a/b, so A : B = a : b — the areas of triangles of equal height are as their bases."
+   }
+  },
+  {
+   "id": "CH11-CON007",
+   "kind": "rule",
+   "page": 207,
+   "title": {
+    "bn": "ব্যস্তকরণ (Invertendo)",
+    "en": "Invertendo"
+   },
+   "body": {
+    "bn": "a : b = c : d হলে b : a = d : c। প্রমাণ: a/b = c/d থেকে উভয়পক্ষকে bd দ্বারা গুণ করলে ad = bc; আবার উভয়পক্ষকে ac দ্বারা ভাগ করলে (যেখানে a, c এর কোনোটি শূন্য নয়) d/c = b/a, অর্থাৎ b : a = d : c।",
+    "en": "If a : b = c : d then b : a = d : c. Proof: from a/b = c/d, multiply both sides by bd to get ad = bc; divide both sides by ac (neither a nor c being zero) to get d/c = b/a, that is b : a = d : c."
+   }
+  },
+  {
+   "id": "CH11-CON008",
+   "kind": "rule",
+   "page": 207,
+   "title": {
+    "bn": "একান্তরকরণ (Alternendo)",
+    "en": "Alternendo"
+   },
+   "body": {
+    "bn": "a : b = c : d হলে a : c = b : d। প্রমাণ: a/b = c/d থেকে bd দ্বারা গুণ করলে ad = bc; উভয়পক্ষকে cd দ্বারা ভাগ করলে (c, d এর কোনোটি শূন্য নয়) a/c = b/d, অর্থাৎ a : c = b : d।",
+    "en": "If a : b = c : d then a : c = b : d. Proof: multiply a/b = c/d by bd to get ad = bc, then divide both sides by cd (neither c nor d zero) to get a/c = b/d."
+   }
+  },
+  {
+   "id": "CH11-CON009",
+   "kind": "rule",
+   "page": 207,
+   "title": {
+    "bn": "যোগকরণ (Componendo)",
+    "en": "Componendo"
+   },
+   "body": {
+    "bn": "a : b = c : d হলে (a + b)/b = (c + d)/d। প্রমাণ: a/b = c/d থেকে উভয়পক্ষে 1 যোগ করলে a/b + 1 = c/d + 1, অর্থাৎ (a + b)/b = (c + d)/d।",
+    "en": "If a : b = c : d then (a + b)/b = (c + d)/d. Proof: adding 1 to both sides of a/b = c/d gives (a + b)/b = (c + d)/d."
+   }
+  },
+  {
+   "id": "CH11-CON010",
+   "kind": "rule",
+   "page": 215,
+   "title": {
+    "bn": "যোগাজ-বিয়াজন (Componendo-Dividendo)",
+    "en": "Componendo and dividendo"
+   },
+   "body": {
+    "bn": "পাঠ্যপুস্তকের গাণিতিক উদাহরণে যোগাজ ও বিয়াজন একসাথে প্রয়োগ করা হয়: x/(5p) = 2q/(p + q) থেকে যোগাজ-বিয়াজন করে পাওয়া যায় (x + 5p)/(x − 5p) = (2q + p + q)/(2q − p − q) = (p + 3q)/(q − p)। অর্থাৎ লব-হরে যোগ ও বিয়োগ করে অনুপাত দুইটি একসাথে রূপান্তর করা যায়।",
+    "en": "The textbook applies addition and subtraction of the terms together: from x/(5p) = 2q/(p + q), componendo-dividendo gives (x + 5p)/(x − 5p) = (2q + p + q)/(2q − p − q) = (p + 3q)/(q − p). Both ratios are transformed at once by adding and subtracting the numerator and denominator."
+   }
+  },
+  {
+   "id": "CH11-CON011",
+   "kind": "method",
+   "page": 210,
+   "title": {
+    "bn": "k পদ্ধতি (সমান অনুপাতকে ধ্রুবক ধরা)",
+    "en": "The k-method"
+   },
+   "body": {
+    "bn": "কয়েকটি অনুপাত পরস্পর সমান হলে তাদের সাধারণ মানকে k ধরা হয়। যেমন a/b = c/d হলে মনে করি a/b = c/d = k; তাই a = bk এবং c = dk। এরপর রাশিগুলোতে k বসিয়ে সরল করলেই প্রমাণ বা মান নির্ণয় সহজ হয়।",
+    "en": "When several ratios are equal, name their common value k. If a/b = c/d, let a/b = c/d = k, so a = bk and c = dk. Substituting these makes the required simplification or proof straightforward."
+   }
+  },
+  {
+   "id": "CH11-CON012",
+   "kind": "method",
+   "page": 213,
+   "title": {
+    "bn": "তিনটি সমান অনুপাতের ক্ষেত্রে বিয়োগ ও যোগ",
+    "en": "Subtracting and adding three equal ratios"
+   },
+   "body": {
+    "bn": "x/(y + z) = y/(z + x) = z/(x + y) = k হলে প্রতিটি থেকে সমীকরণ লেখা হয়: x = k(y + z), y = k(z + x), z = k(x + y)। প্রথম থেকে দ্বিতীয় বিয়োগ করলে x − y = k(y − x), অর্থাৎ k = −1; আবার তিনটি যোগ করলে x + y + z = 2k(x + y + z), অর্থাৎ k = 1/2।",
+    "en": "With x/(y + z) = y/(z + x) = z/(x + y) = k, write x = k(y + z), y = k(z + x), z = k(x + y). Subtracting the second from the first gives x − y = k(y − x), so k = −1; adding all three gives x + y + z = 2k(x + y + z), so k = 1/2."
+   }
+  },
+  {
+   "id": "CH11-CON013",
+   "kind": "method",
+   "page": 210,
+   "title": {
+    "bn": "বর্গ করে চলকমুক্ত করা",
+    "en": "Clearing a radical by squaring"
+   },
+   "body": {
+    "bn": "সমীকরণে বর্গমূল থাকলে উভয়পক্ষকে বর্গ করে চলককে মূলের বাইরে আনা হয়; এরপর প্রাপ্ত মূলগুলোকে মূল সমীকরণে বসিয়ে যাচাই করতে হয়। পাঠ্যপুস্তকের উদাহরণে (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1 সমীকরণে বর্গ করে x নির্ণয় করা হয়েছে, যেখানে 0 < b < 2a < 2b শর্ত দেওয়া আছে।",
+    "en": "When a square root appears, square both sides to free the variable, then test the roots in the original equation. In the textbook's example (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, the equation is solved by squaring under the condition 0 < b < 2a < 2b."
+   }
+  },
+  {
+   "id": "CH11-CON014",
+   "kind": "rule",
+   "page": 208,
+   "topic": "CH11-T03",
+   "title": {
+    "bn": "বিয়োজন (Dividendo)",
+    "en": "Dividendo"
+   },
+   "body": {
+    "bn": "a : b = c : d হলে (a − b)/b = (c − d)/d। প্রমাণ: a : b = c : d থেকে a/b = c/d; উভয় পক্ষ থেকে 1 বিয়োগ করলে a/b − 1 = c/d − 1, অর্থাৎ (a − b)/b = (c − d)/d।",
+    "en": "If a : b = c : d then (a − b)/b = (c − d)/d. Proof: from a/b = c/d, subtract 1 from both sides: a/b − 1 = c/d − 1, that is (a − b)/b = (c − d)/d."
+   }
+  },
+  {
+   "id": "CH11-CON015",
+   "kind": "rule",
+   "page": 208,
+   "topic": "CH11-T03",
+   "title": {
+    "bn": "সমান অনুপাতের যোগ-নিয়ম",
+    "en": "Sum of equal ratios"
+   },
+   "body": {
+    "bn": "a/b = c/d = e/f = g/h হলে প্রত্যেকটি অনুপাত = (a + c + e + g)/(b + d + f + h)। প্রমাণ: a/b = c/d = e/f = g/h = k ধরলে a = bk, c = dk, e = fk, g = hk; তখন (a + c + e + g)/(b + d + f + h) = k(b + d + f + h)/(b + d + f + h) = k, যা প্রত্যেক অনুপাতের সমান।",
+    "en": "If a/b = c/d = e/f = g/h, then each ratio equals (a + c + e + g)/(b + d + f + h). Proof: let each ratio equal k, so a = bk, c = dk, e = fk, g = hk; then (a + c + e + g)/(b + d + f + h) = k(b + d + f + h)/(b + d + f + h) = k, equal to each ratio."
+   }
+  },
+  {
+   "id": "CH11-CON016",
+   "kind": "definition",
+   "page": 218,
+   "topic": "CH11-T05",
+   "title": {
+    "bn": "ধারাবাহিক অনুপাত",
+    "en": "Continued ratio"
+   },
+   "body": {
+    "bn": "দুইটি অনুপাতকে ক : খ এবং খ : গ আকারে প্রকাশ করা হলে এদেরকে সাধারণত ক : খ : গ আকারে লেখা যায়; এভাবে দুই বা ততোধিক অনুপাতকে একটি অনুপাতে প্রকাশ করাকে ধারাবাহিক অনুপাত বলে। যেমন রনির আয় : সনির আয় = 1000 : 1500 = 2 : 3 এবং সনির আয় : সামির আয় = 1500 : 2500 = 3 : 5; এখানে দুই অনুপাতেরই সনির আয় সাধারণ রাশি, তাই রনি : সনি : সামির = 2 : 3 : 5।",
+    "en": "When two ratios are written as a : b and b : c, they can be combined as a : b : c; expressing two or more ratios in one ratio is called a continued ratio. For example Roni : Soni = 1000 : 1500 = 2 : 3 and Soni : Sami = 1500 : 2500 = 3 : 5; Soni's income is the common quantity, so Roni : Soni : Sami = 2 : 3 : 5."
+   }
+  },
+  {
+   "id": "CH11-CON017",
+   "kind": "method",
+   "page": 218,
+   "topic": "CH11-T05",
+   "title": {
+    "bn": "ধারাবাহিক অনুপাত নির্ণয়",
+    "en": "Building a continued ratio"
+   },
+   "body": {
+    "bn": "ক : খ ও খ : গ আকারে প্রকাশ করতে হলে প্রথম অনুপাতের উত্তর রাশিকে দ্বিতীয় অনুপাতের পূর্ব রাশির সমান করতে হয়; অর্থাৎ ক : খ = ক × গ : খ × গ এবং খ : গ = খ × ক : গ × ক, যাতে খ উভয় অনুপাতে একই হয়। ব্যবহারিকভাবে খ : গ কে খ-এর সমান করতে প্রথম অনুপাতের খ ও দ্বিতীয় অনুপাতের খ-এর ল.সা.গু. ধরা হয়। যেমন 2 : 3 ও 4 : 3 → 3 ও 4 এর ল.সা.গু. 12; 2 : 3 = 8 : 12 এবং 4 : 3 = 12 : 9, তাই 8 : 12 : 9।",
+    "en": "To combine a : b and b : c, make the consequent of the first equal to the antecedent of the second, i.e. use the LCM of the two middle terms. For example 2 : 3 and 4 : 3: LCM(3, 4) = 12, so 2 : 3 = 8 : 12 and 4 : 3 = 12 : 9, giving 8 : 12 : 9."
+   }
+  },
+  {
+   "id": "CH11-CON018",
+   "kind": "definition",
+   "page": 219,
+   "topic": "CH11-T06",
+   "title": {
+    "bn": "সমানুপাতিক ভাগ",
+    "en": "Proportional division"
+   },
+   "body": {
+    "bn": "কোনো রাশিকে নির্দিষ্ট অনুপাতে ভাগ করাকে সমানুপাতিক ভাগ বলা হয়। S কে a : b : c : d অনুপাতে ভাগ করতে হলে S কে মোট a + b + c + d ভাগ করে যথাক্রমে a, b, c ও d ভাগ নিতে হয়। এভাবে যেকোনো রাশিকে যেকোনো নির্দিষ্ট অনুপাতে ভাগ করা যায়।",
+    "en": "Dividing a quantity in a given ratio is called proportional division. To divide S in the ratio a : b : c : d, split S into a + b + c + d parts and take a, b, c and d parts respectively. Any quantity can be divided in any given ratio this way."
+   }
+  },
+  {
+   "id": "CH11-CON019",
+   "kind": "formula",
+   "page": 219,
+   "topic": "CH11-T06",
+   "title": {
+    "bn": "সমানুপাতিক ভাগের সূত্র",
+    "en": "Formulas for proportional division"
+   },
+   "body": {
+    "bn": "S কে a : b : c : d অনুপাতে ভাগ করলে: ১ম অংশ = Sa/(a+b+c+d), ২য় অংশ = Sb/(a+b+c+d), ৩য় অংশ = Sc/(a+b+c+d), ৪র্থ অংশ = Sd/(a+b+c+d)। প্রতিটি অংশ মোট রাশির অনুপাত-ভগ্নাংশ গুণ করে পাওয়া যায়।",
+    "en": "Dividing S in the ratio a : b : c : d gives: 1st part = Sa/(a+b+c+d), 2nd = Sb/(a+b+c+d), 3rd = Sc/(a+b+c+d), 4th = Sd/(a+b+c+d). Each part is the total multiplied by its share of the ratio."
+   }
+  },
+  {
+   "id": "CH11-CON020",
+   "kind": "method",
+   "page": 211,
+   "topic": "CH11-T04",
+   "title": {
+    "bn": "যোগ-বিয়োজন প্রয়োগে প্রমাণ",
+    "en": "Proving by componendo and dividendo"
+   },
+   "body": {
+    "bn": "মূলদাশ্রয়ী সমীকরণ বা অনুপাতের প্রমাণে প্রায়ই যোগ-বিয়োজন প্রয়োগ করা হয়। যেমন √(1+x)/√(1−x) = p হলে যোগ-বিয়োজন করে (√(1+x)+√(1−x))/(√(1+x)−√(1−x)) = (p+1)/(p−1) পাওয়া যায়; পরে উভয় পক্ষ বর্গ করে ও আবার যোগ-বিয়োজন করে x এর মান বা কাঙ্ক্ষিত সম্পর্ক বের করা হয়।",
+    "en": "Componendo and dividendo is often applied to prove identities involving ratios or radicals. For example if √(1+x)/√(1−x) = p, then componendo-dividendo gives (√(1+x)+√(1−x))/(√(1+x)−√(1−x)) = (p+1)/(p−1); squaring and applying it again yields x or the required relation."
+   }
+  },
+  {
+   "id": "CH11-CON021",
+   "kind": "application",
+   "page": 219,
+   "topic": "CH11-T06",
+   "title": {
+    "bn": "শতকরা পরিবর্তন ও ক্ষেত্রফল",
+    "en": "Percentage change and area"
+   },
+   "body": {
+    "bn": "কোনো বর্গক্ষেত্রের প্রত্যেক বাহুর পরিমাণ 10% বৃদ্ধি পেলে প্রত্যেক বাহুর দৈর্ঘ্য a থেকে 1.10a হয়; ক্ষেত্রফল হয় (1.10a)² = 1.21a², অর্থাৎ পূর্বের a² থেকে 0.21a² বেশি; সুতরাং ক্ষেত্রফল শতকরা 21% বৃদ্ধি পায়। এভাবে দৈর্ঘ্যের শতকরা পরিবর্তন থেকে ক্ষেত্রফলের পরিবর্তন নির্ণয় করা যায়।",
+    "en": "If every side of a square increases by 10%, each side goes from a to 1.10a; the area becomes (1.10a)² = 1.21a², which is 0.21a² more than a²; so the area increases by 21%. A percentage change in length thus gives the percentage change in area."
+   }
+  },
+  {
+   "id": "CH11-CON022",
+   "kind": "method",
+   "page": 214,
+   "topic": "CH11-T04",
+   "title": {
+    "bn": "ক্রমিক সমানুপাতের k-প্রমাণ",
+    "en": "k-proof for a continued proportion"
+   },
+   "body": {
+    "bn": "a, b, c ক্রমিক সমানুপাতী হলে a/b = b/c = k ধরা হয়; তখন b = ck এবং a = bk = ck²। এই প্রতিস্থাপন ব্যবহার করে ডান ও বাম পক্ষ সমান দেখানো যায়। যেমন a : b = b : c হলে b² = ac, এবং (a² + b²)/(b² + c²) = a(a + c)/c(a + c) = a/c।",
+    "en": "If a, b, c are in continued proportion, set a/b = b/c = k; then b = ck and a = bk = ck². Substituting these proves the two sides equal. For example a : b = b : c gives b² = ac, and (a² + b²)/(b² + c²) = a(a + c)/c(a + c) = a/c."
+   }
+  }
  ],
  "formulas": [
-  {"id": "CH11-F001", "page": 205, "label": {"bn": "অনুপাতের ভগ্নাংশ রূপ", "en": "Ratio as a fraction"},
+  {
+   "id": "CH11-F001",
+   "page": 205,
+   "label": {
+    "bn": "অনুপাতের ভগ্নাংশ রূপ",
+    "en": "Ratio as a fraction"
+   },
    "expr": "p : q = p/q   (p, q সমজাতীয় ও একই একক)",
-   "note": {"bn": "অনুপাত এককবিহীন সংখ্যা।", "en": "A ratio is a pure number."}},
-  {"id": "CH11-F002", "page": 206, "label": {"bn": "সমানুপাতের শর্ত", "en": "Test of a proportion"},
+   "note": {
+    "bn": "অনুপাত এককবিহীন সংখ্যা।",
+    "en": "A ratio is a pure number."
+   }
+  },
+  {
+   "id": "CH11-F002",
+   "page": 206,
+   "label": {
+    "bn": "সমানুপাতের শর্ত",
+    "en": "Test of a proportion"
+   },
    "expr": "a : b = c : d  ⟺  ad = bc",
-   "note": {"bn": "আড়গুণন থেকে পাওয়া যায়; b, d ≠ 0।", "en": "From cross multiplication; b, d ≠ 0."}},
-  {"id": "CH11-F003", "page": 206, "label": {"bn": "ক্রমিক সমানুপাতী", "en": "Continued proportion"},
+   "note": {
+    "bn": "আড়গুণন থেকে পাওয়া যায়; b, d ≠ 0।",
+    "en": "From cross multiplication; b, d ≠ 0."
+   }
+  },
+  {
+   "id": "CH11-F003",
+   "page": 206,
+   "label": {
+    "bn": "ক্রমিক সমানুপাতী",
+    "en": "Continued proportion"
+   },
    "expr": "a : b = b : c  ⟺  b² = ac",
-   "note": {"bn": "b = মধ্যসমানুপাতী, c = তৃতীয় সমানুপাতী।", "en": "b is the mean proportional, c the third proportional."}},
-  {"id": "CH11-F004", "page": 207, "label": {"bn": "ব্যস্তকরণ", "en": "Invertendo"},
+   "note": {
+    "bn": "b = মধ্যসমানুপাতী, c = তৃতীয় সমানুপাতী।",
+    "en": "b is the mean proportional, c the third proportional."
+   }
+  },
+  {
+   "id": "CH11-F004",
+   "page": 207,
+   "label": {
+    "bn": "ব্যস্তকরণ",
+    "en": "Invertendo"
+   },
    "expr": "a : b = c : d  ⟹  b : a = d : c",
-   "note": {"bn": "a, c ≠ 0", "en": "a, c ≠ 0"}},
-  {"id": "CH11-F005", "page": 207, "label": {"bn": "একান্তরকরণ", "en": "Alternendo"},
+   "note": {
+    "bn": "a, c ≠ 0",
+    "en": "a, c ≠ 0"
+   }
+  },
+  {
+   "id": "CH11-F005",
+   "page": 207,
+   "label": {
+    "bn": "একান্তরকরণ",
+    "en": "Alternendo"
+   },
    "expr": "a : b = c : d  ⟹  a : c = b : d",
-   "note": {"bn": "c, d ≠ 0", "en": "c, d ≠ 0"}},
-  {"id": "CH11-F006", "page": 207, "label": {"bn": "যোগকরণ", "en": "Componendo"},
+   "note": {
+    "bn": "c, d ≠ 0",
+    "en": "c, d ≠ 0"
+   }
+  },
+  {
+   "id": "CH11-F006",
+   "page": 207,
+   "label": {
+    "bn": "যোগকরণ",
+    "en": "Componendo"
+   },
    "expr": "a : b = c : d  ⟹  (a + b)/b = (c + d)/d",
-   "note": {"bn": "উভয়পক্ষে 1 যোগ করে।", "en": "Add 1 to both sides."}},
-  {"id": "CH11-F007", "page": 215, "label": {"bn": "যোগাজ-বিয়াজন", "en": "Componendo-dividendo"},
+   "note": {
+    "bn": "উভয়পক্ষে 1 যোগ করে।",
+    "en": "Add 1 to both sides."
+   }
+  },
+  {
+   "id": "CH11-F007",
+   "page": 215,
+   "label": {
+    "bn": "যোগাজ-বিয়াজন",
+    "en": "Componendo-dividendo"
+   },
    "expr": "a/b = c/d  ⟹  (a + b)/(a − b) = (c + d)/(c − d)",
-   "note": {"bn": "যোগ ও বিয়োগ একসাথে করা হয়; a ≠ b, c ≠ d।", "en": "Add and subtract together; a ≠ b, c ≠ d."}},
-  {"id": "CH11-F008", "page": 210, "label": {"bn": "k পদ্ধতি", "en": "k-method"},
+   "note": {
+    "bn": "যোগ ও বিয়োগ একসাথে করা হয়; a ≠ b, c ≠ d।",
+    "en": "Add and subtract together; a ≠ b, c ≠ d."
+   }
+  },
+  {
+   "id": "CH11-F008",
+   "page": 210,
+   "label": {
+    "bn": "k পদ্ধতি",
+    "en": "k-method"
+   },
    "expr": "a/b = c/d = k  ⟹  a = bk, c = dk",
-   "note": {"bn": "সমান অনুপাতের সাধারণ মান k।", "en": "k is the common value of the equal ratios."}}
+   "note": {
+    "bn": "সমান অনুপাতের সাধারণ মান k।",
+    "en": "k is the common value of the equal ratios."
+   }
+  }
  ],
  "theorems": [
-  {"id": "CH11-TH001", "page": 207, "title": {"bn": "ব্যস্তকরণ উপপাদ্য", "en": "Invertendo"},
-   "statement": {"bn": "a : b = c : d হলে b : a = d : c", "en": "If a : b = c : d then b : a = d : c"},
-   "method": {"bn": "bd দ্বারা গুণ, পরে ac দ্বারা ভাগ", "en": "Multiply by bd, then divide by ac"},
-   "proof_ref": "CH11-CON007"},
-  {"id": "CH11-TH002", "page": 207, "title": {"bn": "একান্তরকরণ উপপাদ্য", "en": "Alternendo"},
-   "statement": {"bn": "a : b = c : d হলে a : c = b : d", "en": "If a : b = c : d then a : c = b : d"},
-   "method": {"bn": "bd দ্বারা গুণ, পরে cd দ্বারা ভাগ", "en": "Multiply by bd, then divide by cd"},
-   "proof_ref": "CH11-CON008"}
+  {
+   "id": "CH11-TH001",
+   "page": 207,
+   "title": {
+    "bn": "ব্যস্তকরণ উপপাদ্য",
+    "en": "Invertendo"
+   },
+   "statement": {
+    "bn": "a : b = c : d হলে b : a = d : c",
+    "en": "If a : b = c : d then b : a = d : c"
+   },
+   "method": {
+    "bn": "bd দ্বারা গুণ, পরে ac দ্বারা ভাগ",
+    "en": "Multiply by bd, then divide by ac"
+   },
+   "proof_ref": "CH11-CON007"
+  },
+  {
+   "id": "CH11-TH002",
+   "page": 207,
+   "title": {
+    "bn": "একান্তরকরণ উপপাদ্য",
+    "en": "Alternendo"
+   },
+   "statement": {
+    "bn": "a : b = c : d হলে a : c = b : d",
+    "en": "If a : b = c : d then a : c = b : d"
+   },
+   "method": {
+    "bn": "bd দ্বারা গুণ, পরে cd দ্বারা ভাগ",
+    "en": "Multiply by bd, then divide by cd"
+   },
+   "proof_ref": "CH11-CON008"
+  }
  ],
  "examples": [
-  {"id": "CH11-EX001", "page": 206, "source": {"bn": "উদাহরণ ১", "en": "Example 1"},
-   "problem": {"bn": "A ও B নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে t₁ এবং t₂ মিনিটে। A ও B এর গড় গতিবেগের অনুপাত নির্ণয় কর।",
-               "en": "A and B cover a fixed path in t₁ and t₂ minutes. Find the ratio of their average speeds."},
-   "steps": {"bn": ["মনে করি, A ও B এর গড় গতিবেগ প্রতি মিনিটে যথাক্রমে v₁ ও v₂ মিটার", "t₁ মিনিটে A অতিক্রম করে v₁t₁ মিটার এবং t₂ মিনিটে B অতিক্রম করে v₂t₂ মিটার", "পথ একই, তাই v₁t₁ = v₂t₂", "∴ v₁/v₂ = t₂/t₁"],
-             "en": ["Let the average speeds be v₁ and v₂ metres per minute", "A covers v₁t₁ metres in t₁ minutes and B covers v₂t₂ metres in t₂ minutes", "The path is the same, so v₁t₁ = v₂t₂", "∴ v₁/v₂ = t₂/t₁"]},
-   "answer": {"bn": "v₁ : v₂ = t₂ : t₁ — গতিবেগের অনুপাত সময়ের ব্যস্ত অনুপাতের সমান", "en": "v₁ : v₂ = t₂ : t₁ — the ratio of speeds is the inverse ratio of the times"}},
-  {"id": "CH11-EX002", "page": 210, "source": {"bn": "উদাহরণ ৪", "en": "Example 4"},
-   "problem": {"bn": "a/b = c/d হলে দেখাও যে, (a + b)²/(b + c)² = (a² + b²)/(b² + c²) — ক্রমিক সমানুপাতের ক্ষেত্রে।",
-               "en": "If a : b = b : c, show that (a + b)²/(b + c)² = (a² + b²)/(b² + c²)."},
-   "steps": {"bn": ["দেওয়া আছে a : b = b : c, ∴ b² = ac", "বামপক্ষ = (a + b)²/(b + c)² = (a² + 2ab + b²)/(b² + 2bc + c²)", "b² = ac বসিয়ে, = (a² + 2ab + ac)/(ac + 2bc + c²)", "= a(a + 2b + c)/c(a + 2b + c) = a/c", "ডানপক্ষ = (a² + ac)/(ac + c²) = a(a + c)/c(a + c) = a/c", "∴ বামপক্ষ = ডানপক্ষ"],
-             "en": ["Given a : b = b : c, so b² = ac", "LHS = (a² + 2ab + b²)/(b² + 2bc + c²)", "Substituting b² = ac, = (a² + 2ab + ac)/(ac + 2bc + c²)", "= a(a + 2b + c)/c(a + 2b + c) = a/c", "RHS = (a² + ac)/(ac + c²) = a(a + c)/c(a + c) = a/c", "∴ LHS = RHS"]},
-   "answer": {"bn": "উভয়পক্ষ a/c এর সমান, ∴ সমতা সত্য", "en": "Both sides equal a/c, so the equality holds"}}
+  {
+   "id": "CH11-EX001",
+   "page": 206,
+   "source": {
+    "bn": "উদাহরণ ১",
+    "en": "Example 1"
+   },
+   "problem": {
+    "bn": "A ও B নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে t₁ এবং t₂ মিনিটে। A ও B এর গড় গতিবেগের অনুপাত নির্ণয় কর।",
+    "en": "A and B cover a fixed path in t₁ and t₂ minutes. Find the ratio of their average speeds."
+   },
+   "steps": {
+    "bn": [
+     "মনে করি, A ও B এর গড় গতিবেগ প্রতি মিনিটে যথাক্রমে v₁ ও v₂ মিটার",
+     "t₁ মিনিটে A অতিক্রম করে v₁t₁ মিটার এবং t₂ মিনিটে B অতিক্রম করে v₂t₂ মিটার",
+     "পথ একই, তাই v₁t₁ = v₂t₂",
+     "∴ v₁/v₂ = t₂/t₁"
+    ],
+    "en": [
+     "Let the average speeds be v₁ and v₂ metres per minute",
+     "A covers v₁t₁ metres in t₁ minutes and B covers v₂t₂ metres in t₂ minutes",
+     "The path is the same, so v₁t₁ = v₂t₂",
+     "∴ v₁/v₂ = t₂/t₁"
+    ]
+   },
+   "answer": {
+    "bn": "v₁ : v₂ = t₂ : t₁ — গতিবেগের অনুপাত সময়ের ব্যস্ত অনুপাতের সমান",
+    "en": "v₁ : v₂ = t₂ : t₁ — the ratio of speeds is the inverse ratio of the times"
+   }
+  },
+  {
+   "id": "CH11-EX002",
+   "page": 210,
+   "source": {
+    "bn": "উদাহরণ ৪",
+    "en": "Example 4"
+   },
+   "problem": {
+    "bn": "a/b = c/d হলে দেখাও যে, (a + b)²/(b + c)² = (a² + b²)/(b² + c²) — ক্রমিক সমানুপাতের ক্ষেত্রে।",
+    "en": "If a : b = b : c, show that (a + b)²/(b + c)² = (a² + b²)/(b² + c²)."
+   },
+   "steps": {
+    "bn": [
+     "দেওয়া আছে a : b = b : c, ∴ b² = ac",
+     "বামপক্ষ = (a + b)²/(b + c)² = (a² + 2ab + b²)/(b² + 2bc + c²)",
+     "b² = ac বসিয়ে, = (a² + 2ab + ac)/(ac + 2bc + c²)",
+     "= a(a + 2b + c)/c(a + 2b + c) = a/c",
+     "ডানপক্ষ = (a² + ac)/(ac + c²) = a(a + c)/c(a + c) = a/c",
+     "∴ বামপক্ষ = ডানপক্ষ"
+    ],
+    "en": [
+     "Given a : b = b : c, so b² = ac",
+     "LHS = (a² + 2ab + b²)/(b² + 2bc + c²)",
+     "Substituting b² = ac, = (a² + 2ab + ac)/(ac + 2bc + c²)",
+     "= a(a + 2b + c)/c(a + 2b + c) = a/c",
+     "RHS = (a² + ac)/(ac + c²) = a(a + c)/c(a + c) = a/c",
+     "∴ LHS = RHS"
+    ]
+   },
+   "answer": {
+    "bn": "উভয়পক্ষ a/c এর সমান, ∴ সমতা সত্য",
+    "en": "Both sides equal a/c, so the equality holds"
+   }
+  },
+  {
+   "id": "CH11-EX003",
+   "page": 209,
+   "source": {
+    "bn": "উদাহরণ ২",
+    "en": "Example 2"
+   },
+   "problem": {
+    "bn": "পিতা ও পুত্রের বর্তমান বয়সের অনুপাত 7 : 2 এবং 5 বছর পরে তাদের বয়সের অনুপাত 8 : 3 হবে। তাদের বর্তমান বয়স কত?",
+    "en": "The present ages of a father and son are in the ratio 7 : 2, and after 5 years the ratio will be 8 : 3. Find their present ages."
+   },
+   "steps": {
+    "bn": [
+     "ধরি পিতার বয়স a বছর ও পুত্রের b বছর; a/b = 7/2 এবং (a+5)/(b+5) = 8/3।",
+     "a = 7b/2; দ্বিতীয় সমীকরণে বসিয়ে 3(a + 5) = 8(b + 5) → 3a + 15 = 8b + 40।",
+     "3(7b/2) − 8b = 25 → (21b − 16b)/2 = 25 → 5b = 50 → b = 10।",
+     "a = 7 × 10/2 = 35; ∴ পিতার বয়স 35 বছর, পুত্রের 10 বছর।"
+    ],
+    "en": [
+     "Let the father's age be a and the son's b; a/b = 7/2 and (a+5)/(b+5) = 8/3.",
+     "a = 7b/2; substituting, 3(a + 5) = 8(b + 5) → 3a + 15 = 8b + 40.",
+     "3(7b/2) − 8b = 25 → (21b − 16b)/2 = 25 → 5b = 50 → b = 10.",
+     "a = 7 × 10/2 = 35; ∴ father 35 years, son 10 years."
+    ]
+   },
+   "answer": {
+    "bn": "পিতা 35 বছর, পুত্র 10 বছর",
+    "en": "Father 35 years, son 10 years"
+   }
+  },
+  {
+   "id": "CH11-EX004",
+   "page": 218,
+   "source": {
+    "bn": "উদাহরণ ১২",
+    "en": "Example 12"
+   },
+   "problem": {
+    "bn": "ক, খ ও গ এক জাতীয় রাশি এবং ক : খ = 3 : 4, খ : গ = 6 : 7 হলে ক : খ : গ কত?",
+    "en": "If k, kh and g are quantities of the same kind with k : kh = 3 : 4 and kh : g = 6 : 7, find k : kh : g."
+   },
+   "steps": {
+    "bn": [
+     "মাঝের রাশি খ; 4 ও 6 এর ল.সা.গু. 12।",
+     "ক : খ = 3 : 4 = (3×3) : (4×3) = 9 : 12।",
+     "খ : গ = 6 : 7 = (6×2) : (7×2) = 12 : 14।",
+     "∴ ক : খ : গ = 9 : 12 : 14।"
+    ],
+    "en": [
+     "The middle term is kh; LCM(4, 6) = 12.",
+     "k : kh = 3 : 4 = (3×3) : (4×3) = 9 : 12.",
+     "kh : g = 6 : 7 = (6×2) : (7×2) = 12 : 14.",
+     "∴ k : kh : g = 9 : 12 : 14."
+    ]
+   },
+   "answer": {
+    "bn": "9 : 12 : 14",
+    "en": "9 : 12 : 14"
+   }
+  },
+  {
+   "id": "CH11-EX005",
+   "page": 218,
+   "source": {
+    "bn": "উদাহরণ ১৩",
+    "en": "Example 13"
+   },
+   "problem": {
+    "bn": "একটি ত্রিভুজের তিনটি কোণের অনুপাত 3 : 4 : 5; কোণ তিনটি ডিগ্রিতে প্রকাশ করো।",
+    "en": "The three angles of a triangle are in the ratio 3 : 4 : 5; express the angles in degrees."
+   },
+   "steps": {
+    "bn": [
+     "ধরি কোণ তিনটি 3x, 4x, 5x; ত্রিভুজের কোণের সমষ্টি 180°।",
+     "3x + 4x + 5x = 180° → 12x = 180° → x = 15°।",
+     "কোণ তিনটি: 3x = 45°, 4x = 60°, 5x = 75°।"
+    ],
+    "en": [
+     "Let the angles be 3x, 4x, 5x; the angles of a triangle sum to 180°.",
+     "3x + 4x + 5x = 180° → 12x = 180° → x = 15°.",
+     "The angles are 3x = 45°, 4x = 60°, 5x = 75°."
+    ]
+   },
+   "answer": {
+    "bn": "45°, 60°, 75°",
+    "en": "45°, 60°, 75°"
+   }
+  },
+  {
+   "id": "CH11-EX006",
+   "page": 218,
+   "source": {
+    "bn": "উদাহরণ ১৪",
+    "en": "Example 14"
+   },
+   "problem": {
+    "bn": "যদি কোনো বর্গক্ষেত্রের প্রত্যেক বাহুর পরিমাণ 10% বৃদ্ধি পায়, তবে তার ক্ষেত্রফল শতকরা কত বৃদ্ধি পাবে?",
+    "en": "If every side of a square increases by 10%, by what percent does its area increase?"
+   },
+   "steps": {
+    "bn": [
+     "ধরি প্রত্যেক বাহুর দৈর্ঘ্য a মিটার; ক্ষেত্রফল a²।",
+     "10% বৃদ্ধিতে নতুন বাহু = 1.10a; নতুন ক্ষেত্রফল = (1.10a)² = 1.21a²।",
+     "বৃদ্ধি = 1.21a² − a² = 0.21a²।",
+     "শতকরা বৃদ্ধি = (0.21a²/a²) × 100% = 21%।"
+    ],
+    "en": [
+     "Let each side be a metres; the area is a².",
+     "A 10% increase gives side 1.10a and area (1.10a)² = 1.21a².",
+     "Increase = 1.21a² − a² = 0.21a².",
+     "Percentage increase = (0.21a²/a²) × 100% = 21%."
+    ]
+   },
+   "answer": {
+    "bn": "21%",
+    "en": "21%"
+   }
+  },
+  {
+   "id": "CH11-EX007",
+   "page": 214,
+   "source": {
+    "bn": "উদাহরণ ১১(ক)",
+    "en": "Example 11(ka)"
+   },
+   "problem": {
+    "bn": "a, b, c ও d ক্রমিক সমানুপাতী এবং x = 10pq/(p + q) হলে দেখাও যে, a/c = (a² + b²)/(b² + c²)।",
+    "en": "If a, b, c, d are in continued proportion, show that a/c = (a² + b²)/(b² + c²)."
+   },
+   "steps": {
+    "bn": [
+     "a : b = b : c থেকে a/b = b/c, অর্থাৎ b² = ac।",
+     "ডানপক্ষ = (a² + b²)/(b² + c²) = (a² + ac)/(ac + c²)।",
+     "লব = a(a + c), হর = c(a + c)।",
+     "∴ ডানপক্ষ = a(a + c)/c(a + c) = a/c = বামপক্ষ।"
+    ],
+    "en": [
+     "a : b = b : c gives a/b = b/c, that is b² = ac.",
+     "Right side = (a² + b²)/(b² + c²) = (a² + ac)/(ac + c²).",
+     "Numerator = a(a + c), denominator = c(a + c).",
+     "∴ right side = a(a + c)/c(a + c) = a/c = left side."
+    ]
+   },
+   "answer": {
+    "bn": "a/c = (a² + b²)/(b² + c²) (প্রমাণিত)",
+    "en": "a/c = (a² + b²)/(b² + c²) (proved)"
+   }
+  },
+  {
+   "id": "CH11-EX008",
+   "page": 212,
+   "source": {
+    "bn": "উদাহরণ ৭",
+    "en": "Example 7"
+   },
+   "problem": {
+    "bn": "(a³ + b³)/(a − b + c) = a(a + b) হলে প্রমাণ করো যে, a, b, c ক্রমিক সমানুপাতী।",
+    "en": "If (a³ + b³)/(a − b + c) = a(a + b), prove that a, b, c are in continued proportion."
+   },
+   "steps": {
+    "bn": [
+     "a³ + b³ = (a + b)(a² − ab + b²)।",
+     "সমীকরণে বসিয়ে (a + b)(a² − ab + b²)/(a − b + c) = a(a + b)।",
+     "(a + b) ≠ 0 ধরে উভয় পক্ষকে (a + b) দিয়ে ভাগ: (a² − ab + b²)/(a − b + c) = a।",
+     "a² − ab + b² = a² − ab + ac → b² = ac।",
+     "∴ a : b = b : c, অর্থাৎ a, b, c ক্রমিক সমানুপাতী।"
+    ],
+    "en": [
+     "a³ + b³ = (a + b)(a² − ab + b²).",
+     "Substituting: (a + b)(a² − ab + b²)/(a − b + c) = a(a + b).",
+     "With (a + b) ≠ 0, divide both sides by (a + b): (a² − ab + b²)/(a − b + c) = a.",
+     "a² − ab + b² = a² − ab + ac → b² = ac.",
+     "∴ a : b = b : c, so a, b, c are in continued proportion."
+    ]
+   },
+   "answer": {
+    "bn": "b² = ac, অর্থাৎ a, b, c ক্রমিক সমানুপাতী",
+    "en": "b² = ac, so a, b, c are in continued proportion"
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["অনুপাত লেখার সময় রাশি দুটিকে একই এককে না আনা (যেমন 50 পয়সা : 2 টাকা = 50 : 2 লেখা ভুল; সঠিক 50 : 200 = 1 : 4)।", "সমানুপাতে চারটি রাশিকেই একজাতীয় মনে করা — আসলে প্রতিটি অনুপাতের দুইটি রাশি একজাতীয় হলেই হয়।", "ক্রমিক সমানুপাতীতে b² = ac এর বদলে b = ac লেখা।", "k পদ্ধতিতে k = 0 ধরার অনুমান করা, যদিও অনুপাতের রাশি শূন্য হতে পারে না।", "যোগাজ-বিয়াজনে হরের পার্থক্য শূন্য হলে (a = b) ভাগ করা — সেখানে নিয়ম প্রযোজ্য নয়।"],
-  "en": ["Not converting to a common unit before writing a ratio (50 paisa : 2 taka is 1 : 4, not 50 : 2).", "Thinking all four quantities in a proportion must be of one kind — only each pair must be.", "Writing b = ac instead of b² = ac for continued proportion.", "Assuming k = 0, when ratios cannot have zero terms.", "Dividing by a zero difference in componendo-dividendo when a = b."]
+  "bn": [
+   "অনুপাত লেখার সময় রাশি দুটিকে একই এককে না আনা (যেমন 50 পয়সা : 2 টাকা = 50 : 2 লেখা ভুল; সঠিক 50 : 200 = 1 : 4)।",
+   "সমানুপাতে চারটি রাশিকেই একজাতীয় মনে করা — আসলে প্রতিটি অনুপাতের দুইটি রাশি একজাতীয় হলেই হয়।",
+   "ক্রমিক সমানুপাতীতে b² = ac এর বদলে b = ac লেখা।",
+   "k পদ্ধতিতে k = 0 ধরার অনুমান করা, যদিও অনুপাতের রাশি শূন্য হতে পারে না।",
+   "যোগাজ-বিয়াজনে হরের পার্থক্য শূন্য হলে (a = b) ভাগ করা — সেখানে নিয়ম প্রযোজ্য নয়।",
+   "ধারাবাহিক অনুপাতে ল.সা.গু. না নিয়ে সরাসরি অনুপাত পাশাপাশি লেখা।",
+   "সমানুপাতিক ভাগে অনুপাতের যোগফল দিয়ে ভাগ করতে ভুলে যাওয়া।"
+  ],
+  "en": [
+   "Not converting to a common unit before writing a ratio (50 paisa : 2 taka is 1 : 4, not 50 : 2).",
+   "Thinking all four quantities in a proportion must be of one kind — only each pair must be.",
+   "Writing b = ac instead of b² = ac for continued proportion.",
+   "Assuming k = 0, when ratios cannot have zero terms.",
+   "Dividing by a zero difference in componendo-dividendo when a = b.",
+   "Writing a continued ratio side by side without taking the LCM.",
+   "Forgetting to divide by the sum of the ratio terms in proportional division."
+  ]
  },
  "concept_check": [
-  {"q": {"bn": "2, 4, 8 ক্রমিক সমানুপাতী কি? যাচাই করো।", "en": "Are 2, 4, 8 in continued proportion? Check."}, "a": {"bn": "হ্যাঁ — 4² = 16 = 2 × 8 ✓", "en": "Yes — 4² = 16 = 2 × 8 ✓"}},
-  {"q": {"bn": "a : b = 2 : 3 হলে b : a কত?", "en": "If a : b = 2 : 3, what is b : a?"}, "a": {"bn": "3 : 2 (ব্যস্তকরণ)", "en": "3 : 2 (invertendo)"}},
-  {"q": {"bn": "6 ও 24 এর মধ্যসমানুপাতী কত?", "en": "What is the mean proportional between 6 and 24?"}, "a": {"bn": "12, কারণ 12² = 144 = 6 × 24", "en": "12, since 12² = 144 = 6 × 24"}}
+  {
+   "q": {
+    "bn": "2, 4, 8 ক্রমিক সমানুপাতী কি? যাচাই করো।",
+    "en": "Are 2, 4, 8 in continued proportion? Check."
+   },
+   "a": {
+    "bn": "হ্যাঁ — 4² = 16 = 2 × 8 ✓",
+    "en": "Yes — 4² = 16 = 2 × 8 ✓"
+   }
+  },
+  {
+   "q": {
+    "bn": "a : b = 2 : 3 হলে b : a কত?",
+    "en": "If a : b = 2 : 3, what is b : a?"
+   },
+   "a": {
+    "bn": "3 : 2 (ব্যস্তকরণ)",
+    "en": "3 : 2 (invertendo)"
+   }
+  },
+  {
+   "q": {
+    "bn": "6 ও 24 এর মধ্যসমানুপাতী কত?",
+    "en": "What is the mean proportional between 6 and 24?"
+   },
+   "a": {
+    "bn": "12, কারণ 12² = 144 = 6 × 24",
+    "en": "12, since 12² = 144 = 6 × 24"
+   }
+  }
  ],
  "exercises": {
   "bn": "অনুশীলনী ১১, পাঠ্যপুস্তক পৃষ্ঠা ২০৫–২২৩। এই ডেকে পৃষ্ঠা ২০৫–২১৫ ব্যবহৃত; বাকি উদাহরণ ও অনুশীলনীর প্রশ্ন এখনো যুক্ত হয়নি।",
   "en": "Exercise 11, textbook pages 205–223. This deck uses pages 205–215; the remaining examples and exercise questions are not yet included."
  },
  "questions": [
-  {"id": "CH11-Q0001", "marks": 3,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ১ (পৃষ্ঠা ২০৬)", "en": "Example 1 (page 206)"}, "verified": true},
-   "concept_ids": ["CH11-CON001", "CH11-CON003"],
-   "text": {"bn": "A ও B নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে t₁ ও t₂ মিনিটে। A ও B এর গড় গতিবেগের অনুপাত নির্ণয় কর।",
-            "en": "A and B cover the same path in t₁ and t₂ minutes. Find the ratio of their average speeds."},
-   "solution": {"given": {"bn": "একই পথ, সময় t₁ ও t₂ মিনিট", "en": "same path, times t₁ and t₂ minutes"},
-    "required": {"bn": "গতিবেগের অনুপাত", "en": "the ratio of speeds"},
-    "concept": {"bn": "পথ = গতিবেগ × সময়; পথ একই বলে গুণফল দুটি সমান।", "en": "distance = speed × time; equal distances give equal products."},
-    "formula": {"bn": "v₁t₁ = v₂t₂", "en": "v₁t₁ = v₂t₂"},
-    "steps": {"bn": ["ধরি গতিবেগ v₁ ও v₂", "v₁t₁ = v₂t₂", "∴ v₁/v₂ = t₂/t₁"],
-              "en": ["Let the speeds be v₁ and v₂", "v₁t₁ = v₂t₂", "∴ v₁/v₂ = t₂/t₁"]},
-    "answer": {"bn": "v₁ : v₂ = t₂ : t₁", "en": "v₁ : v₂ = t₂ : t₁"},
-    "check": {"bn": "t₁ = 2, t₂ = 3 হলে v₁ : v₂ = 3 : 2 — বেশি সময় লাগলে গতি কম, মিলে যায় ✓", "en": "With t₁ = 2, t₂ = 3, v₁ : v₂ = 3 : 2 — the slower one takes longer ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: একক সময়ে অতিক্রান্ত পথ ধরে", "en": "Alternative: work with unit-time distances"},
-            "steps": {"bn": ["A প্রতি মিনিটে পথের 1/t₁ অংশ যায়, B যায় 1/t₂ অংশ", "গতিবেগের অনুপাত = (1/t₁) : (1/t₂) = t₂ : t₁"],
-                      "en": ["A covers 1/t₁ of the path per minute, B covers 1/t₂", "ratio of speeds = (1/t₁) : (1/t₂) = t₂ : t₁"]},
-            "answer": {"bn": "t₂ : t₁", "en": "t₂ : t₁"}}]},
-
-  {"id": "CH11-Q0002", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৮ (পৃষ্ঠা ২১০)", "en": "Example 8 (page 210)"}, "verified": true},
-   "concept_ids": ["CH11-CON011"],
-   "text": {"bn": "a/b = c/d হলে দেখাও যে, (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd)।",
-            "en": "If a/b = c/d, show that (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd)."},
-   "solution": {"given": {"bn": "a/b = c/d", "en": "a/b = c/d"},
-    "required": {"bn": "দুইটি রাশির সমতা প্রমাণ", "en": "to prove the two expressions equal"},
-    "concept": {"bn": "সমান অনুপাতকে k ধরে প্রতিটি রাশিকে k দিয়ে প্রকাশ করা।", "en": "Name the common ratio k and express each term through it."},
-    "formula": {"bn": "a/b = c/d = k ⟹ a = bk, c = dk", "en": "a/b = c/d = k ⟹ a = bk, c = dk"},
-    "steps": {"bn": ["মনে করি a/b = c/d = k", "∴ a = bk এবং c = dk", "বামপক্ষ = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1)", "ডানপক্ষ = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1)", "∴ বামপক্ষ = ডানপক্ষ"],
-              "en": ["Let a/b = c/d = k", "∴ a = bk and c = dk", "LHS = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1)", "RHS = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1)", "∴ LHS = RHS"]},
-    "answer": {"bn": "উভয়পক্ষ (k² + 1)/(k² − 1), ∴ সমতা সত্য", "en": "Both sides equal (k² + 1)/(k² − 1), so the equality holds"},
-    "check": {"bn": "a = 2, b = 1, c = 4, d = 2 বসালে বামপক্ষ = 5/3, ডানপক্ষ = (8 + 2)/(8 − 2) = 10/6 = 5/3 ✓", "en": "With a = 2, b = 1, c = 4, d = 2: LHS = 5/3, RHS = 10/6 = 5/3 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: যোগাজ-বিয়াজন প্রয়োগ", "en": "Alternative: use componendo-dividendo"},
-            "steps": {"bn": ["a/b = c/d থেকে a/c = b/d (একান্তরকরণ)", "∴ a²/c² = b²/d² ⟹ a²/b² = c²/d² ... (i)", "যোগাজ-বিয়াজন করে, (a² + b²)/(a² − b²) = (c² + d²)/(c² − d²)", "আবার a/c = b/d = m ধরলে a = cm, b = dm, তাই (ac + bd)/(ac − bd) = (c²m + d²m)/(c²m − d²m) = (c² + d²)/(c² − d²)", "∴ উভয় রাশি (c² + d²)/(c² − d²) এর সমান"],
-                      "en": ["From a/b = c/d, alternendo gives a/c = b/d", "∴ a²/c² = b²/d² ⟹ a²/b² = c²/d² ... (i)", "Componendo-dividendo: (a² + b²)/(a² − b²) = (c² + d²)/(c² − d²)", "With a/c = b/d = m, a = cm, b = dm, so (ac + bd)/(ac − bd) = (c²m + d²m)/(c²m − d²m) = (c² + d²)/(c² − d²)", "∴ both expressions equal (c² + d²)/(c² − d²)"]},
-            "answer": {"bn": "প্রমাণিত", "en": "Proved"}}]},
-
-  {"id": "CH11-Q0003", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৯ (পৃষ্ঠা ২১৩)", "en": "Example 9 (page 213)"}, "verified": true},
-   "concept_ids": ["CH11-CON012", "CH11-CON011"],
-   "text": {"bn": "যদি x/(y + z) = y/(z + x) = z/(x + y) এবং x, y, z সকলে পরস্পর সমান না হয়, তবে প্রমাণ করো যে প্রতিটি অনুপাতের মান −1 অথবা 1/2 এর সমান হবে।",
-            "en": "If x/(y + z) = y/(z + x) = z/(x + y) and x, y, z are not all equal, prove that each ratio equals −1 or 1/2."},
-   "solution": {"given": {"bn": "তিনটি অনুপাত সমান, x, y, z সব সমান নয়", "en": "three equal ratios, x, y, z not all equal"},
-    "required": {"bn": "প্রতিটি অনুপাতের মান", "en": "the common value of the ratios"},
-    "concept": {"bn": "সাধারণ মান k ধরে সমীকরণ তিনটি লেখা, তারপর বিয়োগ ও যোগ।", "en": "Write three equations with common value k, then subtract and add."},
-    "formula": {"bn": "x = k(y + z), y = k(z + x), z = k(x + y)", "en": "x = k(y + z), y = k(z + x), z = k(x + y)"},
-    "steps": {"bn": ["মনে করি x/(y + z) = y/(z + x) = z/(x + y) = k", "∴ x = k(y + z) … (1), y = k(z + x) … (2), z = k(x + y) … (3)", "(1) থেকে (2) বিয়োগ করে, x − y = k(y − x) ⟹ (x − y) = −k(x − y)", "x ≠ y (সব সমান নয়), ∴ k = −1", "আবার (1) + (2) + (3): x + y + z = 2k(x + y + z)", "x + y + z ≠ 0 হলে k = 1/2", "∴ প্রতিটি অনুপাতের মান −1 অথবা 1/2"],
-              "en": ["Let x/(y + z) = y/(z + x) = z/(x + y) = k", "∴ x = k(y + z) … (1), y = k(z + x) … (2), z = k(x + y) … (3)", "(1) − (2): x − y = k(y − x) ⟹ x − y = −k(x − y)", "Since not all are equal, k = −1", "(1) + (2) + (3): x + y + z = 2k(x + y + z)", "If x + y + z ≠ 0 then k = 1/2", "∴ each ratio equals −1 or 1/2"]},
-    "answer": {"bn": "k = −1 অথবা k = 1/2", "en": "k = −1 or k = 1/2"},
-    "check": {"bn": "x = y = z = 1 বসালে প্রতিটি অনুপাত 1/2 ✓; x = 1, y = 1, z = −2 বসালে প্রতিটি −1 ✓", "en": "With x = y = z = 1 each ratio is 1/2 ✓; with x = 1, y = 1, z = −2 each is −1 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: তিনটি অনুপাত যোগ করে", "en": "Alternative: add the three ratios first"},
-            "steps": {"bn": ["x/(y+z) + y/(z+x) + z/(x+y) = 3k", "আবার লব তিনটির যোগফল = x + y + z এবং হর তিনটির যোগফল = 2(x + y + z)", "∴ 3k = (x + y + z)/(2(x + y + z)) = 1/2 ⟹ k = 1/6 — এটি কেবল তখনই সত্য যখন অন্য কোনো শর্ত নেই", "তাই x, y, z সমান না হলে আলাদা বিশ্লেষণ দরকার; k = −1 ক্ষেত্রটি ধরা পড়ে বিয়োগ থেকে।"],
-                      "en": ["x/(y+z) + y/(z+x) + z/(x+y) = 3k", "The sum of the numerators is x + y + z and of the denominators 2(x + y + z)", "So 3k = 1/2 ⟹ k = 1/6 only if no other condition binds", "Hence the case split is necessary; k = −1 comes from subtracting."]},
-            "answer": {"bn": "k = −1 অথবা 1/2 (মূল পদ্ধতিই নিরাপদ)", "en": "k = −1 or 1/2 (the original method is the safe one)"}}]},
-
-  {"id": "CH11-Q0004", "marks": 4,
-   "source": {"type": "board_pattern", "ref": {"bn": "যোগাজ-বিয়াজন অনুশীলন (পৃষ্ঠা ২১৫ এর পদ্ধতি)", "en": "Componendo-dividendo practice (method of page 215)"}, "verified": false},
-   "concept_ids": ["CH11-CON010", "CH11-F007"],
-   "text": {"bn": "a/b = c/d হলে প্রমাণ করো: (a + b)/(a − b) = (c + d)/(c − d)।", "en": "If a/b = c/d, prove that (a + b)/(a − b) = (c + d)/(c − d)."},
-   "solution": {"given": {"bn": "a/b = c/d, a ≠ b, c ≠ d", "en": "a/b = c/d, a ≠ b, c ≠ d"},
-    "required": {"bn": "সমতা প্রমাণ", "en": "to prove the equality"},
-    "concept": {"bn": "যোগকরণ ও বিয়াজন একসাথে প্রয়োগ।", "en": "Apply componendo and dividendo together."},
-    "formula": {"bn": "(a + b)/(a − b) = (c + d)/(c − d)", "en": "(a + b)/(a − b) = (c + d)/(c − d)"},
-    "steps": {"bn": ["a/b = c/d = k ধরলে a = bk, c = dk", "বামপক্ষ = (bk + b)/(bk − b) = (k + 1)/(k − 1)", "ডানপক্ষ = (dk + d)/(dk − d) = (k + 1)/(k − 1)", "∴ বামপক্ষ = ডানপক্ষ"],
-              "en": ["Let a/b = c/d = k, so a = bk and c = dk", "LHS = (bk + b)/(bk − b) = (k + 1)/(k − 1)", "RHS = (dk + d)/(dk − d) = (k + 1)/(k − 1)", "∴ LHS = RHS"]},
-    "answer": {"bn": "প্রমাণিত", "en": "Proved"},
-    "check": {"bn": "a = 3, b = 1, c = 6, d = 2: বামপক্ষ = 4/2 = 2, ডানপক্ষ = 8/4 = 2 ✓", "en": "a = 3, b = 1, c = 6, d = 2: LHS = 4/2 = 2, RHS = 8/4 = 2 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: যোগকরণ ও বিয়াজন আলাদাভাবে", "en": "Alternative: componendo then dividendo"},
-            "steps": {"bn": ["যোগকরণ: (a + b)/b = (c + d)/d … (i)", "বিয়াজন: (a − b)/b = (c − d)/d … (ii)", "(i) কে (ii) দিয়ে ভাগ করে, (a + b)/(a − b) = (c + d)/(c − d)"],
-                      "en": ["Componendo: (a + b)/b = (c + d)/d … (i)", "Dividendo: (a − b)/b = (c − d)/d … (ii)", "Divide (i) by (ii): (a + b)/(a − b) = (c + d)/(c − d)"]},
-            "answer": {"bn": "প্রমাণিত", "en": "Proved"}}]},
-
-  {"id": "CH11-Q0005", "marks": 5,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ৫ (পৃষ্ঠা ২১০)", "en": "Example 5 (page 210)"}, "verified": true},
-   "concept_ids": ["CH11-CON013"],
-   "text": {"bn": "সমাধান করো: (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, যেখানে 0 < b < 2a < 2b।",
-            "en": "Solve: (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, where 0 < b < 2a < 2b."},
-   "solution": {"given": {"bn": "সমীকরণটি এবং 0 < b < 2a < 2b", "en": "the equation, with 0 < b < 2a < 2b"},
-    "required": {"bn": "x এর মান", "en": "the values of x"},
-    "concept": {"bn": "উভয়পক্ষ বর্গ করে বর্গমূল সরানো, তারপর সরলীকরণ।", "en": "Square both sides to remove the root, then simplify."},
-    "formula": {"bn": "(1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)", "en": "(1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)"},
-    "steps": {"bn": ["উভয়পক্ষকে বর্গ করে, (1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)", "বামপক্ষ = 1 + bx − 2ax − 2abx² + a²x² + a²bx³", "ডানপক্ষ = 1 − bx + 2ax − 2abx² + a²x² − a²bx³", "বিয়োগ করে, 2bx − 4ax + 2a²bx³ = 0", "বা, 2x(b − 2a + a²bx²) = 0", "∴ x = 0 অথবা x² = (2a − b)/(a²b)", "0 < b < 2a বলে 2a − b > 0, ∴ x = ± (1/a)√((2a − b)/b)"],
-              "en": ["Squaring both sides: (1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)", "LHS = 1 + bx − 2ax − 2abx² + a²x² + a²bx³", "RHS = 1 − bx + 2ax − 2abx² + a²x² − a²bx³", "Subtracting: 2bx − 4ax + 2a²bx³ = 0", "So 2x(b − 2a + a²bx²) = 0", "∴ x = 0 or x² = (2a − b)/(a²b)", "Since 0 < b < 2a, 2a − b > 0, so x = ± (1/a)√((2a − b)/b)"]},
-    "answer": {"bn": "x = 0, ± (1/a)√((2a − b)/b)", "en": "x = 0, ± (1/a)√((2a − b)/b)"},
-    "check": {"bn": "a = 1, b = 1.5 বসালে x² = 0.5/1.5 = 1/3, x = ±0.577; মূল সমীকরণে বসিয়ে যাচাই করা যায় (0 < 1.5 < 2 < 3 ✓)", "en": "With a = 1, b = 1.5: x² = 0.5/1.5 = 1/3, x = ±0.577, which checks in the original equation (0 < 1.5 < 2 < 3 ✓)"}},
-   "alt": [{"title": {"bn": "বিকল্প: অনুপাতের রূপে লিখে বর্গ করা", "en": "Alternative: write as a ratio, then square"},
-            "steps": {"bn": ["(1 − ax)/(1 + ax) = √((1 − bx)/(1 + bx))", "উভয়পক্ষ বর্গ করে, (1 − ax)²/(1 + ax)² = (1 − bx)/(1 + bx)", "আড়গুণন করে একই সমীকরণ পাওয়া যায় — প্রথম পদ্ধতির সমান"],
-                      "en": ["(1 − ax)/(1 + ax) = √((1 − bx)/(1 + bx))", "Squaring: (1 − ax)²/(1 + ax)² = (1 − bx)/(1 + bx)", "Cross multiplication gives the same equation as the first method"]},
-            "answer": {"bn": "x = 0, ± (1/a)√((2a − b)/b)", "en": "x = 0, ± (1/a)√((2a − b)/b)"}}]}
+  {
+   "id": "CH11-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ১ (পৃষ্ঠা ২০৬)",
+     "en": "Example 1 (page 206)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON001",
+    "CH11-CON003"
+   ],
+   "text": {
+    "bn": "A ও B নির্দিষ্ট পথ অতিক্রম করে যথাক্রমে t₁ ও t₂ মিনিটে। A ও B এর গড় গতিবেগের অনুপাত নির্ণয় কর।",
+    "en": "A and B cover the same path in t₁ and t₂ minutes. Find the ratio of their average speeds."
+   },
+   "solution": {
+    "given": {
+     "bn": "একই পথ, সময় t₁ ও t₂ মিনিট",
+     "en": "same path, times t₁ and t₂ minutes"
+    },
+    "required": {
+     "bn": "গতিবেগের অনুপাত",
+     "en": "the ratio of speeds"
+    },
+    "concept": {
+     "bn": "পথ = গতিবেগ × সময়; পথ একই বলে গুণফল দুটি সমান।",
+     "en": "distance = speed × time; equal distances give equal products."
+    },
+    "formula": {
+     "bn": "v₁t₁ = v₂t₂",
+     "en": "v₁t₁ = v₂t₂"
+    },
+    "steps": {
+     "bn": [
+      "ধরি গতিবেগ v₁ ও v₂",
+      "v₁t₁ = v₂t₂",
+      "∴ v₁/v₂ = t₂/t₁"
+     ],
+     "en": [
+      "Let the speeds be v₁ and v₂",
+      "v₁t₁ = v₂t₂",
+      "∴ v₁/v₂ = t₂/t₁"
+     ]
+    },
+    "answer": {
+     "bn": "v₁ : v₂ = t₂ : t₁",
+     "en": "v₁ : v₂ = t₂ : t₁"
+    },
+    "check": {
+     "bn": "t₁ = 2, t₂ = 3 হলে v₁ : v₂ = 3 : 2 — বেশি সময় লাগলে গতি কম, মিলে যায় ✓",
+     "en": "With t₁ = 2, t₂ = 3, v₁ : v₂ = 3 : 2 — the slower one takes longer ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একক সময়ে অতিক্রান্ত পথ ধরে",
+      "en": "Alternative: work with unit-time distances"
+     },
+     "steps": {
+      "bn": [
+       "A প্রতি মিনিটে পথের 1/t₁ অংশ যায়, B যায় 1/t₂ অংশ",
+       "গতিবেগের অনুপাত = (1/t₁) : (1/t₂) = t₂ : t₁"
+      ],
+      "en": [
+       "A covers 1/t₁ of the path per minute, B covers 1/t₂",
+       "ratio of speeds = (1/t₁) : (1/t₂) = t₂ : t₁"
+      ]
+     },
+     "answer": {
+      "bn": "t₂ : t₁",
+      "en": "t₂ : t₁"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৮ (পৃষ্ঠা ২১০)",
+     "en": "Example 8 (page 210)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON011"
+   ],
+   "text": {
+    "bn": "a/b = c/d হলে দেখাও যে, (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd)।",
+    "en": "If a/b = c/d, show that (a² + b²)/(a² − b²) = (ac + bd)/(ac − bd)."
+   },
+   "solution": {
+    "given": {
+     "bn": "a/b = c/d",
+     "en": "a/b = c/d"
+    },
+    "required": {
+     "bn": "দুইটি রাশির সমতা প্রমাণ",
+     "en": "to prove the two expressions equal"
+    },
+    "concept": {
+     "bn": "সমান অনুপাতকে k ধরে প্রতিটি রাশিকে k দিয়ে প্রকাশ করা।",
+     "en": "Name the common ratio k and express each term through it."
+    },
+    "formula": {
+     "bn": "a/b = c/d = k ⟹ a = bk, c = dk",
+     "en": "a/b = c/d = k ⟹ a = bk, c = dk"
+    },
+    "steps": {
+     "bn": [
+      "মনে করি a/b = c/d = k",
+      "∴ a = bk এবং c = dk",
+      "বামপক্ষ = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1)",
+      "ডানপক্ষ = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1)",
+      "∴ বামপক্ষ = ডানপক্ষ"
+     ],
+     "en": [
+      "Let a/b = c/d = k",
+      "∴ a = bk and c = dk",
+      "LHS = (b²k² + b²)/(b²k² − b²) = (k² + 1)/(k² − 1)",
+      "RHS = (bk·dk + bd)/(bk·dk − bd) = bd(k² + 1)/bd(k² − 1) = (k² + 1)/(k² − 1)",
+      "∴ LHS = RHS"
+     ]
+    },
+    "answer": {
+     "bn": "উভয়পক্ষ (k² + 1)/(k² − 1), ∴ সমতা সত্য",
+     "en": "Both sides equal (k² + 1)/(k² − 1), so the equality holds"
+    },
+    "check": {
+     "bn": "a = 2, b = 1, c = 4, d = 2 বসালে বামপক্ষ = 5/3, ডানপক্ষ = (8 + 2)/(8 − 2) = 10/6 = 5/3 ✓",
+     "en": "With a = 2, b = 1, c = 4, d = 2: LHS = 5/3, RHS = 10/6 = 5/3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: যোগাজ-বিয়াজন প্রয়োগ",
+      "en": "Alternative: use componendo-dividendo"
+     },
+     "steps": {
+      "bn": [
+       "a/b = c/d থেকে a/c = b/d (একান্তরকরণ)",
+       "∴ a²/c² = b²/d² ⟹ a²/b² = c²/d² ... (i)",
+       "যোগাজ-বিয়াজন করে, (a² + b²)/(a² − b²) = (c² + d²)/(c² − d²)",
+       "আবার a/c = b/d = m ধরলে a = cm, b = dm, তাই (ac + bd)/(ac − bd) = (c²m + d²m)/(c²m − d²m) = (c² + d²)/(c² − d²)",
+       "∴ উভয় রাশি (c² + d²)/(c² − d²) এর সমান"
+      ],
+      "en": [
+       "From a/b = c/d, alternendo gives a/c = b/d",
+       "∴ a²/c² = b²/d² ⟹ a²/b² = c²/d² ... (i)",
+       "Componendo-dividendo: (a² + b²)/(a² − b²) = (c² + d²)/(c² − d²)",
+       "With a/c = b/d = m, a = cm, b = dm, so (ac + bd)/(ac − bd) = (c²m + d²m)/(c²m − d²m) = (c² + d²)/(c² − d²)",
+       "∴ both expressions equal (c² + d²)/(c² − d²)"
+      ]
+     },
+     "answer": {
+      "bn": "প্রমাণিত",
+      "en": "Proved"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৯ (পৃষ্ঠা ২১৩)",
+     "en": "Example 9 (page 213)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON012",
+    "CH11-CON011"
+   ],
+   "text": {
+    "bn": "যদি x/(y + z) = y/(z + x) = z/(x + y) এবং x, y, z সকলে পরস্পর সমান না হয়, তবে প্রমাণ করো যে প্রতিটি অনুপাতের মান −1 অথবা 1/2 এর সমান হবে।",
+    "en": "If x/(y + z) = y/(z + x) = z/(x + y) and x, y, z are not all equal, prove that each ratio equals −1 or 1/2."
+   },
+   "solution": {
+    "given": {
+     "bn": "তিনটি অনুপাত সমান, x, y, z সব সমান নয়",
+     "en": "three equal ratios, x, y, z not all equal"
+    },
+    "required": {
+     "bn": "প্রতিটি অনুপাতের মান",
+     "en": "the common value of the ratios"
+    },
+    "concept": {
+     "bn": "সাধারণ মান k ধরে সমীকরণ তিনটি লেখা, তারপর বিয়োগ ও যোগ।",
+     "en": "Write three equations with common value k, then subtract and add."
+    },
+    "formula": {
+     "bn": "x = k(y + z), y = k(z + x), z = k(x + y)",
+     "en": "x = k(y + z), y = k(z + x), z = k(x + y)"
+    },
+    "steps": {
+     "bn": [
+      "মনে করি x/(y + z) = y/(z + x) = z/(x + y) = k",
+      "∴ x = k(y + z) … (1), y = k(z + x) … (2), z = k(x + y) … (3)",
+      "(1) থেকে (2) বিয়োগ করে, x − y = k(y − x) ⟹ (x − y) = −k(x − y)",
+      "x ≠ y (সব সমান নয়), ∴ k = −1",
+      "আবার (1) + (2) + (3): x + y + z = 2k(x + y + z)",
+      "x + y + z ≠ 0 হলে k = 1/2",
+      "∴ প্রতিটি অনুপাতের মান −1 অথবা 1/2"
+     ],
+     "en": [
+      "Let x/(y + z) = y/(z + x) = z/(x + y) = k",
+      "∴ x = k(y + z) … (1), y = k(z + x) … (2), z = k(x + y) … (3)",
+      "(1) − (2): x − y = k(y − x) ⟹ x − y = −k(x − y)",
+      "Since not all are equal, k = −1",
+      "(1) + (2) + (3): x + y + z = 2k(x + y + z)",
+      "If x + y + z ≠ 0 then k = 1/2",
+      "∴ each ratio equals −1 or 1/2"
+     ]
+    },
+    "answer": {
+     "bn": "k = −1 অথবা k = 1/2",
+     "en": "k = −1 or k = 1/2"
+    },
+    "check": {
+     "bn": "x = y = z = 1 বসালে প্রতিটি অনুপাত 1/2 ✓; x = 1, y = 1, z = −2 বসালে প্রতিটি −1 ✓",
+     "en": "With x = y = z = 1 each ratio is 1/2 ✓; with x = 1, y = 1, z = −2 each is −1 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: তিনটি অনুপাত যোগ করে",
+      "en": "Alternative: add the three ratios first"
+     },
+     "steps": {
+      "bn": [
+       "x/(y+z) + y/(z+x) + z/(x+y) = 3k",
+       "আবার লব তিনটির যোগফল = x + y + z এবং হর তিনটির যোগফল = 2(x + y + z)",
+       "∴ 3k = (x + y + z)/(2(x + y + z)) = 1/2 ⟹ k = 1/6 — এটি কেবল তখনই সত্য যখন অন্য কোনো শর্ত নেই",
+       "তাই x, y, z সমান না হলে আলাদা বিশ্লেষণ দরকার; k = −1 ক্ষেত্রটি ধরা পড়ে বিয়োগ থেকে।"
+      ],
+      "en": [
+       "x/(y+z) + y/(z+x) + z/(x+y) = 3k",
+       "The sum of the numerators is x + y + z and of the denominators 2(x + y + z)",
+       "So 3k = 1/2 ⟹ k = 1/6 only if no other condition binds",
+       "Hence the case split is necessary; k = −1 comes from subtracting."
+      ]
+     },
+     "answer": {
+      "bn": "k = −1 অথবা 1/2 (মূল পদ্ধতিই নিরাপদ)",
+      "en": "k = −1 or 1/2 (the original method is the safe one)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0004",
+   "marks": 4,
+   "source": {
+    "type": "board_pattern",
+    "ref": {
+     "bn": "যোগাজ-বিয়াজন অনুশীলন (পৃষ্ঠা ২১৫ এর পদ্ধতি)",
+     "en": "Componendo-dividendo practice (method of page 215)"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH11-CON010",
+    "CH11-F007"
+   ],
+   "text": {
+    "bn": "a/b = c/d হলে প্রমাণ করো: (a + b)/(a − b) = (c + d)/(c − d)।",
+    "en": "If a/b = c/d, prove that (a + b)/(a − b) = (c + d)/(c − d)."
+   },
+   "solution": {
+    "given": {
+     "bn": "a/b = c/d, a ≠ b, c ≠ d",
+     "en": "a/b = c/d, a ≠ b, c ≠ d"
+    },
+    "required": {
+     "bn": "সমতা প্রমাণ",
+     "en": "to prove the equality"
+    },
+    "concept": {
+     "bn": "যোগকরণ ও বিয়াজন একসাথে প্রয়োগ।",
+     "en": "Apply componendo and dividendo together."
+    },
+    "formula": {
+     "bn": "(a + b)/(a − b) = (c + d)/(c − d)",
+     "en": "(a + b)/(a − b) = (c + d)/(c − d)"
+    },
+    "steps": {
+     "bn": [
+      "a/b = c/d = k ধরলে a = bk, c = dk",
+      "বামপক্ষ = (bk + b)/(bk − b) = (k + 1)/(k − 1)",
+      "ডানপক্ষ = (dk + d)/(dk − d) = (k + 1)/(k − 1)",
+      "∴ বামপক্ষ = ডানপক্ষ"
+     ],
+     "en": [
+      "Let a/b = c/d = k, so a = bk and c = dk",
+      "LHS = (bk + b)/(bk − b) = (k + 1)/(k − 1)",
+      "RHS = (dk + d)/(dk − d) = (k + 1)/(k − 1)",
+      "∴ LHS = RHS"
+     ]
+    },
+    "answer": {
+     "bn": "প্রমাণিত",
+     "en": "Proved"
+    },
+    "check": {
+     "bn": "a = 3, b = 1, c = 6, d = 2: বামপক্ষ = 4/2 = 2, ডানপক্ষ = 8/4 = 2 ✓",
+     "en": "a = 3, b = 1, c = 6, d = 2: LHS = 4/2 = 2, RHS = 8/4 = 2 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: যোগকরণ ও বিয়াজন আলাদাভাবে",
+      "en": "Alternative: componendo then dividendo"
+     },
+     "steps": {
+      "bn": [
+       "যোগকরণ: (a + b)/b = (c + d)/d … (i)",
+       "বিয়াজন: (a − b)/b = (c − d)/d … (ii)",
+       "(i) কে (ii) দিয়ে ভাগ করে, (a + b)/(a − b) = (c + d)/(c − d)"
+      ],
+      "en": [
+       "Componendo: (a + b)/b = (c + d)/d … (i)",
+       "Dividendo: (a − b)/b = (c − d)/d … (ii)",
+       "Divide (i) by (ii): (a + b)/(a − b) = (c + d)/(c − d)"
+      ]
+     },
+     "answer": {
+      "bn": "প্রমাণিত",
+      "en": "Proved"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0005",
+   "marks": 5,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ৫ (পৃষ্ঠা ২১০)",
+     "en": "Example 5 (page 210)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON013"
+   ],
+   "text": {
+    "bn": "সমাধান করো: (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, যেখানে 0 < b < 2a < 2b।",
+    "en": "Solve: (1 − ax)/(1 + ax) · √((1 + bx)/(1 − bx)) = 1, where 0 < b < 2a < 2b."
+   },
+   "solution": {
+    "given": {
+     "bn": "সমীকরণটি এবং 0 < b < 2a < 2b",
+     "en": "the equation, with 0 < b < 2a < 2b"
+    },
+    "required": {
+     "bn": "x এর মান",
+     "en": "the values of x"
+    },
+    "concept": {
+     "bn": "উভয়পক্ষ বর্গ করে বর্গমূল সরানো, তারপর সরলীকরণ।",
+     "en": "Square both sides to remove the root, then simplify."
+    },
+    "formula": {
+     "bn": "(1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)",
+     "en": "(1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)"
+    },
+    "steps": {
+     "bn": [
+      "উভয়পক্ষকে বর্গ করে, (1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)",
+      "বামপক্ষ = 1 + bx − 2ax − 2abx² + a²x² + a²bx³",
+      "ডানপক্ষ = 1 − bx + 2ax − 2abx² + a²x² − a²bx³",
+      "বিয়োগ করে, 2bx − 4ax + 2a²bx³ = 0",
+      "বা, 2x(b − 2a + a²bx²) = 0",
+      "∴ x = 0 অথবা x² = (2a − b)/(a²b)",
+      "0 < b < 2a বলে 2a − b > 0, ∴ x = ± (1/a)√((2a − b)/b)"
+     ],
+     "en": [
+      "Squaring both sides: (1 − ax)²(1 + bx) = (1 + ax)²(1 − bx)",
+      "LHS = 1 + bx − 2ax − 2abx² + a²x² + a²bx³",
+      "RHS = 1 − bx + 2ax − 2abx² + a²x² − a²bx³",
+      "Subtracting: 2bx − 4ax + 2a²bx³ = 0",
+      "So 2x(b − 2a + a²bx²) = 0",
+      "∴ x = 0 or x² = (2a − b)/(a²b)",
+      "Since 0 < b < 2a, 2a − b > 0, so x = ± (1/a)√((2a − b)/b)"
+     ]
+    },
+    "answer": {
+     "bn": "x = 0, ± (1/a)√((2a − b)/b)",
+     "en": "x = 0, ± (1/a)√((2a − b)/b)"
+    },
+    "check": {
+     "bn": "a = 1, b = 1.5 বসালে x² = 0.5/1.5 = 1/3, x = ±0.577; মূল সমীকরণে বসিয়ে যাচাই করা যায় (0 < 1.5 < 2 < 3 ✓)",
+     "en": "With a = 1, b = 1.5: x² = 0.5/1.5 = 1/3, x = ±0.577, which checks in the original equation (0 < 1.5 < 2 < 3 ✓)"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাতের রূপে লিখে বর্গ করা",
+      "en": "Alternative: write as a ratio, then square"
+     },
+     "steps": {
+      "bn": [
+       "(1 − ax)/(1 + ax) = √((1 − bx)/(1 + bx))",
+       "উভয়পক্ষ বর্গ করে, (1 − ax)²/(1 + ax)² = (1 − bx)/(1 + bx)",
+       "আড়গুণন করে একই সমীকরণ পাওয়া যায় — প্রথম পদ্ধতির সমান"
+      ],
+      "en": [
+       "(1 − ax)/(1 + ax) = √((1 − bx)/(1 + bx))",
+       "Squaring: (1 − ax)²/(1 + ax)² = (1 − bx)/(1 + bx)",
+       "Cross multiplication gives the same equation as the first method"
+      ]
+     },
+     "answer": {
+      "bn": "x = 0, ± (1/a)√((2a − b)/b)",
+      "en": "x = 0, ± (1/a)√((2a − b)/b)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0006",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১১, প্রশ্ন ৩, পৃষ্ঠা ২১৬",
+     "en": "Exercise 11, question 3, page 216"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON001"
+   ],
+   "text": {
+    "bn": "দুইটি সংখ্যার অনুপাত 3 : 4 এবং এদের ল.সা.গু. 180; সংখ্যা দুইটি নির্ণয় করো।",
+    "en": "Two numbers are in the ratio 3 : 4 and their LCM is 180; find the numbers."
+   },
+   "solution": {
+    "given": {
+     "bn": "অনুপাত 3 : 4, ল.সা.গু. 180",
+     "en": "Ratio 3 : 4, LCM 180"
+    },
+    "required": {
+     "bn": "সংখ্যা দুইটি।",
+     "en": "The two numbers."
+    },
+    "concept": {
+     "bn": "সংখ্যা দুইটি 3x ও 4x ধরলে ল.সা.গু. 12x হয় (কারণ 3 ও 4 সহমৌলিক)।",
+     "en": "Taking the numbers as 3x and 4x makes the LCM 12x (since 3 and 4 are co-prime)."
+    },
+    "formula": {
+     "bn": "LCM(3x, 4x) = 12x",
+     "en": "LCM(3x, 4x) = 12x"
+    },
+    "steps": {
+     "bn": [
+      "ধরি সংখ্যা দুইটি 3x ও 4x।",
+      "ল.সা.গু. = 12x = 180 → x = 15।",
+      "∴ সংখ্যা দুইটি 3 × 15 = 45 এবং 4 × 15 = 60।"
+     ],
+     "en": [
+      "Let the numbers be 3x and 4x.",
+      "LCM = 12x = 180 → x = 15.",
+      "∴ the numbers are 3 × 15 = 45 and 4 × 15 = 60."
+     ]
+    },
+    "answer": {
+     "bn": "45 ও 60",
+     "en": "45 and 60"
+    },
+    "check": {
+     "bn": "গ.সা.গু.(45, 60) = 15; ল.সা.গু. = 45 × 60/15 = 180 — যাচাই সম্পন্ন।",
+     "en": "GCD(45, 60) = 15; LCM = 45 × 60/15 = 180 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: গ.সা.গু. দিয়ে",
+      "en": "Alternative: using the GCD"
+     },
+     "steps": {
+      "bn": [
+       "সংখ্যা দুইটি 3x, 4x; গ.সা.গু. x।",
+       "ল.সা.গু. = (3x)(4x)/x = 12x = 180 → x = 15।"
+      ],
+      "en": [
+       "The numbers are 3x, 4x with GCD x.",
+       "LCM = (3x)(4x)/x = 12x = 180 → x = 15."
+      ]
+     },
+     "answer": {
+      "bn": "45, 60",
+      "en": "45, 60"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0007",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১১, প্রশ্ন ৬, পৃষ্ঠা ২১৬",
+     "en": "Exercise 11, question 6, page 216"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON003"
+   ],
+   "text": {
+    "bn": "পিতা ও পুত্রের বর্তমান বয়সের সমষ্টি 70 বছর। 7 বছর পূর্বে তাদের বয়সের অনুপাত ছিল 5 : 2; 5 বছর পরে তাদের বয়সের অনুপাত কত হবে?",
+    "en": "The present ages of a father and son sum to 70 years. Seven years ago their ages were in the ratio 5 : 2. What will the ratio be after 5 years?"
+   },
+   "solution": {
+    "given": {
+     "bn": "সমষ্টি 70, 7 বছর পূর্বে অনুপাত 5 : 2",
+     "en": "Sum 70, ratio 5 : 2 seven years ago"
+    },
+    "required": {
+     "bn": "5 বছর পরে বয়সের অনুপাত।",
+     "en": "The ratio after 5 years."
+    },
+    "concept": {
+     "bn": "দুইটি অজানা রাশি নিয়ে দুটি সমীকরণ গঠন করতে হয়।",
+     "en": "Form two equations in the two unknown ages."
+    },
+    "formula": {
+     "bn": "f + s = 70 ; (f − 7)/(s − 7) = 5/2",
+     "en": "f + s = 70 ; (f − 7)/(s − 7) = 5/2"
+    },
+    "steps": {
+     "bn": [
+      "ধরি পিতা f, পুত্র s; f + s = 70।",
+      "7 বছর পূর্বে: 2(f − 7) = 5(s − 7) → 2f − 5s = −21।",
+      "f = 70 − s বসিয়ে 140 − 7s = −21 → 7s = 161 → s = 23, f = 47।",
+      "5 বছর পরে: (47 + 5) : (23 + 5) = 52 : 28 = 13 : 7।"
+     ],
+     "en": [
+      "Let the father be f and the son s; f + s = 70.",
+      "Seven years ago: 2(f − 7) = 5(s − 7) → 2f − 5s = −21.",
+      "With f = 70 − s: 140 − 7s = −21 → 7s = 161 → s = 23, f = 47.",
+      "After 5 years: (47 + 5) : (23 + 5) = 52 : 28 = 13 : 7."
+     ]
+    },
+    "answer": {
+     "bn": "13 : 7",
+     "en": "13 : 7"
+    },
+    "check": {
+     "bn": "47 + 23 = 70 এবং (47 − 7)/(23 − 7) = 40/16 = 5/2 — যাচাই সম্পন্ন।",
+     "en": "47 + 23 = 70 and (47 − 7)/(23 − 7) = 40/16 = 5/2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: 7 বছর পূর্বে 5x, 2x ধরে",
+      "en": "Alternative: let them be 5x, 2x seven years ago"
+     },
+     "steps": {
+      "bn": [
+       "7 বছর পূর্বে বয়স 5x ও 2x; বর্তমানে 5x+7 ও 2x+7।",
+       "সমষ্টি: 7x + 14 = 70 → x = 8।",
+       "বর্তমান 47 ও 23; 5 বছর পরে 52 : 28 = 13 : 7।"
+      ],
+      "en": [
+       "Seven years ago the ages were 5x and 2x; now 5x+7 and 2x+7.",
+       "Sum: 7x + 14 = 70 → x = 8.",
+       "Now 47 and 23; after 5 years 52 : 28 = 13 : 7."
+      ]
+     },
+     "answer": {
+      "bn": "13 : 7",
+      "en": "13 : 7"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0008",
+   "marks": 1,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১১.২, প্রশ্ন ৩, পৃষ্ঠা ২২১",
+     "en": "Exercise 11.2, question 3, page 221"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH11-CON016"
+   ],
+   "text": {
+    "bn": "x : y = 7 : 5, y : z = 5 : 7 হলে x : z = কত? (ক) 35 : 49 (খ) 35 : 35 (গ) 25 : 49 (ঘ) 49 : 25",
+    "en": "If x : y = 7 : 5 and y : z = 5 : 7, what is x : z? (a) 35 : 49 (b) 35 : 35 (c) 25 : 49 (d) 49 : 25"
+   },
+   "solution": {
+    "given": {
+     "bn": "x : y = 7 : 5, y : z = 5 : 7",
+     "en": "x : y = 7 : 5, y : z = 5 : 7"
+    },
+    "required": {
+     "bn": "x : z।",
+     "en": "x : z."
+    },
+    "concept": {
+     "bn": "মাঝের রাশি y দুই অনুপাতেই 5, তাই সরাসরি ধারাবাহিক অনুপাত লেখা যায়।",
+     "en": "The middle term y is 5 in both ratios, so the continued ratio follows directly."
+    },
+    "formula": {
+     "bn": "x : y : z = 7 : 5 : 7",
+     "en": "x : y : z = 7 : 5 : 7"
+    },
+    "steps": {
+     "bn": [
+      "x : y : z = 7 : 5 : 7।",
+      "∴ x : z = 7 : 7 = 1 : 1 = 35 : 35।"
+     ],
+     "en": [
+      "x : y : z = 7 : 5 : 7.",
+      "∴ x : z = 7 : 7 = 1 : 1 = 35 : 35."
+     ]
+    },
+    "answer": {
+     "bn": "35 : 35 (খ)",
+     "en": "35 : 35 (b)"
+    },
+    "check": {
+     "bn": "7/5 × 5/7 = 1, অর্থাৎ x = z — যাচাই সম্পন্ন।",
+     "en": "7/5 × 5/7 = 1, so x = z — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: গুণ করে",
+      "en": "Alternative: multiply the ratios"
+     },
+     "steps": {
+      "bn": [
+       "x/z = (x/y) × (y/z) = (7/5) × (5/7) = 1।",
+       "∴ x : z = 1 : 1 = 35 : 35।"
+      ],
+      "en": [
+       "x/z = (x/y) × (y/z) = (7/5) × (5/7) = 1.",
+       "∴ x : z = 1 : 1 = 35 : 35."
+      ]
+     },
+     "answer": {
+      "bn": "35 : 35",
+      "en": "35 : 35"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ২২২",
+     "en": "Model question, MCQ 1, page 222"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH11-CON021"
+   ],
+   "text": {
+    "bn": "একটি বর্গের বাহুর দৈর্ঘ্য দ্বিগুণ হলে তার ক্ষেত্রফল কতগুণ বৃদ্ধি পাবে? (ক) 2 গুণ (খ) 3 গুণ (গ) 4 গুণ (ঘ) 6 গুণ",
+    "en": "If the side of a square is doubled, how many times does its area increase? (a) 2 (b) 3 (c) 4 (d) 6"
+   },
+   "solution": {
+    "given": {
+     "bn": "বাহু দ্বিগুণ",
+     "en": "Side doubled"
+    },
+    "required": {
+     "bn": "ক্ষেত্রফলের গুণিতক।",
+     "en": "The area multiplier."
+    },
+    "concept": {
+     "bn": "ক্ষেত্রফল বাহুর বর্গের সমানুপাতিক।",
+     "en": "Area is proportional to the square of the side."
+    },
+    "formula": {
+     "bn": "area = a²",
+     "en": "area = a²"
+    },
+    "steps": {
+     "bn": [
+      "ধরি বাহু a; ক্ষেত্রফল a²।",
+      "নতুন বাহু 2a; নতুন ক্ষেত্রফল (2a)² = 4a²।",
+      "∴ ক্ষেত্রফল 4 গুণ হয়।"
+     ],
+     "en": [
+      "Let the side be a; area a².",
+      "New side 2a; new area (2a)² = 4a².",
+      "∴ the area becomes 4 times."
+     ]
+    },
+    "answer": {
+     "bn": "4 গুণ (গ)",
+     "en": "4 times (c)"
+    },
+    "check": {
+     "bn": "4a² ÷ a² = 4 — যাচাই সম্পন্ন।",
+     "en": "4a² ÷ a² = 4 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সংখ্যা বসিয়ে",
+      "en": "Alternative: use numbers"
+     },
+     "steps": {
+      "bn": [
+       "বাহু 3 হলে ক্ষেত্রফল 9; বাহু 6 হলে 36; 36/9 = 4।"
+      ],
+      "en": [
+       "Side 3 gives area 9; side 6 gives 36; 36/9 = 4."
+      ]
+     },
+     "answer": {
+      "bn": "4 গুণ",
+      "en": "4 times"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ২২৩",
+     "en": "Model question, MCQ 3, page 223"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH11-CON018"
+   ],
+   "text": {
+    "bn": "একটি ত্রিভুজের তিনটি বাহুর অনুপাত 3 : 4 : 5 এবং পরিসীমা 36 সেমি; বৃহত্তম ও ক্ষুদ্রতম বাহুর দৈর্ঘ্যের বিয়োগফল কত? (ক) 9 (খ) 6 (গ) 5 (ঘ) 2",
+    "en": "The sides of a triangle are in the ratio 3 : 4 : 5 and the perimeter is 36 cm; what is the difference between the largest and smallest sides? (a) 9 (b) 6 (c) 5 (d) 2"
+   },
+   "solution": {
+    "given": {
+     "bn": "অনুপাত 3 : 4 : 5, পরিসীমা 36",
+     "en": "Ratio 3 : 4 : 5, perimeter 36"
+    },
+    "required": {
+     "bn": "বৃহত্তম − ক্ষুদ্রতম।",
+     "en": "Largest − smallest."
+    },
+    "concept": {
+     "bn": "বাহু তিনটি 3x, 4x, 5x ধরে পরিসীমার সমীকরণ গঠন করতে হয়।",
+     "en": "Take the sides as 3x, 4x, 5x and use the perimeter."
+    },
+    "formula": {
+     "bn": "3x + 4x + 5x = 36",
+     "en": "3x + 4x + 5x = 36"
+    },
+    "steps": {
+     "bn": [
+      "3x + 4x + 5x = 12x = 36 → x = 3।",
+      "বাহু: 9, 12, 15 সেমি।",
+      "বৃহত্তম − ক্ষুদ্রতম = 15 − 9 = 6 সেমি।"
+     ],
+     "en": [
+      "3x + 4x + 5x = 12x = 36 → x = 3.",
+      "Sides: 9, 12, 15 cm.",
+      "Largest − smallest = 15 − 9 = 6 cm."
+     ]
+    },
+    "answer": {
+     "bn": "6 (খ)",
+     "en": "6 (b)"
+    },
+    "check": {
+     "bn": "9 + 12 + 15 = 36 — যাচাই সম্পন্ন।",
+     "en": "9 + 12 + 15 = 36 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মোট ভাগ 12",
+      "en": "Alternative: 12 parts in total"
+     },
+     "steps": {
+      "bn": [
+       "12 ভাগ = 36 → 1 ভাগ = 3।",
+       "বৃহত্তম 5 ভাগ = 15, ক্ষুদ্রতম 3 ভাগ = 9; পার্থক্য 2 ভাগ = 6।"
+      ],
+      "en": [
+       "12 parts = 36 → 1 part = 3.",
+       "Largest 5 parts = 15, smallest 3 parts = 9; difference 2 parts = 6."
+      ]
+     },
+     "answer": {
+      "bn": "6",
+      "en": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0011",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ক), পৃষ্ঠা ২২৩",
+     "en": "Model question, short answer 6(ka), page 223"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH11-CON001"
+   ],
+   "text": {
+    "bn": "দুইটি সংখ্যার অনুপাত 5 : 7 এবং এদের গ.সা.গু. 4 হলে, সংখ্যা দুইটির ল.সা.গু. কত?",
+    "en": "Two numbers are in the ratio 5 : 7 and their GCD is 4; what is their LCM?"
+   },
+   "solution": {
+    "given": {
+     "bn": "অনুপাত 5 : 7, গ.সা.গু. 4",
+     "en": "Ratio 5 : 7, GCD 4"
+    },
+    "required": {
+     "bn": "ল.সা.গু.।",
+     "en": "The LCM."
+    },
+    "concept": {
+     "bn": "সংখ্যা দুইটি 5x ও 7x; গ.সা.গু. x = 4।",
+     "en": "The numbers are 5x and 7x; their GCD is x = 4."
+    },
+    "formula": {
+     "bn": "LCM(a, b) = ab / GCD(a, b)",
+     "en": "LCM(a, b) = ab / GCD(a, b)"
+    },
+    "steps": {
+     "bn": [
+      "সংখ্যা 5x = 20 এবং 7x = 28 (x = 4)।",
+      "ল.সা.গু. = (20 × 28)/4 = 560/4 = 140।"
+     ],
+     "en": [
+      "The numbers are 5x = 20 and 7x = 28 (x = 4).",
+      "LCM = (20 × 28)/4 = 560/4 = 140."
+     ]
+    },
+    "answer": {
+     "bn": "140",
+     "en": "140"
+    },
+    "check": {
+     "bn": "20 = 4 × 5, 28 = 4 × 7; ল.সা.গু. = 4 × 5 × 7 = 140 — যাচাই সম্পন্ন।",
+     "en": "20 = 4 × 5, 28 = 4 × 7; LCM = 4 × 5 × 7 = 140 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সহমৌলিক অংশ",
+      "en": "Alternative: co-prime parts"
+     },
+     "steps": {
+      "bn": [
+       "গ.সা.গু. 4; সহমৌলিক অংশ 5 ও 7।",
+       "ল.সা.গু. = 4 × 5 × 7 = 140।"
+      ],
+      "en": [
+       "GCD 4; co-prime parts 5 and 7.",
+       "LCM = 4 × 5 × 7 = 140."
+      ]
+     },
+     "answer": {
+      "bn": "140",
+      "en": "140"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0012",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫(ক), পৃষ্ঠা ২২৩",
+     "en": "Model question, creative 5(ka), page 223"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH11-CON001"
+   ],
+   "text": {
+    "bn": "একটি দ্রব্য 400 টাকায় ক্রয় করে 10% ক্ষতিতে বিক্রয় করা হলে বিক্রয়মূল্য ও ক্রয়মূল্যের অনুপাত নির্ণয় করো।",
+    "en": "An item bought for 400 taka is sold at a 10% loss; find the ratio of selling price to cost price."
+   },
+   "solution": {
+    "given": {
+     "bn": "ক্রয়মূল্য 400, ক্ষতি 10%",
+     "en": "Cost 400, loss 10%"
+    },
+    "required": {
+     "bn": "বিক্রয়মূল্য : ক্রয়মূল্য।",
+     "en": "Selling price : cost price."
+    },
+    "concept": {
+     "bn": "10% ক্ষতিতে বিক্রয়মূল্য = ক্রয়মূল্যের 90%।",
+     "en": "At a 10% loss the selling price is 90% of cost."
+    },
+    "formula": {
+     "bn": "SP = CP × (100 − loss%)/100",
+     "en": "SP = CP × (100 − loss%)/100"
+    },
+    "steps": {
+     "bn": [
+      "বিক্রয়মূল্য = 400 × 90/100 = 360 টাকা।",
+      "অনুপাত = 360 : 400 = 9 : 10।"
+     ],
+     "en": [
+      "Selling price = 400 × 90/100 = 360 taka.",
+      "Ratio = 360 : 400 = 9 : 10."
+     ]
+    },
+    "answer": {
+     "bn": "9 : 10",
+     "en": "9 : 10"
+    },
+    "check": {
+     "bn": "360/400 = 0.9 = 90%, অর্থাৎ 10% ক্ষতি — যাচাই সম্পন্ন।",
+     "en": "360/400 = 0.9 = 90%, i.e. a 10% loss — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শতকরা সরাসরি",
+      "en": "Alternative: percentages directly"
+     },
+     "steps": {
+      "bn": [
+       "বিক্রয়মূল্য ক্রয়মূল্যের 90%, তাই অনুপাত 90 : 100 = 9 : 10।"
+      ],
+      "en": [
+       "Selling price is 90% of cost, so the ratio is 90 : 100 = 9 : 10."
+      ]
+     },
+     "answer": {
+      "bn": "9 : 10",
+      "en": "9 : 10"
+     }
+    }
+   ]
+  }
  ],
  "summary": {
-  "bn": ["অনুপাত = p : q = p/q, রাশি দুইটি সমজাতীয় ও একই এককে হতে হবে।", "সমানুপাত a : b = c : d ⟺ ad = bc।", "ক্রমিক সমানুপাতী a : b = b : c ⟺ b² = ac; b মধ্যসমানুপাতী, c তৃতীয় সমানুপাতী।", "ব্যস্তকরণ, একান্তরকরণ ও যোগকরণ — সমানুপাতের রূপান্তর বিধি।", "যোগাজ-বিয়াজন: (a + b)/(a − b) = (c + d)/(c − d)।", "k পদ্ধতি: সমান অনুপাতের সাধারণ মান k ধরে রাশি প্রকাশ।", "সমান উচ্চতার ত্রিভুজের ক্ষেত্রফল ভূমির অনুপাতে; গতিবেগ সময়ের ব্যস্ত অনুপাতে।"],
-  "en": ["Ratio p : q = p/q, with both quantities of the same kind and unit.", "Proportion a : b = c : d ⟺ ad = bc.", "Continued proportion a : b = b : c ⟺ b² = ac; b is the mean, c the third proportional.", "Invertendo, alternendo and componendo are the transformation rules.", "Componendo-dividendo: (a + b)/(a − b) = (c + d)/(c − d).", "k-method: name the common ratio value k and substitute.", "Triangles of equal height have areas in the ratio of their bases; speed is inversely as time."]
+  "bn": [
+   "অনুপাত = p : q = p/q, রাশি দুইটি সমজাতীয় ও একই এককে হতে হবে।",
+   "সমানুপাত a : b = c : d ⟺ ad = bc।",
+   "ক্রমিক সমানুপাতী a : b = b : c ⟺ b² = ac; b মধ্যসমানুপাতী, c তৃতীয় সমানুপাতী।",
+   "ব্যস্তকরণ, একান্তরকরণ ও যোগকরণ — সমানুপাতের রূপান্তর বিধি।",
+   "যোগাজ-বিয়াজন: (a + b)/(a − b) = (c + d)/(c − d)।",
+   "k পদ্ধতি: সমান অনুপাতের সাধারণ মান k ধরে রাশি প্রকাশ।",
+   "সমান উচ্চতার ত্রিভুজের ক্ষেত্রফল ভূমির অনুপাতে; গতিবেগ সময়ের ব্যস্ত অনুপাতে।",
+   "ধারাবাহিক অনুপাতে মাঝের রাশি একই করে (ল.সা.গু. দিয়ে) লেখা হয়।",
+   "S কে a:b:c ভাগে ভাগ করলে অংশ Sa/(a+b+c), Sb/(a+b+c), Sc/(a+b+c)।"
+  ],
+  "en": [
+   "Ratio p : q = p/q, with both quantities of the same kind and unit.",
+   "Proportion a : b = c : d ⟺ ad = bc.",
+   "Continued proportion a : b = b : c ⟺ b² = ac; b is the mean, c the third proportional.",
+   "Invertendo, alternendo and componendo are the transformation rules.",
+   "Componendo-dividendo: (a + b)/(a − b) = (c + d)/(c − d).",
+   "k-method: name the common ratio value k and substitute.",
+   "Triangles of equal height have areas in the ratio of their bases; speed is inversely as time.",
+   "A continued ratio is written by making the middle terms equal (using the LCM).",
+   "Dividing S in a:b:c gives Sa/(a+b+c), Sb/(a+b+c), Sc/(a+b+c)."
+  ]
  }
 }

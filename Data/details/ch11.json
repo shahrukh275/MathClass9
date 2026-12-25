@@ -1,57 +1,467 @@
 {
-  "chapter": 11,
-  "details": [
-    {"id": "CH11-CON001",
-     "explain": {"bn": ["দুই সমজাতীয় রাশির তুলনা করলে যে ভাগফল পাওয়া যায় সেটিই অনুপাত, যেমন a : b = a/b।", "অনুপাতের দুই রাশি একই একক হতে হবে, নাহলে তুলনা অর্থহীন।"], "en": ["The quotient comparing two like quantities is a ratio: a : b = a/b.", "Both quantities must share the same unit, or the comparison is meaningless."]},
-     "example": {"bn": "৫ মি. ও ১০ মি.-এর অনুপাত ১ : ২।", "en": "The ratio of 5 m to 10 m is 1 : 2."},
-     "check": {"bn": "৩ কেজি ও ৬০০ গ্রামের অনুপাত কত? উত্তর: ৫ : ১।", "en": "Ratio of 3 kg to 600 g? Answer: 5 : 1."}},
-    {"id": "CH11-CON002",
-     "explain": {"bn": ["অনুপাতে আগের রাশিটি পূর্বপদ, পরেরটি উত্তরপদ; a : b-তে a পূর্বপদ ও b উত্তরপদ।", "উত্তরপদ শূন্য হতে পারে না, কারণ অনুপাত মূলত ভাগফল।"], "en": ["In a : b the first term a is the antecedent and b the consequent.", "The consequent cannot be zero, since a ratio is a quotient."]},
-     "example": {"bn": "৭ : ৯-এ পূর্বপদ ৭, উত্তরপদ ৯।", "en": "In 7 : 9 the antecedent is 7 and the consequent 9."},
-     "check": {"bn": "৫ : ৮-এ উত্তরপদ কত? উত্তর: ৮।", "en": "In 5 : 8, what is the consequent? Answer: 8."}},
-    {"id": "CH11-CON003",
-     "explain": {"bn": ["দুই অনুপাত সমান হলে চারটি রাশি সমানুপাতে থাকে, লেখা হয় a : b = c : d।", "এখানে b ও c হলো মধ্য পদ, আর a ও d প্রান্তিক পদ।"], "en": ["When two ratios are equal the four quantities are in proportion: a : b = c : d.", "Here b and c are the means and a, d the extremes."]},
-     "example": {"bn": "২ : ৩ = ৪ : ৬, তাই ২, ৩, ৪, ৬ সমানুপাতে আছে।", "en": "2 : 3 = 4 : 6, so 2, 3, 4, 6 are in proportion."},
-     "check": {"bn": "৩ : ৪ = x : ১২ হলে x কত? উত্তর: ৯।", "en": "If 3 : 4 = x : 12, find x. Answer: 9."}},
-    {"id": "CH11-CON004",
-     "explain": {"bn": ["a : b = c : d থেকে ad = bc পাওয়া যায়, একে ক্রস গুণন বলে।", "এই গুণনই অনুপাতের সমীকরণ সমাধানের সবচেয়ে দ্রুত পথ।"], "en": ["From a : b = c : d we get ad = bc, called cross multiplication.", "It is the fastest route to solve ratio equations."]},
-     "example": {"bn": "x : ৫ = ৩ : ৪ হলে ৪x = ১৫, তাই x = ৩.৭৫।", "en": "From x : 5 = 3 : 4, 4x = 15 and x = 3.75."},
-     "check": {"bn": "২ : ৭ = ৬ : x হলে x কত? উত্তর: ২১।", "en": "If 2 : 7 = 6 : x, find x. Answer: 21."}},
-    {"id": "CH11-CON005",
-     "explain": {"bn": ["a : b = b : c হলে b-কে a ও c-এর মধ্য সমানুপাতিক বলে।", "তখন b² = ac, যা জ্যামিতিক গড়ের ধারণার সঙ্গে মেলে।"], "en": ["If a : b = b : c then b is the mean proportional between a and c.", "Then b² = ac, matching the geometric mean."]},
-     "example": {"bn": "৪ ও ৯-এর মধ্য সমানুপাতিক ৬, কারণ ৬² = ৩৬ = ৪ × ৯।", "en": "The mean proportional of 4 and 9 is 6, since 6² = 36 = 4 × 9."},
-     "check": {"bn": "২ ও ১৮-এর মধ্য সমানুপাতিক কত? উত্তর: ৬।", "en": "Mean proportional of 2 and 18? Answer: 6."}},
-    {"id": "CH11-CON006",
-     "explain": {"bn": ["উচ্চতা সমান হলে ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক, কারণ ক্ষেত্রফল = ½ × ভূমি × উচ্চতা।", "তাই ভূমির অনুপাতই ক্ষেত্রফলের অনুপাত — এই ফল জ্যামিতিতে বারবার লাগে।"], "en": ["With equal heights, triangle areas are proportional to their bases, since area = ½ × base × height.", "So the base ratio is the area ratio, a result used repeatedly in geometry."]},
-     "example": {"bn": "উচ্চতা সমান ও ভূমি ৩ : ৫ হলে ক্ষেত্রফলের অনুপাতও ৩ : ৫।", "en": "Equal heights with bases 3 : 5 give areas in the ratio 3 : 5."},
-     "check": {"bn": "উচ্চতা সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: ভূমির।", "en": "With equal heights, area is proportional to? Answer: the base."}},
-    {"id": "CH11-CON007",
-     "explain": {"bn": ["a : b = c : d থেকে b : a = d : c পাওয়া যায়, যাকে ইনভারটেন্ডো বলে।", "অর্থাৎ দুই অনুপাতকেই উল্টে দিলে সমতা অটুট থাকে।"], "en": ["From a : b = c : d follows b : a = d : c, called invertendo.", "Inverting both ratios keeps the equality."]},
-     "example": {"bn": "২ : ৩ = ৪ : ৬ হলে ৩ : ২ = ৬ : ৪।", "en": "2 : 3 = 4 : 6 gives 3 : 2 = 6 : 4."},
-     "check": {"bn": "৫ : ৭ = ১০ : ১৪ থেকে ইনভারটেন্ডো লেখো। উত্তর: ৭ : ৫ = ১৪ : ১০।", "en": "Apply invertendo to 5 : 7 = 10 : 14. Answer: 7 : 5 = 14 : 10."}},
-    {"id": "CH11-CON008",
-     "explain": {"bn": ["a : b = c : d-এ দুই অনুপাতের পদ অদলবদল করলে a : c = b : d হয়, এটি অল্টারনেন্ডো।", "এতে প্রান্তিক পদগুলো এক পাশে এবং মধ্য পদগুলো অন্য পাশে আসে।"], "en": ["Swapping terms across the equality gives a : c = b : d, called alternendo.", "Extremes come together on one side and means on the other."]},
-     "example": {"bn": "৩ : ৪ = ৬ : ৮ থেকে ৩ : ৬ = ৪ : ৮।", "en": "3 : 4 = 6 : 8 gives 3 : 6 = 4 : 8."},
-     "check": {"bn": "২ : ৫ = ৪ : ১০ থেকে অল্টারনেন্ডো লেখো। উত্তর: ২ : ৪ = ৫ : ১০।", "en": "Apply alternendo to 2 : 5 = 4 : 10. Answer: 2 : 4 = 5 : 10."}},
-    {"id": "CH11-CON009",
-     "explain": {"bn": ["a : b = c : d-এ দুই পাশের অনুপাতে যোগ করলে (a + b) : b = (c + d) : d হয় — এটি কম্পোনেন্ডো।", "এটি যোগ করে নতুন অনুপাত বানানোর সবচেয়ে ব্যবহৃত নিয়ম।"], "en": ["Adding the consequent to each ratio gives (a + b) : b = (c + d) : d, called componendo.", "It is the most used rule for building new ratios by addition."]},
-     "example": {"bn": "২ : ৩ = ৪ : ৬ থেকে ৫ : ৩ = ১০ : ৬।", "en": "2 : 3 = 4 : 6 gives 5 : 3 = 10 : 6."},
-     "check": {"bn": "৩ : ৪ = ৯ : ১২ থেকে কম্পোনেন্ডো লেখো। উত্তর: ৭ : ৪ = ২১ : ১২।", "en": "Apply componendo to 3 : 4 = 9 : 12. Answer: 7 : 4 = 21 : 12."}},
-    {"id": "CH11-CON010",
-     "explain": {"bn": ["যোগ ও বিয়োগ দুইটিই করলে (a + b) : (a − b) = (c + d) : (c − d) পাওয়া যায়।", "শর্ত হলো a ≠ b এবং c ≠ d, নাহলে হর শূন্য হয়।"], "en": ["Combining both gives (a + b) : (a − b) = (c + d) : (c − d).", "The condition is a ≠ b and c ≠ d, or the denominators vanish."]},
-     "example": {"bn": "৩ : ২ = ৯ : ৬ থেকে ৫ : ১ = ১৫ : ৩।", "en": "3 : 2 = 9 : 6 gives 5 : 1 = 15 : 3."},
-     "check": {"bn": "a = b হলে কম্পোনেন্ডো-ডিভিডেন্ডো প্রয়োগ করা যায় কি? উত্তর: না, হর শূন্য হয়।", "en": "If a = b can componendo-dividendo be used? Answer: no, the denominator becomes zero."}},
-    {"id": "CH11-CON011",
-     "explain": {"bn": ["a/b = c/d = e/f হলে প্রতিটি অনুপাতকে k ধরলে a = bk, c = dk, e = fk লেখা যায়।", "এই k-পদ্ধতিতে রাশিগুলোকে এক চলকে এনে সমীকরণ সরল হয়।"], "en": ["If a/b = c/d = e/f, calling each ratio k gives a = bk, c = dk, e = fk.", "The k-method reduces everything to one variable."]},
-     "example": {"bn": "a/b = c/d = k হলে (a + c)/(b + d) = k।", "en": "With a/b = c/d = k, (a + c)/(b + d) = k."},
-     "check": {"bn": "k-পদ্ধতিতে প্রথমে কী ধরা হয়? উত্তর: প্রতিটি অনুপাতকে k।", "en": "What is assumed first in the k-method? Answer: each ratio equals k."}},
-    {"id": "CH11-CON012",
-     "explain": {"bn": ["তিনটি সমান অনুপাত থেকে একই নিয়মে যোগ-বিয়োগ করে নতুন অনুপাত পাওয়া যায়।", "যেমন (a + c + e)/(b + d + f) = k, কারণ প্রতিটি লবই নিজ হরের k গুণ।"], "en": ["Three equal ratios obey the same addition and subtraction rules.", "For example (a + c + e)/(b + d + f) = k, since each numerator is k times its denominator."]},
-     "example": {"bn": "a/b = c/d = e/f = ২ হলে (a + c)/(b + d) = ২।", "en": "If each ratio is 2 then (a + c)/(b + d) = 2."},
-     "check": {"bn": "(a + c + e)/(b + d + f) কত হবে? উত্তর: k, অর্থাৎ সাধারণ অনুপাত।", "en": "What is (a + c + e)/(b + d + f)? Answer: k, the common ratio."}},
-    {"id": "CH11-CON013",
-     "explain": {"bn": ["√চিহ্নযুক্ত সমীকরণে দুই পাশ বর্গ করলে মূল চিহ্ন উঠে যায়।", "কিন্তু বর্গ করার পর অতিরিক্ত মূল আসতে পারে, তাই উত্তর মূল সমীকরণে যাচাই করা বাধ্যতামূলক।"], "en": ["Squaring both sides removes a square root.", "Squaring can introduce extraneous roots, so every answer must be checked in the original equation."]},
-     "example": {"bn": "√(x + ৩) = ৪ হলে x + ৩ = ১৬, তাই x = ১৩।", "en": "√(x + 3) = 4 gives x + 3 = 16, so x = 13."},
-     "check": {"bn": "√(x) = −২-এর কোনো সমাধান আছে কি? উত্তর: নেই, কারণ বর্গমূল অ-ঋণাত্মক।", "en": "Does √x = −2 have a solution? Answer: no, a square root is non-negative."}}
-  ]
+ "chapter": 11,
+ "details": [
+  {
+   "id": "CH11-CON001",
+   "explain": {
+    "bn": [
+     "দুই সমজাতীয় রাশির তুলনা করলে যে ভাগফল পাওয়া যায় সেটিই অনুপাত, যেমন a : b = a/b।",
+     "অনুপাতের দুই রাশি একই একক হতে হবে, নাহলে তুলনা অর্থহীন।"
+    ],
+    "en": [
+     "The quotient comparing two like quantities is a ratio: a : b = a/b.",
+     "Both quantities must share the same unit, or the comparison is meaningless."
+    ]
+   },
+   "example": {
+    "bn": "৫ মি. ও ১০ মি.-এর অনুপাত ১ : ২।",
+    "en": "The ratio of 5 m to 10 m is 1 : 2."
+   },
+   "check": {
+    "bn": "৩ কেজি ও ৬০০ গ্রামের অনুপাত কত? উত্তর: ৫ : ১।",
+    "en": "Ratio of 3 kg to 600 g? Answer: 5 : 1."
+   }
+  },
+  {
+   "id": "CH11-CON002",
+   "explain": {
+    "bn": [
+     "অনুপাতে আগের রাশিটি পূর্বপদ, পরেরটি উত্তরপদ; a : b-তে a পূর্বপদ ও b উত্তরপদ।",
+     "উত্তরপদ শূন্য হতে পারে না, কারণ অনুপাত মূলত ভাগফল।"
+    ],
+    "en": [
+     "In a : b the first term a is the antecedent and b the consequent.",
+     "The consequent cannot be zero, since a ratio is a quotient."
+    ]
+   },
+   "example": {
+    "bn": "৭ : ৯-এ পূর্বপদ ৭, উত্তরপদ ৯।",
+    "en": "In 7 : 9 the antecedent is 7 and the consequent 9."
+   },
+   "check": {
+    "bn": "৫ : ৮-এ উত্তরপদ কত? উত্তর: ৮।",
+    "en": "In 5 : 8, what is the consequent? Answer: 8."
+   }
+  },
+  {
+   "id": "CH11-CON003",
+   "explain": {
+    "bn": [
+     "দুই অনুপাত সমান হলে চারটি রাশি সমানুপাতে থাকে, লেখা হয় a : b = c : d।",
+     "এখানে b ও c হলো মধ্য পদ, আর a ও d প্রান্তিক পদ।"
+    ],
+    "en": [
+     "When two ratios are equal the four quantities are in proportion: a : b = c : d.",
+     "Here b and c are the means and a, d the extremes."
+    ]
+   },
+   "example": {
+    "bn": "২ : ৩ = ৪ : ৬, তাই ২, ৩, ৪, ৬ সমানুপাতে আছে।",
+    "en": "2 : 3 = 4 : 6, so 2, 3, 4, 6 are in proportion."
+   },
+   "check": {
+    "bn": "৩ : ৪ = x : ১২ হলে x কত? উত্তর: ৯।",
+    "en": "If 3 : 4 = x : 12, find x. Answer: 9."
+   }
+  },
+  {
+   "id": "CH11-CON004",
+   "explain": {
+    "bn": [
+     "a : b = c : d থেকে ad = bc পাওয়া যায়, একে ক্রস গুণন বলে।",
+     "এই গুণনই অনুপাতের সমীকরণ সমাধানের সবচেয়ে দ্রুত পথ।"
+    ],
+    "en": [
+     "From a : b = c : d we get ad = bc, called cross multiplication.",
+     "It is the fastest route to solve ratio equations."
+    ]
+   },
+   "example": {
+    "bn": "x : ৫ = ৩ : ৪ হলে ৪x = ১৫, তাই x = ৩.৭৫।",
+    "en": "From x : 5 = 3 : 4, 4x = 15 and x = 3.75."
+   },
+   "check": {
+    "bn": "২ : ৭ = ৬ : x হলে x কত? উত্তর: ২১।",
+    "en": "If 2 : 7 = 6 : x, find x. Answer: 21."
+   }
+  },
+  {
+   "id": "CH11-CON005",
+   "explain": {
+    "bn": [
+     "a : b = b : c হলে b-কে a ও c-এর মধ্য সমানুপাতিক বলে।",
+     "তখন b² = ac, যা জ্যামিতিক গড়ের ধারণার সঙ্গে মেলে।"
+    ],
+    "en": [
+     "If a : b = b : c then b is the mean proportional between a and c.",
+     "Then b² = ac, matching the geometric mean."
+    ]
+   },
+   "example": {
+    "bn": "৪ ও ৯-এর মধ্য সমানুপাতিক ৬, কারণ ৬² = ৩৬ = ৪ × ৯।",
+    "en": "The mean proportional of 4 and 9 is 6, since 6² = 36 = 4 × 9."
+   },
+   "check": {
+    "bn": "২ ও ১৮-এর মধ্য সমানুপাতিক কত? উত্তর: ৬।",
+    "en": "Mean proportional of 2 and 18? Answer: 6."
+   }
+  },
+  {
+   "id": "CH11-CON006",
+   "explain": {
+    "bn": [
+     "উচ্চতা সমান হলে ত্রিভুজের ক্ষেত্রফল ভূমির সমানুপাতিক, কারণ ক্ষেত্রফল = ½ × ভূমি × উচ্চতা।",
+     "তাই ভূমির অনুপাতই ক্ষেত্রফলের অনুপাত — এই ফল জ্যামিতিতে বারবার লাগে।"
+    ],
+    "en": [
+     "With equal heights, triangle areas are proportional to their bases, since area = ½ × base × height.",
+     "So the base ratio is the area ratio, a result used repeatedly in geometry."
+    ]
+   },
+   "example": {
+    "bn": "উচ্চতা সমান ও ভূমি ৩ : ৫ হলে ক্ষেত্রফলের অনুপাতও ৩ : ৫।",
+    "en": "Equal heights with bases 3 : 5 give areas in the ratio 3 : 5."
+   },
+   "check": {
+    "bn": "উচ্চতা সমান হলে ক্ষেত্রফল কীসের সমানুপাতিক? উত্তর: ভূমির।",
+    "en": "With equal heights, area is proportional to? Answer: the base."
+   }
+  },
+  {
+   "id": "CH11-CON007",
+   "explain": {
+    "bn": [
+     "a : b = c : d থেকে b : a = d : c পাওয়া যায়, যাকে ইনভারটেন্ডো বলে।",
+     "অর্থাৎ দুই অনুপাতকেই উল্টে দিলে সমতা অটুট থাকে।"
+    ],
+    "en": [
+     "From a : b = c : d follows b : a = d : c, called invertendo.",
+     "Inverting both ratios keeps the equality."
+    ]
+   },
+   "example": {
+    "bn": "২ : ৩ = ৪ : ৬ হলে ৩ : ২ = ৬ : ৪।",
+    "en": "2 : 3 = 4 : 6 gives 3 : 2 = 6 : 4."
+   },
+   "check": {
+    "bn": "৫ : ৭ = ১০ : ১৪ থেকে ইনভারটেন্ডো লেখো। উত্তর: ৭ : ৫ = ১৪ : ১০।",
+    "en": "Apply invertendo to 5 : 7 = 10 : 14. Answer: 7 : 5 = 14 : 10."
+   }
+  },
+  {
+   "id": "CH11-CON008",
+   "explain": {
+    "bn": [
+     "a : b = c : d-এ দুই অনুপাতের পদ অদলবদল করলে a : c = b : d হয়, এটি অল্টারনেন্ডো।",
+     "এতে প্রান্তিক পদগুলো এক পাশে এবং মধ্য পদগুলো অন্য পাশে আসে।"
+    ],
+    "en": [
+     "Swapping terms across the equality gives a : c = b : d, called alternendo.",
+     "Extremes come together on one side and means on the other."
+    ]
+   },
+   "example": {
+    "bn": "৩ : ৪ = ৬ : ৮ থেকে ৩ : ৬ = ৪ : ৮।",
+    "en": "3 : 4 = 6 : 8 gives 3 : 6 = 4 : 8."
+   },
+   "check": {
+    "bn": "২ : ৫ = ৪ : ১০ থেকে অল্টারনেন্ডো লেখো। উত্তর: ২ : ৪ = ৫ : ১০।",
+    "en": "Apply alternendo to 2 : 5 = 4 : 10. Answer: 2 : 4 = 5 : 10."
+   }
+  },
+  {
+   "id": "CH11-CON009",
+   "explain": {
+    "bn": [
+     "a : b = c : d-এ দুই পাশের অনুপাতে যোগ করলে (a + b) : b = (c + d) : d হয় — এটি কম্পোনেন্ডো।",
+     "এটি যোগ করে নতুন অনুপাত বানানোর সবচেয়ে ব্যবহৃত নিয়ম।"
+    ],
+    "en": [
+     "Adding the consequent to each ratio gives (a + b) : b = (c + d) : d, called componendo.",
+     "It is the most used rule for building new ratios by addition."
+    ]
+   },
+   "example": {
+    "bn": "২ : ৩ = ৪ : ৬ থেকে ৫ : ৩ = ১০ : ৬।",
+    "en": "2 : 3 = 4 : 6 gives 5 : 3 = 10 : 6."
+   },
+   "check": {
+    "bn": "৩ : ৪ = ৯ : ১২ থেকে কম্পোনেন্ডো লেখো। উত্তর: ৭ : ৪ = ২১ : ১২।",
+    "en": "Apply componendo to 3 : 4 = 9 : 12. Answer: 7 : 4 = 21 : 12."
+   }
+  },
+  {
+   "id": "CH11-CON010",
+   "explain": {
+    "bn": [
+     "যোগ ও বিয়োগ দুইটিই করলে (a + b) : (a − b) = (c + d) : (c − d) পাওয়া যায়।",
+     "শর্ত হলো a ≠ b এবং c ≠ d, নাহলে হর শূন্য হয়।"
+    ],
+    "en": [
+     "Combining both gives (a + b) : (a − b) = (c + d) : (c − d).",
+     "The condition is a ≠ b and c ≠ d, or the denominators vanish."
+    ]
+   },
+   "example": {
+    "bn": "৩ : ২ = ৯ : ৬ থেকে ৫ : ১ = ১৫ : ৩।",
+    "en": "3 : 2 = 9 : 6 gives 5 : 1 = 15 : 3."
+   },
+   "check": {
+    "bn": "a = b হলে কম্পোনেন্ডো-ডিভিডেন্ডো প্রয়োগ করা যায় কি? উত্তর: না, হর শূন্য হয়।",
+    "en": "If a = b can componendo-dividendo be used? Answer: no, the denominator becomes zero."
+   }
+  },
+  {
+   "id": "CH11-CON011",
+   "explain": {
+    "bn": [
+     "a/b = c/d = e/f হলে প্রতিটি অনুপাতকে k ধরলে a = bk, c = dk, e = fk লেখা যায়।",
+     "এই k-পদ্ধতিতে রাশিগুলোকে এক চলকে এনে সমীকরণ সরল হয়।"
+    ],
+    "en": [
+     "If a/b = c/d = e/f, calling each ratio k gives a = bk, c = dk, e = fk.",
+     "The k-method reduces everything to one variable."
+    ]
+   },
+   "example": {
+    "bn": "a/b = c/d = k হলে (a + c)/(b + d) = k।",
+    "en": "With a/b = c/d = k, (a + c)/(b + d) = k."
+   },
+   "check": {
+    "bn": "k-পদ্ধতিতে প্রথমে কী ধরা হয়? উত্তর: প্রতিটি অনুপাতকে k।",
+    "en": "What is assumed first in the k-method? Answer: each ratio equals k."
+   }
+  },
+  {
+   "id": "CH11-CON012",
+   "explain": {
+    "bn": [
+     "তিনটি সমান অনুপাত থেকে একই নিয়মে যোগ-বিয়োগ করে নতুন অনুপাত পাওয়া যায়।",
+     "যেমন (a + c + e)/(b + d + f) = k, কারণ প্রতিটি লবই নিজ হরের k গুণ।"
+    ],
+    "en": [
+     "Three equal ratios obey the same addition and subtraction rules.",
+     "For example (a + c + e)/(b + d + f) = k, since each numerator is k times its denominator."
+    ]
+   },
+   "example": {
+    "bn": "a/b = c/d = e/f = ২ হলে (a + c)/(b + d) = ২।",
+    "en": "If each ratio is 2 then (a + c)/(b + d) = 2."
+   },
+   "check": {
+    "bn": "(a + c + e)/(b + d + f) কত হবে? উত্তর: k, অর্থাৎ সাধারণ অনুপাত।",
+    "en": "What is (a + c + e)/(b + d + f)? Answer: k, the common ratio."
+   }
+  },
+  {
+   "id": "CH11-CON013",
+   "explain": {
+    "bn": [
+     "√চিহ্নযুক্ত সমীকরণে দুই পাশ বর্গ করলে মূল চিহ্ন উঠে যায়।",
+     "কিন্তু বর্গ করার পর অতিরিক্ত মূল আসতে পারে, তাই উত্তর মূল সমীকরণে যাচাই করা বাধ্যতামূলক।"
+    ],
+    "en": [
+     "Squaring both sides removes a square root.",
+     "Squaring can introduce extraneous roots, so every answer must be checked in the original equation."
+    ]
+   },
+   "example": {
+    "bn": "√(x + ৩) = ৪ হলে x + ৩ = ১৬, তাই x = ১৩।",
+    "en": "√(x + 3) = 4 gives x + 3 = 16, so x = 13."
+   },
+   "check": {
+    "bn": "√(x) = −২-এর কোনো সমাধান আছে কি? উত্তর: নেই, কারণ বর্গমূল অ-ঋণাত্মক।",
+    "en": "Does √x = −2 have a solution? Answer: no, a square root is non-negative."
+   }
+  },
+  {
+   "id": "CH11-CON014",
+   "explain": {
+    "bn": [
+     "বিয়োজন বিধিতে অনুপাতের প্রতিটি পদ থেকে হর বিয়োগ করা হয়।",
+     "শর্ত: a : b = c : d।"
+    ],
+    "en": [
+     "Dividendo subtracts the denominator from each term of the ratio.",
+     "Condition: a : b = c : d."
+    ]
+   },
+   "example": {
+    "bn": "2 : 3 = 4 : 6 হলে (2 − 3)/3 = (4 − 6)/6 = −1/3।",
+    "en": "If 2 : 3 = 4 : 6 then (2 − 3)/3 = (4 − 6)/6 = −1/3."
+   },
+   "check": {
+    "bn": "6 : 4 = 3 : 2 হলে (6 − 4)/4 = ? উত্তর: 1/2।",
+    "en": "If 6 : 4 = 3 : 2, what is (6 − 4)/4? Answer: 1/2."
+   }
+  },
+  {
+   "id": "CH11-CON015",
+   "explain": {
+    "bn": [
+     "সমান অনুপাতগুলোর লবের যোগফল ও হরের যোগফলের অনুপাতও একই হয়।",
+     "এটি k ধরে সহজে প্রমাণ করা যায়।"
+    ],
+    "en": [
+     "The ratio of the sums of numerators and denominators of equal ratios is the same.",
+     "This is proved easily by setting them equal to k."
+    ]
+   },
+   "example": {
+    "bn": "2/3 = 4/6 হলে (2 + 4)/(3 + 6) = 6/9 = 2/3।",
+    "en": "If 2/3 = 4/6 then (2 + 4)/(3 + 6) = 6/9 = 2/3."
+   },
+   "check": {
+    "bn": "1/2 = 3/6 = 5/10 হলে যোগফলের অনুপাত কত? উত্তর: 9/18 = 1/2।",
+    "en": "If 1/2 = 3/6 = 5/10, what is the ratio of sums? Answer: 9/18 = 1/2."
+   }
+  },
+  {
+   "id": "CH11-CON016",
+   "explain": {
+    "bn": [
+     "দুই অনুপাতের মাঝের রাশি এক হলে তারা ধারাবাহিক অনুপাতে লেখা যায়।",
+     "যেমন ক:খ ও খ:গ → ক:খ:গ।"
+    ],
+    "en": [
+     "Two ratios with the same middle quantity form a continued ratio.",
+     "For example a:b and b:c → a:b:c."
+    ]
+   },
+   "example": {
+    "bn": "2 : 3 ও 3 : 5 → 2 : 3 : 5।",
+    "en": "2 : 3 and 3 : 5 → 2 : 3 : 5."
+   },
+   "check": {
+    "bn": "রনি:সনি = 2:3, সনি:সামি = 3:5 হলে রনি:সনি:সামি কত? উত্তর: 2:3:5।",
+    "en": "If Roni:Soni = 2:3 and Soni:Sami = 3:5, what is Roni:Soni:Sami? Answer: 2:3:5."
+   }
+  },
+  {
+   "id": "CH11-CON017",
+   "explain": {
+    "bn": [
+     "মাঝের রাশি দুইটি ভিন্ন হলে ল.সা.গু. ধরে সমান করা হয়।",
+     "তারপর দুই অনুপাতকে একসঙ্গে লেখা হয়।"
+    ],
+    "en": [
+     "If the middle terms differ, make them equal using their LCM.",
+     "Then write the two ratios together."
+    ]
+   },
+   "example": {
+    "bn": "2:3 ও 4:3 → 8:12:9।",
+    "en": "2:3 and 4:3 → 8:12:9."
+   },
+   "check": {
+    "bn": "3:4 ও 6:7 হলে ধারাবাহিক অনুপাত কত? উত্তর: 9:12:14।",
+    "en": "What is the continued ratio of 3:4 and 6:7? Answer: 9:12:14."
+   }
+  },
+  {
+   "id": "CH11-CON018",
+   "explain": {
+    "bn": [
+     "মোট রাশিকে অনুপাতের পদের যোগফল দিয়ে ভাগ করা হয়।",
+     "প্রতিটি পক্ষ তার অনুপাত-অংশ পায়।"
+    ],
+    "en": [
+     "Divide the total by the sum of the ratio terms.",
+     "Each share gets its ratio part."
+    ]
+   },
+   "example": {
+    "bn": "300 টাকা 2:3 ভাগে → 120 ও 180 টাকা।",
+    "en": "Divide 300 in 2:3 → 120 and 180."
+   },
+   "check": {
+    "bn": "100 কে 1:1:2 ভাগে ভাগ করলে প্রথম অংশ কত? উত্তর: 25।",
+    "en": "Divide 100 in 1:1:2; what is the first part? Answer: 25."
+   }
+  },
+  {
+   "id": "CH11-CON019",
+   "explain": {
+    "bn": [
+     "প্রতিটি অংশ = মোট × (নিজ অনুপাত / অনুপাতের যোগফল)।",
+     "সব অংশের যোগফল মোট রাশির সমান হয়।"
+    ],
+    "en": [
+     "Each part = total × (own ratio / sum of ratios).",
+     "The parts add up to the total."
+    ]
+   },
+   "example": {
+    "bn": "S = 600, a:b:c = 2:3:5 → অংশ 120, 180, 300।",
+    "en": "S = 600, a:b:c = 2:3:5 → parts 120, 180, 300."
+   },
+   "check": {
+    "bn": "120 + 180 + 300 = 600 — যাচাই করো। উত্তর: সঠিক।",
+    "en": "Check 120 + 180 + 300 = 600. Answer: correct."
+   }
+  },
+  {
+   "id": "CH11-CON020",
+   "explain": {
+    "bn": [
+     "যোগ-বিয়োজন দুইবার প্রয়োগ করলে জটিল অনুপাত সরল হয়।",
+     "বর্গ করার পর আবার প্রয়োগ করা যায়।"
+    ],
+    "en": [
+     "Applying componendo-dividendo twice simplifies complex ratios.",
+     "It can be applied again after squaring."
+    ]
+   },
+   "example": {
+    "bn": "√(1+x)/√(1−x) = p → (p+1)/(p−1) গঠন করা যায়।",
+    "en": "√(1+x)/√(1−x) = p → the form (p+1)/(p−1) can be built."
+   },
+   "check": {
+    "bn": "যোগ-বিয়োজনে (a+b)/(a−b) এর সঙ্গে কোনটি জড়িত? উত্তর: (c+d)/(c−d)।",
+    "en": "In componendo-dividendo, (a+b)/(a−b) is paired with which? Answer: (c+d)/(c−d)."
+   }
+  },
+  {
+   "id": "CH11-CON021",
+   "explain": {
+    "bn": [
+     "দৈর্ঘ্য 10% বাড়লে নতুন দৈর্ঘ্য 1.10a।",
+     "ক্ষেত্রফল বাড়ে (1.10)² − 1 = 0.21, অর্থাৎ 21%।"
+    ],
+    "en": [
+     "A 10% length increase gives new length 1.10a.",
+     "The area increases by (1.10)² − 1 = 0.21, i.e. 21%."
+    ]
+   },
+   "example": {
+    "bn": "বাহু 10% বাড়লে ক্ষেত্রফল 21% বাড়ে।",
+    "en": "A 10% side increase raises the area by 21%."
+   },
+   "check": {
+    "bn": "বাহু দ্বিগুণ হলে ক্ষেত্রফল কতগুণ? উত্তর: 4 গুণ।",
+    "en": "If the side doubles, the area becomes how many times? Answer: 4 times."
+   }
+  },
+  {
+   "id": "CH11-CON022",
+   "explain": {
+    "bn": [
+     "ক্রমিক সমানুপাতীতে a/b = b/c = k ধরা হয়।",
+     "তাহলে b = ck এবং a = ck²।"
+    ],
+    "en": [
+     "In a continued proportion set a/b = b/c = k.",
+     "Then b = ck and a = ck²."
+    ]
+   },
+   "example": {
+    "bn": "a:b = b:c হলে b² = ac।",
+    "en": "If a:b = b:c then b² = ac."
+   },
+   "check": {
+    "bn": "2, 4, 8 ক্রমিক সমানুপাতী কি? উত্তর: হ্যাঁ, 4² = 2 × 8।",
+    "en": "Are 2, 4, 8 in continued proportion? Answer: yes, 4² = 2 × 8."
+   }
+  }
+ ]
 }
