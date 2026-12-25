@@ -102,9 +102,9 @@ independent recomputation agree:
 | `CH16-Q0012` | 16 | Dhaka 2023, MCQ 20 | (ক) √π : 2 | 2πr : 4r√π, checked with r = 1 |
 
 Nine further items on the same two pages were recomputed and also matched their
-printed keys (chapters 1, 3, 4, 8, 9, 17); they were not added because those
-chapters already carry board items. Chapters 5, 6, 14 and 15 still have no board
-item read from any source.
+printed keys (chapters 1, 3, 4, 8, 9, 17); they were not added. Seven chapters
+still have no board item: 1, 4, 5, 6, 9, 10 (Udvash sections not mined yet) and
+14, 15 (no source read yet).
 
 Board-attributed questions across the whole set: 25 of 198 (was 19).
 
