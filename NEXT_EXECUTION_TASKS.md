@@ -20,14 +20,18 @@ the six already read show no 2023 MCQ item belongs to chapters 5, 10, 14 or 15.
 Dhaka 2023 CQ (Newton p. 51) was read whole: its ক/খ/গ/ঘ sections carry chapters
 2, 3, 8, 9, 13, 16 and 17 only, so it gave nothing for those three.
 
-**Q-1d: use the school papers (Newton pp. 95–118) for the last gaps.** They are
-full-syllabus, one institution per page, and are labelled
-`source.type = "model_question"`. p. 95 already produced `CH05-Q0010`,
-`CH06-Q0010`, `CH06-Q0011`. Chapters **10, 14 and 15** remain empty. Read
-pp. 96–101 next (Cumilla Cadet, Sylhet Cadet, Barishal Cadet, Manikpur,
-Motijheel, Shahid Police Smriti) and stop as soon as each of the three has one
-verified item. Acceptance: one verified item per chapter, correctly typed as a
-school item and never as a board item.
+**Q-1d: school papers for the last gaps — 3 of 4 chapters now have items.**
+pp. 95, 96 and 97 were read whole: ch5 now has two items, ch6 two, ch14 two.
+**Chapters 10 (দূরত্ব ও উচ্চতা) and 15 (ক্ষেত্রফল সংক্রান্ত উপপাদ্য) are still
+empty** after thirteen pages: six 2023 board MCQ papers, the Dhaka and Rajshahi
+2023 CQ papers, and three school papers.
+
+**Q-1e (next unit): the 2022 and 2020 CQ papers.** Read the geometry sections of
+Cumilla 2022 CQ (p. 63) and Dhaka 2022 CQ (p. 60) for a chapter-15 "প্রমাণ কর"
+part, and the trigonometry sections for a chapter-10 height-and-distance part.
+If two pages yield nothing, accept that these two chapters are examined mostly in
+the textbook exercise and record that in UNRESOLVED_ISSUES rather than forcing a
+misattributed item.
 
 **Q-2: enrich chapters 1, 4, 5, 6, 10, 12, 13, 14, 15 with verified board
 items** from whatever Q-1 maps. One chapter per batch: read the page, extract,

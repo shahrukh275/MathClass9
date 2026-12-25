@@ -75,6 +75,13 @@ The Newton answer table marks the correct option with a circle that cannot be
 distinguished at 700 dpi, so neither answer was taken from it — both were
 derived, which is why this source is safe to use.
 
+### Chapters 14 and 5 — 3 more school-paper items (Newton pp. 96–97)
+| Item | Recomputed | Result |
+|---|---|---|
+| Ch14, `EF` with `DE = BC = 4.5`, `DF = 1.5` | parallelogram gives `DE = BC`; `EF = 3`; cross-checked by the ratio `DF/DE = 1/3` | PASS |
+| Ch14, `CF` with `AF/AC = DF/BC = 1/3` | `AC = 3·AF = 6`, so `CF = 4`; substituting back gives `2/6 = 1.5/4.5` ✓ | PASS |
+| Ch5, `px² + qx + r = 0` quadratic ⟺ `p ≠ 0` | `p = 0` collapses it to `3x − 6 = 0` with the single root `x = 2`, so no two roots | PASS |
+
 ### Chapters 5 and 6 — 3 school-paper items, Newton p. 95 (Pabna Cadet College)
 | Item | Recomputed | Result |
 |---|---|---|

@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Coverage is now complete against the textbook's body pages.** The audit
-records 17 chapters, 34 decks and 4,506 slides (2,253 per language), every
+records 17 chapters, 34 decks and 4,530 slides (2,265 per language), every
 page of all 17 chapter extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
 decks of every chapter matching slide-for-slide. Evidence:
 [All-Chapters-Complete-2026-12-25.md](Reports/Final-QA/All-Chapters-Complete-2026-12-25.md)
@@ -34,7 +34,7 @@ requirement set). Everything else that records state:
 | [GITHUB_CHANGELOG.md](GITHUB_CHANGELOG.md) | recent commits |
 
 Current numbers: 302 concepts · 136 laws · 36 theorems · 147 worked examples ·
-240 stored questions of which **55 carry a board tag read from a printed page** ·
+243 stored questions of which **55 carry a board tag read from a printed page** ·
 344/344 textbook pages · 0 layout overflows · 0 structural problems · 0 broken
 links · bn/en parity PASS on all 17 chapters. Animation playback and a rendered
 visual pass are **not tested** (no PowerPoint or LibreOffice in the build

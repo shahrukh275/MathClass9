@@ -1970,6 +1970,166 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH14-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৬ — কুমিল্লা ক্যাডেট কলেজ, বহুনির্বাচনি ২৪",
+     "en": "Newton Publications, top-school papers, p. 96 — Cumilla Cadet College, MCQ 24"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON007",
+    "CH14-CON002"
+   ],
+   "text": {
+    "bn": "উদ্দীপকের চিত্রে EF এর দৈর্ঘ্য কত? (ক) ১.৫ (খ) ২.৫ (গ) ৩ (ঘ) ৪",
+    "en": "In the figure of the stem, what is the length of EF? (a) 1.5 (b) 2.5 (c) 3 (d) 4"
+   },
+   "solution": {
+    "given": {
+     "bn": "△ABC-তে BC = ৪.৫, D, AB-এর উপর ও F, AC-এর উপর এমনভাবে যে DF ∥ BC; AF = ২, DF = ১.৫। DE ∥ BC এবং EC ∥ AB, ∴ DECB একটি সামান্তরিক।",
+     "en": "In △ABC, BC = 4.5. D lies on AB and F on AC with DF ∥ BC, AF = 2 and DF = 1.5. DE ∥ BC and EC ∥ AB, so DECB is a parallelogram."
+    },
+    "required": {
+     "bn": "EF এর দৈর্ঘ্য।",
+     "en": "the length EF."
+    },
+    "concept": {
+     "bn": "DE ∥ BC এবং EC ∥ AB হওয়ায় DECB সামান্তরিক, ∴ DE = BC = ৪.৫। আর F, DE-এর উপর অবস্থিত, ∴ EF = DE − DF।",
+     "en": "Because DE ∥ BC and EC ∥ AB, DECB is a parallelogram, so DE = BC = 4.5. Since F lies on DE, EF = DE − DF."
+    },
+    "formula": {
+     "bn": "সামান্তরিকের বিপরীত বাহু সমান: DE = BC",
+     "en": "opposite sides of a parallelogram are equal: DE = BC"
+    },
+    "steps": {
+     "bn": [
+      "DE ∥ BC (দেওয়া) এবং EC ∥ AB (চিত্র), ∴ DECB সামান্তরিক।",
+      "∴ DE = BC = ৪.৫।",
+      "EF = DE − DF = ৪.৫ − ১.৫ = ৩ ⇒ (গ)।"
+     ],
+     "en": [
+      "DE ∥ BC (given) and EC ∥ AB (figure), so DECB is a parallelogram.",
+      "∴ DE = BC = 4.5.",
+      "EF = DE − DF = 4.5 − 1.5 = 3 ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ৩",
+     "en": "(c) 3"
+    },
+    "check": {
+     "bn": "যাচাই: DECB সামান্তরিকে DE = BC = ৪.৫; DF = ১.৫ দেওয়া, ∴ EF = ৩। আবার △ADF ~ △ABC থেকে AC = ৬ পাওয়া যায়, যা চিত্রের অনুপাতের সঙ্গে মেলে।",
+     "en": "Check: in parallelogram DECB, DE = BC = 4.5 with DF = 1.5 given, so EF = 3; △ADF ~ △ABC independently gives AC = 6, consistent with the figure's proportions."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সদৃশ ত্রিভুজের অনুপাতে",
+      "en": "Alternative: through the similarity ratio"
+     },
+     "steps": {
+      "bn": [
+       "DF ∥ BC, ∴ △ADF ~ △ABC ⇒ DF/BC = ১.৫/৪.৫ = ১/৩।",
+       "সামান্তরিকে DE = BC ⇒ DE/BC = ১, এবং DF/DE = ১/৩ ⇒ EF/DE = ২/৩ ⇒ EF = (২/৩)·৪.৫ = ৩ ⇒ (গ)।"
+      ],
+      "en": [
+       "DF ∥ BC, so △ADF ~ △ABC ⇒ DF/BC = 1.5/4.5 = 1/3.",
+       "The parallelogram gives DE = BC, so DF/DE = 1/3 ⇒ EF/DE = 2/3 ⇒ EF = (2/3)·4.5 = 3 ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "৩",
+      "en": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH14-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৬ — কুমিল্লা ক্যাডেট কলেজ, বহুনির্বাচনি ২৫",
+     "en": "Newton Publications, top-school papers, p. 96 — Cumilla Cadet College, MCQ 25"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH14-CON007",
+    "CH14-CON002"
+   ],
+   "text": {
+    "bn": "উদ্দীপকের চিত্রে CF এর দৈর্ঘ্য কত? (ক) ২ (খ) ২.৫ (গ) ৩ (ঘ) ৪",
+    "en": "In the figure of the stem, what is the length of CF? (a) 2 (b) 2.5 (c) 3 (d) 4"
+   },
+   "solution": {
+    "given": {
+     "bn": "△ABC-তে BC = ৪.৫, D, AB-এর উপর ও F, AC-এর উপর এমনভাবে যে DF ∥ BC; AF = ২, DF = ১.৫। DE ∥ BC এবং EC ∥ AB, ∴ DECB একটি সামান্তরিক।",
+     "en": "In △ABC, BC = 4.5. D lies on AB and F on AC with DF ∥ BC, AF = 2 and DF = 1.5. DE ∥ BC and EC ∥ AB, so DECB is a parallelogram."
+    },
+    "required": {
+     "bn": "CF এর দৈর্ঘ্য।",
+     "en": "the length CF."
+    },
+    "concept": {
+     "bn": "DF ∥ BC হওয়ায় △ADF ও △ABC সদৃশ; ∴ AF/AC = DF/BC। এখান থেকে AC পাওয়া যায়, তারপর CF = AC − AF।",
+     "en": "Because DF ∥ BC, triangles ADF and ABC are similar, so AF/AC = DF/BC. That gives AC, and then CF = AC − AF."
+    },
+    "formula": {
+     "bn": "AF/AC = DF/BC",
+     "en": "AF/AC = DF/BC"
+    },
+    "steps": {
+     "bn": [
+      "△ADF ~ △ABC (DF ∥ BC), ∴ AF/AC = DF/BC = ১.৫/৪.৫ = ১/৩।",
+      "∴ AC = ৩ × AF = ৩ × ২ = ৬।",
+      "CF = AC − AF = ৬ − ২ = ৪ ⇒ (ঘ)।"
+     ],
+     "en": [
+      "△ADF ~ △ABC because DF ∥ BC, so AF/AC = DF/BC = 1.5/4.5 = 1/3.",
+      "∴ AC = 3 × AF = 3 × 2 = 6.",
+      "CF = AC − AF = 6 − 2 = 4 ⇒ (d)."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) ৪",
+     "en": "(d) 4"
+    },
+    "check": {
+     "bn": "যাচাই: AC = ৬ বসালে AF/AC = ২/৬ = ১/৩ = DF/BC ✓; ∴ CF = ৪ এবং এটি △ADF ~ △ABC-এর সঙ্গে সঙ্গতিপূর্ণ।",
+     "en": "Check: with AC = 6, AF/AC = 2/6 = 1/3 = DF/BC ✓, so CF = 4, consistent with △ADF ~ △ABC."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অনুপাতের ধর্ম ব্যবহারে",
+      "en": "Alternative: using the ratio property"
+     },
+     "steps": {
+      "bn": [
+       "সদৃশ ত্রিভুজে বাহুগুলো একই অনুপাতে থাকে: AF : AC = DF : BC = ১ : ৩।",
+       "∴ AF : FC = ১ : ২ ⇒ FC = ২ × AF = ২ × ২ = ৪ ⇒ (ঘ)।"
+      ],
+      "en": [
+       "In similar triangles the sides keep one ratio: AF : AC = DF : BC = 1 : 3.",
+       "∴ AF : FC = 1 : 2 ⇒ FC = 2 × AF = 2 × 2 = 4 ⇒ (d)."
+      ]
+     },
+     "answer": {
+      "bn": "৪",
+      "en": "4"
+     }
+    }
+   ]
   }
  ],
  "summary": {

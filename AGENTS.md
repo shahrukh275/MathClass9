@@ -484,3 +484,14 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   space-separated numbers is an argparse error, and the build silently does not
   run while the gates still pass on the *old* decks — always check the printed
   slide counts changed.
+* **Chapter 14's first items came from a figure, not a formula**: Cumilla Cadet
+  College (p. 96) gives an `AF = 2`, `DF = 1.5`, `BC = 4.5` figure with `DF ∥ BC`
+  and a parallelogram `DECB`, so `EF = DE − DF = 3` and `CF = AC − AF = 4`. The
+  figure must be cropped at 650–700 dpi: at 300 dpi the apex A is unreadable and
+  the "1.5" could be taken for `DE` instead of `DF`, which flips both answers.
+* **Sylhet Cadet College (p. 97) MCQ 10** gave `CH05-Q0011`
+  (`px² + qx + r = 0` quadratic ⟺ `p ≠ 0`).
+* **Chapters 10 and 15 are still empty after thirteen pages** (six board MCQ
+  papers, Dhaka and Rajshahi 2023 CQ, three school papers). Try the 2022/2020 CQ
+  papers (Newton pp. 60–77) next; if those fail too, say so in
+  UNRESOLVED_ISSUES rather than inventing an attribution.

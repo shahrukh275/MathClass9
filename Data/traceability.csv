@@ -857,6 +857,8 @@ CH05,CH05-Q0009,textbook,,Chapter-05-Bangla.pptx,91,bn,OK
 CH05,CH05-Q0009,textbook,,Chapter-05-English.pptx,91,en,OK
 CH05,CH05-Q0010,model_question,,Chapter-05-Bangla.pptx,95,bn,OK
 CH05,CH05-Q0010,model_question,,Chapter-05-English.pptx,95,en,OK
+CH05,CH05-Q0011,model_question,,Chapter-05-Bangla.pptx,99,bn,OK
+CH05,CH05-Q0011,model_question,,Chapter-05-English.pptx,99,en,OK
 CH06,CH06-CON001,definition,113,Chapter-06-Bangla.pptx,7,bn,OK
 CH06,CH06-CON001,concept-detail,113,Chapter-06-Bangla.pptx,8,bn,OK
 CH06,CH06-CON001,definition,113,Chapter-06-English.pptx,7,en,OK
@@ -2081,6 +2083,10 @@ CH14,CH14-Q0009,model_question,,Chapter-14-Bangla.pptx,104,bn,OK
 CH14,CH14-Q0009,model_question,,Chapter-14-English.pptx,104,en,OK
 CH14,CH14-Q0010,model_question,,Chapter-14-Bangla.pptx,108,bn,OK
 CH14,CH14-Q0010,model_question,,Chapter-14-English.pptx,108,en,OK
+CH14,CH14-Q0011,model_question,,Chapter-14-Bangla.pptx,112,bn,OK
+CH14,CH14-Q0011,model_question,,Chapter-14-English.pptx,112,en,OK
+CH14,CH14-Q0012,model_question,,Chapter-14-Bangla.pptx,116,bn,OK
+CH14,CH14-Q0012,model_question,,Chapter-14-English.pptx,116,en,OK
 CH14,CH14-TH001,theorem,268,Chapter-14-Bangla.pptx,54,bn,OK
 CH14,CH14-TH001,theorem,268,Chapter-14-English.pptx,54,en,OK
 CH14,CH14-TH002,theorem,269,Chapter-14-Bangla.pptx,55,bn,OK

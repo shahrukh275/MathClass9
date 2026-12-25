@@ -1450,6 +1450,86 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH05-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৭ — সিলেট ক্যাডেট কলেজ, বহুনির্বাচনি ১০",
+     "en": "Newton Publications, top-school papers, p. 97 — Sylhet Cadet College, MCQ 10"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH05-CON002",
+    "CH05-CON011"
+   ],
+   "text": {
+    "bn": "কোন শর্তে px² + qx + r = ০ একটি দ্বিঘাত সমীকরণ হবে? (ক) p = ০ (খ) p ≠ ০ (গ) q ≠ ০ (ঘ) r ≠ ০",
+    "en": "Under which condition is px² + qx + r = 0 a quadratic equation? (a) p = 0 (b) p ≠ 0 (c) q ≠ 0 (d) r ≠ 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "সমীকরণ px² + qx + r = ০",
+     "en": "the equation px² + qx + r = 0"
+    },
+    "required": {
+     "bn": "দ্বিঘাত হওয়ার শর্ত।",
+     "en": "the condition for it to be quadratic."
+    },
+    "concept": {
+     "bn": "দ্বিঘাত সমীকরণে চলকের সর্বোচ্চ ঘাত ২ হতে হয়; ঘাত ২-এর পদটির সহগ শূন্য হলে পদটি বিলুপ্ত হয়ে সমীকরণটি সরল (একঘাত) হয়ে যায়। তাই x²-এর সহগ p অবশ্যই অশূন্য হতে হবে।",
+     "en": "A quadratic equation must have degree 2; if the x² coefficient vanishes the term disappears and the equation becomes linear, so p must be non-zero."
+    },
+    "formula": {
+     "bn": "px² + qx + r = ০ দ্বিঘাত ⟺ p ≠ ০",
+     "en": "px² + qx + r = 0 is quadratic ⟺ p ≠ 0"
+    },
+    "steps": {
+     "bn": [
+      "সমীকরণের ঘাত নির্ভর করে x²-এর সহগ p-এর উপর।",
+      "p = ০ হলে সমীকরণটি qx + r = ০, যা একঘাত; ∴ দ্বিঘাত হতে হলে p ≠ ০।",
+      "∴ উত্তর (খ)।"
+     ],
+     "en": [
+      "The degree depends on the coefficient p of x².",
+      "If p = 0 the equation becomes qx + r = 0, which is linear; so p ≠ 0 is required.",
+      "∴ the answer is (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) p ≠ ০",
+     "en": "(b) p ≠ 0"
+    },
+    "check": {
+     "bn": "যাচাই: p = ০, q = ৩, r = −৬ নিলে ৩x − ৬ = ০ ⇒ x = ২, একটিমাত্র মূল — দ্বিঘাতের দুটি মূল হয় না; ∴ p ≠ ০ শর্তটি অপরিহার্য।",
+     "en": "Check: with p = 0, q = 3, r = −6 we get 3x − 6 = 0 ⇒ x = 2, a single root, never the two roots of a quadratic; so p ≠ 0 is essential."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উদাহরণ দিয়ে যাচাই",
+      "en": "Alternative: test with an example"
+     },
+     "steps": {
+      "bn": [
+       "p = ১, q = ০, r = −৪ ⇒ x² − ৪ = ০ ⇒ x = ±২ — দুটি মূল, ∴ দ্বিঘাত (এখানে q = ০ হলেও চলে)।",
+       "p = ০ ⇒ একঘাত; ∴ শুধু p ≠ ০ শর্তটি প্রয়োজন ⇒ (খ)।"
+      ],
+      "en": [
+       "With p = 1, q = 0, r = −4: x² − 4 = 0 ⇒ x = ±2, two roots, so q may be 0 and the equation is still quadratic.",
+       "With p = 0 it is linear; so only p ≠ 0 matters ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "p ≠ ০",
+      "en": "p ≠ 0"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

@@ -3,6 +3,7 @@
 `main` branch only; no pull requests. Generated from `git log` by
 `Scripts/validation/build_docs.py`.
 
+- `96899c3` (2026-12-25) — Give chapters 5 and 6 their first exam items from a school paper
 - `f614b54` (2026-12-25) — Read six 2023 papers, add chapter 12's first board MCQ, switch the plan to CQ
 - `0726aa9` (2026-12-25) — Give chapter 1 its first board MCQ from the Jashore 2023 paper
 - `268634f` (2026-12-25) — Mine the Rajshahi 2023 paper and give chapter 13 its first board MCQs
@@ -27,4 +28,3 @@
 - `5cc28d7` (2026-12-25) — Complete chapter 1: read pages 9-20 and add 10 concepts, 9 laws, 14 examples, 10 solved questions
 - `48a2912` (2026-12-24) — Bring basics to reference depth: symbols table and 114 alternative solutions
 - `404787a` (2026-12-24) — Give every concept a second, teaching slide (228 concepts, both editions)
-- `f142706` (2026-12-24) — Add a laws-and-reasoning layer to every chapter deck

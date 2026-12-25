@@ -91,6 +91,24 @@ unambiguous reading, which is what these decks use:
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
 
+### School papers, second and third pages (2026-12-25)
+
+Two more school papers were read whole — Cumilla Cadet College (p. 96) and Sylhet
+Cadet College (p. 97) — plus Rajshahi Board 2023 CQ (p. 52).
+
+* `CH14-Q0011` and `CH14-Q0012` (**chapter 14's first two items**) come from the
+  Cumilla Cadet figure: `DF ∥ BC`, `AF = 2`, `DF = 1.5`, `BC = 4.5`, `DECB` a
+  parallelogram ⇒ `EF = 4.5 − 1.5 = 3` and `CF = 6 − 2 = 4`.
+* `CH05-Q0011` from Sylhet Cadet MCQ 10: `px² + qx + r = 0` is quadratic ⟺
+  `p ≠ 0` (if p = 0 it is linear, with one root instead of two).
+* Sylhet Cadet MCQ 29 (rotational symmetry of a cube) also belongs to chapter 14
+  and may be added later; it needs the printed options read again.
+
+**Chapters 10 and 15 still have no item after thirteen pages read.** Rajshahi
+2023 CQ (p. 52) has sections ক/খ/গ/ঘ but no height-distance part and no area
+theorem, like Dhaka 2023 CQ. Next probe for them: the geometry and trigonometry
+sections of the 2022 and 2020 CQ papers (Newton pp. 60–77).
+
 ### School papers fill the gap the board papers leave (2026-12-25)
 
 Newton pp. 95–118 are **শীর্ষস্থানীয় স্কুল/কলেজের বহুনির্বাচনি প্রশ্নপত্র** — a
