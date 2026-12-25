@@ -1842,6 +1842,92 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH11-Q0013",
+   "marks": 3,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৭১, ১৩(ক) — [চ.বো. '১৯]",
+     "en": "Udvash SSC 2026 question bank, p. 171, item 13(a) — [Chattogram Board 2019]"
+    },
+    "board": {
+     "bn": "চট্টগ্রাম বোর্ড",
+     "en": "Chattogram Board"
+    },
+    "year": "2019",
+    "verified": true,
+    "book_page": 171,
+    "pdf_page": 177
+   },
+   "concept_ids": [
+    "CH11-CON006"
+   ],
+   "text": {
+    "bn": "p : q = q : r হলে দেখাও যে, p/r = (p² + q²)/(q² + r²)।",
+    "en": "If p : q = q : r, show that p/r = (p² + q²)/(q² + r²)."
+   },
+   "solution": {
+    "given": {
+     "bn": "p : q = q : r",
+     "en": "p : q = q : r"
+    },
+    "required": {
+     "bn": "দেখাতে হবে p/r = (p² + q²)/(q² + r²)",
+     "en": "Show that p/r = (p² + q²)/(q² + r²)"
+    },
+    "concept": {
+     "bn": "ধারাবাহিক অনুপাতে q² = pr; এরপর লব ও হরে q² এর জায়গায় pr বসিয়ে সরল করা হয়।",
+     "en": "In a continued proportion q² = pr; substitute pr for q² in numerator and denominator and simplify."
+    },
+    "formula": {
+     "bn": "p/q = q/r ⇒ q² = pr",
+     "en": "p/q = q/r ⇒ q² = pr"
+    },
+    "steps": {
+     "bn": [
+      "p : q = q : r ⇒ p/q = q/r ⇒ q² = pr।",
+      "বামপক্ষ = p/r।",
+      "ডানপক্ষ = (p² + q²)/(q² + r²) = (p² + pr)/(pr + r²) = p(p + r)/r(p + r) = p/r।",
+      "∴ বামপক্ষ = ডানপক্ষ (দেখানো হলো)।"
+     ],
+     "en": [
+      "p : q = q : r ⇒ p/q = q/r ⇒ q² = pr.",
+      "Left side = p/r.",
+      "Right side = (p² + pr)/(pr + r²) = p(p + r)/r(p + r) = p/r.",
+      "∴ left side = right side (shown)."
+     ]
+    },
+    "answer": {
+     "bn": "p/r = (p² + q²)/(q² + r²) (দেখানো হলো)",
+     "en": "p/r = (p² + q²)/(q² + r²) (shown)"
+    },
+    "check": {
+     "bn": "p = 4, q = 2, r = 1 বসিয়ে: (16 + 4)/(4 + 1) = 4 = p/r — যাচাই সম্পন্ন।",
+     "en": "With p = 4, q = 2, r = 1: (16 + 4)/(4 + 1) = 4 = p/r — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ধরি p/q = q/r = k",
+      "en": "Alternative: let p/q = q/r = k"
+     },
+     "steps": {
+      "bn": [
+       "p = kq, q = kr ⇒ p = k²r; LHS = p/r = k² এবং RHS = (k⁴r² + k²r²)/(k²r² + r²) = k²(r²(k²+1))/(r²(k²+1)) = k²।"
+      ],
+      "en": [
+       "p = kq, q = kr ⇒ p = k²r; LHS = k², RHS = (k⁴r² + k²r²)/(k²r² + r²) = k²."
+      ]
+     },
+     "answer": {
+      "bn": "k² = k²",
+      "en": "k² = k²"
+     }
+    }
+   ]
   }
  ],
  "summary": {
