@@ -273,10 +273,10 @@ the title. All four are fixed.
   by the builder; there is no automated animation test in this repository.
 * **Six board questions are now attributed, the rest are not.** The Udvash SSC
   2026 question bank was downloaded, read and indexed
-  (`QUESTION_BANK_INDEX.md`); `CH03-Q0012` … `CH03-Q0017` carry the board tag and
-  year exactly as that book prints them, with the book and PDF page recorded.
-  The other 173 questions are textbook-exercise, model or board-pattern items and
-  must not be presented as past board questions.
+  (`QUESTION_BANK_INDEX.md`); twelve questions now carry the board tag and year exactly as
+  that book prints them, with the book and PDF page recorded (chapters 3, 11 and
+  17). The other 173 are textbook-exercise, model or board-pattern items and must
+  not be presented as past board questions.
 * Chapter cross-checking against the English edition (390 pp, different
   pagination) has not been done.
 

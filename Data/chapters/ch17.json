@@ -1457,6 +1457,254 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH17-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৫ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 75 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 266,
+    "pdf_page": 272
+   },
+   "concept_ids": [
+    "CH17-CON016"
+   ],
+   "text": {
+    "bn": "10, 15, 7, 9, 8, 11, 15, 8, 10, 9, 8 উপাত্তগুলোর প্রচুরক কত? (ক) 8 (খ) 9 (গ) 10 (ঘ) 15",
+    "en": "What is the mode of 10, 15, 7, 9, 8, 11, 15, 8, 10, 9, 8? (a) 8 (b) 9 (c) 10 (d) 15"
+   },
+   "solution": {
+    "given": {
+     "bn": "উপাত্ত: 10, 15, 7, 9, 8, 11, 15, 8, 10, 9, 8",
+     "en": "Data: 10, 15, 7, 9, 8, 11, 15, 8, 10, 9, 8"
+    },
+    "required": {
+     "bn": "প্রচুরক।",
+     "en": "The mode."
+    },
+    "concept": {
+     "bn": "প্রচুরক হলো সবচেয়ে বেশিবার উপস্থাপিত মান।",
+     "en": "The mode is the value that occurs most often."
+    },
+    "formula": {
+     "bn": "mode = highest frequency value",
+     "en": "mode = highest frequency value"
+    },
+    "steps": {
+     "bn": [
+      "গণনা করি: 8 আছে ৩ বার, 10 আছে ২ বার, 15 আছে ২ বার, 9 আছে ২ বার, 7 ও 11 একটি করে।",
+      "∴ সর্বোচ্চ বারংবারতা ৩, যে মানের জন্য তা 8; ∴ প্রচুরক 8।"
+     ],
+     "en": [
+      "Counts: 8 appears 3 times; 10, 15 and 9 twice each; 7 and 11 once.",
+      "∴ the highest frequency is 3, for the value 8, so the mode is 8."
+     ]
+    },
+    "answer": {
+     "bn": "8 (ক)",
+     "en": "8 (a)"
+    },
+    "check": {
+     "bn": "মোট গণনা 3 + 2 + 2 + 2 + 1 + 1 = 11 = উপাত্তসংখ্যা — যাচাই সম্পন্ন।",
+     "en": "The counts add to 11, the number of data points — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সারণি বানিয়ে",
+      "en": "Alternative: build a frequency table"
+     },
+     "steps": {
+      "bn": [
+       "মান ও বারংবারতার ছক তৈরি করলে দ্রুত 8 এর ৩ বার দেখা যায়।"
+      ],
+      "en": [
+       "A quick frequency table shows 8 with count 3."
+      ]
+     },
+     "answer": {
+      "bn": "8",
+      "en": "8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH17-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৭ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 77 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 266,
+    "pdf_page": 272
+   },
+   "concept_ids": [
+    "CH17-CON011"
+   ],
+   "text": {
+    "bn": "5 থেকে 1015 পর্যন্ত স্বাভাবিক জোড় সংখ্যার গড় কত? (ক) 1020 (খ) 1010 (গ) 510 (ঘ) 505",
+    "en": "What is the mean of the even natural numbers from 5 to 1015? (a) 1020 (b) 1010 (c) 510 (d) 505"
+   },
+   "solution": {
+    "given": {
+     "bn": "5 থেকে 1015 পর্যন্ত জোড় সংখ্যা",
+     "en": "The even numbers from 5 to 1015"
+    },
+    "required": {
+     "bn": "গড়।",
+     "en": "The mean."
+    },
+    "concept": {
+     "bn": "সমান্তর ধারার গড় = (প্রথম পদ + শেষ পদ)/2।",
+     "en": "For an arithmetic sequence the mean is (first + last)/2."
+    },
+    "formula": {
+     "bn": "mean = (first even + last even)/2",
+     "en": "mean = (first even + last even)/2"
+    },
+    "steps": {
+     "bn": [
+      "সীমার ভেতরের প্রথম জোড় সংখ্যা 6 এবং শেষ জোড় সংখ্যা 1014।",
+      "∴ গড় = (6 + 1014)/2 = 1020/2 = 510।"
+     ],
+     "en": [
+      "The first even number in the range is 6 and the last is 1014.",
+      "∴ mean = (6 + 1014)/2 = 1020/2 = 510."
+     ]
+    },
+    "answer": {
+     "bn": "510 (গ)",
+     "en": "510 (c)"
+    },
+    "check": {
+     "bn": "পদসংখ্যা 505; যোগফল 505 × 510 = 257550, ∴ গড় = 510 — যাচাই সম্পন্ন।",
+     "en": "There are 505 terms; the sum is 505 × 510 = 257550, so the mean is 510 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সমষ্টি ÷ পদসংখ্যা",
+      "en": "Alternative: sum ÷ count"
+     },
+     "steps": {
+      "bn": [
+       "পদসংখ্যা n = (1014 − 6)/2 + 1 = 505; সমষ্টি = n/2 × (প্রথম + শেষ) = 505 × 510; ∴ গড় 510।"
+      ],
+      "en": [
+       "n = (1014 − 6)/2 + 1 = 505; sum = 505 × 510, so the mean is 510."
+      ]
+     },
+     "answer": {
+      "bn": "510",
+      "en": "510"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH17-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২৬৬, MCQ ৭৮ — [সকল বোর্ড]",
+     "en": "Udvash SSC 2026 question bank, p. 266, MCQ 78 — [all boards]"
+    },
+    "board": {
+     "bn": "সকল বোর্ড",
+     "en": "all boards"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 266,
+    "pdf_page": 272
+   },
+   "concept_ids": [
+    "CH17-CON015"
+   ],
+   "text": {
+    "bn": "মধ্যক = 48.96, L = 48, Fc = 31, h = 6, f_m = 25 হলে n এর মান কত? (ক) 60 (খ) 62 (গ) 65 (ঘ) 70",
+    "en": "If the median is 48.96, L = 48, Fc = 31, h = 6 and f_m = 25, what is n? (a) 60 (b) 62 (c) 65 (d) 70"
+   },
+   "solution": {
+    "given": {
+     "bn": "মধ্যক 48.96, L = 48, Fc = 31, h = 6, f_m = 25",
+     "en": "median 48.96, L = 48, Fc = 31, h = 6, f_m = 25"
+    },
+    "required": {
+     "bn": "n (উপাত্তসংখ্যা)।",
+     "en": "n, the number of observations."
+    },
+    "concept": {
+     "bn": "শ্রেণিবদ্ধ উপাত্তের মধ্যকের সূত্রে চারটি রাশি জানা থাকলে n পাওয়া যায়।",
+     "en": "With four quantities known, the grouped-median formula gives n."
+    },
+    "formula": {
+     "bn": "median = L + ((n/2 − Fc)/f_m) × h",
+     "en": "median = L + ((n/2 − Fc)/f_m) × h"
+    },
+    "steps": {
+     "bn": [
+      "48.96 = 48 + ((n/2 − 31)/25) × 6 ⇒ 0.96 = 6(n/2 − 31)/25।",
+      "⇒ n/2 − 31 = 0.96 × 25/6 = 4।",
+      "⇒ n/2 = 35 ∴ n = 70।"
+     ],
+     "en": [
+      "48.96 = 48 + ((n/2 − 31)/25) × 6 ⇒ 0.96 = 6(n/2 − 31)/25.",
+      "⇒ n/2 − 31 = 0.96 × 25/6 = 4.",
+      "⇒ n/2 = 35, so n = 70."
+     ]
+    },
+    "answer": {
+     "bn": "70 (ঘ)",
+     "en": "70 (d)"
+    },
+    "check": {
+     "bn": "n = 70 বসিয়ে: 48 + ((35 − 31)/25) × 6 = 48 + 0.96 = 48.96 — যাচাই সম্পন্ন।",
+     "en": "Putting n = 70: 48 + (4/25) × 6 = 48.96 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বিপরীত ক্রমে সাজিয়ে",
+      "en": "Alternative: work backwards"
+     },
+     "steps": {
+      "bn": [
+       "মধ্যক − L = 0.96; 0.96 × f_m/h = 4; ∴ n/2 = Fc + 4 = 35; n = 70।"
+      ],
+      "en": [
+       "median − L = 0.96; 0.96 × 25/6 = 4; so n/2 = 31 + 4 = 35 and n = 70."
+      ]
+     },
+     "answer": {
+      "bn": "70",
+      "en": "70"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

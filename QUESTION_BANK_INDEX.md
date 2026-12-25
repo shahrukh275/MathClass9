@@ -45,6 +45,8 @@ this repository still carry only textbook-exercise and model questions.
 |---|---|---|---|
 | 3 | 4 MCQ + 2 CQ | `Data/chapters/ch03.json` ids `CH03-Q0012` … `CH03-Q0017` | copied from the printed tags (e.g. `[সকল বোর্ড]`, `[রা.বো. '২২]`, `[সি.বো/ম.বো/য.বো/দি.বো/ঢা.বো]`) |
 | 11 | 1 CQ | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
+| 3 | 2 MCQ | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` → Rajshahi Board 2017 |
+| 17 | 3 MCQ | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সকল বোর্ড]` → all boards, no year printed |
 
 Each extracted item stores `source.type = "board"`, `source.board`,
 `source.year`, `source.book_page` and `source.pdf_page`, and its solution was

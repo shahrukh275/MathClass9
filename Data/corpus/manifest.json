@@ -23,10 +23,10 @@
    "file": "Bangla/Chapter-03-Bangla.pptx",
    "chapter": 3,
    "language": "Bangla",
-   "slides": 149,
-   "text_slides": 149,
-   "sha256": "93be87ad089518f92a285d7c46b4406c1ebf0fd11ad5ed2b7f3f3faf6bf5fed8",
-   "bytes": 484999
+   "slides": 157,
+   "text_slides": 157,
+   "sha256": "34f347ed536cfc3f225f550928fdfcfd96983a45fc5e597760fc89280b8c5e54",
+   "bytes": 508538
   },
   {
    "file": "Bangla/Chapter-04-Bangla.pptx",
@@ -149,10 +149,10 @@
    "file": "Bangla/Chapter-17-Bangla.pptx",
    "chapter": 17,
    "language": "Bangla",
-   "slides": 108,
-   "text_slides": 108,
-   "sha256": "717ad953eaf8b62577544c1b534db4e29db56e5c6dff720446b9c1856f45facd",
-   "bytes": 379994
+   "slides": 120,
+   "text_slides": 120,
+   "sha256": "f6f459ac9bd275065e258eea7b5cad485cc2f4540d1c8c3b137745626da070ad",
+   "bytes": 414833
   },
   {
    "file": "English/Chapter-01-English.pptx",
@@ -176,10 +176,10 @@
    "file": "English/Chapter-03-English.pptx",
    "chapter": 3,
    "language": "English",
-   "slides": 149,
-   "text_slides": 149,
-   "sha256": "4262e93e0908c7137a7df3ccd40a33bd1e245d5940499bb0d30556ca458e41dc",
-   "bytes": 424885
+   "slides": 157,
+   "text_slides": 157,
+   "sha256": "df3878a0144cac660cf3ea1d12f754fc35860220e8b1d8b813d3870447d88ee0",
+   "bytes": 445897
   },
   {
    "file": "English/Chapter-04-English.pptx",
@@ -302,14 +302,14 @@
    "file": "English/Chapter-17-English.pptx",
    "chapter": 17,
    "language": "English",
-   "slides": 108,
-   "text_slides": 108,
-   "sha256": "3118cf1effd4f4be336e8c858193efe0c273eb6c3b61526a2815751dc750f8d2",
-   "bytes": 316728
+   "slides": 120,
+   "text_slides": 120,
+   "sha256": "0c4a17ee90e27aeca03a319b0a4f6eba6f1acfe7e104f52c45ad71e4d9dcb3a0",
+   "bytes": 347534
   }
  ],
- "slides_indexed": 4026,
- "lexical_terms": 7182,
+ "slides_indexed": 4066,
+ "lexical_terms": 7197,
  "symbols": 37,
  "files": [
   "corpus.jsonl",

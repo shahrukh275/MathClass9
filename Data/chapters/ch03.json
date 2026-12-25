@@ -2204,6 +2204,170 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH03-Q0018",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৬, MCQ ১২২ — [রা.বো. '১৭]",
+     "en": "Udvash SSC 2026 question bank, p. 66, MCQ 122 — [Rajshahi Board 2017]"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2017",
+    "verified": true,
+    "book_page": 66,
+    "pdf_page": 72
+   },
+   "concept_ids": [
+    "CH03-CON004"
+   ],
+   "text": {
+    "bn": "x⁴ − x² + 1 = 0 হলে, (x + 1/x)² এর মান কত? (ক) 4 (খ) 3 (গ) 2 (ঘ) 0",
+    "en": "If x⁴ − x² + 1 = 0, what is (x + 1/x)²? (a) 4 (b) 3 (c) 2 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "x⁴ − x² + 1 = 0",
+     "en": "x⁴ − x² + 1 = 0"
+    },
+    "required": {
+     "bn": "(x + 1/x)²।",
+     "en": "(x + 1/x)²."
+    },
+    "concept": {
+     "bn": "সমীকরণকে x² দিয়ে ভাগ করলে x² + 1/x² পাওয়া যায়, তারপর 2 যোগ করতে হয়।",
+     "en": "Divide by x² to reach x² + 1/x², then add 2."
+    },
+    "formula": {
+     "bn": "(x + 1/x)² = x² + 1/x² + 2",
+     "en": "(x + 1/x)² = x² + 1/x² + 2"
+    },
+    "steps": {
+     "bn": [
+      "x² দিয়ে ভাগ করে: x² − 1 + 1/x² = 0 ∴ x² + 1/x² = 1।",
+      "∴ (x + 1/x)² = 1 + 2 = 3।"
+     ],
+     "en": [
+      "Dividing by x²: x² − 1 + 1/x² = 0, so x² + 1/x² = 1.",
+      "∴ (x + 1/x)² = 1 + 2 = 3."
+     ]
+    },
+    "answer": {
+     "bn": "3 (খ)",
+     "en": "3 (b)"
+    },
+    "check": {
+     "bn": "x² + 1/x² = 1 হলে (x + 1/x)² = 3 — যাচাই সম্পন্ন।",
+     "en": "x² + 1/x² = 1 gives (x + 1/x)² = 3 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x² = a ধরে",
+      "en": "Alternative: put x² = a"
+     },
+     "steps": {
+      "bn": [
+       "a² − a + 1 = 0 ⇒ a + 1/a = 1; এখানে a = x², ∴ x² + 1/x² = 1, ∴ (x + 1/x)² = 3।"
+      ],
+      "en": [
+       "a² − a + 1 = 0 gives a + 1/a = 1 with a = x², so (x + 1/x)² = 3."
+      ]
+     },
+     "answer": {
+      "bn": "3",
+      "en": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH03-Q0019",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৬৬, MCQ ১২৩ — [রা.বো. '১৭]",
+     "en": "Udvash SSC 2026 question bank, p. 66, MCQ 123 — [Rajshahi Board 2017]"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড",
+     "en": "Rajshahi Board"
+    },
+    "year": "2017",
+    "verified": true,
+    "book_page": 66,
+    "pdf_page": 72
+   },
+   "concept_ids": [
+    "CH03-CON010"
+   ],
+   "text": {
+    "bn": "x⁴ − x² + 1 = 0 হলে, x³ + 1/x³ এর মান কত? (ক) 3 (খ) 2 (গ) 1 (ঘ) 0",
+    "en": "If x⁴ − x² + 1 = 0, what is x³ + 1/x³? (a) 3 (b) 2 (c) 1 (d) 0"
+   },
+   "solution": {
+    "given": {
+     "bn": "x⁴ − x² + 1 = 0",
+     "en": "x⁴ − x² + 1 = 0"
+    },
+    "required": {
+     "bn": "x³ + 1/x³।",
+     "en": "x³ + 1/x³."
+    },
+    "concept": {
+     "bn": "প্রথমে x + 1/x বের করতে হয়, তারপর ঘন সূত্র।",
+     "en": "Find x + 1/x first, then use the cube identity."
+    },
+    "formula": {
+     "bn": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)",
+     "en": "x³ + 1/x³ = (x + 1/x)³ − 3(x + 1/x)"
+    },
+    "steps": {
+     "bn": [
+      "x² + 1/x² = 1 ⇒ (x + 1/x)² = 3 ⇒ x + 1/x = ±√3।",
+      "∴ x³ + 1/x³ = (±√3)³ − 3(±√3) = ±3√3 ∓ 3√3 = 0।"
+     ],
+     "en": [
+      "x² + 1/x² = 1 ⇒ (x + 1/x)² = 3 ⇒ x + 1/x = ±√3.",
+      "∴ x³ + 1/x³ = ±3√3 ∓ 3√3 = 0."
+     ]
+    },
+    "answer": {
+     "bn": "0 (ঘ)",
+     "en": "0 (d)"
+    },
+    "check": {
+     "bn": "a³ + b³ = (a + b)³ − 3ab(a + b) সূত্রে a = x, b = 1/x বসিয়ে ফল শূন্য — যাচাই সম্পন্ন।",
+     "en": "With a = x, b = 1/x in a³ + b³ = (a + b)³ − 3ab(a + b) the result is zero — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x³ + 1/x³ = (x + 1/x)(x² − 1 + 1/x²)",
+      "en": "Alternative: factor form"
+     },
+     "steps": {
+      "bn": [
+       "x² − 1 + 1/x² = 1 − 1 = 0, ∴ গুণফল শূন্য।"
+      ],
+      "en": [
+       "x² − 1 + 1/x² = 0, so the product is zero."
+      ]
+     },
+     "answer": {
+      "bn": "0",
+      "en": "0"
+     }
+    }
+   ]
   }
  ],
  "summary": {
