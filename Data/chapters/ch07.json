@@ -1117,6 +1117,260 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH07-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০২ — [রা.বো., চ.বো., ম.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 2 — [Rajshahi, Chattogram, Mymensingh 2025]"
+    },
+    "board": {
+     "bn": "রাজশাহী, চট্টগ্রাম ও ময়মনসিংহ বোর্ড",
+     "en": "Rajshahi, Chattogram and Mymensingh Boards"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "একটি নির্দিষ্ট চতুর্ভুজ অঙ্কনের জন্য কয়টি স্বতন্ত্র উপাত্তের প্রয়োজন? (ক) 2 (খ) 3 (গ) 4 (ঘ) 5",
+    "en": "How many independent data are needed to construct a specific quadrilateral? (a) 2 (b) 3 (c) 4 (d) 5"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি নির্দিষ্ট চতুর্ভুজ",
+     "en": "A specific quadrilateral"
+    },
+    "required": {
+     "bn": "প্রয়োজনীয় স্বতন্ত্র উপাত্তের সংখ্যা।",
+     "en": "The number of independent data needed."
+    },
+    "concept": {
+     "bn": "চতুর্ভুজে চারটি বাহু ও দুটি কর্ণ মিলিয়ে ছয়টি রাশি; কিন্তু চতুর্ভুজ নির্দিষ্ট হয় পাঁচটি স্বতন্ত্র উপাত্তে।",
+     "en": "A quadrilateral has four sides and two diagonals, six quantities in all, but five independent data fix it."
+    },
+    "formula": {
+     "bn": "quadrilateral: 5 independent data",
+     "en": "quadrilateral: 5 independent data"
+    },
+    "steps": {
+     "bn": [
+      "চতুর্ভুজের বাহু ও কোণ মিলিয়ে ৮টি অংশ থাকে, কিন্তু জ্যামিতিক নির্ভরতার কারণে স্বাধীন উপাত্ত ৫টি।",
+      "পাঠ্যপুস্তকে পাঁচ জোড়া উপাত্তের তালিকাই দেওয়া আছে (চার বাহু ও এক কর্ণ, তিন বাহু ও দুই কোণ ইত্যাদি)।",
+      "∴ উত্তর 5।"
+     ],
+     "en": [
+      "A quadrilateral has eight parts (four sides, four angles), but geometric dependence leaves five independent data.",
+      "The textbook itself lists five data sets for a quadrilateral (four sides and one diagonal, three sides and two angles, and so on).",
+      "∴ the answer is 5."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) 5",
+     "en": "(d) 5"
+    },
+    "check": {
+     "bn": "চার বাহু দিলে চতুর্ভুজ অনড় নয় (কর্ণ বদলালে আকৃতি বদলায়), তাই চারটি যথেষ্ট নয় — যাচাই সম্পন্ন।",
+     "en": "Four sides alone leave the shape flexible (a diagonal can change), so four are not enough — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ত্রিভুজের সঙ্গে তুলনা",
+      "en": "Alternative: compare with a triangle"
+     },
+     "steps": {
+      "bn": [
+       "ত্রিভুজ নির্দিষ্ট হয় ৩টি স্বাধীন উপাত্তে; প্রতিটি বাড়তি বাহু একটি উপাত্ত যোগ করে, ∴ চতুর্ভুজে ৩ + ২ = ৫।"
+      ],
+      "en": [
+       "A triangle needs 3 independent data; each extra vertex adds two, so a quadrilateral needs 5."
+      ]
+     },
+     "answer": {
+      "bn": "5",
+      "en": "5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — [সি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — [Cumilla Board 2025]"
+    },
+    "board": {
+     "bn": "কুমিল্লা বোর্ড",
+     "en": "Cumilla Board"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "একটি কর্ণের দৈর্ঘ্য দেওয়া থাকলে নিচের কোনটি আঁকা যাবে? (ক) রম্বস (খ) বর্গ (গ) আয়ত (ঘ) সামান্তরিক",
+    "en": "If only one diagonal is given, which figure can be constructed? (a) rhombus (b) square (c) rectangle (d) parallelogram"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি কর্ণের দৈর্ঘ্য",
+     "en": "One diagonal only"
+    },
+    "required": {
+     "bn": "যে চিত্রটি আঁকা যাবে।",
+     "en": "The figure that can be drawn."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণই তার আকৃতি সম্পূর্ণ নির্ধারণ করে: কর্ণ = বাহু × √2।",
+     "en": "For a square the diagonal fixes the whole figure: diagonal = side × √2."
+    },
+    "formula": {
+     "bn": "square: d = a√2 ⇒ a = d/√2",
+     "en": "square: d = a√2 ⇒ a = d/√2"
+    },
+    "steps": {
+     "bn": [
+      "বর্গের কর্ণ d হলে বাহু a = d/√2; কোণ সবসময় 90°, ∴ এক কর্ণেই বর্গ সম্পূর্ণ নির্ধারিত।",
+      "রম্বস, আয়ত ও সামান্তরিকের একই কর্ণে অসংখ্য ভিন্ন আকৃতি সম্ভব।",
+      "∴ উত্তর বর্গ।"
+     ],
+     "en": [
+      "For a square, d = a√2 gives a = d/√2 with all angles 90°, so one diagonal fixes it completely.",
+      "A rhombus, rectangle or parallelogram with the same diagonal can take infinitely many shapes.",
+      "∴ the answer is the square."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) বর্গ",
+     "en": "(b) square"
+    },
+    "check": {
+     "bn": "d = 10 হলে a = 10/√2 = 7.07 সে.মি.; 7.07² + 7.07² = 100 = d² — যাচাই সম্পন্ন।",
+     "en": "With d = 10, a = 7.07 cm and 7.07² + 7.07² = 100 = d² — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কর্ণকে বর্গের অতিভুজ ধরে",
+      "en": "Alternative: treat the diagonal as the hypotenuse"
+     },
+     "steps": {
+      "bn": [
+       "বর্গের কর্ণ দুই সমান বাহুর অতিভুজ; ∴ এক কর্ণ = দুই সমান বাহু নির্দিষ্ট, ∴ চিত্র নির্দিষ্ট।"
+      ],
+      "en": [
+       "The diagonal is the hypotenuse of two equal legs, so one diagonal fixes two equal sides."
+      ]
+     },
+     "answer": {
+      "bn": "বর্গ",
+      "en": "square"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — [সি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — [Cumilla Board 2025]"
+    },
+    "board": {
+     "bn": "কুমিল্লা বোর্ড",
+     "en": "Cumilla Board"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON002"
+   ],
+   "text": {
+    "bn": "একটি ত্রিভুজের দুইটি বাহুর দৈর্ঘ্য 4 সে.মি. এবং 10 সে.মি. হলে তৃতীয় বাহুর দৈর্ঘ্য কত সে.মি.? (ক) 5 (খ) 6 (গ) 8 (ঘ) 14",
+    "en": "Two sides of a triangle are 4 cm and 10 cm. Which can be the third side? (a) 5 (b) 6 (c) 8 (d) 14"
+   },
+   "solution": {
+    "given": {
+     "bn": "দুই বাহু 4 সে.মি. ও 10 সে.মি.",
+     "en": "Sides 4 cm and 10 cm"
+    },
+    "required": {
+     "bn": "তৃতীয় বাহুর সম্ভাব্য দৈর্ঘ্য।",
+     "en": "A possible third side."
+    },
+    "concept": {
+     "bn": "ত্রিভুজ অসমতার শর্ত: যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহু অপেক্ষা বড় হবে।",
+     "en": "Triangle inequality: the sum of any two sides must exceed the third."
+    },
+    "formula": {
+     "bn": "a + b > c",
+     "en": "a + b > c"
+    },
+    "steps": {
+     "bn": [
+      "প্রতিটি অপশন যাচাই করি: 5 → 4 + 5 = 9 < 10, অসম্ভব।",
+      "6 → 4 + 6 = 10, সমান, ∴ ত্রিভুজ হয় না (সরলরেখা)।",
+      "8 → 4 + 8 = 12 > 10 এবং 4 + 10 = 14 > 8, ∴ সম্ভব।",
+      "14 → 4 + 10 = 14, সমান, ∴ ত্রিভুজ হয় না।"
+     ],
+     "en": [
+      "Test each option: 5 → 4 + 5 = 9 < 10, impossible.",
+      "6 → 4 + 6 = 10, equal, so no triangle (straight line).",
+      "8 → 4 + 8 = 12 > 10 and 4 + 10 = 14 > 8, so possible.",
+      "14 → 4 + 10 = 14, equal, so no triangle."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) 8 সে.মি.",
+     "en": "(c) 8 cm"
+    },
+    "check": {
+     "bn": "তৃতীয় বাহু x হলে 10 − 4 < x < 10 + 4 ⇒ 6 < x < 14; এই সীমার একমাত্র অপশন 8 — যাচাই সম্পন্ন।",
+     "en": "With third side x, 6 < x < 14; the only option inside that range is 8 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সীমা নির্ণয়",
+      "en": "Alternative: find the bounds"
+     },
+     "steps": {
+      "bn": [
+       "|10 − 4| < x < 10 + 4 ⇒ 6 < x < 14; ∴ 8।"
+      ],
+      "en": [
+       "|10 − 4| < x < 10 + 4 ⇒ 6 < x < 14, so 8."
+      ]
+     },
+     "answer": {
+      "bn": "8",
+      "en": "8"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

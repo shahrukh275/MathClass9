@@ -293,3 +293,20 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **The book is the SSC 2026 short syllabus**: 1, 2, 3, 4, 8, 10, 11, 16, 17
   only. Chapters 5, 6, 7, 9, 12, 13, 14, 15 have no question section there, so
   they cannot be enriched from this source at all.
+
+## Notes added after the practical-geometry and circle wave (2026-12-25)
+
+* **The Udvash book numbers chapters by the short syllabus, not by NCTB.** Its
+  `অধ্যায়-০৪ ব্যবহারিক জ্যামিতি` is NCTB **7**, its `অধ্যায়-১০ ত্রিকোণমিতিক অনুপাত`
+  is NCTB **9**, its mensuration chapter is NCTB **16**. Always map by topic; only
+  1, 2, 3, 8, 11, 17 coincide.
+* **Defective printed items exist in that bank.** Found so far: p. 27 MCQ 25 (key
+  impossible), p. 67 MCQ 135 (unreadable denominator), p. 111 MCQ 1 (chord 30 with
+  r = 17 forces ∠POQ ≈ 123.8°, yet the key says 120°). They are listed in
+  `QUESTION_BANK_INDEX.md` and none of them entered a deck.
+* **`SYLLABUS_PROGRESS.md` is generated**, by
+  `python Scripts/validation/build_progress.py`; it counts from the JSON, so never
+  hand-edit it.
+* **The environment loses packages between sessions.** `pymupdf`, `Pillow`,
+  `sympy` and `python-pptx` all had to be reinstalled with `pip install` before
+  any render or build would run.

@@ -1500,6 +1500,172 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH08-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০২ — [ঢা.বো., সি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 2 — [Dhaka, Cumilla 2025]"
+    },
+    "board": {
+     "bn": "ঢাকা ও কুমিল্লা বোর্ড",
+     "en": "Dhaka and Cumilla Boards"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON004"
+   ],
+   "text": {
+    "bn": "চিত্রে PQ = 30 সে.মি., OP = 17 সে.মি. হলে RS এর দৈর্ঘ্য কত? (ক) 8 সে.মি. (খ) 9 সে.মি. (গ) 15 সে.মি. (ঘ) 17 সে.মি.",
+    "en": "In the figure PQ = 30 cm and OP = 17 cm. What is RS? (a) 8 cm (b) 9 cm (c) 15 cm (d) 17 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "PQ = 30 সে.মি., OP = 17 সে.মি., OR ⊥ PQ",
+     "en": "PQ = 30 cm, OP = 17 cm, OR ⊥ PQ"
+    },
+    "required": {
+     "bn": "RS।",
+     "en": "RS."
+    },
+    "concept": {
+     "bn": "কেন্দ্র থেকে লম্ব চাপকে সমদ্বিখণ্ডিত করে; ∴ PR = 15, তারপর সমকোণী ত্রিভুজে OR।",
+     "en": "The perpendicular from the centre bisects the chord, so PR = 15, then OR follows from the right triangle."
+    },
+    "formula": {
+     "bn": "OR² = OP² − PR², RS = OS − OR",
+     "en": "OR² = OP² − PR², RS = OS − OR"
+    },
+    "steps": {
+     "bn": [
+      "PR = ½ PQ = 15 সে.মি.।",
+      "সমকোণী ত্রিভুজ OPR: OR = √(17² − 15²) = √(289 − 225) = √64 = 8 সে.মি.।",
+      "OS = ব্যাসার্ধ = 17 সে.মি., ∴ RS = 17 − 8 = 9 সে.মি.।"
+     ],
+     "en": [
+      "PR = ½ PQ = 15 cm.",
+      "In right triangle OPR: OR = √(17² − 15²) = √64 = 8 cm.",
+      "OS = radius = 17 cm, so RS = 17 − 8 = 9 cm."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) 9 সে.মি.",
+     "en": "(b) 9 cm"
+    },
+    "check": {
+     "bn": "8² + 15² = 64 + 225 = 289 = 17² — যাচাই সম্পন্ন।",
+     "en": "8² + 15² = 64 + 225 = 289 = 17² — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: 8-15-17 ত্রিকোণ",
+      "en": "Alternative: 8-15-17 triple"
+     },
+     "steps": {
+      "bn": [
+       "15 ও 17 থাকলে তৃতীয় বাহু 8 (8-15-17 ত্রিকোণ জোড়া); ∴ RS = 17 − 8 = 9।"
+      ],
+      "en": [
+       "With 15 and 17 the third side of the right triangle is 8 (8-15-17 triple), so RS = 9."
+      ]
+     },
+     "answer": {
+      "bn": "9 সে.মি.",
+      "en": "9 cm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH08-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০৩ — [রা.বো., চ.বো., ব.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 3 — [Rajshahi, Chattogram, Barishal 2025]"
+    },
+    "board": {
+     "bn": "রাজশাহী, চট্টগ্রাম ও বরিশাল বোর্ড",
+     "en": "Rajshahi, Chattogram and Barishal Boards"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON012"
+   ],
+   "text": {
+    "bn": "8 সে.মি. ও 6 সে.মি. ব্যাসবিশিষ্ট দুইটি বৃত্ত পরস্পরকে অন্তঃস্পর্শ করলে তাদের কেন্দ্রদ্বয়ের দূরত্ব কত? (ক) 14 সে.মি. (খ) 7 সে.মি. (গ) 2 সে.মি. (ঘ) 1 সে.মি.",
+    "en": "Two circles with diameters 8 cm and 6 cm touch internally. What is the distance between their centres? (a) 14 cm (b) 7 cm (c) 2 cm (d) 1 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "ব্যাস 8 ও 6 ⇒ ব্যাসার্ধ 4 ও 3; অন্তঃস্পর্শ",
+     "en": "diameters 8 and 6 ⇒ radii 4 and 3; internal contact"
+    },
+    "required": {
+     "bn": "কেন্দ্রদ্বয়ের দূরত্ব।",
+     "en": "The distance between the centres."
+    },
+    "concept": {
+     "bn": "অন্তঃস্পর্শে কেন্দ্রদ্বয়ের দূরত্ব = ব্যাসার্ধদ্বয়ের বিয়োগফল; বহিঃস্পর্শে যোগফল।",
+     "en": "For internal contact the centre distance is the difference of the radii; for external contact it is the sum."
+    },
+    "formula": {
+     "bn": "internal: d = |r₁ − r₂|; external: d = r₁ + r₂",
+     "en": "internal: d = |r₁ − r₂|; external: d = r₁ + r₂"
+    },
+    "steps": {
+     "bn": [
+      "r₁ = 8/2 = 4 সে.মি., r₂ = 6/2 = 3 সে.মি.।",
+      "অন্তঃস্পর্শে d = |4 − 3| = 1 সে.মি.।"
+     ],
+     "en": [
+      "r₁ = 4 cm and r₂ = 3 cm.",
+      "Internal contact gives d = |4 − 3| = 1 cm."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) 1 সে.মি.",
+     "en": "(d) 1 cm"
+    },
+    "check": {
+     "bn": "বহিঃস্পর্শ হলে 4 + 3 = 7 সে.মি. হতো; প্রশ্নে অন্তঃস্পর্শ, ∴ 1 — যাচাই সম্পন্ন।",
+     "en": "External contact would give 4 + 3 = 7 cm; the question says internal, so 1 cm — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: চিত্র এঁকে",
+      "en": "Alternative: sketch it"
+     },
+     "steps": {
+      "bn": [
+       "ছোট বৃত্ত বড় বৃত্তের ভিতরে এক বিন্দুতে স্পর্শ করলে কেন্দ্রদ্বয় ও স্পর্শবিন্দু সমরেখ, ∴ দূরত্ব = 4 − 3 = 1।"
+      ],
+      "en": [
+       "When the small circle touches inside the big one, the centres and the contact point are collinear, so d = 4 − 3 = 1."
+      ]
+     },
+     "answer": {
+      "bn": "1 সে.মি.",
+      "en": "1 cm"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

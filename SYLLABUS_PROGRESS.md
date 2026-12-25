@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 187 |
+| Stored questions | 192 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 14 |
-| — model / board-pattern / supplementary | 126 |
+| — board-attributed (printed tag read from a source) | 19 |
+| — model / board-pattern / supplementary | 131 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -35,8 +35,8 @@ do not edit the tables by hand.
 | 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 9 | 0 | 16 | 6 |
 | 5 | Equations in One Variable | COMPLETE | 18/18 | 14 | 6 | 0 | 8 | 9 | 0 | 14 | 6 |
 | 6 | Lines, Angles and Triangles | COMPLETE | 25/25 | 25 | 9 | 5 | 6 | 9 | 0 | 25 | 6 |
-| 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 8 | 0 | 12 | 6 |
-| 8 | Circle | COMPLETE | 22/22 | 18 | 8 | 10 | 0 | 8 | 0 | 18 | 6 |
+| 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 11 | 3 | 12 | 6 |
+| 8 | Circle | COMPLETE | 22/22 | 18 | 8 | 10 | 0 | 10 | 2 | 18 | 6 |
 | 9 | Trigonometric Ratios | COMPLETE | 23/23 | 16 | 6 | 1 | 7 | 9 | 0 | 16 | 6 |
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 7 | 6 |
 | 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 13 | 1 | 22 | 6 |
@@ -50,9 +50,12 @@ do not edit the tables by hand.
 ## What is still open
 
 * Board-attributed questions exist only for the chapters read in the Udvash SSC
-  2026 bank so far (see `QUESTION_BANK_INDEX.md`). Nine chapters are inside that
-  book's short syllabus; the other eight are outside it and need a different
-  inspected source before any board label can be applied.
+  2026 bank so far (see `QUESTION_BANK_INDEX.md`). Its chapter numbers follow the
+  short syllabus, not NCTB numbering — map by topic.
+* **No board question can come from that bank for NCTB chapters 5, 6, 12, 13, 14
+  and 15**: the SSC 2026 short syllabus does not include them, so the book has no
+  section for them. Those chapters need a different, inspected source (an older
+  full-syllabus question bank) before any board label can be applied.
 * The Udvash file is a 284-page scan without a text layer, so each item costs a
   rendered page read; extraction is verified item by item, not bulk.
 * Navigation and animations have been checked structurally

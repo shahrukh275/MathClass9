@@ -37,9 +37,15 @@ field is unknown, it says `unknown` rather than a guess.
 | 17 Statistics | T-01 p. 238 … T-04 p. 244 | সংক্ষিপ্ত p. 259, MCQ p. 266 |
 | Model tests | — | মডেল টেস্ট-০১ p. 273, মডেল টেস্ট-০২ p. 277 |
 
-The book covers the **SSC 2026 short syllabus**, so chapters 5, 6, 7, 9, 12, 13,
-14 and 15 of the full textbook have no question section here. Those chapters in
-this repository still carry only textbook-exercise and model questions.
+**Its chapter numbers are not NCTB chapter numbers.** The book follows the short
+syllabus sequence, so its `অধ্যায়-০৪ ব্যবহারিক জ্যামিতি` is NCTB chapter **7**, its
+`অধ্যায়-১০ ত্রিকোণমিতিক অনুপাত` is NCTB chapter **9**, and its mensuration chapter
+(printed `অধ্যায়-১৪`, topics ত্রিভুজের ক্ষেত্রফল … পরিমিতি) is NCTB chapter **16**.
+Map by topic, never by number. Chapters 1, 2, 3, 8, 11 and 17 happen to coincide.
+
+The book covers the **SSC 2026 short syllabus**, so NCTB chapters 5, 6, 12, 13,
+14 and 15 have no question section here at all. Those chapters still carry only
+textbook-exercise and model questions.
 
 ### Extracted so far
 
@@ -50,10 +56,21 @@ this repository still carry only textbook-exercise and model questions.
 | 3 | 2 MCQ | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` → Rajshahi Board 2017 |
 | 17 | 3 MCQ | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সকল বোর্ড]` → all boards, no year printed |
 | 2 | 2 MCQ | `Data/chapters/ch02.json` ids `CH02-Q0013`, `CH02-Q0014` | `[দি.বো. '২৪]` Dinajpur 2024, `[ম.বো. '২৪]` Mymensingh 2024 |
+| 7 (Udvash ch 4) | 3 MCQ | `Data/chapters/ch07.json` ids `CH07-Q0009` … `CH07-Q0011` | `'২৫` tags: Rajshahi/Chattogram/Mymensingh, Cumilla ×2 |
+| 8 | 2 MCQ | `Data/chapters/ch08.json` ids `CH08-Q0010`, `CH08-Q0011` | `'২৫` tags: Dhaka/Cumilla, Rajshahi/Chattogram/Barishal |
 
 Each extracted item stores `source.type = "board"`, `source.board`,
 `source.year`, `source.book_page` and `source.pdf_page`, and its solution was
 recomputed with SymPy before it was written.
+
+### Items rejected after reading them
+
+| Where | Why |
+|---|---|
+| Udvash p. 67, MCQ 135 | Denominator unreadable at 95 dpi; the printed answer 1/6 only works if it is x² + x + 1, not x⁴ + x² + 1 |
+| Udvash p. 27, MCQ 25 | Its own key says i, ii, but (ii) claims n(P(A∪B)) = 16 while the true value is 8, and (iii) is false too — no option is correct |
+| Udvash p. 111, MCQ 1 | Data conflict: PQ = 30 with radius 17 forces ∠POQ ≈ 123.8°, yet the key and the inscribed angle both give 120° |
+| Udvash p. 266, MCQ 77 (first read) | The word জোড় was lost in the scan; kept only in the correct "even numbers" form, mean 510 |
 
 ## 2. Other question-bank references
 
