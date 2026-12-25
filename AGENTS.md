@@ -454,3 +454,13 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   15.** Cumilla (p. 10), Chattogram (p. 11), Sylhet (p. 12), Barishal (p. 13) and
   Dinajpur (p. 14) are unread; ch5/ch12 (equations) and ch14 (similarity) appear
   in most papers, so they should come out of the next two or three.
+* **Stop hunting chapters 5, 10, 14 and 15 in MCQ papers.** Six 2023 papers
+  (Newton pp. 7–12) were read whole and none of them contains an MCQ for those
+  four chapters — they are examined through CQ parts. Their board items must come
+  from the CQ papers (Newton pp. 51–94) or Udvash's CQ sections.
+* **Two more defective items:** Sylhet 2023 MCQ 8 (a 30-60-90 triangle is both
+  right-angled and scalene, so two options are right) and Chattogram 2023 MCQ 23
+  (asks for area, prints four widths). Both logged in `UNRESOLVED_ISSUES.md`.
+* **Cumilla 2023 gave chapter 12 its first board item**: `CH12-Q0014`,
+  `x+y=6, x−y=4 ⇒ xy=5`, doubled-checked with the identity route
+  `(x+y)² − (x−y)² = 4xy`.

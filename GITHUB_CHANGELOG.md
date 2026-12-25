@@ -3,6 +3,7 @@
 `main` branch only; no pull requests. Generated from `git log` by
 `Scripts/validation/build_docs.py`.
 
+- `0726aa9` (2026-12-25) — Give chapter 1 its first board MCQ from the Jashore 2023 paper
 - `268634f` (2026-12-25) — Mine the Rajshahi 2023 paper and give chapter 13 its first board MCQs
 - `9095870` (2026-12-25) — Record the Newton mapping as done and add the paper-by-paper mining task
 - `ca81633` (2026-12-25) — Map the Newton SSC paper source and add two chapter 4 board MCQs
@@ -27,4 +28,3 @@
 - `404787a` (2026-12-24) — Give every concept a second, teaching slide (228 concepts, both editions)
 - `f142706` (2026-12-24) — Add a laws-and-reasoning layer to every chapter deck
 - `652f832` (2026-12-24) — Read chapter 5 (equations in one variable, pp. 93-110) and rebuild both decks
-- `08593cf` (2026-12-24) — Read chapter 4 (exponents and logarithms, pp. 75-92) and rebuild both decks

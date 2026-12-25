@@ -63,6 +63,7 @@ chapters still carry only textbook-exercise and model questions.
 | 8 | 6 MCQ (bank p. 111, MCQ 2–7) | `CH08-Q0010` … `CH08-Q0015` | Dhaka & Sylhet 2025 (MCQ 2); Rajshahi, Chattogram & Barishal 2025 (MCQ 3); Rajshahi 2025, Jashore 2024, Dhaka 2023 & 2022, Cumilla 2020, Barishal 2019 & 2017 (MCQ 4); Rajshahi 2025 (MCQ 5); Rajshahi 2025, Jashore & Mymensingh 2023 (MCQ 6); Chattogram & Mymensingh 2025 (MCQ 7) |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
 | 11 | 4 CQ parts (bank pp. 165, 171) | `CH11-Q0013` … `CH11-Q0016` | p. 171 item 13(ক) `[চ.বো. '১৯]` Chattogram 2019; p. 165 item 13(ক) and 13(খ) `[ঢ.বো. '২৫, '২০]` Dhaka 2025 & 2020; p. 165 item 14(গ) `[ম.বো. '২৫; সি.বো., য.বো. '১৮]` Mymensingh 2025, Sylhet & Jashore 2018. **This chapter has no MCQ section in the bank** — p. 164 opens the CQ theory section directly |
+| 12 | 1 MCQ (Newton p. 10, Cumilla 2023 MCQ 11) | `Data/chapters/ch12.json` id `CH12-Q0014` | printed header: **কুমিল্লা বোর্ড ২০২৩, সেট ঘ** |
 | 13 | 2 MCQ (Newton p. 8, Rajshahi 2023 MCQ 14, 24) | `CH13-Q0009`, `CH13-Q0010` | **রাজশাহী বোর্ড ২০২৩, সেট খ** from the paper header |
 | 16 | 13 MCQ (bank pp. 214–215, MCQ 1–11, 13–15) | `Data/chapters/ch16.json` ids `CH16-Q0011` … `CH16-Q0023` | Dhaka, Chattogram, Sylhet, Barishal, Jashore, Cumilla, Dinajpur and Rajshahi 2025, plus Dinajpur 2023/2024, Dhaka 2022/2023, Barishal 2022/2024, Sylhet 2019/2020/2022, Jashore 2019, Cumilla 2024, all boards 2018 — each item keeps its own printed tag |
 | 17 | 3 MCQ (bank p. 266, MCQ 75, 77, 78) | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
@@ -89,6 +90,26 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Six 2023 papers read end to end — and what they do *not* contain (2026-12-25)
+
+Newton pp. 7–12 (Dhaka, Rajshahi, Jashore, Cumilla, Chattogram, Sylhet 2023)
+were each read whole and split by chapter. Across all six, **no item belongs to
+NCTB 5 (এক চলকবিশিষ্ট সমীকরণ), 10 (দূরত্ব ও উচ্চতা), 14 (অনুপাত, সাদৃশ্য ও
+সমতুল্য) or 15 (ক্ষেত্রফল সংক্রান্ত উপপাদ্য)**. That is not an accident of
+sampling: those four chapters are proof- and construction-oriented in the SSC
+paper and are examined through **CQ parts**, not MCQs. ch12 came out of Cumilla
+MCQ 11 (`x+y=6, x−y=4 ⇒ xy=5`).
+
+Consequence for the plan: **stop looking for ch5/10/14/15 in MCQ papers.** They
+must come from the CQ papers (Newton pp. 51–94) or from Udvash CQ sections,
+where each part carries its own printed tag.
+
+Defective items met in this pass (not used):
+* Sylhet 2023 MCQ 8 — a 30°-60°-90° triangle is **both** right-angled and
+  scalene, so "কোন ধরনের ত্রিভুজ" has two correct options.
+* Chattogram 2023 MCQ 23 — the stem asks for ক্ষেত্রফল but the four options are
+  widths (22, 12, 6, 3.2); the printing is inconsistent, so it was dropped.
 
 ### Jashore 2023 paper read in full (2026-12-25)
 

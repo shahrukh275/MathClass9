@@ -75,6 +75,11 @@ The Newton answer table marks the correct option with a circle that cannot be
 distinguished at 700 dpi, so neither answer was taken from it — both were
 derived, which is why this source is safe to use.
 
+### Chapter 12 — 1 board MCQ, Newton p. 10 (Cumilla Board 2023)
+| Item | Recomputed | Result |
+|---|---|---|
+| MCQ 11, `x+y=6, x−y=4` ⇒ `xy` | `solve` → (5, 1); product 5; the alternate route `36 − 16 = 4xy` gives the same | PASS |
+
 ### Chapter 1 — 1 board MCQ, Newton p. 9 (Jashore Board 2023)
 | Item | Recomputed | Result |
 |---|---|---|

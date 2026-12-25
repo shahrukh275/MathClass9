@@ -11,6 +11,8 @@ and what would close it. Status words: OPEN / DEFERRED / CLOSED.
 | A2 | Udvash bank p. 67, MCQ 135 | printed denominator is unreadable at 160 dpi; the key only works if the denominator is `x² + x + 1` | item rejected | OPEN (permanently rejected) |
 | A3 | Udvash bank p. 27, MCQ 25 | key impossible for the printed data | item rejected | OPEN (permanently rejected) |
 | A6 | Newton p. 8, MCQ 21 (Rajshahi 2023) | asks which side set forms an acute triangle; **two** options qualify (4,5,6 → 41 > 36 and 5,6,7 → 61 > 49) | item rejected | OPEN (permanently rejected) |
+| A7 | Newton p. 12, MCQ 8 (Sylhet 2023) | a 30°-60°-90° triangle is both right-angled and scalene, so two options are correct | item rejected | OPEN (permanently rejected) |
+| A8 | Newton p. 11, MCQ 23 (Chattogram 2023) | stem asks for area but the options are widths (22, 12, 6, 3.2) | item rejected | OPEN (permanently rejected) |
 | A4 | Textbook ch 12, pp. 232–234 | printed example labels/answers do not pair up; claimed `(4, 3)` where the system solves to `(1, 5)` | examples replaced with recomputable ones | CLOSED |
 | A5 | Textbook ch 4 example | `(5⁴ × 8 × 16)/(25 × 125)` printed 20, true value 25.6 | example dropped, replaced | CLOSED |
 

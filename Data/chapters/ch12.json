@@ -1746,6 +1746,93 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH12-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ১০ — কুমিল্লা বোর্ড ২০২৩ (সেট ঘ), বহুনির্বাচনি ১১",
+     "en": "Newton Publications SSC paper supplement, p. 10 — Cumilla Board 2023 (Set Gha), MCQ 11"
+    },
+    "board": {
+     "bn": "কুমিল্লা বোর্ড ২০২৩",
+     "en": "Cumilla Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 10,
+    "pdf_page": 10
+   },
+   "concept_ids": [
+    "CH12-CON003",
+    "CH12-CON008"
+   ],
+   "text": {
+    "bn": "x + y = ৬ এবং x − y = ৪ হলে xy এর মান কত? (ক) ২ (খ) ৫ (গ) ২৪ (ঘ) ২৬",
+    "en": "If x + y = 6 and x − y = 4, what is xy? (a) 2 (b) 5 (c) 24 (d) 26"
+   },
+   "solution": {
+    "given": {
+     "bn": "x + y = ৬ এবং x − y = ৪",
+     "en": "x + y = 6 and x − y = 4"
+    },
+    "required": {
+     "bn": "xy এর মান।",
+     "en": "the value of xy."
+    },
+    "concept": {
+     "bn": "দুইটি অজানা রাশির সরল সহসমীকরণ যোগ বা বিয়োগ করে একটির মান বের করা যায়; পরে অন্যটি পাওয়া যায় — এটাই অপসারণ পদ্ধতি।",
+     "en": "Two linear equations in two unknowns are solved by adding or subtracting to eliminate one unknown (the elimination method), then substituting back."
+    },
+    "formula": {
+     "bn": "(x + y)² − (x − y)² = ৪xy",
+     "en": "(x + y)² − (x − y)² = 4xy"
+    },
+    "steps": {
+     "bn": [
+      "সমীকরণ দুটি যোগ করি: (x + y) + (x − y) = ৬ + ৪ ⇒ ২x = ১০ ⇒ x = ৫।",
+      "প্রথম সমীকরণে বসাই: ৫ + y = ৬ ⇒ y = ১।",
+      "∴ xy = ৫ × ১ = ৫ ⇒ (খ)।"
+     ],
+     "en": [
+      "Add the two equations: (x + y) + (x − y) = 6 + 4 ⇒ 2x = 10 ⇒ x = 5.",
+      "Substitute into the first: 5 + y = 6 ⇒ y = 1.",
+      "∴ xy = 5 × 1 = 5 ⇒ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ৫",
+     "en": "(b) 5"
+    },
+    "check": {
+     "bn": "SymPy: solve([x+y−৬, x−y−৪]) = {x: ৫, y: ১}, ∴ xy = ৫ ✓ এবং ৫ − ১ = ৪ শর্তও মেলে।",
+     "en": "SymPy: solve([x+y−6, x−y−4]) = {x: 5, y: 1}, so xy = 5 ✓ and 5 − 1 = 4 satisfies the second equation too."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বর্গের পার্থক্য সূত্রে এক ধাপে",
+      "en": "Alternative: one step with a square identity"
+     },
+     "steps": {
+      "bn": [
+       "(x + y)² − (x − y)² = ৪xy ⇒ ৩৬ − ১৬ = ৪xy ⇒ ২০ = ৪xy।",
+       "∴ xy = ৫ ⇒ (খ)।"
+      ],
+      "en": [
+       "(x + y)² − (x − y)² = 4xy ⇒ 36 − 16 = 4xy ⇒ 20 = 4xy.",
+       "∴ xy = 5 ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "৫",
+      "en": "5"
+     }
+    }
+   ]
   }
  ],
  "summary": {

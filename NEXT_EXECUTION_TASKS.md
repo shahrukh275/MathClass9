@@ -11,15 +11,18 @@ MCQ papers pp. 7–50 by board and year, CQ papers from p. 51, `pdf index =
 book page − 1`, all read off the printed contents pages and confirmed on p. 7.
 Recorded in `SOURCE_REFERENCES.md` §3 and `QUESTION_BANK_INDEX.md`.
 
-**Q-1b (next unit): mine one Newton paper per batch.** Read a whole MCQ paper
-(one page, 300 dpi body / 700 dpi fine print), split its 30 items by NCTB
-chapter, derive each answer, and append the ones belonging to chapters that
-still lack board items. Dhaka 2023 is done (ch4 only). Rajshahi 2023 (p. 8)
-next, then Jashore, Cumilla, Chattogram, Sylhet, Barishal, Dinajpur — eight
-papers cover 2023 for every chapter; the 2022 and 2020 sets (pp. 16–33) then
-deepen it. Acceptance per paper: every extracted item carries the printed
-header's board and year, an id that matches its chapter, and an answer derived
-with SymPy.
+**Q-1b: mine one Newton paper per batch.** Six of the eight 2023 MCQ papers are
+done (Dhaka, Rajshahi, Jashore, Cumilla, Chattogram, Sylhet, pp. 7–12).
+Remaining: Barishal p. 13 and Dinajpur p. 14 — read them only for completeness;
+the six already read show no 2023 MCQ item belongs to chapters 5, 10, 14 or 15.
+
+**Q-1c (next unit): switch to the CQ papers for chapters 5, 10, 14 and 15.**
+Those four are examined through CQ parts, not MCQs. Newton's CQ papers start at
+p. 51, one board-year per page, same format. Read Sylhet 2023 CQ (p. 56) and
+Chattogram 2023 CQ (p. 55) first, then extract the (ক)/(খ)/(গ) parts belonging
+to each of the four chapters, each part carrying its own printed tag. A CQ part
+is stored as its own question with `marks` read from the page. Acceptance: at
+least one verified board CQ part for each of chapters 5, 10, 14, 15.
 
 **Q-2: enrich chapters 1, 4, 5, 6, 10, 12, 13, 14, 15 with verified board
 items** from whatever Q-1 maps. One chapter per batch: read the page, extract,
