@@ -19,6 +19,8 @@ field is unknown, it says `unknown` rather than a guess.
 | Board tags printed | Yes — e.g. `[সকল বোর্ড]`, `[ঢাকা.বো. '17]`, `[সি.বো. '২২]`, `[রা.বো. '২২]` |
 | Years printed | Yes, as two-digit suffixes (`'17` … `'24`) |
 | Chapter mapping | Read from the printed সূচিপত্র on book pages iii–iv (PDF pages 5–6) |
+| Tag legibility | Board tags need **230 dpi** crops; at 95–165 dpi `সি.বো.` reads as `সি.বা.` and years blur |
+| Page offset | book page = PDF page − 6 (verified on book 24/27/30/67/171/266) |
 
 ### Chapter map read from the সূচিপত্র (book page → PDF page = book page + 6)
 
@@ -47,6 +49,7 @@ this repository still carry only textbook-exercise and model questions.
 | 11 | 1 CQ | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
 | 3 | 2 MCQ | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` → Rajshahi Board 2017 |
 | 17 | 3 MCQ | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সকল বোর্ড]` → all boards, no year printed |
+| 2 | 2 MCQ | `Data/chapters/ch02.json` ids `CH02-Q0013`, `CH02-Q0014` | `[দি.বো. '২৪]` Dinajpur 2024, `[ম.বো. '২৪]` Mymensingh 2024 |
 
 Each extracted item stores `source.type = "board"`, `source.board`,
 `source.year`, `source.book_page` and `source.pdf_page`, and its solution was
