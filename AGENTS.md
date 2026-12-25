@@ -310,3 +310,37 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **The environment loses packages between sessions.** `pymupdf`, `Pillow`,
   `sympy` and `python-pptx` all had to be reinstalled with `pip install` before
   any render or build would run.
+
+## Notes added after the animation wave (2026-12-25)
+
+* **Animation is shape-level, not paragraph-level.** `Deck.step_rows()` writes
+  one line per text frame and `Deck.click(slide, *shapes)` records a click
+  group; `deck.timing_xml()` emits `presetID="1"` entrance effects. Paragraph-
+  range animation (`p:txEl`/`p:pRg` plus `p:bldLst`) is valid OOXML but is far
+  easier to get subtly wrong; do not switch to it without a playback test.
+* **A card and its text must land on the same click**, or the reader gets an
+  empty box first. Use `Deck.card_group()` (returns every shape `card()` just
+  added, bar included) and pass all of them to a single `click()`.
+* **Draw the card before the rows, resize it after.** `step_rows()` needs to
+  measure to know the height, so draw a provisional card, then set
+  `part.height = Inches(h)`. Drawing the card afterwards covers the text,
+  because a filled shape is painted over earlier shapes.
+* **`check_layout.py` is the metric that matters.** `deck.measured_lines()` uses
+  the same fonts and the same `LINE_FACTOR = 1.22`, so a row height computed
+  there passes the layout gate without guessing. Anything that estimates line
+  counts from character length (`len(st) // 88`) will produce both overflow and
+  stranded empty rows.
+* **`Scripts/validation/audit_animations.py` is the animation gate.** It checks
+  unique `p:cTn` ids, that every `p:spTgt/@spid` matches a `p:cNvPr/@id` on the
+  slide, and that every entrance is a `clickEffect`. Note that a shape's id lives
+  on `p:cNvPr`, not on `p:sp` — reading `sp.get('id')` silently yields `None`.
+* **Current animation totals:** 1,007 slides per language carry a click chain,
+  6,862 click groups, 9,754 reveal targets, 0 audit problems.
+* **Two new slides per deck:** an examiner trap / mark-protection alert built
+  from `mistakes` + law `pitfall`s, and a question-analysis slide built from
+  `questions[].source.type` and `marks`. Both are data-driven; neither invents a
+  board label, and the analysis slide explicitly says when a chapter has no
+  verified board item.
+* **Still no playback test.** PowerPoint and LibreOffice are absent, so the
+  animation tree is verified structurally only. Say that rather than claiming a
+  played-through check.

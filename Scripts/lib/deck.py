@@ -5,12 +5,14 @@ predictable: no placeholders, no inherited layout surprises, and navigation that
 is wired through real slide relationships (which PowerPoint resolves natively).
 """
 import math
+import os
 import re
 
 from pptx.dml.color import RGBColor
 from pptx.enum.shapes import MSO_SHAPE
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
-from pptx.oxml.ns import qn
+from pptx.oxml import parse_xml
+from pptx.oxml.ns import nsdecls, qn
 from pptx.util import Emu, Inches, Pt
 
 from . import theme as T
@@ -182,6 +184,36 @@ def write(tf, text, size=16, color=T.DARK, bold=False, italic=False, font=None,
     return p
 
 
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+METRIC_FONT = {"bn": os.path.join(ROOT, "Assets", "Fonts", "NotoSansBengali.ttf"),
+               "en": os.path.join(ROOT, "Assets", "Fonts", "Carlito-Regular.ttf")}
+LINE_FACTOR = 1.22          # same value check_layout.py uses to measure frames
+_metric_cache = {}
+
+
+def measured_lines(text, size, width_in, lang="en"):
+    """Wrapped line count with the metric-compatible fonts, so a frame we size
+    here is exactly the frame check_layout.py will measure."""
+    from PIL import ImageFont
+    path = METRIC_FONT[lang]
+    key = (path, int(round(size * 4)))
+    if key not in _metric_cache:
+        _metric_cache[key] = ImageFont.truetype(path, max(4, int(round(size * 4))))
+    f = _metric_cache[key]
+    width_pt = width_in * 72.0
+    words = text.split(" ")
+    lines, cur = 1, ""
+    for w in words:
+        trial = (cur + " " + w) if cur else w
+        if f.getlength(trial) / 4.0 <= width_pt:
+            cur = trial
+        else:
+            if cur:
+                lines += 1
+            cur = w
+    return lines
+
+
 def add_run(p, text, size=16, color=T.DARK, bold=False, italic=False, font=None):
     run = p.add_run()
     run.text = text
@@ -191,6 +223,52 @@ def add_run(p, text, size=16, color=T.DARK, bold=False, italic=False, font=None)
     run.font.color.rgb = color
     _apply_font(run, font or T.FONT_EN)
     return run
+
+
+def timing_xml(groups):
+    """`<p:timing>` that reveals shape groups one click at a time.
+
+    Each group is a list of shape ids shown together (a card and its text land on
+    the same click). PowerPoint hides an entrance target until its effect runs,
+    so the slide starts clean and every click exposes the next written line.
+    """
+    clicks = []
+    nid = 10
+    for group in groups:
+        outer, inner = nid, nid + 1
+        nid += 2
+        effects = []
+        for sid in group:
+            eff, setid = nid, nid + 1
+            nid += 2
+            effects.append(
+                f'<p:par><p:cTn id="{eff}" presetID="1" presetClass="entr" '
+                f'presetSubtype="0" fill="hold" grpId="0" nodeType="clickEffect">'
+                f'<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
+                f'<p:set><p:cBhvr><p:cTn id="{setid}" dur="1" fill="hold">'
+                f'<p:stCondLst><p:cond delay="0"/></p:stCondLst></p:cTn>'
+                f'<p:tgtEl><p:spTgt spid="{sid}"/></p:tgtEl>'
+                f'<p:attrNameLst><p:attrName>style.visibility</p:attrName></p:attrNameLst>'
+                f'</p:cBhvr><p:to><p:strVal val="visible"/></p:to></p:set>'
+                f'</p:childTnLst></p:cTn></p:par>')
+        clicks.append(
+            f'<p:par><p:cTn id="{outer}" fill="hold">'
+            f'<p:stCondLst><p:cond delay="indefinite"/></p:stCondLst><p:childTnLst>'
+            f'<p:par><p:cTn id="{inner}" fill="hold">'
+            f'<p:stCondLst><p:cond delay="0"/></p:stCondLst><p:childTnLst>'
+            f'{"".join(effects)}'
+            f'</p:childTnLst></p:cTn></p:par>'
+            f'</p:childTnLst></p:cTn></p:par>')
+    return parse_xml(
+        f'<p:timing {nsdecls("p", "a")}><p:tnLst><p:par>'
+        f'<p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot">'
+        f'<p:childTnLst><p:seq concurrent="1" nextAc="seek">'
+        f'<p:cTn id="2" dur="indefinite" nodeType="mainSeq"><p:childTnLst>'
+        f'{"".join(clicks)}'
+        f'</p:childTnLst></p:cTn>'
+        f'<p:prevCondLst><p:cond evt="onPrev" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:prevCondLst>'
+        f'<p:nextCondLst><p:cond evt="onNext" delay="0"><p:tgtEl><p:sldTgt/></p:tgtEl></p:cond></p:nextCondLst>'
+        f'</p:seq></p:childTnLst></p:cTn></p:par></p:tnLst></p:timing>')
 
 
 class Deck:
@@ -207,6 +285,7 @@ class Deck:
         self.slides = []
         self._links = []          # (shape, target_index)
         self._ext_links = []      # (run, address)
+        self._clicks = {}         # slide element -> [[shape_id, ...], ...]
         self.sections = []        # (label, slide_index)
 
     # ---------------------------------------------------------------- basics
@@ -223,6 +302,46 @@ class Deck:
 
     def link_to(self, shape, index):
         self._links.append((shape, index))
+
+    # ---------------------------------------------------------------- animation
+    def click(self, slide, *shapes):
+        """Reveal these shapes together on the next click of the slide show."""
+        ids = [sh.shape_id for sh in shapes if sh is not None]
+        if ids:
+            self._clicks.setdefault(slide._element, []).append(ids)
+
+    def step_rows(self, slide, x, y, w, items, size=13.5, gap=0.10,
+                  bullet="{}.", color=T.DARK, max_h=None, min_size=10.0, bullets=None):
+        """One written line per item, each inside its own frame.
+
+        Separate frames are what makes per-line animation possible: a single
+        text frame would have to be animated by paragraph range, which is far
+        more fragile in the file format. Returns (shapes, total_height).
+        """
+        marks = bullets if bullets is not None else [bullet.format(i)
+                                                     for i in range(1, len(items) + 1)]
+        text_w = max(0.5, w - 0.08)
+
+        def heights_at(sz):
+            return [(measured_lines((f"{m}  {it}" if m else it), sz, text_w, self.lang)
+                     * sz * LINE_FACTOR + 4) / 72.0 for it, m in zip(items, marks)]
+
+        chosen, heights = size, heights_at(size)
+        while True:
+            total = sum(heights) + gap * max(0, len(items) - 1)
+            if max_h is None or total <= max_h or chosen <= min_size:
+                break
+            chosen = round(chosen - 0.5, 2)
+            heights = heights_at(chosen)
+        shapes = []
+        cur = y
+        for it, m, h in zip(items, marks, heights):
+            tf = textbox(slide, x, cur, w, h)
+            write(tf, it, size=chosen, color=color, font=self.font, first=True,
+                  space_after=0, bullet=m or None, line_spacing=1.0)
+            shapes.append(tf._parent)
+            cur += h + gap
+        return shapes, cur - y - (gap if items else 0)
 
     # ---------------------------------------------------------------- chrome
     def header(self, slide, kicker, title, accent=T.TEAL):
@@ -304,6 +423,12 @@ class Deck:
         if bar:
             rect(slide, x, y, 0.075, h, fill=bar)
         return c
+
+    def card_group(self, slide, x, y, w, h, fill=T.LIGHT, line=T.LINE, bar=None):
+        """Every shape card() just added, so it can be revealed as one unit."""
+        before = len(slide.shapes)
+        self.card(slide, x, y, w, h, fill, line, bar)
+        return [slide.shapes[i] for i in range(before, len(slide.shapes))]
 
     def page_badge(self, slide, page, x=None, y=None, w=1.28, h=0.3, text=None):
         label = text or (f"পৃষ্ঠা {page}" if self.lang == "bn" else f"p. {page}")
@@ -429,3 +554,14 @@ class Deck:
                 shape.click_action.hyperlink.address = address
             except Exception:
                 pass
+        for sld, groups in self._clicks.items():
+            if not groups:
+                continue
+            for old in sld.findall(qn("p:timing")):
+                sld.remove(old)
+            timing = timing_xml(groups)
+            ext = sld.find(qn("p:extLst"))
+            if ext is not None:
+                ext.addprevious(timing)
+            else:
+                sld.append(timing)

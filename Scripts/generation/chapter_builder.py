@@ -76,7 +76,15 @@ LBL = {
            "why_step": "কেন ও কীভাবে — ধাপে ধাপে", "eg": "উদাহরণ",
            "try": "নিজে করো", "uses": "কোথায় কাজে লাগে",
            "detail_note": "এই ব্যাখ্যা ও অনুশীলনটি পাঠ্যপুস্তকের ধারণাটি বোঝার জন্য অতিরিক্ত সহায়তা; মূল কথা উপরের স্লাইডে পাঠ্যপুস্তকের ভাষায় দেওয়া আছে।",
-           "symbols": "চিহ্ন ও প্রতীক", "symbol": "প্রতীক", "meaning": "অর্থ"},
+           "symbols": "চিহ্ন ও প্রতীক", "symbol": "প্রতীক", "meaning": "অর্থ",
+           "examiner": "পরীক্ষকের ফাঁদ ও নম্বর রক্ষার সতর্কতা",
+           "examiner_how": "এই অধ্যায়ে নম্বর কোথায় হারায়",
+           "examiner_law": "সূত্রের সাথে যাচাই করা সতর্কতা",
+           "examiner_note": "এই তালিকাটি অধ্যায়টি পড়ার সময় লিখে রাখা হয়েছে; এটি কোনো অফিসিয়াল মার্কিং স্কিম নয়, তাই নির্দিষ্ট নম্বর কাটার দাবি করা হয় না।",
+           "analysis": "এই অধ্যায়ের প্রশ্ন-বিশ্লেষণ", "q_type": "প্রশ্নের ধরন",
+           "q_count": "সংখ্যা", "q_marks": "নম্বর বিভাজন",
+           "q_board": "এখানে যাচাইকৃত বোর্ড প্রশ্ন আছে",
+           "q_noboard": "এই অধ্যায়ে এখনো যাচাইকৃত বোর্ড প্রশ্ন যোগ করা হয়নি — সব প্রশ্ন পাঠ্যপুস্তকভিত্তিক বা পাঠ্যপুস্তক-ধাঁচ অনুশীলন, এবং সেগুলোকে বোর্ড প্রশ্ন বলে দাবি করা হয় না।"},
     "en": {"given": "Given", "required": "To find", "concept": "Concept used",
            "formula": "Formula / rule used", "steps": "Step-by-step solution", "answer": "Answer",
            "check": "Check", "mistakes": "Common mistakes and cautions", "check_q": "Concept check",
@@ -94,7 +102,15 @@ LBL = {
            "why_step": "Why and how, step by step", "eg": "Example",
            "try": "Your turn", "uses": "Where it is used",
            "detail_note": "This explanation and practice are added support for the textbook idea above; the textbook wording is on the previous slide.",
-           "symbols": "Signs and symbols", "symbol": "Symbol", "meaning": "Meaning"},
+           "symbols": "Signs and symbols", "symbol": "Symbol", "meaning": "Meaning",
+           "examiner": "Examiner trap & mark-protection alert",
+           "examiner_how": "Where marks are lost in this chapter",
+           "examiner_law": "Watch-outs recorded with the laws",
+           "examiner_note": "This list was written while reading the chapter. It is not an official marking scheme, so no specific mark deduction is claimed.",
+           "analysis": "Chapter question analysis", "q_type": "Question type",
+           "q_count": "Count", "q_marks": "Marks spread",
+           "q_board": "Verified board questions in this chapter",
+           "q_noboard": "No verified board question has been added to this chapter yet — every item here is textbook-sourced or textbook-pattern practice, and none is described as a board question."},
 }
 
 
@@ -169,11 +185,9 @@ def detail_block(d, c, lang, t, slide_map, topic_name):
     tf = textbox(s, 0.85, 1.4, 7.05, 0.28)
     write(tf, LBL[lang]["why_step"], size=10, color=T.TEAL, bold=True, font=T.FONT_BN if lang == "bn" else T.FONT_EN, first=True, space_after=0)
     steps = ex[lang]
-    tf = textbox(s, 0.85, 1.72, 7.05, 3.7)
-    for i, st in enumerate(steps, 1):
-        write(tf, f"{i}. {st}", size=11.5, color=T.DARK,
-              font=T.FONT_BN if lang == "bn" else T.FONT_EN,
-              first=(i == 1), space_after=5, line_spacing=1.12)
+    rows, _ = d.step_rows(s, 0.85, 1.74, 7.05, steps, size=11.5, gap=0.10, max_h=3.68)
+    for row in rows:
+        d.click(s, row)
 
     f = T.FONT_BN if lang == "bn" else T.FONT_EN
     d.card(s, 8.35, 1.62, 4.4, 1.9, fill=T.TEAL_LIGHT, line=T.TEAL)
@@ -245,11 +259,10 @@ def law_block(d, ch, lang, t, slide_map, topic_name):
         write(tf, lb["why"].upper(), size=9, color=T.TEAL, bold=True, font=f,
               first=True, space_after=0)
         steps = L(lw["why"], lang)
-        tf = textbox(s, 0.82, 3.40, 7.1, 2.42, anchor=MSO_ANCHOR.TOP)
         size = 11.5 if sum(len(x) for x in steps) < 320 else 10.5
-        for k, step in enumerate(steps):
-            write(tf, step, size=size, color=T.DARK, font=f, bullet=f"{k + 1}.",
-                  space_after=4, first=(k == 0), line_spacing=1.08)
+        rows, _ = d.step_rows(s, 0.82, 3.40, 7.1, steps, size=size, gap=0.09, max_h=2.42)
+        for row in rows:
+            d.click(s, row)
 
         for label, key, y, h in ((lb["condition"], "condition", 3.05, 1.32),
                                  (lb["example"], "example", 4.45, 1.45)):
@@ -553,13 +566,15 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
 
         has_fig = bool(th.get("figure"))
         card_w = 6.55 if has_fig else 12.15
-        d.card(s, 0.6, 2.68, card_w, 3.85, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
-        tf = textbox(s, 0.85, 2.78, card_w - 0.5, 3.65, anchor=MSO_ANCHOR.TOP)
-        joined = " ".join(lines)
-        size = 12.5 if len(joined) < 520 else (11.5 if len(joined) < 800 else 10.5)
-        for i, ln in enumerate(lines):
-            write(tf, ln, size=size, color=T.DARK, font=f, first=(i == 0),
-                  space_after=5, bullet=None if i == 0 else "•", line_spacing=1.1)
+        parts = d.card_group(s, 0.6, 2.68, card_w, 3.85, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+        marks = [None] if lines else []
+        marks += ["•"] * (len(lines) - 1)
+        rows, used = d.step_rows(s, 0.85, 2.80, card_w - 0.5, lines, size=12.5, gap=0.11,
+                                 max_h=3.60, bullets=marks)
+        for part in parts:
+            part.height = Inches(used + 0.26)
+        for row in rows:
+            d.click(s, row)
         if has_fig:
             figures.draw(s, th["figure"], (7.45, 2.62, 4.6, 3.9),
                          caption=L(th["figure"].get("caption", {}), lang), lang=lang)
@@ -584,18 +599,22 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                   first=True)
             y = 2.62
             d.card(s, 0.6, y, 12.15, 3.2, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
-            tf = textbox(s, 0.85, y + 0.12, 11.55, 2.95)
+            tf = textbox(s, 0.85, y + 0.10, 11.55, 0.26)
             write(tf, t["steps"] if gi == 0 else t["steps"] + " …", size=10.5, color=T.TEAL,
-                  bold=True, font=f, first=True, space_after=5)
+                  bold=True, font=f, first=True, space_after=0)
             base = 14 if len(" ".join(grp)) < 420 else 12.5
-            for st in grp:
-                write(tf, st, size=base, color=T.DARK, font=f, space_after=4, bullet="▸")
+            rows, _ = d.step_rows(s, 0.85, y + 0.40, 11.55, grp, size=base, gap=0.09,
+                                  max_h=3.2 - 0.48)
+            for row in rows:
+                d.click(s, row)
             if gi == len(groups) - 1:
-                d.card(s, 0.6, 5.95, 12.15, 0.72, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
+                parts = d.card_group(s, 0.6, 5.95, 12.15, 0.72, fill=T.GREEN_LIGHT,
+                                     line=T.GREEN, bar=T.GREEN)
                 tf = textbox(s, 0.85, 6.03, 11.55, 0.58)
                 p = write(tf, "", size=12.5, font=f, first=True, space_after=0)
                 add_run(p, f"{t['answer']}: ", size=12.5, color=T.GREEN, bold=True, font=f)
                 add_run(p, L(ex["answer"], lang), size=12.5, color=T.DARK, font=f)
+                d.click(s, *parts, tf._parent)
             d.footer(s)
 
     # ---------------------------------------------------------------- mistakes
@@ -603,6 +622,33 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
     slide_map["sections"]["mistakes"] = d.n
     d.header(s, t["mistakes"], t["mistakes"], accent=T.RED)
     d.bullets(s, 0.6, 1.4, 12.1, 4.9, ch["mistakes"][lang], size=14, bullet="×", gap=10)
+    d.footer(s)
+
+    # ---------------------------------------------------------------- examiner alert
+    pitfalls = [(lw["id"], L(lw["title"], lang), L(lw["pitfall"], lang))
+                for lw in (ch.get("laws") or []) if lw.get("pitfall")][:4]
+    s = d.blank()
+    slide_map["sections"]["examiner"] = d.n
+    d.header(s, t["examiner"], t["examiner"], accent=T.RED)
+    d.card(s, 0.6, 1.3, 6.0, 4.55, fill=T.RED_LIGHT, line=T.RED, bar=T.RED)
+    tf = textbox(s, 0.85, 1.42, 5.5, 0.3)
+    write(tf, t["examiner_how"], size=11, color=T.RED, bold=True, font=f, first=True,
+          space_after=0)
+    d.bullets(s, 0.85, 1.8, 5.5, 3.9, ch["mistakes"][lang][:5], size=12.5, bullet="×", gap=9)
+    d.card(s, 6.8, 1.3, 5.95, 4.55, fill=T.LIGHT, line=T.LINE, bar=T.AMBER)
+    tf = textbox(s, 7.05, 1.42, 5.45, 0.3)
+    write(tf, t["examiner_law"], size=11, color=T.AMBER, bold=True, font=f, first=True,
+          space_after=0)
+    tf = textbox(s, 7.05, 1.8, 5.45, 3.9)
+    if pitfalls:
+        for i, (lid, ltitle, pit) in enumerate(pitfalls):
+            write(tf, f"{lid} · {ltitle}", size=10, color=T.AMBER, bold=True, font=f,
+                  first=(i == 0), space_after=2)
+            write(tf, pit, size=11.5, color=T.DARK, font=f, space_after=8)
+    else:
+        write(tf, t["examiner_note"], size=11.5, color=T.GRAY, font=f, first=True)
+    tf = textbox(s, 0.6, 5.98, 12.15, 0.9)
+    write(tf, t["examiner_note"], size=10, color=T.GRAY, italic=True, font=f, first=True)
     d.footer(s)
 
     # ---------------------------------------------------------------- concept check
@@ -735,29 +781,30 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
         slide_map["questions"][q["id"]]["solution_steps"] = d.n
         d.header(s2, f"{t['solution']} · {q['id']}", t["steps"], accent=T.GREEN)
         steps = sol["steps"][lang]
-        # size the card to the number of written lines so short solutions are not
-        # stranded at the top of a mostly empty panel
-        nlines = sum(max(1, -(-len(st) // 88)) for st in steps)
-        h_steps = min(3.6, max(1.15, nlines * 0.42 + 0.34))
-        d.card(s2, 0.6, 1.3, 12.15, h_steps, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
-        tf = textbox(s2, 0.85, 1.38, 11.6, h_steps - 0.16, anchor=MSO_ANCHOR.MIDDLE)
-        size = 13.5 if len(" ".join(steps)) < 520 else 12
-        for i, st in enumerate(steps, 1):
-            write(tf, st, size=size, color=T.DARK, font=f, first=(i == 1), space_after=6,
-                  bullet=f"{i}.")
-        y_ans = 1.3 + h_steps + 0.14
-        d.card(s2, 0.6, y_ans, 12.15, 0.7, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
-        tf = textbox(s2, 0.85, y_ans + 0.08, 11.6, 0.55)
+        parts = d.card_group(s2, 0.6, 1.3, 12.15, 1.6, fill=T.WHITE, line=T.LINE, bar=T.TEAL)
+        rows, h_steps = d.step_rows(s2, 0.85, 1.44, 11.6, steps, size=13.5, gap=0.10,
+                                    max_h=3.45)
+        for part in parts:
+            part.height = Inches(h_steps + 0.28)
+        for row in rows:
+            d.click(s2, row)
+        y_ans = 1.3 + h_steps + 0.28 + 0.14
+        parts = d.card_group(s2, 0.6, y_ans, 12.15, 0.7, fill=T.GREEN_LIGHT, line=T.GREEN,
+                             bar=T.GREEN)
+        tf = textbox(s2, 0.85, y_ans + 0.08, 7.8 if q.get("alt") else 11.6, 0.55)
         p = write(tf, "", size=13, font=f, first=True, space_after=0)
         add_run(p, f"{t['answer']}: ", size=13, color=T.GREEN, bold=True, font=f)
         add_run(p, L(sol["answer"], lang), size=13, color=T.DARK, bold=True, font=f)
+        d.click(s2, *parts, tf._parent)
         if sol.get("check"):
             y_chk = y_ans + 0.82
-            d.card(s2, 0.6, y_chk, 12.15, 0.75, fill=T.LIGHT, line=T.LINE, bar=T.NAVY)
+            parts = d.card_group(s2, 0.6, y_chk, 12.15, 0.75, fill=T.LIGHT, line=T.LINE,
+                                 bar=T.NAVY)
             tf = textbox(s2, 0.85, y_chk + 0.08, 11.6, 0.6)
             p = write(tf, "", size=11.5, font=f, first=True, space_after=0)
             add_run(p, f"{t['check']}: ", size=11.5, color=T.NAVY, bold=True, font=f)
             add_run(p, L(sol["check"], lang), size=11.5, color=T.GRAY, font=f)
+            d.click(s2, *parts, tf._parent)
         d.footer(s2)
 
         # alternative solutions on their own slides (real navigation, not decoration)
@@ -771,20 +818,22 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
                 d.header(sa, f"{t['alt']} {ai}/{len(q['alt'])} · {q['id']}",
                          L(alt["title"], lang), accent=T.AMBER)
                 steps_a = alt["steps"][lang]
-                nl_a = sum(max(1, -(-len(st) // 88)) for st in steps_a)
-                h_a = min(3.9, max(1.15, nl_a * 0.42 + 0.34))
-                d.card(sa, 0.6, 1.3, 12.15, h_a, fill=T.WHITE, line=T.LINE, bar=T.AMBER)
-                tf = textbox(sa, 0.85, 1.38, 11.6, h_a - 0.16, anchor=MSO_ANCHOR.MIDDLE)
-                size = 13.5 if len(" ".join(steps_a)) < 520 else 12
-                for i, st in enumerate(steps_a, 1):
-                    write(tf, st, size=size, color=T.DARK, font=f, first=(i == 1),
-                          space_after=6, bullet=f"{i}.")
-                ya = 1.3 + h_a + 0.14
-                d.card(sa, 0.6, ya, 12.15, 0.65, fill=T.GREEN_LIGHT, line=T.GREEN, bar=T.GREEN)
+                parts = d.card_group(sa, 0.6, 1.3, 12.15, 1.6, fill=T.WHITE, line=T.LINE,
+                                     bar=T.AMBER)
+                rows, h_a = d.step_rows(sa, 0.85, 1.44, 11.6, steps_a, size=13.5,
+                                        gap=0.10, max_h=3.6)
+                for part in parts:
+                    part.height = Inches(h_a + 0.28)
+                for row in rows:
+                    d.click(sa, row)
+                ya = 1.3 + h_a + 0.28 + 0.14
+                parts = d.card_group(sa, 0.6, ya, 12.15, 0.65, fill=T.GREEN_LIGHT, line=T.GREEN,
+                                     bar=T.GREEN)
                 tf = textbox(sa, 0.85, ya + 0.08, 11.6, 0.5)
                 p = write(tf, "", size=12.5, font=f, first=True, space_after=0)
                 add_run(p, f"{t['answer']}: ", size=12.5, color=T.GREEN, bold=True, font=f)
                 add_run(p, L(alt["answer"], lang), size=12.5, color=T.DARK, bold=True, font=f)
+                d.click(sa, *parts, tf._parent)
                 back = d.button(sa, 0.6, ya + 0.8, 3.4, 0.45, t["alt_hide"], fill=T.NAVY,
                                 size=11)
                 d.link_to(back, slide_map["questions"][q["id"]]["solution_steps"])
@@ -792,6 +841,58 @@ def build_chapter(ch, lang, prs, other_deck, total_chapters=17):
             show = d.button(s2, 8.75, y_ans + 0.05, 3.9, 0.52, t["alt_show"], fill=T.AMBER,
                             size=11)
             d.link_to(show, first_alt)
+
+    # ---------------------------------------------------------------- question analysis
+    qtypes = {
+        "board": ({"bn": "বোর্ড প্রশ্ন (যাচাইকৃত)", "en": "Board question (verified)"}),
+        "board_pattern": ({"bn": "বোর্ড-ধাঁচ অনুশীলন", "en": "Board-pattern practice"}),
+        "model_question": ({"bn": "মডেল প্রশ্ন", "en": "Model question"}),
+        "textbook_activity": ({"bn": "পাঠ্যপুস্তকের কাজ", "en": "Textbook activity"}),
+        "textbook_example": ({"bn": "পাঠ্যপুস্তকের উদাহরণ", "en": "Textbook example"}),
+        "textbook_example_variant": ({"bn": "উদাহরণের অনুসরণে", "en": "Example variant"}),
+        "textbook_exercise": ({"bn": "অনুশীলনীর প্রশ্ন", "en": "Textbook exercise"}),
+        "textbook_theorem": ({"bn": "উপপাদ্যভিত্তিক", "en": "Theorem-based"}),
+        "textbook": ({"bn": "পাঠ্যপুস্তকভিত্তিক", "en": "Textbook-sourced"}),
+        "supplementary": ({"bn": "সম্পূরক", "en": "Supplementary"}),
+    }
+    counts, marks_count = {}, {}
+    board_items = []
+    for q in ch["questions"]:
+        stype = q["source"].get("type")
+        counts[stype] = counts.get(stype, 0) + 1
+        marks_count[str(q["marks"])] = marks_count.get(str(q["marks"]), 0) + 1
+        if stype == "board":
+            ssrc = q["source"]
+            board_items.append(f"{q['id']} · {ssrc.get('board', '')} {ssrc.get('year', '')}"
+                               f" · {q['marks']}")
+    s = d.blank()
+    slide_map["sections"]["analysis"] = d.n
+    d.header(s, t["analysis"], t["analysis"], accent=T.NAVY)
+    rows = [[t["q_type"], t["q_count"]]]
+    for stype, cnt in sorted(counts.items(), key=lambda kv: -kv[1]):
+        rows.append([L(qtypes.get(stype, {"bn": stype, "en": stype}), lang), str(cnt)])
+    rows.append([("মোট" if lang == "bn" else "Total"), str(len(ch["questions"]))])
+    d.table(s, 0.55, 1.3, 6.1, rows, [4.6, 1.5], size=11.5,
+            row_h=min(0.5, 4.3 / max(len(rows), 1)))
+    d.card(s, 6.95, 1.3, 5.85, 1.25, fill=T.TEAL_LIGHT, line=T.TEAL, bar=T.TEAL)
+    tf = textbox(s, 7.15, 1.4, 5.45, 0.3)
+    write(tf, t["q_marks"], size=11, color=T.TEAL, bold=True, font=f, first=True, space_after=0)
+    marks_rows = " · ".join(f"{k} {t['marks'].lower() if lang == 'en' else 'নম্বর'}: {v}"
+                            for k, v in sorted(marks_count.items(), key=lambda kv: kv[0]))
+    tf = textbox(s, 7.15, 1.72, 5.45, 0.7)
+    write(tf, marks_rows, size=12, color=T.DARK, font=f, first=True)
+    d.card(s, 6.95, 2.75, 5.85, 3.85, fill=T.AMBER_LIGHT, line=T.AMBER, bar=T.AMBER)
+    tf = textbox(s, 7.15, 2.87, 5.45, 0.3)
+    write(tf, t["q_board"], size=11, color=T.AMBER, bold=True, font=f, first=True,
+          space_after=0)
+    tf = textbox(s, 7.15, 3.22, 5.45, 3.2)
+    if board_items:
+        for i, item in enumerate(board_items[:6]):
+            write(tf, item, size=11, color=T.DARK, font=f, first=(i == 0), space_after=4,
+                  bullet="•")
+    else:
+        write(tf, t["q_noboard"], size=11, color=T.DARK, font=f, first=True)
+    d.footer(s)
 
     # ---------------------------------------------------------------- summary
     s = d.blank()

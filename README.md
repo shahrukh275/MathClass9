@@ -3,7 +3,7 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Coverage is now complete against the textbook's body pages.** The audit
-records 17 chapters, 34 decks and 3,970 slides, every page of all 17 chapter
+records 17 chapters, 34 decks and 4,190 slides, every page of all 17 chapter
 extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
 decks of every chapter matching slide-for-slide. Evidence:
 [All-Chapters-Complete-2026-12-25.md](Reports/Final-QA/All-Chapters-Complete-2026-12-25.md)
@@ -76,15 +76,32 @@ teaching order, in this order, for every topic:
    law carrying the statement, the formula, the step-by-step reason it is true,
    when it applies, a numeric check and the usual mistake
 5. worked textbook examples, step by step
-6. common mistakes and misconceptions
+6. common mistakes and misconceptions, then an **examiner trap and
+   mark-protection alert** that pairs those mistakes with the watch-outs
+   recorded on the chapter's law slides
 7. concept-check questions with answers
 8. practice questions → full solution → alternative solution (every one of the
-   114 questions carries a second, genuinely different method)
-9. summary, references, and a self-documenting system slide
+   192 questions carries a second, genuinely different method)
+9. chapter **question analysis**: how many questions of each provenance, the
+   marks spread, and the verified board items with board and year — or an
+   explicit statement that none has been added yet
+10. summary, references, and a self-documenting system slide
+
+### Step-by-step animation
+
+Solutions are written one line per shape instead of one long paragraph, and each
+line is an entrance effect on its own click (`<p:timing>`, `presetID=1`). A
+student sees the given data, then one click per written step, then the answer,
+then the check — never the whole solution at once. The same treatment covers
+textbook example steps, alternative methods, theorem proofs, the law
+"why it is true" derivations and the concept-detail walkthrough.
+`Scripts/validation/audit_animations.py` re-opens all 34 decks and verifies that
+every effect targets a shape that exists, that no time-node id is duplicated,
+and that no entrance effect is left off the click chain.
 
 ### The concept detail layer
 
-A textbook sentence is a definition, not a lesson. Every one of the 228 concepts
+A textbook sentence is a definition, not a lesson. Every one of the 302 concepts
 therefore has a second slide from `Data/details/chNN.json`, so each idea is met
 twice: first in the textbook's wording, then in teaching language.
 
@@ -103,7 +120,7 @@ characters of text.
 ### The laws and reasoning layer
 
 A formula list is not teaching. Every chapter therefore carries a separate
-derivation layer in `Data/laws/chNN.json` — 115 laws in total — and each law
+derivation layer in `Data/laws/chNN.json` — 136 laws in total — and each law
 gets its own slide in both editions, laid out in the same six parts:
 
 | Part | What it holds |
@@ -224,11 +241,11 @@ Honest status, as of the last commit.
   hashed and page-mapped (362 pp); the PDF is not committed here.
 * 17-chapter structure read from the contents pages: `Data/textbook_meta.json`.
 * All 17 chapters built in both editions: 72 topics, 228 concepts, 122 formulas,
-  28 theorems, 94 worked examples and 114 questions — every question with a full
+  28 theorems, 94 worked examples and 192 questions — every question with a full
   default solution and, where a second method exists, an alternative solution
   (57 alternatives); these are recorded items, not evidence that all textbook
   material is covered.
-* 115 laws with full reasoning across the 17 chapters (`Data/laws/chNN.json`),
+* 136 laws with full reasoning across the 17 chapters (`Data/laws/chNN.json`),
   each rendered as its own slide in both decks, plus one "at a glance" table per
   chapter. This is the derivation layer: statement → formula → why it is true →
   when it applies → numeric check → the mistake students make.
