@@ -3,8 +3,8 @@ chapter,title_en,coverage_status,pages_read,concepts,laws,theorems,examples,ques
 2,Sets and Functions,COMPLETE,22,30,9,1,15,14,2,6,162,162,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 3,Algebraic Expressions,COMPLETE,32,20,8,1,9,19,2,6,157,157,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 4,Exponents and Logarithms,COMPLETE,18,16,9,0,9,11,2,6,116,116,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
-5,Equations in One Variable,COMPLETE,18,14,6,0,8,9,0,6,97,97,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
-6,"Lines, Angles and Triangles",COMPLETE,25,25,9,5,6,9,0,6,128,128,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
+5,Equations in One Variable,COMPLETE,18,14,6,0,8,10,0,6,101,101,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
+6,"Lines, Angles and Triangles",COMPLETE,25,25,9,5,6,11,0,6,136,136,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 7,Practical Geometry,COMPLETE,16,12,6,0,4,19,11,6,132,132,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 8,Circle,COMPLETE,22,18,8,10,0,14,6,6,131,131,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 9,Trigonometric Ratios,COMPLETE,23,16,6,1,7,20,11,6,148,148,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE

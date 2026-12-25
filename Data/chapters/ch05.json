@@ -1370,6 +1370,86 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH05-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৫ — পাবনা ক্যাডেট কলেজ, বহুনির্বাচনি ১",
+     "en": "Newton Publications, top-school papers, p. 95 — Pabna Cadet College, MCQ 1"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH05-CON011",
+    "CH05-CON012"
+   ],
+   "text": {
+    "bn": "x² = √৩x এর সমাধান সেট কোনটি? (ক) {০} (খ) {০, √৩} (গ) {√৩} (ঘ) ∅",
+    "en": "What is the solution set of x² = √3x? (a) {0} (b) {0, √3} (c) {√3} (d) ∅"
+   },
+   "solution": {
+    "given": {
+     "bn": "সমীকরণ x² = √৩x",
+     "en": "the equation x² = √3x"
+    },
+    "required": {
+     "bn": "সমাধান সেট।",
+     "en": "its solution set."
+    },
+    "concept": {
+     "bn": "এটি দ্বিঘাত সমীকরণ। দুই পাশে x থাকায় x দিয়ে ভাগ করা যাবে না — আগে সব পদ এক পাশে এনে উৎপাদকে বিশ্লেষণ করতে হয়; নইলে x = ০ মূলটি হারিয়ে যায়।",
+     "en": "This is a quadratic equation. Because x appears on both sides, dividing by x would lose the root x = 0; bring everything to one side and factorise instead."
+    },
+    "formula": {
+     "bn": "ab = ০ হলে a = ০ অথবা b = ০",
+     "en": "if ab = 0 then a = 0 or b = 0"
+    },
+    "steps": {
+     "bn": [
+      "x² = √৩x ⇒ x² − √৩x = ০।",
+      "x(x − √৩) = ০ ⇒ x = ০ অথবা x = √৩।",
+      "∴ সমাধান সেট = {০, √৩} ⇒ (খ)।"
+     ],
+     "en": [
+      "x² = √3x ⇒ x² − √3x = 0.",
+      "x(x − √3) = 0 ⇒ x = 0 or x = √3.",
+      "∴ the solution set is {0, √3} ⇒ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) {০, √৩}",
+     "en": "(b) {0, √3}"
+    },
+    "check": {
+     "bn": "SymPy: solve(x² − √৩x) = [০, √৩]; x = ০ বসালে ০ = ০ ✓ এবং x = √৩ বসালে ৩ = ৩ ✓ — দুটোই সত্য, তাই সেটে দুটি মূল।",
+     "en": "SymPy: solve(x² − √3x) gives [0, √3]; x = 0 gives 0 = 0 ✓ and x = √3 gives 3 = 3 ✓, so both roots belong."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x দিয়ে ভাগ করলে কী হয়",
+      "en": "Alternative: what dividing by x costs"
+     },
+     "steps": {
+      "bn": [
+       "x² = √৩x এর দুই পাশ x দিয়ে ভাগ করলে x = √৩ পাওয়া যায় — এতে শুধু একটি মূল আসে।",
+       "x = ০ কেন বৈধ তা দেখাতে মূল সমীকরণে বসাই: ০ = ০ ✓, ∴ ০-ও সমাধান ⇒ সেট {০, √৩} ⇒ (খ)।"
+      ],
+      "en": [
+       "Dividing both sides by x gives x = √3 — only one root.",
+       "To see that x = 0 also qualifies, substitute into the original: 0 = 0 ✓, so 0 is a root too ⇒ {0, √3} ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "{০, √৩}",
+      "en": "{0, √3}"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

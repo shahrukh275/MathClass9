@@ -16,13 +16,18 @@ done (Dhaka, Rajshahi, Jashore, Cumilla, Chattogram, Sylhet, pp. 7–12).
 Remaining: Barishal p. 13 and Dinajpur p. 14 — read them only for completeness;
 the six already read show no 2023 MCQ item belongs to chapters 5, 10, 14 or 15.
 
-**Q-1c (next unit): switch to the CQ papers for chapters 5, 10, 14 and 15.**
-Those four are examined through CQ parts, not MCQs. Newton's CQ papers start at
-p. 51, one board-year per page, same format. Read Sylhet 2023 CQ (p. 56) and
-Chattogram 2023 CQ (p. 55) first, then extract the (ক)/(খ)/(গ) parts belonging
-to each of the four chapters, each part carrying its own printed tag. A CQ part
-is stored as its own question with `marks` read from the page. Acceptance: at
-least one verified board CQ part for each of chapters 5, 10, 14, 15.
+**Q-1c: CQ papers for chapters 10, 14 and 15 — DONE for the first probe.**
+Dhaka 2023 CQ (Newton p. 51) was read whole: its ক/খ/গ/ঘ sections carry chapters
+2, 3, 8, 9, 13, 16 and 17 only, so it gave nothing for those three.
+
+**Q-1d: use the school papers (Newton pp. 95–118) for the last gaps.** They are
+full-syllabus, one institution per page, and are labelled
+`source.type = "model_question"`. p. 95 already produced `CH05-Q0010`,
+`CH06-Q0010`, `CH06-Q0011`. Chapters **10, 14 and 15** remain empty. Read
+pp. 96–101 next (Cumilla Cadet, Sylhet Cadet, Barishal Cadet, Manikpur,
+Motijheel, Shahid Police Smriti) and stop as soon as each of the three has one
+verified item. Acceptance: one verified item per chapter, correctly typed as a
+school item and never as a board item.
 
 **Q-2: enrich chapters 1, 4, 5, 6, 10, 12, 13, 14, 15 with verified board
 items** from whatever Q-1 maps. One chapter per batch: read the page, extract,

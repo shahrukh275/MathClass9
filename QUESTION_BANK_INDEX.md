@@ -91,6 +91,25 @@ unambiguous reading, which is what these decks use:
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
 
+### School papers fill the gap the board papers leave (2026-12-25)
+
+Newton pp. 95–118 are **শীর্ষস্থানীয় স্কুল/কলেজের বহুনির্বাচনি প্রশ্নপত্র** — a
+different category from the board papers, so items taken from them are stored as
+`source.type = "model_question"` with the printed institution in `ref` and are
+**never** presented as board questions.
+
+Book p. 95 (পাবনা ক্যাডেট কলেজ) was read whole and yielded the first items for two
+chapters that six 2023 board MCQ papers had not touched:
+* `CH05-Q0010` — `x² = √3x` ⇒ solution set `{0, √3}` (the root x = 0 that is lost
+  if you divide by x) — MCQ 1
+* `CH06-Q0010` — `∠ABC = ∠ACB ⇒ AB = AC` — MCQ 13
+* `CH06-Q0011` — equilateral triangle: exterior-angle and straight-angle
+  statements i, ii, iii all true — MCQ 17
+
+Chapters **10, 14 and 15** still have no item from any of the nine pages read so
+far; they need the CQ papers (Newton pp. 51–94) or a section of the school
+papers that contains them.
+
 ### Six 2023 papers read end to end — and what they do *not* contain (2026-12-25)
 
 Newton pp. 7–12 (Dhaka, Rajshahi, Jashore, Cumilla, Chattogram, Sylhet 2023)

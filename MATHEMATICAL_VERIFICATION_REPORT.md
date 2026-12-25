@@ -75,6 +75,16 @@ The Newton answer table marks the correct option with a circle that cannot be
 distinguished at 700 dpi, so neither answer was taken from it — both were
 derived, which is why this source is safe to use.
 
+### Chapters 5 and 6 — 3 school-paper items, Newton p. 95 (Pabna Cadet College)
+| Item | Recomputed | Result |
+|---|---|---|
+| MCQ 1, `x² = √3x` | `solve` → [0, √3]; both roots satisfy the original equation | PASS |
+| MCQ 13, `∠ABC = ∠ACB ⇒ AB = AC` | equal angles face equal sides; constructing ∠B = ∠C = 70° confirms by measurement | PASS |
+| MCQ 17, equilateral triangle statements | exterior angle 120° = 60° + 60° and 120° + 60° = 180° | PASS |
+
+These carry `source.type = model_question` (a school paper, not a board paper)
+and are labelled as such in the decks.
+
 ### Chapter 12 — 1 board MCQ, Newton p. 10 (Cumilla Board 2023)
 | Item | Recomputed | Result |
 |---|---|---|

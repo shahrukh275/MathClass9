@@ -2118,6 +2118,168 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH06-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৫ — পাবনা ক্যাডেট কলেজ, বহুনির্বাচনি ১৩",
+     "en": "Newton Publications, top-school papers, p. 95 — Pabna Cadet College, MCQ 13"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH06-CON021",
+    "CH06-CON018"
+   ],
+   "text": {
+    "bn": "চিত্রে ∠ABC = ∠ACB হলে নিচের কোনটি সঠিক? (ক) AB = AC (খ) AC > AB (গ) BC = AC (ঘ) AB > BC",
+    "en": "In the figure ∠ABC = ∠ACB. Which is correct? (a) AB = AC (b) AC > AB (c) BC = AC (d) AB > BC"
+   },
+   "solution": {
+    "given": {
+     "bn": "ত্রিভুজ ABC-তে ∠ABC = ∠ACB",
+     "en": "in triangle ABC, ∠ABC = ∠ACB"
+    },
+    "required": {
+     "bn": "কোন বাহুর সম্পর্ক সঠিক।",
+     "en": "which relation between sides holds."
+    },
+    "concept": {
+     "bn": "ত্রিভুজের সমান কোণের বিপরীত বাহুগুলোও সমান — এটাই সমদ্বিবাহু ত্রিভুজের গুণ। ∠ABC-এর বিপরীত বাহু AC এবং ∠ACB-এর বিপরীত বাহু AB।",
+     "en": "In a triangle, sides opposite equal angles are equal (the isosceles property). ∠ABC faces AC and ∠ACB faces AB."
+    },
+    "formula": {
+     "bn": "∠B = ∠C ⟺ AC = AB",
+     "en": "∠B = ∠C ⟺ AC = AB"
+    },
+    "steps": {
+     "bn": [
+      "∠ABC-এর বিপরীত বাহু AC; ∠ACB-এর বিপরীত বাহু AB।",
+      "কোণ দুইটি সমান, ∴ বিপরীত বাহুও সমান: AC = AB, অর্থাৎ AB = AC।",
+      "∴ (ক) সঠিক।"
+     ],
+     "en": [
+      "The side opposite ∠ABC is AC; the side opposite ∠ACB is AB.",
+      "The two angles are equal, so the opposite sides are equal: AC = AB, that is AB = AC.",
+      "∴ (a) is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) AB = AC",
+     "en": "(a) AB = AC"
+    },
+    "check": {
+     "bn": "যাচাই: ∠B = ∠C = ৭০° ধরে আঁকলে AB ও AC উভয়ই সমান মাপে আসে; বাহু-কোণ তুলনার উপপাদ্য (বড় বাহুর বিপরীত কোণ বড়) থেকেও একই ফল।",
+     "en": "Check: drawing ∠B = ∠C = 70° gives AB and AC equal by measurement; the side-angle comparison theorem (the larger side faces the larger angle) gives the same result."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শীর্ষবিন্দু থেকে লম্ব টেনে",
+      "en": "Alternative: drop the perpendicular"
+     },
+     "steps": {
+      "bn": [
+       "A থেকে BC-এর উপর AD লম্ব আঁকি; তাহলে △ABD ও △ACD সমকোণী।",
+       "দুইটিতে ∠B = ∠C এবং AD সাধারণ বাহু, ∴ △ABD ≅ △ACD ⇒ AB = AC ⇒ (ক)।"
+      ],
+      "en": [
+       "Drop AD perpendicular to BC, so △ABD and △ACD are right triangles.",
+       "They have ∠B = ∠C and share AD, so △ABD ≅ △ACD ⇒ AB = AC ⇒ (a)."
+      ]
+     },
+     "answer": {
+      "bn": "AB = AC",
+      "en": "AB = AC"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH06-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, শীর্ষস্থানীয় স্কুলের প্রশ্নপত্র, পৃ. ৯৫ — পাবনা ক্যাডেট কলেজ, বহুনির্বাচনি ১৭",
+     "en": "Newton Publications, top-school papers, p. 95 — Pabna Cadet College, MCQ 17"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH06-CON019",
+    "CH06-CON018"
+   ],
+   "text": {
+    "bn": "চিত্রে AB = BC = CA হলে— i. ∠BAC + ∠ABC = ∠ACD ii. ∠ABC = ∠ACB = ৬০° iii. ∠ACD + ∠ACB = ১৮০° নিচের কোনটি সঠিক? (ক) i ও ii (খ) i ও iii (গ) ii ও iii (ঘ) i, ii ও iii",
+    "en": "In the figure AB = BC = CA. Which are correct? i. ∠BAC + ∠ABC = ∠ACD ii. ∠ABC = ∠ACB = 60° iii. ∠ACD + ∠ACB = 180° (a) i and ii (b) i and iii (c) ii and iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "AB = BC = CA, অর্থাৎ △ABC সমবাহু; D, BC বাহুর বর্ধিত অংশে",
+     "en": "AB = BC = CA, so △ABC is equilateral; D lies on BC produced"
+    },
+    "required": {
+     "bn": "কোন উক্তিগুলো সঠিক।",
+     "en": "which of the statements hold."
+    },
+    "concept": {
+     "bn": "সমবাহু ত্রিভুজের তিন কোণই ৬০°। ত্রিভুজের একটি বাহু বর্ধিত করলে যে বহিঃস্থ কোণ তৈরি হয়, তা বিপরীত দুই অন্তঃস্থ কোণের সমষ্টির সমান; আর ঐ বহিঃস্থ কোণ ও সন্নিহিত অন্তঃস্থ কোণ মিলে সরলকোণ (১৮০°) হয়।",
+     "en": "An equilateral triangle has three 60° angles. Producing one side makes an exterior angle equal to the sum of the two opposite interior angles, and that exterior angle with the adjacent interior angle forms a straight angle (180°)."
+    },
+    "formula": {
+     "bn": "∠ACD = ∠BAC + ∠ABC; ∠ACD + ∠ACB = ১৮০°",
+     "en": "∠ACD = ∠BAC + ∠ABC; ∠ACD + ∠ACB = 180°"
+    },
+    "steps": {
+     "bn": [
+      "AB = BC = CA ⇒ △ABC সমবাহু ⇒ ∠BAC = ∠ABC = ∠ACB = ৬০°, ∴ ii সঠিক।",
+      "∠BAC + ∠ABC = ৬০° + ৬০° = ১২০°; বহিঃকোণ ∠ACD = ১২০°, ∴ i সঠিক।",
+      "C-তে ∠ACD ও ∠ACB সন্নিহিত হয়ে সরলকোণ করে: ১২০° + ৬০° = ১৮০°, ∴ iii সঠিক।",
+      "∴ তিনটিই সঠিক ⇒ (ঘ)।"
+     ],
+     "en": [
+      "AB = BC = CA ⇒ △ABC is equilateral ⇒ ∠BAC = ∠ABC = ∠ACB = 60°, so ii holds.",
+      "∠BAC + ∠ABC = 60° + 60° = 120°, and the exterior angle ∠ACD = 120°, so i holds.",
+      "At C the angles ∠ACD and ∠ACB form a straight angle: 120° + 60° = 180°, so iii holds.",
+      "∴ all three hold ⇒ (d)."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) i, ii ও iii",
+     "en": "(d) i, ii and iii"
+    },
+    "check": {
+     "bn": "সংখ্যায় যাচাই: ∠ACD = ১২০° এবং ∠ACD + ∠ACB = ১২০° + ৬০° = ১৮০° ✓; বহিঃকোণ উপপাদ্য ও সরলকোণ — দুটোই মেলে, ∴ তিনটি উক্তিই সত্য।",
+     "en": "Numerically ∠ACD = 120° and ∠ACD + ∠ACB = 120° + 60° = 180° ✓; the exterior-angle theorem and the straight angle both agree, so all three statements are true."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোণ গুনে সরাসরি",
+      "en": "Alternative: read the angles off"
+     },
+     "steps": {
+      "bn": [
+       "প্রতিটি অন্তঃস্থ কোণ ৬০°; বর্ধিত বাহুর বাইরের কোণ = ১৮০° − ৬০° = ১২০°।",
+       "১২০° = ৬০° + ৬০° এবং ১২০° + ৬০° = ১৮০° — দুই সম্পর্কই স্পষ্ট ⇒ (ঘ)।"
+      ],
+      "en": [
+       "Each interior angle is 60°, so the exterior angle on the produced side is 180° − 60° = 120°.",
+       "120° = 60° + 60° and 120° + 60° = 180°, so both relations are plain ⇒ (d)."
+      ]
+     },
+     "answer": {
+      "bn": "i, ii ও iii",
+      "en": "i, ii and iii"
+     }
+    }
+   ]
   }
  ]
 }

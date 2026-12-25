@@ -464,3 +464,23 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Cumilla 2023 gave chapter 12 its first board item**: `CH12-Q0014`,
   `x+y=6, x−y=4 ⇒ xy=5`, doubled-checked with the identity route
   `(x+y)² − (x−y)² = 4xy`.
+
+## Notes added after the school-paper probe (2026-12-25)
+
+* **Newton pp. 95–118 are school/college MCQ papers** ("শীর্ষস্থানীয় স্কুলের
+  প্রশ্নপত্র"), not board papers. Items from them must be
+  `source.type = "model_question"` with the institution printed in `ref`; never
+  present them as board questions.
+* **One school page yields the chapters the board MCQs never cover.** Pabna
+  Cadet College (p. 95) gave `CH05-Q0010` (`x² = √3x` ⇒ `{0, √3}`),
+  `CH06-Q0010` (`∠ABC = ∠ACB ⇒ AB = AC`) and `CH06-Q0011` (equilateral triangle
+  statements). Six 2023 board papers had produced nothing for ch5 or ch6.
+* **Dhaka 2023 CQ (p. 51) was also read whole** — its sections are bীজগণিত /
+  জ্যামিতি / ত্রিকোণমিতি ও পরিমিতি / পরিসংখ্যান and carry chapters 2, 3, 8, 9, 13,
+  16, 17 only. Chapters 10, 14, 15 remain empty.
+* **Still empty: 10, 14, 15.** Probably not in MCQ form at all; try school papers
+  pp. 96–101 and, failing that, the Udvash CQ sections.
+* `build_all.py --chapters` takes a **comma list** (`--chapters 5,6`); two
+  space-separated numbers is an argparse error, and the build silently does not
+  run while the gates still pass on the *old* decks — always check the printed
+  slide counts changed.
