@@ -16,12 +16,24 @@
   5,
   6,
   7,
-  8
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
  ],
  "coverage": {
   "pages_total": 20,
-  "inspected": 8,
-  "status": "PARTIAL"
+  "inspected": 20,
+  "status": "COMPLETE"
  },
  "topics": [
   {
@@ -68,6 +80,42 @@
     7,
     8
    ]
+  },
+  {
+   "id": "CH01-T06",
+   "bn": "সদৃশ ও অসদৃশ আবৃত্ত দশমিক ভগ্নাংশ",
+   "en": "Similar and Dissimilar Recurring Decimals",
+   "pages": [
+    10,
+    11
+   ]
+  },
+  {
+   "id": "CH01-T07",
+   "bn": "আবৃত্ত দশমিকের যোগ, বিয়োগ, গুণ ও ভাগ",
+   "en": "Addition, Subtraction, Multiplication and Division of Recurring Decimals",
+   "pages": [
+    12,
+    16
+   ]
+  },
+  {
+   "id": "CH01-T08",
+   "bn": "অসীম দশমিক ভগ্নাংশ ও আসন্ন মান",
+   "en": "Infinite Decimals and Approximate Values",
+   "pages": [
+    16,
+    18
+   ]
+  },
+  {
+   "id": "CH01-T09",
+   "bn": "বর্গমূল নির্ণয় ও অনুশীলনী",
+   "en": "Square Roots and the Exercise",
+   "pages": [
+    17,
+    20
+   ]
   }
  ],
  "outcomes": {
@@ -79,7 +127,9 @@
    "আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে রূপান্তর করতে পারবে।",
    "অসীম অনাবৃত্ত দশমিক ভগ্নাংশ ব্যাখ্যা করতে পারবে।",
    "সদৃশ ও বিসদৃশ দশমিক ভগ্নাংশ ব্যাখ্যা করতে পারবে।",
-   "আবৃত্ত দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ করতে পারবে এবং এতদসংক্রান্ত সমস্যার সমাধান করতে পারবে।"
+   "আবৃত্ত দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ ও ভাগ করতে পারবে এবং এতদসংক্রান্ত সমস্যার সমাধান করতে পারবে।",
+   "আবৃত্ত দশমিক ভগ্নাংশকে সদৃশ ও অসদৃশে শ্রেণিবিভাগ করতে পারবে এবং সদৃশ করতে পারবে।",
+   "আবৃত্ত দশমিকের যোগ, বিয়োগ, গুণ ও ভাগ করতে পারবে এবং আসন্ন মান নির্ণয় করতে পারবে।"
   ],
   "en": [
    "Classify real numbers.",
@@ -89,7 +139,9 @@
    "Convert a recurring decimal fraction into a common fraction.",
    "Explain infinite non-recurring decimal fractions.",
    "Explain like and unlike decimal fractions.",
-   "Add, subtract, multiply and divide recurring decimal fractions and solve related problems."
+   "Add, subtract, multiply and divide recurring decimal fractions and solve related problems.",
+   "Classify recurring decimals as similar or dissimilar and make them similar.",
+   "Add, subtract, multiply and divide recurring decimals and find approximate values."
   ]
  },
  "prerequisites": {
@@ -367,6 +419,146 @@
     "bn": "(i) দশমিক বিন্দুর পর যতটি অঙ্ক আছে, ততটি শূন্য 1-এর ডানে বসিয়ে আবৃত্ত দশমিককে গুণ করা হয়। (ii) দশমিক বিন্দুর পর যতটি অনাবৃত্ত অঙ্ক আছে, ততটি শূন্য 1-এর ডানে বসিয়ে আবার গুণ করা হয়। (iii) প্রথম গুণফল থেকে দ্বিতীয় গুণফল বিয়োগ করা হয়; এতে ডানপক্ষে পূর্ণসংখ্যা পাওয়া যায়। (iv) ভগ্নাংশের হরে আবৃত্ত অঙ্কের সংখ্যার সমান সংখ্যক 9 এবং অনাবৃত্ত অঙ্কের সংখ্যার সমান সংখ্যক 0 বসিয়ে প্রাপ্ত বিয়োগফলকে ভাগ করা হয়।",
     "en": "(i) Multiply the recurring decimal by 1 followed by as many zeros as there are digits after the decimal point. (ii) Multiply again by 1 followed by as many zeros as there are non-recurring digits after the decimal point. (iii) Subtract the second product from the first; the right side becomes an integer. (iv) Divide the resulting difference by a denominator made of as many 9s as there are recurring digits followed by as many 0s as there are non-recurring digits."
    }
+  },
+  {
+   "id": "CH01-CON021",
+   "kind": "method",
+   "page": 9,
+   "topic": "CH01-T05",
+   "title": {
+    "bn": "আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তরের নিয়ম",
+    "en": "Rule for converting a recurring decimal to a common fraction"
+   },
+   "body": {
+    "bn": "সাধারণ ভগ্নাংশের হর নির্ণয়: আবৃত্ত অংশে যতগুলো অঙ্ক আছে তার সমান সংখ্যক ৯ এবং অনাবৃত্ত অংশে যতগুলো অঙ্ক আছে তার সমান সংখ্যক ০ পাশাপাশি বসিয়ে হর গঠন করা হয়। লব নির্ণয়: দশমিক বিন্দু বাদ দিয়ে প্রাপ্ত পূর্ণসংখ্যা থেকে অনাবৃত্ত অংশের অঙ্কগুলো নিয়ে গঠিত সংখ্যা বিয়োগ করা হয়। যেমন 5.23457… (আবৃত্ত অংশ 457, অনাবৃত্ত অংশ 23) = (523457 − 523)/99900 = 261467/49950। মন্তব্য: সব আবৃত্ত দশমিক ভগ্নাংশই মূলদ সংখ্যা।",
+    "en": "Denominator: write as many 9s as there are recurring digits and as many 0s as there are non-recurring digits, side by side. Numerator: from the whole number obtained by dropping the decimal point, subtract the number formed by the non-recurring digits. For example 5.23457… (recurring block 457, non-recurring part 23) = (523457 − 523)/99900 = 261467/49950. Remark: every recurring decimal is a rational number."
+   }
+  },
+  {
+   "id": "CH01-CON022",
+   "kind": "definition",
+   "page": 10,
+   "topic": "CH01-T06",
+   "title": {
+    "bn": "সদৃশ ও অসদৃশ আবৃত্ত দশমিক ভগ্নাংশ",
+    "en": "Similar and dissimilar recurring decimal fractions"
+   },
+   "body": {
+    "bn": "দুই বা ততোধিক আবৃত্ত দশমিক ভগ্নাংশের অনাবৃত্ত ও আবৃত্ত উভয় অংশের অঙ্কসংখ্যা সমান হলে এদের সদৃশ আবৃত্ত দশমিক ভগ্নাংশ বলে; অন্যথায় এদের অসদৃশ আবৃত্ত দশমিক ভগ্নাংশ বলে। যেমন 12.4545… ও 6.3232… সদৃশ (উভয়ের অনাবৃত্ত অংশে ০টি ও আবৃত্ত অংশে ২টি অঙ্ক); 9.453453… ও 125.897897… সদৃশ (অনাবৃত্ত ০টি, আবৃত্ত ৩টি)। আবার 0.3456… ও 7.45789… এবং 6.4357… ও 2.89345… অসদৃশ আবৃত্ত দশমিক ভগ্নাংশ।",
+    "en": "If two or more recurring decimals have the same number of digits in both the non-recurring and the recurring parts, they are called similar recurring decimals; otherwise they are dissimilar. For example 12.4545… and 6.3232… are similar (0 non-recurring and 2 recurring digits each); 9.453453… and 125.897897… are similar (0 non-recurring, 3 recurring). But 0.3456… and 7.45789…, and 6.4357… and 2.89345…, are dissimilar recurring decimals."
+   }
+  },
+  {
+   "id": "CH01-CON023",
+   "kind": "method",
+   "page": 10,
+   "topic": "CH01-T06",
+   "title": {
+    "bn": "অসদৃশ আবৃত্ত দশমিককে সদৃশ করা",
+    "en": "Converting dissimilar recurring decimals into similar ones"
+   },
+   "body": {
+    "bn": "কোনো আবৃত্ত দশমিকের আবৃত্ত অংশের অঙ্কগুলো বারবার লিখলে দশমিক ভগ্নাংশের মানের কোনো পরিবর্তন হয় না। যেমন 6.4537… = 6.45373737…; এই আবৃত্ত দশমিক ভগ্নাংশকে সাধারণ ভগ্নাংশে পরিণত করলে দেখা যায় প্রত্যেকটি সমান: 6.4537… = (64537 − 645)/9900 = 63892/9900, 6.45373… = (645373 − 645)/99900 = 6389200/999000 — একই মান। দুই বা ততোধিক অসদৃশ আবৃত্ত দশমিককে সদৃশ করতে হলে অসদৃশ ভগ্নাংশগুলোর অনাবৃত্ত অংশের অঙ্কসংখ্যা গণনা করতে হয় এবং ভগ্নাংশগুলোর মধ্যে যে ভগ্নাংশের অনাবৃত্ত অংশের অঙ্কসংখ্যা বেশি, প্রত্যেকটি ভগ্নাংশের অনাবৃত্ত অংশের অঙ্কসংখ্যা সেই ভগ্নাংশের অনাবৃত্ত অংশের অঙ্কসংখ্যার সমান করতে হয়।",
+    "en": "Repeating the recurring digits of a decimal does not change its value. For example 6.4537… = 6.45373737…; converting it to a common fraction each way gives the same number: 6.4537… = (64537 − 645)/9900 = 63892/9900, and 6.45373… = (645373 − 645)/99900 = 6389200/999000. To make dissimilar recurring decimals similar, count the non-recurring digits of each; the number of non-recurring digits in every fraction is made equal to the largest count among them."
+   }
+  },
+  {
+   "id": "CH01-CON024",
+   "kind": "rule",
+   "page": 11,
+   "topic": "CH01-T06",
+   "title": {
+    "bn": "সদৃশ করার শর্ত: অনাবৃত্ত অংশ সর্বোচ্চ, আবৃত্ত অংশের ল.সা.গু.",
+    "en": "Rule: largest non-recurring part and LCM of recurring blocks"
+   },
+   "body": {
+    "bn": "প্রত্যেকটি সংখ্যার আবৃত্ত অংশের অঙ্কসংখ্যালোর ল.সা.গু. যত, প্রত্যেকটি দশমিক ভগ্নাংশের আবৃত্ত অংশ তত অঙ্কের করতে হবে। উদাহরণ ৮: 5.6…, 7.345… ও 10.78423… কে সদৃশ আবৃত্ত দশমিক ভগ্নাংশে পরিণত করতে হলে অনাবৃত্ত অংশের অঙ্কসংখ্যা সর্বোচ্চ ২ এবং আবৃত্ত অংশের অঙ্কসংখ্যা 1, 2 ও 3 এর ল.সা.গু. 6 করতে হবে; ফলে 5.666666…, 7.34545454… ও 10.78423423423… পাওয়া যায়।",
+    "en": "Each decimal's recurring part must be extended to as many digits as the LCM of the lengths of all the recurring blocks. Example 8: to make 5.6…, 7.345… and 10.78423… similar, the non-recurring part must have at most 2 digits and the recurring part must have LCM(1, 2, 3) = 6 digits, giving 5.666666…, 7.34545454… and 10.78423423423…."
+   }
+  },
+  {
+   "id": "CH01-CON025",
+   "kind": "rule",
+   "page": 12,
+   "topic": "CH01-T07",
+   "title": {
+    "bn": "আবৃত্ত দশমিকের যোগ ও বিয়োগ",
+    "en": "Addition and subtraction of recurring decimals"
+   },
+   "body": {
+    "bn": "আবৃত্ত দশমিক ভগ্নাংশের যোগফল বা বিয়োগফলও আবৃত্ত দশমিক ভগ্নাংশ হয়। এই যোগফল বা বিয়োগফলে অনাবৃত্ত অংশ আবৃত্ত দশমিক ভগ্নাংশগুলোর মধ্যে সর্বাপেক্ষা অনাবৃত্ত অংশবিশিষ্ট ভগ্নাংশের অনাবৃত্ত অঙ্কসংখ্যার সমান হবে এবং আবৃত্ত অংশ আবৃত্ত দশমিক ভগ্নাংশগুলোর আবৃত্ত অঙ্কসংখ্যার ল.সা.গু. এর সমান সংখ্যক আবৃত্ত অঙ্ক হবে। যোগ বা বিয়োগ করতে হলে প্রথমে ভগ্নাংশগুলোকে সদৃশ আবৃত্ত দশমিকে পরিণত করে নিতে হয়।",
+    "en": "The sum or difference of recurring decimals is again a recurring decimal. In that result the non-recurring part has as many digits as the largest non-recurring part among the addends, and the recurring part has as many digits as the LCM of their recurring-block lengths. The decimals must first be made similar before adding or subtracting."
+   }
+  },
+  {
+   "id": "CH01-CON026",
+   "kind": "method",
+   "page": 14,
+   "topic": "CH01-T07",
+   "title": {
+    "bn": "আবৃত্ত দশমিকের গুণ ও ভাগ",
+    "en": "Multiplication and division of recurring decimals"
+   },
+   "body": {
+    "bn": "আবৃত্ত দশমিক ভগ্নাংশগুলোকে সাধারণ ভগ্নাংশে পরিণত করে গুণ বা ভাগের কাজ সমাধা করলে প্রাপ্ত ভগ্নাংশটিকে দশমিক ভগ্নাংশে প্রকাশ করলে আবৃত্ত দশমিক ভগ্নাংশগুলোর গুণফল বা ভাগফল হবে। সসীম দশমিক ভগ্নাংশ ও আবৃত্ত দশমিক ভগ্নাংশের মধ্যে গুণ বা ভাগ করতে হলে নিয়মেই করতে হয়। তবে ভাগের ক্ষেত্রে ভাজ্য ও ভাজক দুটিই আবৃত্ত দশমিক ভগ্নাংশ হলে উভয়কে সদৃশ আবৃত্ত দশমিকে পরিণত করলে ভাগের কাজ আরও সহজ হয়।",
+    "en": "Convert the recurring decimals to common fractions, multiply or divide, and write the result back as a decimal; that product or quotient is the answer. Multiplication or division between a finite decimal and a recurring decimal follows the same conversion. For division, if both dividend and divisor are recurring decimals, making them similar first simplifies the work."
+   }
+  },
+  {
+   "id": "CH01-CON027",
+   "kind": "definition",
+   "page": 16,
+   "topic": "CH01-T08",
+   "title": {
+    "bn": "অসীম দশমিক ভগ্নাংশ",
+    "en": "Infinite decimal fraction"
+   },
+   "body": {
+    "bn": "অনেক দশমিক ভগ্নাংশ আছে যাদের দশমিক বিন্দুর ডানের অঙ্কের শেষ নেই, আবার এক বা একাধিক অঙ্ক বারবার পর্যায়ক্রমে আসে না; এ ধরনের দশমিক ভগ্নাংশকে অসীম দশমিক ভগ্নাংশ বলে। যেমন: 5.134248513942301… একটি অসীম দশমিক ভগ্নাংশ। 2 এর বর্গমূল একটি অসীম দশমিক ভগ্নাংশ; দীর্ঘ ভাগ প্রক্রিয়ায় √2 = 1.4142135… পাওয়া যায়, যা কখনো শেষ হয় না।",
+    "en": "Some decimals have no last digit to the right of the point, and no digit or block of digits repeats periodically; such a decimal is called an infinite (non-terminating, non-recurring) decimal. For example 5.134248513942301… is infinite. The square root of 2 is infinite: long division gives √2 = 1.4142135…, which never ends."
+   }
+  },
+  {
+   "id": "CH01-CON028",
+   "kind": "definition",
+   "page": 17,
+   "topic": "CH01-T08",
+   "title": {
+    "bn": "নির্দিষ্ট দশমিক স্থান পর্যন্ত মান ও আসন্ন মান",
+    "en": "Value up to a given decimal place and approximate value"
+   },
+   "body": {
+    "bn": "অসীম দশমিক ভগ্নাংশের কোনো নির্দিষ্ট দশমিক স্থান পর্যন্ত মান বলতে ওই স্থান পর্যন্ত যে অঙ্কগুলো আছে শুধু সেগুলো লিখে প্রকাশ করাকে বোঝায়। আর কোনো নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান বলতে ওই স্থানের পরবর্তী অঙ্ক 5, 6, 7, 8 বা 9 হলে শেষ স্থানটির সঙ্গে 1 যোগ করাকে এবং 0, 1, 2, 3 বা 4 হলে শেষ স্থানটির অঙ্ক অপরিবর্তিত রাখাকে বোঝায়। যেমন 4.4623845… এর চার দশমিক স্থান পর্যন্ত মান 4.4623 কিন্তু আসন্ন মান 4.4624।",
+    "en": "The value up to a given decimal place means writing only the digits up to that place. The approximate value up to a given place means: if the next digit is 5, 6, 7, 8 or 9, add 1 to the last kept place; if it is 0, 1, 2, 3 or 4, leave the last kept digit unchanged. For example, 4.4623845… has value 4.4623 but approximate value 4.4624 up to four decimal places."
+   }
+  },
+  {
+   "id": "CH01-CON029",
+   "kind": "rule",
+   "page": 17,
+   "topic": "CH01-T08",
+   "title": {
+    "bn": "আসন্ন মান নির্ণয়ের নিয়ম",
+    "en": "Rule for rounding to an approximate value"
+   },
+   "body": {
+    "bn": "যত দশমিক স্থান পর্যন্ত মান বের করতে হবে, তত দশমিক স্থান পর্যন্ত যে সব অঙ্ক থাকবে হুবহু সেগুলোই লিখতে হবে। আর যত দশমিক স্থান পর্যন্ত আসন্ন মান বের করতে হবে, তার পরবর্তী স্থানটিতে যদি 5, 6, 7, 8 বা 9 হয় তবে শেষ স্থানটির অঙ্কের সঙ্গে 1 যোগ করতে হবে; কিন্তু যদি 0, 1, 2, 3 বা 4 হয় তবে শেষ স্থানটির অঙ্ক যেমন ছিল তেমনই থাকবে। আসন্ন মানের ক্ষেত্রে দশমিক স্থান পর্যন্ত মানের চেয়ে 1 স্থান বেশি পর্যন্ত দশমিক ভগ্নাংশ বের করতে হয়।",
+    "en": "For the value up to n decimal places, write exactly the digits up to that place. For the approximate value, look at the next digit: if it is 5, 6, 7, 8 or 9 add 1 to the last kept digit; if it is 0, 1, 2, 3 or 4 leave it unchanged. The approximate value needs one more decimal place of the decimal than the plain value."
+   }
+  },
+  {
+   "id": "CH01-CON030",
+   "kind": "method",
+   "page": 17,
+   "topic": "CH01-T09",
+   "title": {
+    "bn": "বর্গমূল নির্ণয়ের ভাগ প্রক্রিয়া",
+    "en": "Finding a square root by long division"
+   },
+   "body": {
+    "bn": "সংখ্যাটিকে ডান দিক থেকে দুই অঙ্কের জোড়ায় জোড়ায় ভাগ করে দীর্ঘ ভাগ প্রক্রিয়া চালিয়ে বর্গমূল নির্ণয় করা হয়। প্রথম জোড়ার জন্য এমন বৃহত্তম অঙ্ক নেওয়া হয় যার বর্গ প্রথম জোড়ার সমান বা কম; পরে প্রতিটি ধাপে ভাজক তৈরি হয় (পূর্বের ভাজক × 20 + নতুন অঙ্ক) দিয়ে, এবং দশমিকের পর শূন্যের জোড়া নামিয়ে প্রক্রিয়া চালিয়ে যাওয়া হয়। যেমন √13 = 3.605551…, যার তিন দশমিক স্থান পর্যন্ত আসন্ন মান 3.606।",
+    "en": "Split the number into pairs of digits from the right and run long division. Take the largest digit whose square does not exceed the first pair; then at each step the new divisor is (previous divisor × 20 + new digit), bringing down pairs of zeros after the decimal point. For example √13 = 3.605551…, whose approximate value to three decimal places is 3.606."
+   }
   }
  ],
  "formulas": [
@@ -555,6 +747,408 @@
     "bn": "0.33… = 1/3 ; 0.2424… = 8/33 ; 42.347878… = 42 287/825",
     "en": "0.33… = 1/3 ; 0.2424… = 8/33 ; 42.347878… = 42 287/825"
    }
+  },
+  {
+   "id": "CH01-EX005",
+   "page": 9,
+   "source": {
+    "bn": "উদাহরণ ৫",
+    "en": "Example 5"
+   },
+   "problem": {
+    "bn": "5.23457… (আবৃত্ত অংশ 457) কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 5.23457… (recurring block 457) as a common fraction."
+   },
+   "steps": {
+    "bn": [
+     "ধরি x = 5.23457…; আবৃত্ত অংশ 457 তিন অঙ্ক, অনাবৃত্ত অংশ 23 দুই অঙ্ক।",
+     "তাহলে 100000x = 523457.457… এবং 100x = 523.457…।",
+     "বিয়োগ করে, 99900x = 523457 − 523 = 522934।",
+     "x = 522934/99900 = 261467/49950 = 5 11717/49950।"
+    ],
+    "en": [
+     "Let x = 5.23457…; the recurring block 457 has three digits and the non-recurring part 23 has two.",
+     "Then 100000x = 523457.457… and 100x = 523.457….",
+     "Subtracting, 99900x = 523457 − 523 = 522934.",
+     "x = 522934/99900 = 261467/49950 = 5 11717/49950."
+    ]
+   },
+   "answer": {
+    "bn": "5 11717/49950",
+    "en": "5 11717/49950"
+   }
+  },
+  {
+   "id": "CH01-EX006",
+   "page": 10,
+   "source": {
+    "bn": "উদাহরণ ৬",
+    "en": "Example 6"
+   },
+   "problem": {
+    "bn": "45.2346… (আবৃত্ত অংশ 6) কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 45.2346… (recurring block 6) as a common fraction."
+   },
+   "steps": {
+    "bn": [
+     "আবৃত্ত অংশ ১ অঙ্ক, অনাবৃত্ত অংশ 3 অঙ্ক; হরে তিনটি 0 ও একটি 9।",
+     "লব = 452346 − 452 = 451894।",
+     "45.2346… = 451894/9990 = 225947/4995 = 45 1172/4995।"
+    ],
+    "en": [
+     "One recurring digit and three non-recurring digits give three 0s and one 9 in the denominator.",
+     "Numerator = 452346 − 452 = 451894.",
+     "45.2346… = 451894/9990 = 225947/4995 = 45 1172/4995."
+    ]
+   },
+   "answer": {
+    "bn": "45 1172/4995",
+    "en": "45 1172/4995"
+   }
+  },
+  {
+   "id": "CH01-EX007",
+   "page": 10,
+   "source": {
+    "bn": "উদাহরণ ৭",
+    "en": "Example 7"
+   },
+   "problem": {
+    "bn": "32.567… (আবৃত্ত অংশ 7) কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+    "en": "Express 32.567… (recurring block 7) as a common fraction."
+   },
+   "steps": {
+    "bn": [
+     "আবৃত্ত অংশ ১ অঙ্ক, অনাবৃত্ত অংশ 2 অঙ্ক; হরে দুইটি 0 ও একটি 9।",
+     "লব = 32567 − 32 = 32535।",
+     "32.567… = 32535/999 = 1205/37 = 32 21/37।"
+    ],
+    "en": [
+     "One recurring digit and two non-recurring digits give two 0s and one 9 in the denominator.",
+     "Numerator = 32567 − 32 = 32535.",
+     "32.567… = 32535/999 = 1205/37 = 32 21/37."
+    ]
+   },
+   "answer": {
+    "bn": "32 21/37",
+    "en": "32 21/37"
+   }
+  },
+  {
+   "id": "CH01-EX008",
+   "page": 12,
+   "source": {
+    "bn": "উদাহরণ ১০",
+    "en": "Example 10"
+   },
+   "problem": {
+    "bn": "3.89…, 2.178… ও 5.89798… যোগ করো।",
+    "en": "Add 3.89…, 2.178… and 5.89798…."
+   },
+   "steps": {
+    "bn": [
+     "আবৃত্ত অংশের দৈর্ঘ্য ২, ১, ২; ল.সা.গু. ২ এবং অনাবৃত্ত অংশ সর্বোচ্চ ৩ ঘর।",
+     "সদৃশ করে: 3.89898989…, 2.17878787…, 5.89798798…।",
+     "যোগ করে: 11.97576574…; হাতের 2 যোগে 11.97576576…।"
+    ],
+    "en": [
+     "Recurring block lengths 2, 1, 2 give LCM 2; the largest non-recurring part is 3 digits.",
+     "Making them similar: 3.89898989…, 2.17878787…, 5.89798798….",
+     "Adding: 11.97576574…; with the carry of 2 it becomes 11.97576576…."
+    ]
+   },
+   "answer": {
+    "bn": "11.97576576… (বা 11.97576…)",
+    "en": "11.97576576… (or 11.97576…)"
+   }
+  },
+  {
+   "id": "CH01-EX009",
+   "page": 13,
+   "source": {
+    "bn": "উদাহরণ ১১",
+    "en": "Example 11"
+   },
+   "problem": {
+    "bn": "8.9478…, 2.346 ও 4.71… যোগ করো।",
+    "en": "Add 8.9478…, 2.346 and 4.71…."
+   },
+   "steps": {
+    "bn": [
+     "আবৃত্ত অংশের দৈর্ঘ্য ৩ ও ২; ল.সা.গু. ৬।",
+     "সদৃশ করে: 8.947847847…, 2.346000000…, 4.717171717…।",
+     "যোগ করে: 16.011019564…; হাতের 1 যোগে 16.011019565…।"
+    ],
+    "en": [
+     "Recurring block lengths 3 and 2 give LCM 6.",
+     "Making them similar: 8.947847847…, 2.346000000…, 4.717171717….",
+     "Adding: 16.011019564…; with the carry of 1 it becomes 16.011019565…."
+    ]
+   },
+   "answer": {
+    "bn": "16.011019565…",
+    "en": "16.011019565…"
+   }
+  },
+  {
+   "id": "CH01-EX010",
+   "page": 13,
+   "source": {
+    "bn": "উদাহরণ ১২",
+    "en": "Example 12"
+   },
+   "problem": {
+    "bn": "8.243… থেকে 5.24673… বিয়োগ করো।",
+    "en": "Subtract 5.24673… from 8.243…."
+   },
+   "steps": {
+    "bn": [
+     "আবৃত্ত অংশের দৈর্ঘ্য ২ ও ৩; ল.সা.গু. ৬।",
+     "সদৃশ করে: 8.243434343… − 5.246736736…।",
+     "বিয়োগ করে: 2.996697606…।"
+    ],
+    "en": [
+     "Recurring block lengths 2 and 3 give LCM 6.",
+     "Making them similar: 8.243434343… − 5.246736736….",
+     "Subtracting: 2.996697606…."
+    ]
+   },
+   "answer": {
+    "bn": "2.9966976…",
+    "en": "2.9966976…"
+   }
+  },
+  {
+   "id": "CH01-EX011",
+   "page": 14,
+   "source": {
+    "bn": "উদাহরণ ১৪",
+    "en": "Example 14"
+   },
+   "problem": {
+    "bn": "4.3… কে 5.7… দ্বারা গুণ করো।",
+    "en": "Multiply 4.3… by 5.7…."
+   },
+   "steps": {
+    "bn": [
+     "4.3… = (43 − 4)/9 = 39/9 = 13/3।",
+     "5.7… = (57 − 5)/9 = 52/9।",
+     "গুণফল = 13/3 × 52/9 = 676/27 = 25 1/27 = 25.037037…।"
+    ],
+    "en": [
+     "4.3… = (43 − 4)/9 = 39/9 = 13/3.",
+     "5.7… = (57 − 5)/9 = 52/9.",
+     "Product = 13/3 × 52/9 = 676/27 = 25 1/27 = 25.037037…."
+    ]
+   },
+   "answer": {
+    "bn": "25.037…",
+    "en": "25.037…"
+   }
+  },
+  {
+   "id": "CH01-EX012",
+   "page": 15,
+   "source": {
+    "bn": "উদাহরণ ১৫",
+    "en": "Example 15"
+   },
+   "problem": {
+    "bn": "0.28… কে 42.18… দ্বারা গুণ করো।",
+    "en": "Multiply 0.28… by 42.18…."
+   },
+   "steps": {
+    "bn": [
+     "0.28… = (28 − 2)/90 = 26/90 = 13/45।",
+     "42.18… = (4218 − 42)/99 = 4176/99 = 464/11।",
+     "গুণফল = 13/45 × 464/11 = 6032/495 = 12.185858…।"
+    ],
+    "en": [
+     "0.28… = (28 − 2)/90 = 26/90 = 13/45.",
+     "42.18… = (4218 − 42)/99 = 4176/99 = 464/11.",
+     "Product = 13/45 × 464/11 = 6032/495 = 12.185858…."
+    ]
+   },
+   "answer": {
+    "bn": "12.185…",
+    "en": "12.185…"
+   }
+  },
+  {
+   "id": "CH01-EX013",
+   "page": 15,
+   "source": {
+    "bn": "উদাহরণ ১৬",
+    "en": "Example 16"
+   },
+   "problem": {
+    "bn": "2.5 × 4.35… × 1.234… কত?",
+    "en": "What is 2.5 × 4.35… × 1.234…?"
+   },
+   "steps": {
+    "bn": [
+     "2.5 = 25/10 = 5/2।",
+     "4.35… = (435 − 43)/90 = 392/90 = 196/45।",
+     "1.234… = (1234 − 12)/990 = 1222/990 = 611/495।",
+     "গুণফল = 5/2 × 196/45 × 611/495 = 59878/4455 = 13.440628…।"
+    ],
+    "en": [
+     "2.5 = 25/10 = 5/2.",
+     "4.35… = (435 − 43)/90 = 392/90 = 196/45.",
+     "1.234… = (1234 − 12)/990 = 1222/990 = 611/495.",
+     "Product = 5/2 × 196/45 × 611/495 = 59878/4455 = 13.440628…."
+    ]
+   },
+   "answer": {
+    "bn": "13.440628… (প্রায়)",
+    "en": "13.440628… (approx.)"
+   }
+  },
+  {
+   "id": "CH01-EX014",
+   "page": 15,
+   "source": {
+    "bn": "উদাহরণ ১৭",
+    "en": "Example 17"
+   },
+   "problem": {
+    "bn": "7.32… কে 0.27… দ্বারা ভাগ করো।",
+    "en": "Divide 7.32… by 0.27…."
+   },
+   "steps": {
+    "bn": [
+     "7.32… = (732 − 7)/99 = 725/99।",
+     "0.27… = (27 − 2)/90 = 25/90 = 5/18।",
+     "ভাগফল = 725/99 ÷ 5/18 = 725/99 × 18/5 = 290/11 = 26.3636…।"
+    ],
+    "en": [
+     "7.32… = (732 − 7)/99 = 725/99.",
+     "0.27… = (27 − 2)/90 = 25/90 = 5/18.",
+     "Quotient = 725/99 ÷ 5/18 = 725/99 × 18/5 = 290/11 = 26.3636…."
+    ]
+   },
+   "answer": {
+    "bn": "26.36…",
+    "en": "26.36…"
+   }
+  },
+  {
+   "id": "CH01-EX015",
+   "page": 16,
+   "source": {
+    "bn": "উদাহরণ ১৮",
+    "en": "Example 18"
+   },
+   "problem": {
+    "bn": "2.2718… কে 1.912… দ্বারা ভাগ করো।",
+    "en": "Divide 2.2718… by 1.912…."
+   },
+   "steps": {
+    "bn": [
+     "2.2718… = (22718 − 2)/9999 = 22716/9999।",
+     "1.912… = (1912 − 19)/990 = 1893/990।",
+     "ভাগফল = 22716/9999 × 990/1893 = 120/101 = 1.188118…।"
+    ],
+    "en": [
+     "2.2718… = (22718 − 2)/9999 = 22716/9999.",
+     "1.912… = (1912 − 19)/990 = 1893/990.",
+     "Quotient = 22716/9999 × 990/1893 = 120/101 = 1.188118…."
+    ]
+   },
+   "answer": {
+    "bn": "1.1881…",
+    "en": "1.1881…"
+   }
+  },
+  {
+   "id": "CH01-EX016",
+   "page": 16,
+   "source": {
+    "bn": "উদাহরণ ১৯",
+    "en": "Example 19"
+   },
+   "problem": {
+    "bn": "9.45 কে 2.863… দ্বারা ভাগ করো।",
+    "en": "Divide 9.45 by 2.863…."
+   },
+   "steps": {
+    "bn": [
+     "9.45 = 945/100।",
+     "2.863… = (2863 − 28)/990 = 2835/990।",
+     "ভাগফল = 945/100 ÷ 2835/990 = 945/100 × 990/2835 = 33/10 = 3.3।"
+    ],
+    "en": [
+     "9.45 = 945/100.",
+     "2.863… = (2863 − 28)/990 = 2835/990.",
+     "Quotient = 945/100 ÷ 2835/990 = 945/100 × 990/2835 = 33/10 = 3.3."
+    ]
+   },
+   "answer": {
+    "bn": "3.3",
+    "en": "3.3"
+   }
+  },
+  {
+   "id": "CH01-EX017",
+   "page": 18,
+   "source": {
+    "bn": "উদাহরণ ২০",
+    "en": "Example 20"
+   },
+   "problem": {
+    "bn": "13 এর বর্গমূল নির্ণয় করে তিন দশমিক স্থান পর্যন্ত আসন্ন মান লেখো।",
+    "en": "Find the square root of 13 and write its approximate value to three decimal places."
+   },
+   "steps": {
+    "bn": [
+     "13 কে জোড়ায় ভাগ করে দীর্ঘ ভাগ শুরু করি: 3 × 3 = 9, ভাগশেষ 4।",
+     "শূন্যের জোড়া নামিয়ে ভাজক 66 দিয়ে 400 ভাগ: 6, ভাগশেষ 4।",
+     "এরপর 7205, 72105, 721101, 7211101 দিয়ে ধাপে ধাপে ভাগ চালিয়ে √13 = 3.605551… পাওয়া যায়।",
+     "তিন দশমিক স্থান পর্যন্ত আসন্ন মান: চতুর্থ অঙ্ক 5, তাই 3.606।"
+    ],
+    "en": [
+     "Split 13 into a pair and begin long division: 3 × 3 = 9, remainder 4.",
+     "Bring down a pair of zeros and divide 400 by 66: digit 6, remainder 4.",
+     "Continue with 7205, 72105, 721101, 7211101 step by step to get √13 = 3.605551….",
+     "Approximate value to three decimal places: the fourth digit is 5, so 3.606."
+    ]
+   },
+   "answer": {
+    "bn": "3.606",
+    "en": "3.606"
+   }
+  },
+  {
+   "id": "CH01-EX018",
+   "page": 18,
+   "source": {
+    "bn": "উদাহরণ ২১",
+    "en": "Example 21"
+   },
+   "problem": {
+    "bn": "4.4623845… এর এক, দুই, তিন, চার ও পাঁচ দশমিক স্থান পর্যন্ত মান ও আসন্ন মান কত?",
+    "en": "For 4.4623845…, state the value and the approximate value to one, two, three, four and five decimal places."
+   },
+   "steps": {
+    "bn": [
+     "এক দশমিক স্থান: মান 4.4, আসন্ন মান 4.5।",
+     "দুই দশমিক স্থান: মান 4.46, আসন্ন মান 4.46।",
+     "তিন দশমিক স্থান: মান 4.462, আসন্ন মান 4.462।",
+     "চার দশমিক স্থান: মান 4.4623, আসন্ন মান 4.4624।",
+     "পাঁচ দশমিক স্থান: মান 4.46238, আসন্ন মান 4.46238।"
+    ],
+    "en": [
+     "One decimal place: value 4.4, approximate value 4.5.",
+     "Two decimal places: value 4.46, approximate value 4.46.",
+     "Three decimal places: value 4.462, approximate value 4.462.",
+     "Four decimal places: value 4.4623, approximate value 4.4624.",
+     "Five decimal places: value 4.46238, approximate value 4.46238."
+    ]
+   },
+   "answer": {
+    "bn": "যেমন চার দশমিক স্থানে: মান 4.4623, আসন্ন মান 4.4624",
+    "en": "e.g. at four places: value 4.4623, approximate value 4.4624"
+   }
   }
  ],
  "mistakes": {
@@ -563,14 +1157,18 @@
    "আবৃত্ত দশমিকে হরে ভুল সংখ্যক 9 বা 0 বসানো; মিশ্র পৌনঃপুনিকে অনাবৃত্ত অংশ বিয়োগ করতে ভুলে যাওয়া।",
    "0.99… = 1 — এটি সঠিক; 0.99… কে 1 এর চেয়ে ছোট ভাবা ভুল।",
    "q ≠ 1 শর্ত ভুলে যাওয়া: p/q আকারে q = 1 হলে সেটি ভগ্নাংশ নয়, পূর্ণসংখ্যা।",
-   "a < b এবং ঋণাত্মক c দিয়ে গুণ করলে অসমতার চিহ্ন উল্টাতে ভুলে যাওয়া।"
+   "a < b এবং ঋণাত্মক c দিয়ে গুণ করলে অসমতার চিহ্ন উল্টাতে ভুলে যাওয়া।",
+   "অসদৃশ আবৃত্ত দশমিক সদৃশ না করেই যোগ-বিয়োগ করা।",
+   "0.012… এর মতো সংখ্যায় অনাবৃত্ত অংশের 0 ভুলে হরে 90 বসানো; সঠিক হর 900।"
   ],
   "en": [
    "√2 is irrational but 2 is rational — an irrational number cannot be identified merely by the presence of a square-root sign; check whether the number is a perfect square.",
    "Using the wrong number of 9s or 0s in the denominator of a recurring decimal; forgetting to subtract the non-recurring part in a mixed recurring decimal.",
    "0.99… = 1 is correct; treating 0.99… as less than 1 is a mistake.",
    "Forgetting q ≠ 1: if q = 1 in p/q the number is an integer, not a fraction.",
-   "Forgetting to reverse the inequality sign when multiplying a < b by a negative c."
+   "Forgetting to reverse the inequality sign when multiplying a < b by a negative c.",
+   "Adding or subtracting dissimilar recurring decimals without making them similar.",
+   "Forgetting the leading non-recurring 0 in 0.012… and writing 90 instead of the correct 900."
   ]
  },
  "concept_check": [
@@ -1054,6 +1652,808 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH01-Q0006",
+   "marks": 3,
+   "source": {
+    "type": "textbook_activity",
+    "ref": {
+     "bn": "কাজ, পৃষ্ঠা ১০",
+     "en": "Activity, page 10"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON021",
+    "CH01-F001",
+    "CH01-F002"
+   ],
+   "text": {
+    "bn": "0.41…, 3.04623…, 0.012… ও 3.3124… কে সাধারণ ভগ্নাংশে রূপান্তর করো।",
+    "en": "Convert 0.41…, 3.04623…, 0.012… and 3.3124… into common fractions."
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি আবৃত্ত দশমিক: 0.41…, 3.04623…, 0.012…, 3.3124…",
+     "en": "Four recurring decimals: 0.41…, 3.04623…, 0.012…, 3.3124…"
+    },
+    "required": {
+     "bn": "প্রত্যেকটিকে সাধারণ ভগ্নাংশে প্রকাশ।",
+     "en": "Express each as a common fraction."
+    },
+    "concept": {
+     "bn": "হরে আবৃত্ত অঙ্কের সংখ্যার সমান 9 ও অনাবৃত্ত অঙ্কের সংখ্যার সমান 0 বসিয়ে, লবে (পূর্ণসংখ্যা − অনাবৃত্ত অংশ) লিখতে হয়।",
+     "en": "Put 9s for the recurring digits and 0s for the non-recurring digits in the denominator; the numerator is (whole number − non-recurring part)."
+    },
+    "formula": {
+     "bn": "0.abc… = (abc − ab)/900 ধরনের সূত্র",
+     "en": "Formulas of the type 0.abc… = (abc − ab)/900"
+    },
+    "steps": {
+     "bn": [
+      "0.41… = (41 − 4)/90 = 37/90।",
+      "3.04623… = (304623 − 3046)/99000 = 301577/99000।",
+      "0.012… = (12 − 1)/900 = 11/900।",
+      "3.3124… = (33124 − 3312)/9000 = 29812/9000 = 7453/2250।"
+     ],
+     "en": [
+      "0.41… = (41 − 4)/90 = 37/90.",
+      "3.04623… = (304623 − 3046)/99000 = 301577/99000.",
+      "0.012… = (12 − 1)/900 = 11/900.",
+      "3.3124… = (33124 − 3312)/9000 = 29812/9000 = 7453/2250."
+     ]
+    },
+    "answer": {
+     "bn": "37/90; 301577/99000; 11/900; 7453/2250",
+     "en": "37/90; 301577/99000; 11/900; 7453/2250"
+    },
+    "check": {
+     "bn": "37 ÷ 90 = 0.4111…, 11 ÷ 900 = 0.01222… — যাচাই সম্পন্ন।",
+     "en": "37 ÷ 90 = 0.4111… and 11 ÷ 900 = 0.01222… — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x ধরে বিয়োগ পদ্ধতি",
+      "en": "Alternative: let x and subtract"
+     },
+     "steps": {
+      "bn": [
+       "0.41… = x ধরলে 10x − x = 4.1… − 0.4… = 3.7 → 9x = 3.7 → x = 37/90।",
+       "0.012… = y ধরলে 100y − 10y = 1.2… − 0.1… = 1.1 → 90y = 1.1 → y = 11/900।"
+      ],
+      "en": [
+       "Let x = 0.41…; then 10x − x = 4.1… − 0.4… = 3.7 → 9x = 3.7 → x = 37/90.",
+       "Let y = 0.012…; then 100y − 10y = 1.2… − 0.1… = 1.1 → 90y = 1.1 → y = 11/900."
+      ]
+     },
+     "answer": {
+      "bn": "37/90 ; 11/900",
+      "en": "37/90 ; 11/900"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0007",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১, প্রশ্ন ১১(ক), পৃষ্ঠা ১৯",
+     "en": "Exercise 1, question 11(ka), page 19"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON025",
+    "CH01-L008"
+   ],
+   "text": {
+    "bn": "যোগ করো: 0.45… + 0.134…",
+    "en": "Add: 0.45… + 0.134…"
+   },
+   "solution": {
+    "given": {
+     "bn": "0.45… ও 0.134…",
+     "en": "0.45… and 0.134…"
+    },
+    "required": {
+     "bn": "যোগফল নির্ণয়।",
+     "en": "Find the sum."
+    },
+    "concept": {
+     "bn": "প্রথমে সদৃশ আবৃত্ত দশমিকে পরিণত করে যোগ করতে হয়।",
+     "en": "First make them similar recurring decimals, then add."
+    },
+    "formula": {
+     "bn": "0.45… = 45/99 ; 0.134… = 134/999",
+     "en": "0.45… = 45/99 ; 0.134… = 134/999"
+    },
+    "steps": {
+     "bn": [
+      "সদৃশ করে: 0.454545… + 0.134134…।",
+      "যোগ করে: 0.588679…।",
+      "ভগ্নাংশে: 45/99 + 134/999 = 6469/10989 = 0.588679…।"
+     ],
+     "en": [
+      "Making them similar: 0.454545… + 0.134134….",
+      "Adding: 0.588679….",
+      "In fractions: 45/99 + 134/999 = 6469/10989 = 0.588679…."
+     ]
+    },
+    "answer": {
+     "bn": "0.588679… (= 6469/10989)",
+     "en": "0.588679… (= 6469/10989)"
+    },
+    "check": {
+     "bn": "6469 ÷ 10989 = 0.588679… — যাচাই সম্পন্ন।",
+     "en": "6469 ÷ 10989 = 0.588679… — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সরাসরি ভগ্নাংশে যোগ",
+      "en": "Alternative: add as fractions"
+     },
+     "steps": {
+      "bn": [
+       "0.45… = 45/99 = 5/11 এবং 0.134… = 134/999।",
+       "ল.সা.গু. 10989 ধরে যোগ: (4995 + 1474)/10989 = 6469/10989।"
+      ],
+      "en": [
+       "0.45… = 45/99 = 5/11 and 0.134… = 134/999.",
+       "With LCM 10989: (4995 + 1474)/10989 = 6469/10989."
+      ]
+     },
+     "answer": {
+      "bn": "6469/10989",
+      "en": "6469/10989"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0008",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১, প্রশ্ন ১২(ক), পৃষ্ঠা ১৯",
+     "en": "Exercise 1, question 12(ka), page 19"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON025",
+    "CH01-L008"
+   ],
+   "text": {
+    "bn": "বিয়োগ করো: 3.4 − 2.13…",
+    "en": "Subtract: 3.4 − 2.13…"
+   },
+   "solution": {
+    "given": {
+     "bn": "3.4 ও 2.13…",
+     "en": "3.4 and 2.13…"
+    },
+    "required": {
+     "bn": "বিয়োগফল নির্ণয়।",
+     "en": "Find the difference."
+    },
+    "concept": {
+     "bn": "2.13… কে সদৃশ আবৃত্ত দশমিকে লিখে বিয়োগ করতে হয়।",
+     "en": "Write 2.13… as a similar recurring decimal and subtract."
+    },
+    "formula": {
+     "bn": "3.4 = 17/5 ; 2.13… = 211/99",
+     "en": "3.4 = 17/5 ; 2.13… = 211/99"
+    },
+    "steps": {
+     "bn": [
+      "2.13… = 2.131313…; 3.4 = 3.400000…।",
+      "বিয়োগ করে: 3.400000… − 2.131313… = 1.268686…।",
+      "ভগ্নাংশে: 17/5 − 211/99 = 628/495 = 1.268686…।"
+     ],
+     "en": [
+      "2.13… = 2.131313…; 3.4 = 3.400000….",
+      "Subtracting: 3.400000… − 2.131313… = 1.268686….",
+      "In fractions: 17/5 − 211/99 = 628/495 = 1.268686…."
+     ]
+    },
+    "answer": {
+     "bn": "1.268686… (= 628/495)",
+     "en": "1.268686… (= 628/495)"
+    },
+    "check": {
+     "bn": "628 ÷ 495 = 1.268686… — যাচাই সম্পন্ন।",
+     "en": "628 ÷ 495 = 1.268686… — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সাধারণ ভগ্নাংশে রূপান্তর",
+      "en": "Alternative: convert to fractions"
+     },
+     "steps": {
+      "bn": [
+       "2.13… = (213 − 2)/99 = 211/99।",
+       "17/5 − 211/99 = (1683 − 1055)/495 = 628/495।"
+      ],
+      "en": [
+       "2.13… = (213 − 2)/99 = 211/99.",
+       "17/5 − 211/99 = (1683 − 1055)/495 = 628/495."
+      ]
+     },
+     "answer": {
+      "bn": "628/495",
+      "en": "628/495"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0009",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১, প্রশ্ন ১৩(ক), পৃষ্ঠা ১৯",
+     "en": "Exercise 1, question 13(ka), page 19"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON026"
+   ],
+   "text": {
+    "bn": "গুণ করো: 0.3… × 0.6…",
+    "en": "Multiply: 0.3… × 0.6…"
+   },
+   "solution": {
+    "given": {
+     "bn": "0.3… ও 0.6…",
+     "en": "0.3… and 0.6…"
+    },
+    "required": {
+     "bn": "গুণফল নির্ণয়।",
+     "en": "Find the product."
+    },
+    "concept": {
+     "bn": "আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তর করে গুণ করতে হয়।",
+     "en": "Convert the recurring decimals to common fractions and multiply."
+    },
+    "formula": {
+     "bn": "0.3… = 3/9 ; 0.6… = 6/9",
+     "en": "0.3… = 3/9 ; 0.6… = 6/9"
+    },
+    "steps": {
+     "bn": [
+      "0.3… = 3/9 = 1/3 এবং 0.6… = 6/9 = 2/3।",
+      "গুণফল = 1/3 × 2/3 = 2/9 = 0.222…।"
+     ],
+     "en": [
+      "0.3… = 3/9 = 1/3 and 0.6… = 6/9 = 2/3.",
+      "Product = 1/3 × 2/3 = 2/9 = 0.222…."
+     ]
+    },
+    "answer": {
+     "bn": "2/9 = 0.222…",
+     "en": "2/9 = 0.222…"
+    },
+    "check": {
+     "bn": "2 ÷ 9 = 0.222… — যাচাই সম্পন্ন।",
+     "en": "2 ÷ 9 = 0.222… — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: দশমিকে গুণ",
+      "en": "Alternative: multiply the decimals"
+     },
+     "steps": {
+      "bn": [
+       "0.333… × 0.666… = 0.222… (আবৃত্ত অঙ্কগুলো গুণ করে 2/9 পাওয়া যায়)।"
+      ],
+      "en": [
+       "0.333… × 0.666… = 0.222… (multiplying the recurring digits gives 2/9)."
+      ]
+     },
+     "answer": {
+      "bn": "0.222…",
+      "en": "0.222…"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0010",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ১, প্রশ্ন ১৪(ক), পৃষ্ঠা ১৯",
+     "en": "Exercise 1, question 14(ka), page 19"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH01-CON026"
+   ],
+   "text": {
+    "bn": "ভাগ করো: 0.3… ÷ 0.6…",
+    "en": "Divide: 0.3… ÷ 0.6…"
+   },
+   "solution": {
+    "given": {
+     "bn": "0.3… ও 0.6…",
+     "en": "0.3… and 0.6…"
+    },
+    "required": {
+     "bn": "ভাগফল নির্ণয়।",
+     "en": "Find the quotient."
+    },
+    "concept": {
+     "bn": "দুটি আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে লিখে ভাগ করতে হয়।",
+     "en": "Write both recurring decimals as common fractions and divide."
+    },
+    "formula": {
+     "bn": "0.3… = 1/3 ; 0.6… = 2/3",
+     "en": "0.3… = 1/3 ; 0.6… = 2/3"
+    },
+    "steps": {
+     "bn": [
+      "0.3… = 1/3 এবং 0.6… = 2/3।",
+      "ভাগফল = (1/3) ÷ (2/3) = 1/2 = 0.5।"
+     ],
+     "en": [
+      "0.3… = 1/3 and 0.6… = 2/3.",
+      "Quotient = (1/3) ÷ (2/3) = 1/2 = 0.5."
+     ]
+    },
+    "answer": {
+     "bn": "1/2 = 0.5",
+     "en": "1/2 = 0.5"
+    },
+    "check": {
+     "bn": "1 ÷ 2 = 0.5 — যাচাই সম্পন্ন।",
+     "en": "1 ÷ 2 = 0.5 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সদৃশ করে ভাগ",
+      "en": "Alternative: make similar and divide"
+     },
+     "steps": {
+      "bn": [
+       "0.333… ÷ 0.666… = 333/666 = 1/2।"
+      ],
+      "en": [
+       "0.333… ÷ 0.666… = 333/666 = 1/2."
+      ]
+     },
+     "answer": {
+      "bn": "0.5",
+      "en": "0.5"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0011",
+   "marks": 4,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সৃজনশীল ৯(গ), পৃষ্ঠা ২০",
+     "en": "Model question, creative 9(ga), page 20"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON006",
+    "CH01-CON017"
+   ],
+   "text": {
+    "bn": "n = 2m − 1, যেখানে m ∈ N; m = 3 হলে প্রমাণ করো যে √n একটি অমূলদ সংখ্যা।",
+    "en": "n = 2m − 1 where m ∈ N; if m = 3, prove that √n is an irrational number."
+   },
+   "solution": {
+    "given": {
+     "bn": "n = 2m − 1, m ∈ N এবং m = 3",
+     "en": "n = 2m − 1, m ∈ N and m = 3"
+    },
+    "required": {
+     "bn": "√n অমূলদ — প্রমাণ।",
+     "en": "Prove √n is irrational."
+    },
+    "concept": {
+     "bn": "বিরোধ পদ্ধতিতে ধরি √5 মূলদ, অর্থাৎ √5 = p/q যেখানে p, q পরস্পরের সহমৌলিক।",
+     "en": "Use proof by contradiction: assume √5 is rational, so √5 = p/q with p, q co-prime."
+    },
+    "formula": {
+     "bn": "m = 3 → n = 5 ; √5 অমূলদ",
+     "en": "m = 3 → n = 5 ; √5 is irrational"
+    },
+    "steps": {
+     "bn": [
+      "m = 3 বসিয়ে, n = 2(3) − 1 = 5; সুতরাং প্রমাণ করতে হবে √5 অমূলদ।",
+      "ধরি √5 মূলদ; তবে √5 = p/q, যেখানে p, q পরস্পরের সহমৌলিক ও q ≠ 0।",
+      "উভয় পক্ষ বর্গ করে 5 = p²/q² → p² = 5q²; সুতরাং 5 | p², ফলে 5 | p।",
+      "p = 5k বসিয়ে 25k² = 5q² → q² = 5k²; সুতরাং 5 | q², ফলে 5 | q।",
+      "তাহলে p ও q উভয়েই 5 দ্বারা বিভাজ্য, যা সহমৌলিক অনুমানের বিরোধী।",
+      "∴ অনুমান ভুল; √5 অর্থাৎ √n অমূলদ।"
+     ],
+     "en": [
+      "Put m = 3: n = 2(3) − 1 = 5; so we must prove √5 is irrational.",
+      "Assume √5 is rational; then √5 = p/q with p, q co-prime and q ≠ 0.",
+      "Squaring both sides, 5 = p²/q² → p² = 5q²; so 5 | p², hence 5 | p.",
+      "Put p = 5k: 25k² = 5q² → q² = 5k²; so 5 | q², hence 5 | q.",
+      "Then both p and q are divisible by 5, contradicting the co-prime assumption.",
+      "∴ the assumption is false; √5, that is √n, is irrational."
+     ]
+    },
+    "answer": {
+     "bn": "√n = √5 অমূলদ (প্রমাণিত)",
+     "en": "√n = √5 is irrational (proved)"
+    },
+    "check": {
+     "bn": "√5 = 2.2360679… অসীম অনাবৃত্ত, যা অমূলদ হওয়ার সঙ্গে সংগতিপূর্ণ।",
+     "en": "√5 = 2.2360679… is infinite and non-recurring, consistent with being irrational."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মৌলিক উৎপাদকের ঘাত",
+      "en": "Alternative: prime-exponent argument"
+     },
+     "steps": {
+      "bn": [
+       "কোনো পূর্ণসংখ্যার বর্গে প্রতিটি মৌলিক উৎপাদকের ঘাত জোড় হয়।",
+       "5 = 5¹ এর ঘাত 1, যা জোড় নয়; তাই 5 পূর্ণবর্গ নয়, √5 অমূলদ।"
+      ],
+      "en": [
+       "In a perfect square every prime exponent is even.",
+       "5 = 5¹ has exponent 1, which is odd; so 5 is not a perfect square and √5 is irrational."
+      ]
+     },
+     "answer": {
+      "bn": "√5 অমূলদ",
+      "en": "√5 is irrational"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0012",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ক), পৃষ্ঠা ২০",
+     "en": "Model question, short answer 6(ka), page 20"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON005",
+    "CH01-CON021"
+   ],
+   "text": {
+    "bn": "a = 0.2… এবং b = 0.3… হলে দেখাও যে, (a + b) একটি মূলদ সংখ্যা।",
+    "en": "If a = 0.2… and b = 0.3…, show that (a + b) is a rational number."
+   },
+   "solution": {
+    "given": {
+     "bn": "a = 0.2…, b = 0.3…",
+     "en": "a = 0.2…, b = 0.3…"
+    },
+    "required": {
+     "bn": "(a + b) মূলদ — প্রমাণ।",
+     "en": "Show (a + b) is rational."
+    },
+    "concept": {
+     "bn": "আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে লিখে যোগ করলে যোগফল p/q আকারে আসে।",
+     "en": "Write the recurring decimals as common fractions; the sum then has the form p/q."
+    },
+    "formula": {
+     "bn": "0.2… = 2/9 ; 0.3… = 3/9",
+     "en": "0.2… = 2/9 ; 0.3… = 3/9"
+    },
+    "steps": {
+     "bn": [
+      "a = 0.2… = (2 − 0)/9 = 2/9।",
+      "b = 0.3… = (3 − 0)/9 = 3/9 = 1/3।",
+      "a + b = 2/9 + 3/9 = 5/9, যা p/q আকারের মূলদ সংখ্যা।"
+     ],
+     "en": [
+      "a = 0.2… = (2 − 0)/9 = 2/9.",
+      "b = 0.3… = (3 − 0)/9 = 3/9 = 1/3.",
+      "a + b = 2/9 + 3/9 = 5/9, a rational number of the form p/q."
+     ]
+    },
+    "answer": {
+     "bn": "a + b = 5/9, মূলদ",
+     "en": "a + b = 5/9, rational"
+    },
+    "check": {
+     "bn": "5 ÷ 9 = 0.555…, যা আবৃত্ত এবং মূলদ।",
+     "en": "5 ÷ 9 = 0.555…, recurring and rational."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সরাসরি যোগ",
+      "en": "Alternative: add directly"
+     },
+     "steps": {
+      "bn": [
+       "a + b = 0.2… + 0.3… = 0.555…।",
+       "0.555… = 5/9, যা মূলদ; সুতরাং (a + b) মূলদ।"
+      ],
+      "en": [
+       "a + b = 0.2… + 0.3… = 0.555….",
+       "0.555… = 5/9, which is rational; hence (a + b) is rational."
+      ]
+     },
+     "answer": {
+      "bn": "5/9",
+      "en": "5/9"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0013",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(খ), পৃষ্ঠা ২০",
+     "en": "Model question, short answer 6(kha), page 20"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON006",
+    "CH01-CON029"
+   ],
+   "text": {
+    "bn": "বর্গমূল নির্ণয় না করে দেখাও যে, √10 সংখ্যাটি 3 ও 4 এর মধ্যে অবস্থিত।",
+    "en": "Without finding the square root, show that √10 lies between 3 and 4."
+   },
+   "solution": {
+    "given": {
+     "bn": "√10",
+     "en": "√10"
+    },
+    "required": {
+     "bn": "3 < √10 < 4 — প্রমাণ।",
+     "en": "Prove 3 < √10 < 4."
+    },
+    "concept": {
+     "bn": "3² = 9 এবং 4² = 16; যেহেতু 9 < 10 < 16, বর্গমূল নিলে ক্রম অপরিবর্তিত থাকে।",
+     "en": "3² = 9 and 4² = 16; since 9 < 10 < 16, taking square roots keeps the order."
+    },
+    "formula": {
+     "bn": "9 < 10 < 16 → √9 < √10 < √16",
+     "en": "9 < 10 < 16 → √9 < √10 < √16"
+    },
+    "steps": {
+     "bn": [
+      "আমরা জানি, 3² = 9 এবং 4² = 16।",
+      "স্পষ্টত 9 < 10 < 16।",
+      "তিনটি ধনাত্মক সংখ্যার জন্য 9 < 10 < 16 হলে √9 < √10 < √16।",
+      "∴ 3 < √10 < 4, অর্থাৎ √10, 3 ও 4 এর মধ্যে অবস্থিত।"
+     ],
+     "en": [
+      "We know 3² = 9 and 4² = 16.",
+      "Clearly 9 < 10 < 16.",
+      "For positive numbers, 9 < 10 < 16 implies √9 < √10 < √16.",
+      "∴ 3 < √10 < 4, so √10 lies between 3 and 4."
+     ]
+    },
+    "answer": {
+     "bn": "3 < √10 < 4 (প্রমাণিত)",
+     "en": "3 < √10 < 4 (proved)"
+    },
+    "check": {
+     "bn": "√10 = 3.1622776…, যা 3 ও 4 এর মধ্যে।",
+     "en": "√10 = 3.1622776…, which lies between 3 and 4."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: আসন্ন মান দিয়ে যাচাই",
+      "en": "Alternative: check with an approximate value"
+     },
+     "steps": {
+      "bn": [
+       "√10 = 3.1622776…, যা 3 অপেক্ষা বড় ও 4 অপেক্ষা ছোট।"
+      ],
+      "en": [
+       "√10 = 3.1622776…, which is greater than 3 and less than 4."
+      ]
+     },
+     "answer": {
+      "bn": "3 < √10 < 4",
+      "en": "3 < √10 < 4"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ২০",
+     "en": "Model question, MCQ 1, page 20"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON001"
+   ],
+   "text": {
+    "bn": "তিনটি ক্রমিক স্বাভাবিক সংখ্যার গুণফল সর্বদা নিচের কোন সংখ্যা দ্বারা বিভাজ্য? (ক) 5 (খ) 6 (গ) 7 (ঘ) 11",
+    "en": "The product of three consecutive natural numbers is always divisible by which number? (a) 5 (b) 6 (c) 7 (d) 11"
+   },
+   "solution": {
+    "given": {
+     "bn": "তিনটি ক্রমিক স্বাভাবিক সংখ্যা",
+     "en": "Three consecutive natural numbers"
+    },
+    "required": {
+     "bn": "সর্বদা বিভাজ্য সংখ্যাটি নির্ণয়।",
+     "en": "Find the number that always divides it."
+    },
+    "concept": {
+     "bn": "তিনটি ক্রমিক সংখ্যার মধ্যে অন্তত একটি জোড় এবং একটি 3-এর গুণিতক থাকে।",
+     "en": "Among three consecutive numbers there is at least one even number and one multiple of 3."
+    },
+    "formula": {
+     "bn": "n(n+1)(n+2) সর্বদা 6 দ্বারা বিভাজ্য",
+     "en": "n(n+1)(n+2) is always divisible by 6"
+    },
+    "steps": {
+     "bn": [
+      "ধরি সংখ্যা তিনটি n, n+1, n+2।",
+      "এদের মধ্যে অন্তত একটি জোড়, তাই গুণফল 2 দ্বারা বিভাজ্য।",
+      "এদের মধ্যে একটি 3-এর গুণিতক, তাই গুণফল 3 দ্বারা বিভাজ্য।",
+      "2 ও 3 পরস্পরের সহমৌলিক হওয়ায় গুণফল 6 দ্বারা বিভাজ্য।"
+     ],
+     "en": [
+      "Let the numbers be n, n+1, n+2.",
+      "At least one is even, so the product is divisible by 2.",
+      "One of them is a multiple of 3, so the product is divisible by 3.",
+      "Since 2 and 3 are co-prime, the product is divisible by 6."
+     ]
+    },
+    "answer": {
+     "bn": "6 (খ)",
+     "en": "6 (b)"
+    },
+    "check": {
+     "bn": "যেমন 1 × 2 × 3 = 6, 4 × 5 × 6 = 120 — উভয়ই 6 দ্বারা বিভাজ্য।",
+     "en": "For example 1 × 2 × 3 = 6 and 4 × 5 × 6 = 120 — both divisible by 6."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উদাহরণ দিয়ে বাছাই",
+      "en": "Alternative: eliminate by example"
+     },
+     "steps": {
+      "bn": [
+       "1 × 2 × 3 = 6; এটি 5, 7, 11 দ্বারা বিভাজ্য নয়, কিন্তু 6 দ্বারা বিভাজ্য।",
+       "সুতরাং উত্তর 6।"
+      ],
+      "en": [
+       "1 × 2 × 3 = 6; it is not divisible by 5, 7 or 11 but is divisible by 6.",
+       "So the answer is 6."
+      ]
+     },
+     "answer": {
+      "bn": "6",
+      "en": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH01-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ৩, পৃষ্ঠা ২০",
+     "en": "Model question, MCQ 3, page 20"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH01-CON005",
+    "CH01-CON006"
+   ],
+   "text": {
+    "bn": "a = √3 এবং b = √12 হলে নিচের কোনটি সঠিক? i. ab মূলদ ii. a/b মূলদ iii. (a+b) বাস্তব — (ক) i ও ii (খ) i ও iii (গ) ii ও iii (ঘ) i, ii ও iii",
+    "en": "If a = √3 and b = √12, which is correct? i. ab is rational ii. a/b is rational iii. (a+b) is real — (a) i and ii (b) i and iii (c) ii and iii (d) i, ii and iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "a = √3, b = √12",
+     "en": "a = √3, b = √12"
+    },
+    "required": {
+     "bn": "সঠিক বিবৃতিগুলো নির্ণয়।",
+     "en": "Find the correct statements."
+    },
+    "concept": {
+     "bn": "√12 = 2√3; গুণ ও ভাগ সরল করে মূলদ/অমূলদ যাচাই করতে হয়।",
+     "en": "√12 = 2√3; simplify the product and quotient to test rationality."
+    },
+    "formula": {
+     "bn": "√12 = 2√3",
+     "en": "√12 = 2√3"
+    },
+    "steps": {
+     "bn": [
+      "ab = √3 × √12 = √36 = 6, একটি মূলদ সংখ্যা; তাই i সঠিক।",
+      "a/b = √3/√12 = 1/2, একটি মূলদ সংখ্যা; তাই ii সঠিক।",
+      "a + b = √3 + 2√3 = 3√3, যা অমূলদ কিন্তু বাস্তব; iii কেবল 'বাস্তব' বলায় সঠিক।",
+      "i, ii ও iii তিনটিই সঠিক; উত্তর (ঘ)।"
+     ],
+     "en": [
+      "ab = √3 × √12 = √36 = 6, a rational number; so i is correct.",
+      "a/b = √3/√12 = 1/2, a rational number; so ii is correct.",
+      "a + b = √3 + 2√3 = 3√3, irrational but real; iii says only 'real', so it is correct.",
+      "All three are correct; the answer is (d)."
+     ]
+    },
+    "answer": {
+     "bn": "i, ii ও iii — উত্তর (ঘ)",
+     "en": "i, ii and iii — answer (d)"
+    },
+    "check": {
+     "bn": "ab = 6, a/b = 0.5, a+b = 3√3 ≈ 5.196 — যাচাই সম্পন্ন।",
+     "en": "ab = 6, a/b = 0.5, a+b = 3√3 ≈ 5.196 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সাংখ্যিক মান দিয়ে",
+      "en": "Alternative: use numerical values"
+     },
+     "steps": {
+      "bn": [
+       "√3 ≈ 1.732, √12 ≈ 3.464।",
+       "ab ≈ 6.000 (মূলদ), a/b ≈ 0.5 (মূলদ), a+b ≈ 5.196 (বাস্তব)।"
+      ],
+      "en": [
+       "√3 ≈ 1.732, √12 ≈ 3.464.",
+       "ab ≈ 6.000 (rational), a/b ≈ 0.5 (rational), a+b ≈ 5.196 (real)."
+      ]
+     },
+     "answer": {
+      "bn": "i, ii ও iii",
+      "en": "i, ii and iii"
+     }
+    }
+   ]
   }
  ],
  "summary": {
@@ -1064,7 +2464,9 @@
    "হরে 2, 5 ছাড়া অন্য মৌলিক উৎপাদক থাকলে ভগ্নাংশ আবৃত্ত হয়।",
    "বিশুদ্ধ পৌনঃপুনিক: a/9, ab/99 …; মিশ্র পৌনঃপুনিক: (ab − a)/90 …",
    "√2, √3, √5 অমূলদ — বিরোধ পদ্ধতিতে প্রমাণ করা যায়।",
-   "যোগ-গুণের ৬টি মৌলিক বিধি ও অসমতার ৩টি বিধি মনে রাখতে হবে।"
+   "যোগ-গুণের ৬টি মৌলিক বিধি ও অসমতার ৩টি বিধি মনে রাখতে হবে।",
+   "যোগ-বিয়োগের আগে আবৃত্ত দশমিককে সদৃশ করতে হয়: অনাবৃত্ত অংশ সর্বোচ্চ, আবৃত্ত অংশ ল.সা.গু.।",
+   "আসন্ন মানে পরের অঙ্ক ৫ বা বেশি হলে শেষ ঘরে ১ যোগ হয়; কম হলে অপরিবর্তিত থাকে।"
   ],
   "en": [
    "Real numbers = rational + irrational.",
@@ -1073,7 +2475,9 @@
    "A fraction recurs when its denominator has a prime factor other than 2 and 5.",
    "Pure recurring: a/9, ab/99 …; mixed recurring: (ab − a)/90 …",
    "√2, √3, √5 are irrational — provable by contradiction.",
-   "Remember the six field axioms and the three laws of inequality."
+   "Remember the six field axioms and the three laws of inequality.",
+   "Make recurring decimals similar before adding or subtracting: largest non-recurring part, LCM recurring part.",
+   "For an approximate value, add 1 when the next digit is 5 or more; otherwise keep it."
   ]
  }
 }

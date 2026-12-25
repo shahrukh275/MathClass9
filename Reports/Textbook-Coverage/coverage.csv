@@ -1,5 +1,5 @@
 chapter,title_bn,title_en,book_pages,pages_total,pages_inspected,inspected_list,topics,concepts,formulas,laws,theorems,examples,questions,alternative_solutions,concept_details,symbols,status
-1,বাস্তব সংখ্যা,Real Numbers,1-20,20,8,1 2 3 4 5 6 7 8,5,20,3,6,1,4,5,5,20,6,PARTIAL
+1,বাস্তব সংখ্যা,Real Numbers,1-20,20,20,1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20,9,30,3,9,1,18,15,15,30,6,COMPLETE
 2,সেট ও ফাংশন,Sets and Functions,21-42,22,9,21 22 24 26 28 30 31 34 35,4,19,4,5,1,4,4,4,19,6,PARTIAL
 3,বীজগাণিতিক রাশি,Algebraic Expressions,43-74,32,7,43 44 45 46 47 51 53,4,12,6,6,1,4,4,4,12,6,PARTIAL
 4,সূচক ও লগারিদম,Exponents and Logarithms,75-92,18,18,75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92,4,16,14,9,0,9,9,9,16,6,COMPLETE

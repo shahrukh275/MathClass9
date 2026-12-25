@@ -1,85 +1,635 @@
 {
-  "chapter": 1,
-  "details": [
-    {"id": "CH01-CON001",
-     "explain": {"bn": ["গণনার জন্য ব্যবহৃত ১, ২, ৩, … সংখ্যাগুলোই স্বাভাবিক সংখ্যা।", "শূন্য স্বাভাবিক সংখ্যা নয়, তবে স্বাভাবিক সংখ্যার সঙ্গে শূন্য যোগ করলে সেটি পূর্ণসংখ্যার অংশ হয়।"], "en": ["The counting numbers 1, 2, 3, … are the natural numbers.", "Zero is not natural, but adding it starts the whole numbers."]},
-     "example": {"bn": "৭ একটি স্বাভাবিক সংখ্যা, ০ নয়।", "en": "7 is a natural number, 0 is not."},
-     "check": {"bn": "১ থেকে ৫ পর্যন্ত স্বাভাবিক সংখ্যাগুলো লেখো। উত্তর: ১, ২, ৩, ৪, ৫।", "en": "List the natural numbers from 1 to 5. Answer: 1, 2, 3, 4, 5."}},
-    {"id": "CH01-CON002",
-     "explain": {"bn": ["স্বাভাবিক সংখ্যার সঙ্গে শূন্য ও ঋণাত্মক সংখ্যা যোগ করলে পূর্ণসংখ্যা পাওয়া যায়।", "পূর্ণসংখ্যায় ভগ্নাংশ থাকে না, তাই সংখ্যারেখায় সমান ফাঁকে বসে।"], "en": ["Adding zero and the negatives to the naturals gives the integers.", "Integers have no fractional part, so they sit at equal spacing on the number line."]},
-     "example": {"bn": "−৩, ০, ৫ — তিনটিই পূর্ণসংখ্যা।", "en": "−3, 0 and 5 are all integers."},
-     "check": {"bn": "−৭ পূর্ণসংখ্যা কি? উত্তর: হ্যাঁ।", "en": "Is −7 an integer? Answer: yes."}},
-    {"id": "CH01-CON003",
-     "explain": {"bn": ["দুই পূর্ণসংখ্যার অনুপাত আকারে লেখা যায় এমন সংখ্যাই ভগ্নাংশ বা মূলদ সংখ্যা।", "হর শূন্য হতে পারে না, কারণ শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।"], "en": ["A number writable as the ratio of two integers is a fraction, or rational number.", "The denominator cannot be zero, since division by zero is undefined."]},
-     "example": {"bn": "৩/৪, −৫/২, ৭ = ৭/১ — সবই মূলদ।", "en": "3/4, −5/2 and 7 = 7/1 are all rational."},
-     "check": {"bn": "৯-কে ভগ্নাংশ আকারে লেখো। উত্তর: ৯/১।", "en": "Write 9 as a fraction. Answer: 9/1."}},
-    {"id": "CH01-CON004",
-     "explain": {"bn": ["লব হরের চেয়ে ছোট হলে প্রকৃত ভগ্নাংশ, বড় হলে অপ্রকৃত; অপ্রকৃতকে মিশ্র ভগ্নাংশে লেখা যায়।", "প্রকৃত ভগ্নাংশের মান ১-এর কম, অপ্রকৃতের ১ বা তার বেশি।"], "en": ["A numerator smaller than the denominator gives a proper fraction; larger gives improper.", "A proper fraction is below 1, an improper one is 1 or more."]},
-     "example": {"bn": "৫/৭ প্রকৃত, ৯/৪ অপ্রকৃত = ২¼।", "en": "5/7 is proper; 9/4 is improper and equals 2¼."},
-     "check": {"bn": "১১/৮ কোন ধরনের ভগ্নাংশ? উত্তর: অপ্রকৃত।", "en": "What kind of fraction is 11/8? Answer: improper."}},
-    {"id": "CH01-CON005",
-     "explain": {"bn": ["যে সংখ্যাকে p/q আকারে লেখা যায়, যেখানে p ও q পূর্ণসংখ্যা এবং q ≠ ০, সেটিই মূলদ।", "সসীম ও আবৃত্ত দশমিক সবই মূলদ, কারণ তাদের ভগ্নাংশে রূপান্তর করা যায়।"], "en": ["A number writable as p/q with integers p, q and q ≠ 0 is rational.", "Finite and recurring decimals are rational, because each converts to a fraction."]},
-     "example": {"bn": "০.২৫ = ১/৪, তাই ০.২৫ মূলদ।", "en": "0.25 = 1/4, so 0.25 is rational."},
-     "check": {"bn": "০.৫ মূলদ না অমূলদ? উত্তর: মূলদ, কারণ ০.৫ = ১/২।", "en": "Is 0.5 rational or irrational? Answer: rational, since 0.5 = 1/2."}},
-    {"id": "CH01-CON006",
-     "explain": {"bn": ["যে সংখ্যাকে দুই পূর্ণসংখ্যার অনুপাতে লেখা যায় না সেটিই অমূলদ।", "অমূলদ সংখ্যার দশমিক বিস্তার অসীম ও অনাবৃত্ত, তাই কোনো ভগ্নাংশে তা শেষ হয় না।"], "en": ["A number that cannot be written as a ratio of integers is irrational.", "Its decimal neither ends nor repeats, so no fraction represents it exactly."]},
-     "example": {"bn": "√২ ≈ ১.৪১৪২১৩৫৬… অমূলদ, কারণ বিস্তার অনাবৃত্ত।", "en": "√2 ≈ 1.41421356… is irrational because its decimal never repeats."},
-     "check": {"bn": "√৯ অমূলদ কি? উত্তর: না, √৯ = ৩ মূলদ।", "en": "Is √9 irrational? Answer: no, √9 = 3 is rational."}},
-    {"id": "CH01-CON007",
-     "explain": {"bn": ["দশমিক বিন্দুযুক্ত সংখ্যাই দশমিক ভগ্নাংশ, যা দশের ঘাতকে হর ধরে লেখা যায়।", "দশমিক ভগ্নাংশ তিন রকম: সসীম, আবৃত্ত ও অসীম অনাবৃত্ত।"], "en": ["A number with a decimal point is a decimal fraction, written over a power of ten.", "Decimals are finite, recurring, or infinite and non-recurring."]},
-     "example": {"bn": "০.৭ = ৭/১০, ২.৩৫ = ২৩৫/১০০।", "en": "0.7 = 7/10 and 2.35 = 235/100."},
-     "check": {"bn": "০.০৯-কে ভগ্নাংশে লেখো। উত্তর: ৯/১০০।", "en": "Write 0.09 as a fraction. Answer: 9/100."}},
-    {"id": "CH01-CON008",
-     "explain": {"bn": ["দশমিক বিস্তার নির্দিষ্ট ঘরে শেষ হলে সেটি সসীম দশমিক ভগ্নাংশ।", "সসীম দশমিককে সর্বদা মূলদ ভগ্নাংশে লেখা যায়, তাই এটি মূলদের অংশ।"], "en": ["A decimal that stops after finitely many places is a finite decimal.", "Every finite decimal converts to a rational fraction, so it is rational."]},
-     "example": {"bn": "০.১২৫ = ১২৫/১০০০ = ১/৮।", "en": "0.125 = 125/1000 = 1/8."},
-     "check": {"bn": "০.৭৫ সসীম না আবৃত্ত? উত্তর: সসীম।", "en": "Is 0.75 finite or recurring? Answer: finite."}},
-    {"id": "CH01-CON009",
-     "explain": {"bn": ["দশমিক বিস্তারে কোনো অঙ্কগুচ্ছ বারবার ফিরে এলে সেটি আবৃত্ত দশমিক।", "আবৃত্ত অংশের ওপর বিন্দু বসিয়ে বা দাগ দিয়ে বোঝানো হয়, আর এটি সর্বদা মূলদ।"], "en": ["A decimal in which a block of digits repeats is recurring.", "A dot over the repeating block marks it, and such decimals are always rational."]},
-     "example": {"bn": "০.৩৩৩… = ০.৩̇ = ১/৩।", "en": "0.333… = 1/3."},
-     "check": {"bn": "০.১৬১৬১৬… কী ধরনের দশমিক? উত্তর: আবৃত্ত।", "en": "What kind of decimal is 0.161616…? Answer: recurring."}},
-    {"id": "CH01-CON010",
-     "explain": {"bn": ["অসীম দশমিক ভগ্নাংশের বিস্তার কখনো শেষ হয় না; এটি আবৃত্ত বা অনাবৃত্ত হতে পারে।", "আবৃত্ত হলে মূলদ, অনাবৃত্ত হলে অমূলদ — এই পার্থক্যটাই নির্ণায়ক।"], "en": ["An infinite decimal never ends and may be recurring or not.", "Recurring means rational, non-recurring means irrational; that is the deciding test."]},
-     "example": {"bn": "০.১০১০০১০০০১… অনাবৃত্ত, তাই অমূলদ।", "en": "0.1010010001… does not repeat, so it is irrational."},
-     "check": {"bn": "অসীম ও অনাবৃত্ত দশমিক কী ধরনের সংখ্যা? উত্তর: অমূলদ।", "en": "An infinite non-recurring decimal is which kind of number? Answer: irrational."}},
-    {"id": "CH01-CON011",
-     "explain": {"bn": ["কোনো ভগ্নাংশের হরে কেবল ২ ও ৫ থাকলে দশমিক বিস্তার সসীম হয়।", "অন্য মৌলিক উৎপাদক থাকলে বিস্তার আবৃত্ত হয়, কখনো সসীম হয় না।"], "en": ["If the denominator has only 2s and 5s the decimal ends.", "Any other prime factor makes the decimal recur instead of ending."]},
-     "example": {"bn": "১/৮ = ০.১২৫ সসীম, কারণ ৮ = ২³; কিন্তু ১/৩ = ০.৩৩৩… আবৃত্ত।", "en": "1/8 = 0.125 ends because 8 = 2³, while 1/3 = 0.333… recurs."},
-     "check": {"bn": "১/২০-এর দশমিক বিস্তার সসীম হবে কি? উত্তর: হ্যাঁ, কারণ ২০ = ২² × ৫।", "en": "Does 1/20 terminate? Answer: yes, since 20 = 2² × 5."}},
-    {"id": "CH01-CON012",
-     "explain": {"bn": ["মূলদ ও অমূলদ সব সংখ্যা মিলে বাস্তব সংখ্যা, যা সংখ্যারেখার প্রতিটি বিন্দু নির্দেশ করে।", "তাই বাস্তব সংখ্যা দুই ভাগে ভাগ হয়: মূলদ ও অমূলদ।"], "en": ["Rational and irrational numbers together make the reals, one for each point of the number line.", "So the reals split into exactly two parts: rational and irrational."]},
-     "example": {"bn": "৩, −২/৫, √৭ — সবই বাস্তব সংখ্যা।", "en": "3, −2/5 and √7 are all real numbers."},
-     "check": {"bn": "বাস্তব সংখ্যা কত ভাগে বিভক্ত? উত্তর: দুই ভাগ — মূলদ ও অমূলদ।", "en": "Into how many parts do the reals divide? Answer: two, rational and irrational."}},
-    {"id": "CH01-CON013",
-     "explain": {"bn": ["শূন্যের ডানে থাকা সংখ্যা ধনাত্মক, বাঁয়ে থাকা ঋণাত্মক, আর শূন্য নিজে কোনোটিই নয়।", "অ-ঋণাত্মক মানে শূন্য বা ধনাত্মক — ঋণাত্মক নয়।"], "en": ["Numbers right of zero are positive, left are negative, and zero is neither.", "Non-negative means zero or positive, that is, not negative."]},
-     "example": {"bn": "−৫ ঋণাত্মক, ০ অ-ঋণাত্মক, ৭ ধনাত্মক।", "en": "−5 is negative, 0 is non-negative, 7 is positive."},
-     "check": {"bn": "০ ধনাত্মক না অ-ঋণাত্মক? উত্তর: অ-ঋণাত্মক।", "en": "Is 0 positive or non-negative? Answer: non-negative."}},
-    {"id": "CH01-CON014",
-     "explain": {"bn": ["বাস্তব সংখ্যাকে গাছের মতো শাখায় ভাগ করা যায়: মূলদ ও অমূলদ, তারপর আরও উপশাখা।", "এই শ্রেণিবিন্যাস জানা থাকলে যেকোনো সংখ্যাকে সঠিক শ্রেণিতে ফেলা যায়।"], "en": ["The reals branch like a tree: rational and irrational, then further sub-branches.", "Knowing the tree places any number in the right class."]},
-     "example": {"bn": "−৩/৪ → মূলদ → ভগ্নাংশ → ঋণাত্মক।", "en": "−3/4 → rational → fraction → negative."},
-     "check": {"bn": "√২ গাছের কোন শাখায় পড়ে? উত্তর: অমূলদ শাখায়।", "en": "Where does √2 sit in the tree? Answer: on the irrational branch."}},
-    {"id": "CH01-CON015",
-     "explain": {"bn": ["যোগ ও গুণের ক্ষেত্রে বিনিময়, সহযোগ, অভেদক, বিপরীতক ও বণ্টন — এই নিয়মগুলো বাস্তব সংখ্যায় সর্বদা খাটে।", "শূন্যের কোনো গুণাত্মক বিপরীতক নেই, তাই শূন্য দিয়ে ভাগ করা যায় না।"], "en": ["Commutative, associative, identity, inverse and distributive laws hold for real addition and multiplication.", "Zero has no multiplicative inverse, which is why division by zero is impossible."]},
-     "example": {"bn": "৩ + ৫ = ৫ + ৩ এবং ২(৩ + ৪) = ২ × ৩ + ২ × ৪।", "en": "3 + 5 = 5 + 3 and 2(3 + 4) = 2 × 3 + 2 × 4."},
-     "check": {"bn": "০-এর গুণাত্মক বিপরীতক আছে কি? উত্তর: নেই।", "en": "Does 0 have a multiplicative inverse? Answer: no."}},
-    {"id": "CH01-CON016",
-      "explain": {"bn": ["অসমতার দুই পাশে ধনাত্মক সংখ্যা যোগ বা গুণ করলে দিক অপরিবর্তিত থাকে।", "ঋণাত্মক সংখ্যা দিয়ে গুণ বা ভাগ করলে অসমতার চিহ্ন উল্টে যায়।"], "en": ["Adding or multiplying both sides of an inequality by a positive number keeps its direction.", "Multiplying or dividing by a negative number reverses the sign."]},
-     "example": {"bn": "−২x > ৬ হলে দুই পাশে −২ দিয়ে ভাগ করলে x < −৩।", "en": "From −2x > 6, dividing by −2 gives x < −3."},
-     "check": {"bn": "৩x < ১২ সমাধান করো। উত্তর: x < ৪।", "en": "Solve 3x < 12. Answer: x < 4."}},
-    {"id": "CH01-CON017",
-     "explain": {"bn": ["ধরা যাক √২ মূলদ, অর্থাৎ √২ = p/q যেখানে p, q সহমৌলিক।", "বর্গ করলে ২q² = p², তাই p জোড়; তখন q-ও জোড় — যা সহমৌলিকত্বের বিপরীত।"], "en": ["Suppose √2 is rational, so √2 = p/q with p, q coprime.", "Squaring gives 2q² = p², so p is even, then q is even too, contradicting coprimality."]},
-     "example": {"bn": "এই বিপরীত ধারণাই প্রমাণ করে √২ অমূলদ।", "en": "That contradiction proves √2 is irrational."},
-     "check": {"bn": "√২-এর অমূলদতা প্রমাণে কোন পদ্ধতি ব্যবহৃত হয়? উত্তর: বিপরীত ধারণা।", "en": "Which method proves √2 irrational? Answer: contradiction."}},
-    {"id": "CH01-CON018",
-     "explain": {"bn": ["আবৃত্ত অংশের প্রথম ও শেষ অঙ্কের ওপর বিন্দু বসিয়ে পুনরাবৃত্তি বোঝানো হয়।", "একটি অঙ্কের ক্ষেত্রে এক বিন্দু, একাধিক হলে দুই বিন্দু দেওয়া হয়।"], "en": ["Dots over the first and last digit of the repeating block show the repetition.", "One digit takes one dot; a longer block takes two."]},
-     "example": {"bn": "০.৩̇ = ০.৩৩৩…, ০.1̇2̇ = ০.১২১২১২…", "en": "0.3̇ = 0.333… and 0.1̇2̇ = 0.121212…"},
-     "check": {"bn": "০.৪৫৪৫৪৫…-কে বিন্দু দিয়ে লেখো। উত্তর: ০.4̇5̇।", "en": "Write 0.454545… with dots. Answer: 0.4̇5̇."}},
-    {"id": "CH01-CON019",
-     "explain": {"bn": ["ভগ্নাংশের হরে ২ ও ৫ ছাড়া অন্য মৌলিক উৎপাদক থাকলে ভাগ কখনো শেষ হয় না।", "প্রতিটি ধাপে ভাগশেষ বারবার ফিরে আসায় অঙ্কগুলো আবৃত্ত হয়।"], "en": ["If the denominator has a prime factor other than 2 or 5, the division never ends.", "The remainders repeat, so the digits recur."]},
-     "example": {"bn": "১/৭ = ০.1̇42857̇, কারণ ৭ কেবল ২ বা ৫ নয়।", "en": "1/7 = 0.1̇42857̇, since 7 is neither 2 nor 5."},
-     "check": {"bn": "১/৬-এর বিস্তার সসীম না আবৃত্ত? উত্তর: আবৃত্ত, কারণ ৬ = ২ × ৩।", "en": "Does 1/6 terminate or recur? Answer: recur, since 6 = 2 × 3."}},
-    {"id": "CH01-CON020",
-      "explain": {"bn": ["আবৃত্ত দশমিককে ভগ্নাংশে লিখতে x ধরে উপযুক্ত ১০-এর ঘাত দিয়ে গুণ করে বিয়োগ করা হয়।", "বিয়োগে আবৃত্ত অংশ কেটে যায়, ফলে একটি সরল সমীকরণ পাওয়া যায়।"], "en": ["To convert a recurring decimal, call it x and subtract a suitable power-of-ten multiple.", "The repeating part cancels, leaving a simple equation."]},
-     "example": {"bn": "x = ০.৩̇ হলে ১০x − x = ৩, তাই x = ১/৩।", "en": "For x = 0.3̇, 10x − x = 3, so x = 1/3."},
-     "check": {"bn": "০.২̇-কে ভগ্নাংশে লেখো। উত্তর: ২/৯।", "en": "Write 0.2̇ as a fraction. Answer: 2/9."}}
-  ]
+ "chapter": 1,
+ "details": [
+  {
+   "id": "CH01-CON001",
+   "explain": {
+    "bn": [
+     "গণনার জন্য ব্যবহৃত ১, ২, ৩, … সংখ্যাগুলোই স্বাভাবিক সংখ্যা।",
+     "শূন্য স্বাভাবিক সংখ্যা নয়, তবে স্বাভাবিক সংখ্যার সঙ্গে শূন্য যোগ করলে সেটি পূর্ণসংখ্যার অংশ হয়।"
+    ],
+    "en": [
+     "The counting numbers 1, 2, 3, … are the natural numbers.",
+     "Zero is not natural, but adding it starts the whole numbers."
+    ]
+   },
+   "example": {
+    "bn": "৭ একটি স্বাভাবিক সংখ্যা, ০ নয়।",
+    "en": "7 is a natural number, 0 is not."
+   },
+   "check": {
+    "bn": "১ থেকে ৫ পর্যন্ত স্বাভাবিক সংখ্যাগুলো লেখো। উত্তর: ১, ২, ৩, ৪, ৫।",
+    "en": "List the natural numbers from 1 to 5. Answer: 1, 2, 3, 4, 5."
+   }
+  },
+  {
+   "id": "CH01-CON002",
+   "explain": {
+    "bn": [
+     "স্বাভাবিক সংখ্যার সঙ্গে শূন্য ও ঋণাত্মক সংখ্যা যোগ করলে পূর্ণসংখ্যা পাওয়া যায়।",
+     "পূর্ণসংখ্যায় ভগ্নাংশ থাকে না, তাই সংখ্যারেখায় সমান ফাঁকে বসে।"
+    ],
+    "en": [
+     "Adding zero and the negatives to the naturals gives the integers.",
+     "Integers have no fractional part, so they sit at equal spacing on the number line."
+    ]
+   },
+   "example": {
+    "bn": "−৩, ০, ৫ — তিনটিই পূর্ণসংখ্যা।",
+    "en": "−3, 0 and 5 are all integers."
+   },
+   "check": {
+    "bn": "−৭ পূর্ণসংখ্যা কি? উত্তর: হ্যাঁ।",
+    "en": "Is −7 an integer? Answer: yes."
+   }
+  },
+  {
+   "id": "CH01-CON003",
+   "explain": {
+    "bn": [
+     "দুই পূর্ণসংখ্যার অনুপাত আকারে লেখা যায় এমন সংখ্যাই ভগ্নাংশ বা মূলদ সংখ্যা।",
+     "হর শূন্য হতে পারে না, কারণ শূন্য দিয়ে ভাগ সংজ্ঞায়িত নয়।"
+    ],
+    "en": [
+     "A number writable as the ratio of two integers is a fraction, or rational number.",
+     "The denominator cannot be zero, since division by zero is undefined."
+    ]
+   },
+   "example": {
+    "bn": "৩/৪, −৫/২, ৭ = ৭/১ — সবই মূলদ।",
+    "en": "3/4, −5/2 and 7 = 7/1 are all rational."
+   },
+   "check": {
+    "bn": "৯-কে ভগ্নাংশ আকারে লেখো। উত্তর: ৯/১।",
+    "en": "Write 9 as a fraction. Answer: 9/1."
+   }
+  },
+  {
+   "id": "CH01-CON004",
+   "explain": {
+    "bn": [
+     "লব হরের চেয়ে ছোট হলে প্রকৃত ভগ্নাংশ, বড় হলে অপ্রকৃত; অপ্রকৃতকে মিশ্র ভগ্নাংশে লেখা যায়।",
+     "প্রকৃত ভগ্নাংশের মান ১-এর কম, অপ্রকৃতের ১ বা তার বেশি।"
+    ],
+    "en": [
+     "A numerator smaller than the denominator gives a proper fraction; larger gives improper.",
+     "A proper fraction is below 1, an improper one is 1 or more."
+    ]
+   },
+   "example": {
+    "bn": "৫/৭ প্রকৃত, ৯/৪ অপ্রকৃত = ২¼।",
+    "en": "5/7 is proper; 9/4 is improper and equals 2¼."
+   },
+   "check": {
+    "bn": "১১/৮ কোন ধরনের ভগ্নাংশ? উত্তর: অপ্রকৃত।",
+    "en": "What kind of fraction is 11/8? Answer: improper."
+   }
+  },
+  {
+   "id": "CH01-CON005",
+   "explain": {
+    "bn": [
+     "যে সংখ্যাকে p/q আকারে লেখা যায়, যেখানে p ও q পূর্ণসংখ্যা এবং q ≠ ০, সেটিই মূলদ।",
+     "সসীম ও আবৃত্ত দশমিক সবই মূলদ, কারণ তাদের ভগ্নাংশে রূপান্তর করা যায়।"
+    ],
+    "en": [
+     "A number writable as p/q with integers p, q and q ≠ 0 is rational.",
+     "Finite and recurring decimals are rational, because each converts to a fraction."
+    ]
+   },
+   "example": {
+    "bn": "০.২৫ = ১/৪, তাই ০.২৫ মূলদ।",
+    "en": "0.25 = 1/4, so 0.25 is rational."
+   },
+   "check": {
+    "bn": "০.৫ মূলদ না অমূলদ? উত্তর: মূলদ, কারণ ০.৫ = ১/২।",
+    "en": "Is 0.5 rational or irrational? Answer: rational, since 0.5 = 1/2."
+   }
+  },
+  {
+   "id": "CH01-CON006",
+   "explain": {
+    "bn": [
+     "যে সংখ্যাকে দুই পূর্ণসংখ্যার অনুপাতে লেখা যায় না সেটিই অমূলদ।",
+     "অমূলদ সংখ্যার দশমিক বিস্তার অসীম ও অনাবৃত্ত, তাই কোনো ভগ্নাংশে তা শেষ হয় না।"
+    ],
+    "en": [
+     "A number that cannot be written as a ratio of integers is irrational.",
+     "Its decimal neither ends nor repeats, so no fraction represents it exactly."
+    ]
+   },
+   "example": {
+    "bn": "√২ ≈ ১.৪১৪২১৩৫৬… অমূলদ, কারণ বিস্তার অনাবৃত্ত।",
+    "en": "√2 ≈ 1.41421356… is irrational because its decimal never repeats."
+   },
+   "check": {
+    "bn": "√৯ অমূলদ কি? উত্তর: না, √৯ = ৩ মূলদ।",
+    "en": "Is √9 irrational? Answer: no, √9 = 3 is rational."
+   }
+  },
+  {
+   "id": "CH01-CON007",
+   "explain": {
+    "bn": [
+     "দশমিক বিন্দুযুক্ত সংখ্যাই দশমিক ভগ্নাংশ, যা দশের ঘাতকে হর ধরে লেখা যায়।",
+     "দশমিক ভগ্নাংশ তিন রকম: সসীম, আবৃত্ত ও অসীম অনাবৃত্ত।"
+    ],
+    "en": [
+     "A number with a decimal point is a decimal fraction, written over a power of ten.",
+     "Decimals are finite, recurring, or infinite and non-recurring."
+    ]
+   },
+   "example": {
+    "bn": "০.৭ = ৭/১০, ২.৩৫ = ২৩৫/১০০।",
+    "en": "0.7 = 7/10 and 2.35 = 235/100."
+   },
+   "check": {
+    "bn": "০.০৯-কে ভগ্নাংশে লেখো। উত্তর: ৯/১০০।",
+    "en": "Write 0.09 as a fraction. Answer: 9/100."
+   }
+  },
+  {
+   "id": "CH01-CON008",
+   "explain": {
+    "bn": [
+     "দশমিক বিস্তার নির্দিষ্ট ঘরে শেষ হলে সেটি সসীম দশমিক ভগ্নাংশ।",
+     "সসীম দশমিককে সর্বদা মূলদ ভগ্নাংশে লেখা যায়, তাই এটি মূলদের অংশ।"
+    ],
+    "en": [
+     "A decimal that stops after finitely many places is a finite decimal.",
+     "Every finite decimal converts to a rational fraction, so it is rational."
+    ]
+   },
+   "example": {
+    "bn": "০.১২৫ = ১২৫/১০০০ = ১/৮।",
+    "en": "0.125 = 125/1000 = 1/8."
+   },
+   "check": {
+    "bn": "০.৭৫ সসীম না আবৃত্ত? উত্তর: সসীম।",
+    "en": "Is 0.75 finite or recurring? Answer: finite."
+   }
+  },
+  {
+   "id": "CH01-CON009",
+   "explain": {
+    "bn": [
+     "দশমিক বিস্তারে কোনো অঙ্কগুচ্ছ বারবার ফিরে এলে সেটি আবৃত্ত দশমিক।",
+     "আবৃত্ত অংশের ওপর বিন্দু বসিয়ে বা দাগ দিয়ে বোঝানো হয়, আর এটি সর্বদা মূলদ।"
+    ],
+    "en": [
+     "A decimal in which a block of digits repeats is recurring.",
+     "A dot over the repeating block marks it, and such decimals are always rational."
+    ]
+   },
+   "example": {
+    "bn": "০.৩৩৩… = ০.৩̇ = ১/৩।",
+    "en": "0.333… = 1/3."
+   },
+   "check": {
+    "bn": "০.১৬১৬১৬… কী ধরনের দশমিক? উত্তর: আবৃত্ত।",
+    "en": "What kind of decimal is 0.161616…? Answer: recurring."
+   }
+  },
+  {
+   "id": "CH01-CON010",
+   "explain": {
+    "bn": [
+     "অসীম দশমিক ভগ্নাংশের বিস্তার কখনো শেষ হয় না; এটি আবৃত্ত বা অনাবৃত্ত হতে পারে।",
+     "আবৃত্ত হলে মূলদ, অনাবৃত্ত হলে অমূলদ — এই পার্থক্যটাই নির্ণায়ক।"
+    ],
+    "en": [
+     "An infinite decimal never ends and may be recurring or not.",
+     "Recurring means rational, non-recurring means irrational; that is the deciding test."
+    ]
+   },
+   "example": {
+    "bn": "০.১০১০০১০০০১… অনাবৃত্ত, তাই অমূলদ।",
+    "en": "0.1010010001… does not repeat, so it is irrational."
+   },
+   "check": {
+    "bn": "অসীম ও অনাবৃত্ত দশমিক কী ধরনের সংখ্যা? উত্তর: অমূলদ।",
+    "en": "An infinite non-recurring decimal is which kind of number? Answer: irrational."
+   }
+  },
+  {
+   "id": "CH01-CON011",
+   "explain": {
+    "bn": [
+     "কোনো ভগ্নাংশের হরে কেবল ২ ও ৫ থাকলে দশমিক বিস্তার সসীম হয়।",
+     "অন্য মৌলিক উৎপাদক থাকলে বিস্তার আবৃত্ত হয়, কখনো সসীম হয় না।"
+    ],
+    "en": [
+     "If the denominator has only 2s and 5s the decimal ends.",
+     "Any other prime factor makes the decimal recur instead of ending."
+    ]
+   },
+   "example": {
+    "bn": "১/৮ = ০.১২৫ সসীম, কারণ ৮ = ২³; কিন্তু ১/৩ = ০.৩৩৩… আবৃত্ত।",
+    "en": "1/8 = 0.125 ends because 8 = 2³, while 1/3 = 0.333… recurs."
+   },
+   "check": {
+    "bn": "১/২০-এর দশমিক বিস্তার সসীম হবে কি? উত্তর: হ্যাঁ, কারণ ২০ = ২² × ৫।",
+    "en": "Does 1/20 terminate? Answer: yes, since 20 = 2² × 5."
+   }
+  },
+  {
+   "id": "CH01-CON012",
+   "explain": {
+    "bn": [
+     "মূলদ ও অমূলদ সব সংখ্যা মিলে বাস্তব সংখ্যা, যা সংখ্যারেখার প্রতিটি বিন্দু নির্দেশ করে।",
+     "তাই বাস্তব সংখ্যা দুই ভাগে ভাগ হয়: মূলদ ও অমূলদ।"
+    ],
+    "en": [
+     "Rational and irrational numbers together make the reals, one for each point of the number line.",
+     "So the reals split into exactly two parts: rational and irrational."
+    ]
+   },
+   "example": {
+    "bn": "৩, −২/৫, √৭ — সবই বাস্তব সংখ্যা।",
+    "en": "3, −2/5 and √7 are all real numbers."
+   },
+   "check": {
+    "bn": "বাস্তব সংখ্যা কত ভাগে বিভক্ত? উত্তর: দুই ভাগ — মূলদ ও অমূলদ।",
+    "en": "Into how many parts do the reals divide? Answer: two, rational and irrational."
+   }
+  },
+  {
+   "id": "CH01-CON013",
+   "explain": {
+    "bn": [
+     "শূন্যের ডানে থাকা সংখ্যা ধনাত্মক, বাঁয়ে থাকা ঋণাত্মক, আর শূন্য নিজে কোনোটিই নয়।",
+     "অ-ঋণাত্মক মানে শূন্য বা ধনাত্মক — ঋণাত্মক নয়।"
+    ],
+    "en": [
+     "Numbers right of zero are positive, left are negative, and zero is neither.",
+     "Non-negative means zero or positive, that is, not negative."
+    ]
+   },
+   "example": {
+    "bn": "−৫ ঋণাত্মক, ০ অ-ঋণাত্মক, ৭ ধনাত্মক।",
+    "en": "−5 is negative, 0 is non-negative, 7 is positive."
+   },
+   "check": {
+    "bn": "০ ধনাত্মক না অ-ঋণাত্মক? উত্তর: অ-ঋণাত্মক।",
+    "en": "Is 0 positive or non-negative? Answer: non-negative."
+   }
+  },
+  {
+   "id": "CH01-CON014",
+   "explain": {
+    "bn": [
+     "বাস্তব সংখ্যাকে গাছের মতো শাখায় ভাগ করা যায়: মূলদ ও অমূলদ, তারপর আরও উপশাখা।",
+     "এই শ্রেণিবিন্যাস জানা থাকলে যেকোনো সংখ্যাকে সঠিক শ্রেণিতে ফেলা যায়।"
+    ],
+    "en": [
+     "The reals branch like a tree: rational and irrational, then further sub-branches.",
+     "Knowing the tree places any number in the right class."
+    ]
+   },
+   "example": {
+    "bn": "−৩/৪ → মূলদ → ভগ্নাংশ → ঋণাত্মক।",
+    "en": "−3/4 → rational → fraction → negative."
+   },
+   "check": {
+    "bn": "√২ গাছের কোন শাখায় পড়ে? উত্তর: অমূলদ শাখায়।",
+    "en": "Where does √2 sit in the tree? Answer: on the irrational branch."
+   }
+  },
+  {
+   "id": "CH01-CON015",
+   "explain": {
+    "bn": [
+     "যোগ ও গুণের ক্ষেত্রে বিনিময়, সহযোগ, অভেদক, বিপরীতক ও বণ্টন — এই নিয়মগুলো বাস্তব সংখ্যায় সর্বদা খাটে।",
+     "শূন্যের কোনো গুণাত্মক বিপরীতক নেই, তাই শূন্য দিয়ে ভাগ করা যায় না।"
+    ],
+    "en": [
+     "Commutative, associative, identity, inverse and distributive laws hold for real addition and multiplication.",
+     "Zero has no multiplicative inverse, which is why division by zero is impossible."
+    ]
+   },
+   "example": {
+    "bn": "৩ + ৫ = ৫ + ৩ এবং ২(৩ + ৪) = ২ × ৩ + ২ × ৪।",
+    "en": "3 + 5 = 5 + 3 and 2(3 + 4) = 2 × 3 + 2 × 4."
+   },
+   "check": {
+    "bn": "০-এর গুণাত্মক বিপরীতক আছে কি? উত্তর: নেই।",
+    "en": "Does 0 have a multiplicative inverse? Answer: no."
+   }
+  },
+  {
+   "id": "CH01-CON016",
+   "explain": {
+    "bn": [
+     "অসমতার দুই পাশে ধনাত্মক সংখ্যা যোগ বা গুণ করলে দিক অপরিবর্তিত থাকে।",
+     "ঋণাত্মক সংখ্যা দিয়ে গুণ বা ভাগ করলে অসমতার চিহ্ন উল্টে যায়।"
+    ],
+    "en": [
+     "Adding or multiplying both sides of an inequality by a positive number keeps its direction.",
+     "Multiplying or dividing by a negative number reverses the sign."
+    ]
+   },
+   "example": {
+    "bn": "−২x > ৬ হলে দুই পাশে −২ দিয়ে ভাগ করলে x < −৩।",
+    "en": "From −2x > 6, dividing by −2 gives x < −3."
+   },
+   "check": {
+    "bn": "৩x < ১২ সমাধান করো। উত্তর: x < ৪।",
+    "en": "Solve 3x < 12. Answer: x < 4."
+   }
+  },
+  {
+   "id": "CH01-CON017",
+   "explain": {
+    "bn": [
+     "ধরা যাক √২ মূলদ, অর্থাৎ √২ = p/q যেখানে p, q সহমৌলিক।",
+     "বর্গ করলে ২q² = p², তাই p জোড়; তখন q-ও জোড় — যা সহমৌলিকত্বের বিপরীত।"
+    ],
+    "en": [
+     "Suppose √2 is rational, so √2 = p/q with p, q coprime.",
+     "Squaring gives 2q² = p², so p is even, then q is even too, contradicting coprimality."
+    ]
+   },
+   "example": {
+    "bn": "এই বিপরীত ধারণাই প্রমাণ করে √২ অমূলদ।",
+    "en": "That contradiction proves √2 is irrational."
+   },
+   "check": {
+    "bn": "√২-এর অমূলদতা প্রমাণে কোন পদ্ধতি ব্যবহৃত হয়? উত্তর: বিপরীত ধারণা।",
+    "en": "Which method proves √2 irrational? Answer: contradiction."
+   }
+  },
+  {
+   "id": "CH01-CON018",
+   "explain": {
+    "bn": [
+     "আবৃত্ত অংশের প্রথম ও শেষ অঙ্কের ওপর বিন্দু বসিয়ে পুনরাবৃত্তি বোঝানো হয়।",
+     "একটি অঙ্কের ক্ষেত্রে এক বিন্দু, একাধিক হলে দুই বিন্দু দেওয়া হয়।"
+    ],
+    "en": [
+     "Dots over the first and last digit of the repeating block show the repetition.",
+     "One digit takes one dot; a longer block takes two."
+    ]
+   },
+   "example": {
+    "bn": "০.৩̇ = ০.৩৩৩…, ০.1̇2̇ = ০.১২১২১২…",
+    "en": "0.3̇ = 0.333… and 0.1̇2̇ = 0.121212…"
+   },
+   "check": {
+    "bn": "০.৪৫৪৫৪৫…-কে বিন্দু দিয়ে লেখো। উত্তর: ০.4̇5̇।",
+    "en": "Write 0.454545… with dots. Answer: 0.4̇5̇."
+   }
+  },
+  {
+   "id": "CH01-CON019",
+   "explain": {
+    "bn": [
+     "ভগ্নাংশের হরে ২ ও ৫ ছাড়া অন্য মৌলিক উৎপাদক থাকলে ভাগ কখনো শেষ হয় না।",
+     "প্রতিটি ধাপে ভাগশেষ বারবার ফিরে আসায় অঙ্কগুলো আবৃত্ত হয়।"
+    ],
+    "en": [
+     "If the denominator has a prime factor other than 2 or 5, the division never ends.",
+     "The remainders repeat, so the digits recur."
+    ]
+   },
+   "example": {
+    "bn": "১/৭ = ০.1̇42857̇, কারণ ৭ কেবল ২ বা ৫ নয়।",
+    "en": "1/7 = 0.1̇42857̇, since 7 is neither 2 nor 5."
+   },
+   "check": {
+    "bn": "১/৬-এর বিস্তার সসীম না আবৃত্ত? উত্তর: আবৃত্ত, কারণ ৬ = ২ × ৩।",
+    "en": "Does 1/6 terminate or recur? Answer: recur, since 6 = 2 × 3."
+   }
+  },
+  {
+   "id": "CH01-CON020",
+   "explain": {
+    "bn": [
+     "আবৃত্ত দশমিককে ভগ্নাংশে লিখতে x ধরে উপযুক্ত ১০-এর ঘাত দিয়ে গুণ করে বিয়োগ করা হয়।",
+     "বিয়োগে আবৃত্ত অংশ কেটে যায়, ফলে একটি সরল সমীকরণ পাওয়া যায়।"
+    ],
+    "en": [
+     "To convert a recurring decimal, call it x and subtract a suitable power-of-ten multiple.",
+     "The repeating part cancels, leaving a simple equation."
+    ]
+   },
+   "example": {
+    "bn": "x = ০.৩̇ হলে ১০x − x = ৩, তাই x = ১/৩।",
+    "en": "For x = 0.3̇, 10x − x = 3, so x = 1/3."
+   },
+   "check": {
+    "bn": "০.২̇-কে ভগ্নাংশে লেখো। উত্তর: ২/৯।",
+    "en": "Write 0.2̇ as a fraction. Answer: 2/9."
+   }
+  },
+  {
+   "id": "CH01-CON021",
+   "explain": {
+    "bn": [
+     "হর তৈরি হয় দুই অংশে: আবৃত্ত অঙ্কের জন্য ৯ আর অনাবৃত্ত অঙ্কের জন্য ০।",
+     "লব হয় দশমিক বিন্দু বাদ দেওয়া পূর্ণ সংখ্যা থেকে অনাবৃত্ত অংশের সংখ্যা বিয়োগ করে।"
+    ],
+    "en": [
+     "The denominator is built in two parts: 9s for the recurring digits and 0s for the non-recurring digits.",
+     "The numerator is the whole number with the point removed, minus the number formed by the non-recurring part."
+    ]
+   },
+   "example": {
+    "bn": "0.4777… = (47 − 4)/90 = 43/90।",
+    "en": "0.4777… = (47 − 4)/90 = 43/90."
+   },
+   "check": {
+    "bn": "0.3666… = কত? উত্তর: (36 − 3)/90 = 33/90 = 11/30।",
+    "en": "What is 0.3666…? Answer: (36 − 3)/90 = 33/90 = 11/30."
+   }
+  },
+  {
+   "id": "CH01-CON022",
+   "explain": {
+    "bn": [
+     "সদৃশ হওয়ার শর্ত দুইটি: অনাবৃত্ত অংশের অঙ্কসংখ্যা সমান এবং আবৃত্ত অংশের অঙ্কসংখ্যা সমান।",
+     "যেকোনো একটি শর্ত ভঙ্গ হলে ভগ্নাংশগুলো অসদৃশ।"
+    ],
+    "en": [
+     "Two conditions make decimals similar: equal non-recurring digit count and equal recurring digit count.",
+     "If either condition fails, the decimals are dissimilar."
+    ]
+   },
+   "example": {
+    "bn": "12.4545… ও 6.3232… সদৃশ (অনাবৃত্ত ০টি, আবৃত্ত ২টি)।",
+    "en": "12.4545… and 6.3232… are similar (0 non-recurring, 2 recurring digits)."
+   },
+   "check": {
+    "bn": "0.3456… ও 7.45789… সদৃশ না অসদৃশ? উত্তর: অসদৃশ।",
+    "en": "Are 0.3456… and 7.45789… similar? Answer: dissimilar."
+   }
+  },
+  {
+   "id": "CH01-CON023",
+   "explain": {
+    "bn": [
+     "অসদৃশ আবৃত্ত দশমিক যোগ-বিয়োগের আগে সদৃশ করতে হয়।",
+     "একই মান রেখে ডান দিকে শূন্য বা আবৃত্ত অঙ্ক যোগ করে অঙ্কসংখ্যা সমান করা হয়।"
+    ],
+    "en": [
+     "Dissimilar recurring decimals must be made similar before adding or subtracting.",
+     "Pad with zeros or repeating digits on the right, keeping the value unchanged, until the digit counts match."
+    ]
+   },
+   "example": {
+    "bn": "6.4537… = 6.45373737… (আবৃত্ত অংশ বাড়িয়ে লেখা যায়, মান একই)।",
+    "en": "6.4537… = 6.45373737… (the recurring part can be extended without changing the value)."
+   },
+   "check": {
+    "bn": "0.3535… কে আরও দুই অঙ্কে লেখো। উত্তর: 0.353535…।",
+    "en": "Write 0.3535… with two more digits. Answer: 0.353535…."
+   }
+  },
+  {
+   "id": "CH01-CON024",
+   "explain": {
+    "bn": [
+     "অনাবৃত্ত অংশের অঙ্কসংখ্যা হয় সব ভগ্নাংশের মধ্যে সর্বোচ্চ।",
+     "আবৃত্ত অংশের অঙ্কসংখ্যা হয় সবার আবৃত্ত অংশের দৈর্ঘ্যের ল.সা.গু.।"
+    ],
+    "en": [
+     "The non-recurring part gets the largest digit count among all the decimals.",
+     "The recurring part gets as many digits as the LCM of their recurring-block lengths."
+    ]
+   },
+   "example": {
+    "bn": "5.6…, 7.345…, 10.78423… এর আবৃত্ত অংশ ১, ২ ও ৩ অঙ্কের; ল.সা.গু. ৬।",
+    "en": "For 5.6…, 7.345…, 10.78423… the recurring blocks are 1, 2 and 3 digits long; the LCM is 6."
+   },
+   "check": {
+    "bn": "আবৃত্ত অংশ ২ ও ৩ অঙ্কের হলে ল.সা.গু. কত? উত্তর: ৬।",
+    "en": "If the recurring blocks are 2 and 3 digits, what is the LCM? Answer: 6."
+   }
+  },
+  {
+   "id": "CH01-CON025",
+   "explain": {
+    "bn": [
+     "যোগ বা বিয়োগের আগে সবগুলোকে সদৃশ আবৃত্ত দশমিকে রূপান্তর করতে হয়।",
+     "ফলের আবৃত্ত অংশ ল.সা.গু.-এর সমান এবং অনাবৃত্ত অংশ সর্বোচ্চ সংখ্যার সমান হয়।"
+    ],
+    "en": [
+     "Convert every term to a similar recurring decimal before adding or subtracting.",
+     "The result's recurring part matches the LCM and its non-recurring part matches the largest count."
+    ]
+   },
+   "example": {
+    "bn": "0.4545… + 0.1341… = 0.5886…।",
+    "en": "0.4545… + 0.1341… = 0.5886…."
+   },
+   "check": {
+    "bn": "আবৃত্ত দশমিকের যোগফল কি সবসময় আবৃত্ত? উত্তর: হ্যাঁ।",
+    "en": "Is the sum of recurring decimals always recurring? Answer: yes."
+   }
+  },
+  {
+   "id": "CH01-CON026",
+   "explain": {
+    "bn": [
+     "গুণ বা ভাগের আগে প্রতিটি আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তর করাই নিরাপদ।",
+     "তারপর ভগ্নাংশের নিয়মে গুণ/ভাগ করে প্রয়োজন হলে আবার দশমিকে লেখা হয়।"
+    ],
+    "en": [
+     "Before multiplying or dividing, convert each recurring decimal to a common fraction.",
+     "Then multiply or divide as fractions and write the result back as a decimal if needed."
+    ]
+   },
+   "example": {
+    "bn": "4.3… × 5.7… = (13/3) × (52/9) = 676/27 = 25.037…।",
+    "en": "4.3… × 5.7… = (13/3) × (52/9) = 676/27 = 25.037…."
+   },
+   "check": {
+    "bn": "0.6… ÷ 0.9… = কত? উত্তর: (2/3) ÷ 1 = 2/3।",
+    "en": "What is 0.6… ÷ 0.9…? Answer: (2/3) ÷ 1 = 2/3."
+   }
+  },
+  {
+   "id": "CH01-CON027",
+   "explain": {
+    "bn": [
+     "দশমিক বিন্দুর ডানে অঙ্কের শেষ নেই এবং কোনো অঙ্ক বা অঙ্কসমষ্টি বারবার আসে না — এমন ভগ্নাংশ অসীম।",
+     "√2 = 1.4142135… এর অঙ্ক কখনো শেষ হয় না, তাই এটি অমূলদ।"
+    ],
+    "en": [
+     "A decimal with no last digit and no repeating block is infinite.",
+     "√2 = 1.4142135… never ends, so it is irrational."
+    ]
+   },
+   "example": {
+    "bn": "5.134248513942301… অসীম ও অনাবৃত্ত।",
+    "en": "5.134248513942301… is infinite and non-recurring."
+   },
+   "check": {
+    "bn": "√2 এর দশমিক রূপ কি আবৃত্ত? উত্তর: না, অনাবৃত্ত।",
+    "en": "Is the decimal form of √2 recurring? Answer: no, it is non-recurring."
+   }
+  },
+  {
+   "id": "CH01-CON028",
+   "explain": {
+    "bn": [
+     "নির্দিষ্ট দশমিক স্থান পর্যন্ত মান মানে ঠিক তত ঘর পর্যন্ত অঙ্ক লেখা।",
+     "আসন্ন মান মানে পরের ঘরের অঙ্ক দেখে কাছাকাছি গোল করা মান।"
+    ],
+    "en": [
+     "The value up to a place means writing exactly that many decimal digits.",
+     "The approximate value rounds to the nearest number using the next digit."
+    ]
+   },
+   "example": {
+    "bn": "4.4623845… এর তিন দশমিক স্থান পর্যন্ত মান 4.462 এবং আসন্ন মান 4.462।",
+    "en": "4.4623845… has value 4.462 and approximate value 4.462 up to three decimal places."
+   },
+   "check": {
+    "bn": "4.4623845… এর চার দশমিক স্থান পর্যন্ত আসন্ন মান কত? উত্তর: 4.4624।",
+    "en": "What is 4.4623845… to four decimal places (approximate)? Answer: 4.4624."
+   }
+  },
+  {
+   "id": "CH01-CON029",
+   "explain": {
+    "bn": [
+     "যে ঘর পর্যন্ত আসন্ন মান চাই, তার পরের অঙ্ক 5, 6, 7, 8 বা 9 হলে শেষ ঘরে ১ যোগ করি।",
+     "পরের অঙ্ক 0, 1, 2, 3 বা 4 হলে শেষ ঘরের অঙ্ক অপরিবর্তিত থাকে।"
+    ],
+    "en": [
+     "If the digit after the required place is 5, 6, 7, 8 or 9, add 1 to the last kept place.",
+     "If it is 0, 1, 2, 3 or 4, the last kept digit stays the same."
+    ]
+   },
+   "example": {
+    "bn": "4.4623845… এর পাঁচ দশমিক স্থান পর্যন্ত আসন্ন মান 4.46238।",
+    "en": "4.4623845… to five decimal places (approximate) is 4.46238."
+   },
+   "check": {
+    "bn": "4.4623845… এর এক দশমিক স্থান পর্যন্ত আসন্ন মান কত? উত্তর: 4.5।",
+    "en": "What is 4.4623845… to one decimal place (approximate)? Answer: 4.5."
+   }
+  },
+  {
+   "id": "CH01-CON030",
+   "explain": {
+    "bn": [
+     "সংখ্যাকে ডান দিক থেকে দুই অঙ্কের জোড়ায় ভাগ করে দীর্ঘ ভাগ চালানো হয়।",
+     "প্রতি ধাপে নতুন ভাজক = (আগের ভাজক × 20 + নতুন অঙ্ক)।"
+    ],
+    "en": [
+     "Split the number into pairs of digits from the right and run long division.",
+     "Each step's new divisor = (previous divisor × 20 + new digit)."
+    ]
+   },
+   "example": {
+    "bn": "√13 = 3.605551… (দীর্ঘ ভাগে ধাপে ধাপে নির্ণীত)।",
+    "en": "√13 = 3.605551… (found step by step by long division)."
+   },
+   "check": {
+    "bn": "√13 এর তিন দশমিক স্থান পর্যন্ত আসন্ন মান কত? উত্তর: 3.606।",
+    "en": "What is √13 to three decimal places (approximate)? Answer: 3.606."
+   }
+  }
+ ]
 }

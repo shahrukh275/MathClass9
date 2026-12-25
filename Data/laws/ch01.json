@@ -1,77 +1,351 @@
 {
-  "chapter": 1,
-  "laws": [
-    {
-      "id": "CH01-L001",
-      "page": 4,
-      "topic": "CH01-T02",
-      "title": {"bn": "যোগ ও গুণের ক্ষেত্র স্বতঃসিদ্ধ", "en": "Field axioms of addition and multiplication"},
-      "statement": {"bn": "বাস্তব সংখ্যার যোগ ও গুণ আবদ্ধ, বিনিময়যোগ্য, সংযোগযোগ্য, অভেদক ও বিপরীতমুখী এবং গুণ যোগের ওপর বণ্টনযোগ্য।", "en": "Real numbers are closed, commutative and associative under addition and multiplication, have identity elements and inverses, and multiplication distributes over addition."},
-      "expr": "a + b = b + a ;  (ab)c = a(bc) ;  a(b + c) = ab + ac",
-      "why": {"bn": ["এই নিয়মগুলো স্বতঃসিদ্ধ: এগুলো প্রমাণ করা হয় না, ভিত্তি হিসেবে মেনে নেওয়া হয়।", "সংখ্যারেখায় যোগ মানে স্থান পরিবর্তন, তাই ক্রম বদলালেও শেষ অবস্থান একই থাকে।", "বণ্টন বিধি থেকেই সব বীজগাণিতিক রাশির বিস্তার ও উৎপাদকে বিশ্লেষণ শুরু হয়।"], "en": ["These are axioms: they are accepted as the base, not proved from anything simpler.", "On the number line addition is a shift, so the order of the shifts cannot change the final position.", "The distributive law is where every algebraic expansion and factorisation starts."]},
-      "condition": {"bn": "a, b, c বাস্তব সংখ্যা; বিপরীত বিধিতে a ≠ 0 (গুণের বিপরীতের জন্য)।", "en": "a, b, c are real; the inverse law needs a ≠ 0 for a multiplicative inverse."},
-      "example": {"bn": "৩(৪ + ৫) = ৩ × ৯ = ২৭, আবার ৩ × ৪ + ৩ × ৫ = ১২ + ১৫ = ২৭।", "en": "3(4 + 5) = 3 × 9 = 27, and 3 × 4 + 3 × 5 = 12 + 15 = 27 as well."},
-      "pitfall": {"bn": "বণ্টন বিধি যোগ-গুণে চলে, কিন্তু a(bc) = (ab)(ac) ভাবা ভুল।", "en": "Distribution works over a sum, not over a product: a(bc) is not (ab)(ac)."}
-    },
-    {
-      "id": "CH01-L002",
-      "page": 4,
-      "topic": "CH01-T02",
-      "title": {"bn": "অসমতার বিধি ও ত্রিকোটিত্ব", "en": "Laws of inequality and trichotomy"},
-      "statement": {"bn": "যেকোনো দুটি বাস্তব সংখ্যার মধ্যে একটি এবং কেবল একটি সম্পর্ক খাটে — ছোট, সমান বা বড়; আর দুই পাশে একই কাজ করলে অসমতা টিকে থাকে।", "en": "Of any two real numbers exactly one holds — less than, equal or greater than; and the same operation on both sides preserves the inequality."},
-      "expr": "a < b ⟹ a + c < b + c ;   c > 0 হলে a < b ⟹ ac < bc ;   c < 0 হলে ac > bc",
-      "why": {"bn": ["a < b মানে b − a ধনাত্মক।", "উভয় পাশে c যোগ করলে b − a একই থাকে, তাই ক্রম অপরিবর্তিত।", "c > 0 দিয়ে গুণ করলে b − a ধনাত্মক × ধনাত্মক = ধনাত্মক থাকে।", "c < 0 দিয়ে গুণ করলে চিহ্ন উল্টে যায়, তাই অসমতার দিকও উল্টে যায়।"], "en": ["a < b means b − a is positive.", "Adding c to both sides leaves b − a unchanged, so the order stays.", "Multiplying by c > 0 keeps b − a positive times positive, still positive.", "Multiplying by c < 0 flips every sign, so the inequality also flips."]},
-      "condition": {"bn": "a, b, c বাস্তব; ঋণাত্মক সংখ্যা দিয়ে গুণ বা ভাগ করলে অসমতার চিহ্ন উল্টে দিতে হবে।", "en": "a, b, c real; multiplying or dividing by a negative number reverses the inequality sign."},
-      "example": {"bn": "৩ < ৫, আবার (−২) দিয়ে গুণ করলে −৬ > −১০।", "en": "3 < 5, but multiplying by (−2) gives −6 > −10."},
-      "pitfall": {"bn": "ঋণাত্মক দিয়ে গুণ করে চিহ্ন না উল্টানো সবচেয়ে সাধারণ ভুল।", "en": "The commonest error is forgetting to reverse the sign after multiplying by a negative."}
-    },
-    {
-      "id": "CH01-L003",
-      "page": 4,
-      "topic": "CH01-T03",
-      "title": {"bn": "√২ অমূলদ: বিরোধ পদ্ধতি", "en": "√2 is irrational: proof by contradiction"},
-      "statement": {"bn": "√২-কে দুইটি সহমৌল পূর্ণসংখ্যার অনুপাত হিসেবে লেখা যায় না, তাই এটি অমূলদ।", "en": "√2 cannot be written as a ratio of two co-prime integers, so it is irrational."},
-      "expr": "√2 = p/q (p, q সহমৌল) ⟹ 2q² = p² ⟹ বিরোধ",
-      "why": {"bn": ["ধরি √2 মূলদ, অর্থাৎ √2 = p/q, যেখানে p, q সহমৌল ও q > 1।", "বর্গ করলে 2 = p²/q², অর্থাৎ p² = 2q²; তাই p² জোড়, ফলে p-ও জোড়।", "p = 2m বসালে 4m² = 2q², অর্থাৎ q² = 2m²; তাই q-ও জোড়।", "তাহলে p ও q উভয়েই ২ দ্বারা বিভাজ্য, যা সহমৌল হওয়ার শর্তের বিরোধ।"], "en": ["Suppose √2 is rational, so √2 = p/q with p, q co-prime and q > 1.", "Squaring gives p² = 2q², so p² is even and therefore p is even.", "Writing p = 2m gives 4m² = 2q², so q² = 2m² and q is even too.", "Then p and q share the factor 2, contradicting the assumption that they are co-prime."]},
-      "condition": {"bn": "এই যুক্তি কাজ করে কারণ বর্গমূলের মান ধনাত্মক; p ও q পরস্পর সহমৌল ধরা হয়েছে।", "en": "The argument uses that the root is positive and that p and q were chosen co-prime."},
-      "example": {"bn": "একই পদ্ধতিতে √৩, √৫, √৭-ও অমূলদ প্রমাণ করা যায়।", "en": "The same method proves √3, √5 and √7 irrational."},
-      "pitfall": {"bn": "‘p জোড় হলে p² জোড়’ থেকে উল্টো দিকটি (q জোড়) বাদ দেওয়া যাবে না — দুটোই দরকার।", "en": "Both steps are needed: showing p is even is not enough, q must be even as well to reach the contradiction."}
-    },
-    {
-      "id": "CH01-L004",
-      "page": 8,
-      "topic": "CH01-T05",
-      "title": {"bn": "শুদ্ধ আবৃত্ত দশমিকের ভগ্নাংশ", "en": "Pure recurring decimal to fraction"},
-      "statement": {"bn": "শুদ্ধ আবৃত্ত দশমিকে যতটি অঙ্ক আবৃত্ত হয়, হরে ততটি ৯ বসে এবং লবে আবৃত্ত অংশটিই বসে।", "en": "For a pure recurring decimal the denominator gets as many 9s as there are recurring digits and the numerator is the recurring block."},
-      "expr": "0.aaa… = a/9 ;   0.abab… = ab/99 ;   0.abcabc… = abc/999",
-      "why": {"bn": ["ধরি x = 0.555…; দুই পাশে ১০ দিয়ে গুণ করলে 10x = 5.555…।", "দুই সমীকরণ বিয়োগ করলে 9x = 5, অর্থাৎ x = 5/9।", "আবৃত্ত অংশের অঙ্কসংখ্যা n হলে ১০ⁿ দিয়ে গুণ করলে ঠিক nটি অঙ্ক ডানে সরে যায়, তাই হরে ১০ⁿ − ১ = ৯৯…৯ আসে।"], "en": ["Let x = 0.555…; multiplying both sides by 10 gives 10x = 5.555….", "Subtracting the two equations gives 9x = 5, so x = 5/9.", "With n recurring digits, multiplying by 10ⁿ shifts exactly n digits, so the denominator is 10ⁿ − 1, a string of n nines."]},
-      "condition": {"bn": "দশমিক বিন্দুর পরপরই আবৃত্ত অংশ শুরু হলে (শুদ্ধ আবৃত্ত); মিশ্র আবৃত্তের জন্য আলাদা নিয়ম।", "en": "The recurring block must start immediately after the point; mixed recurring decimals need the other rule."},
-      "example": {"bn": "0.3636… = 36/99 = 4/11; 0.777… = 7/9।", "en": "0.3636… = 36/99 = 4/11; and 0.777… = 7/9."},
-      "pitfall": {"bn": "হরে ১০ বসানো ভুল; পুনরাবৃত্ত অংশের জন্য ৯, ৯৯, ৯৯৯ বসে।", "en": "The denominator is not 10: it is 9, 99, 999 according to the length of the recurring block."}
-    },
-    {
-      "id": "CH01-L005",
-      "page": 8,
-      "topic": "CH01-T05",
-      "title": {"bn": "মিশ্র আবৃত্ত দশমিকের ভগ্নাংশ", "en": "Mixed recurring decimal to fraction"},
-      "statement": {"bn": "মিশ্র আবৃত্ত দশমিকে অনাবৃত্ত অংশ বাদ দিয়ে পূর্ণ সংখ্যা থেকে অনাবৃত্ত অংশ বিয়োগ করে লব পাওয়া যায়।", "en": "For a mixed recurring decimal the numerator is the whole number up to the end of the block minus the non-recurring part."},
-      "expr": "0.abbb… = (ab − a)/(90) ;   0.abcbc… = (abc − a)/(990)",
-      "why": {"bn": ["x = 0.4777… ধরে ১০x = 4.777… এবং ১০০x = 47.777…।", "বিয়োগ করলে ৯০x = 47 − 4 = 43, তাই x = 43/90।", "হরে একটি ৯ (আবৃত্ত অঙ্কের জন্য) এবং একটি ০ (অনাবৃত্ত অঙ্কের জন্য) বসে।"], "en": ["Take x = 0.4777…; then 10x = 4.777… and 100x = 47.777….", "Subtracting gives 90x = 47 − 4 = 43, so x = 43/90.", "The denominator holds one 9 for the recurring digit and one 0 for the non-recurring digit."]},
-      "condition": {"bn": "আবৃত্ত অংশের আগে এক বা একাধিক অনাবৃত্ত অঙ্ক থাকলে; হরে আবৃত্ত অঙ্কের সংখ্যা ৯ ও অনাবৃত্ত অঙ্কের সংখ্যা ০ বসে।", "en": "Used when non-recurring digits come before the block: the denominator takes a 9 per recurring digit and a 0 per non-recurring digit."},
-      "example": {"bn": "0.23636… = (236 − 2)/990 = 234/990 = 13/55।", "en": "0.23636… = (236 − 2)/990 = 234/990 = 13/55."},
-      "pitfall": {"bn": "শুধু ‘ab’ বিয়োগ না করে ভুল অংশ বিয়োগ করা; বিয়োগ করতে হয় আবৃত্ত অংশের আগ পর্যন্ত পূর্ণ সংখ্যাটি।", "en": "Subtract the whole number up to the start of the block, not an arbitrary part of it."}
-    },
-    {
-      "id": "CH01-L006",
-      "page": 8,
-      "topic": "CH01-T05",
-      "title": {"bn": "রূপান্তরের সাধারণ নিয়ম", "en": "The general conversion rule"},
-      "statement": {"bn": "যেকোনো আবৃত্ত দশমিককে একটি সমীকরণ সাজিয়ে ভগ্নাংশে পরিণত করা যায়; হর সর্বদা ১০-এর দুই ঘাতের বিয়োগফল।", "en": "Any recurring decimal becomes a fraction by setting up one equation; the denominator is always a difference of two powers of 10."},
-      "expr": "x = N/(10ⁿ − 10ᵐ)",
-      "why": {"bn": ["n হলো দশমিক বিন্দুর পর মোট অঙ্কসংখ্যা, m হলো অনাবৃত্ত অঙ্কসংখ্যা।", "১০ⁿx − 10ᵐx = N পূর্ণসংখ্যা, কারণ ডান পাশের আবৃত্ত অংশ কেটে যায়।", "তাই x = N/(10ⁿ − 10ᵐ), যা শুদ্ধ ও মিশ্র দুই ক্ষেত্রেই খাটে।"], "en": ["n is the total number of digits after the point and m the number of non-recurring digits.", "10ⁿx − 10ᵐx = N is an integer because the recurring tails cancel.", "So x = N/(10ⁿ − 10ᵐ), which covers both the pure and the mixed case."]},
-      "condition": {"bn": "N হলো বিয়োগফলের পূর্ণসংখ্যা; m = 0 হলে নিয়মটি শুদ্ধ আবৃত্তের নিয়মে পরিণত হয়।", "en": "N is the integer obtained by the subtraction; with m = 0 the rule becomes the pure recurring rule."},
-      "example": {"bn": "0.123123… → n = 3, m = 0, x = 123/(1000 − 1) = 123/999 = 41/333।", "en": "0.123123… → n = 3, m = 0, so x = 123/(1000 − 1) = 123/999 = 41/333."},
-      "pitfall": {"bn": "n ও m গুলিয়ে ফেলা; n সর্বদা মোট অঙ্ক, m কেবল অনাবৃত্ত অঙ্ক।", "en": "Do not swap n and m: n counts all digits after the point, m only the non-recurring ones."}
-    }
-  ]
+ "chapter": 1,
+ "laws": [
+  {
+   "id": "CH01-L001",
+   "page": 4,
+   "topic": "CH01-T02",
+   "title": {
+    "bn": "যোগ ও গুণের ক্ষেত্র স্বতঃসিদ্ধ",
+    "en": "Field axioms of addition and multiplication"
+   },
+   "statement": {
+    "bn": "বাস্তব সংখ্যার যোগ ও গুণ আবদ্ধ, বিনিময়যোগ্য, সংযোগযোগ্য, অভেদক ও বিপরীতমুখী এবং গুণ যোগের ওপর বণ্টনযোগ্য।",
+    "en": "Real numbers are closed, commutative and associative under addition and multiplication, have identity elements and inverses, and multiplication distributes over addition."
+   },
+   "expr": "a + b = b + a ;  (ab)c = a(bc) ;  a(b + c) = ab + ac",
+   "why": {
+    "bn": [
+     "এই নিয়মগুলো স্বতঃসিদ্ধ: এগুলো প্রমাণ করা হয় না, ভিত্তি হিসেবে মেনে নেওয়া হয়।",
+     "সংখ্যারেখায় যোগ মানে স্থান পরিবর্তন, তাই ক্রম বদলালেও শেষ অবস্থান একই থাকে।",
+     "বণ্টন বিধি থেকেই সব বীজগাণিতিক রাশির বিস্তার ও উৎপাদকে বিশ্লেষণ শুরু হয়।"
+    ],
+    "en": [
+     "These are axioms: they are accepted as the base, not proved from anything simpler.",
+     "On the number line addition is a shift, so the order of the shifts cannot change the final position.",
+     "The distributive law is where every algebraic expansion and factorisation starts."
+    ]
+   },
+   "condition": {
+    "bn": "a, b, c বাস্তব সংখ্যা; বিপরীত বিধিতে a ≠ 0 (গুণের বিপরীতের জন্য)।",
+    "en": "a, b, c are real; the inverse law needs a ≠ 0 for a multiplicative inverse."
+   },
+   "example": {
+    "bn": "৩(৪ + ৫) = ৩ × ৯ = ২৭, আবার ৩ × ৪ + ৩ × ৫ = ১২ + ১৫ = ২৭।",
+    "en": "3(4 + 5) = 3 × 9 = 27, and 3 × 4 + 3 × 5 = 12 + 15 = 27 as well."
+   },
+   "pitfall": {
+    "bn": "বণ্টন বিধি যোগ-গুণে চলে, কিন্তু a(bc) = (ab)(ac) ভাবা ভুল।",
+    "en": "Distribution works over a sum, not over a product: a(bc) is not (ab)(ac)."
+   }
+  },
+  {
+   "id": "CH01-L002",
+   "page": 4,
+   "topic": "CH01-T02",
+   "title": {
+    "bn": "অসমতার বিধি ও ত্রিকোটিত্ব",
+    "en": "Laws of inequality and trichotomy"
+   },
+   "statement": {
+    "bn": "যেকোনো দুটি বাস্তব সংখ্যার মধ্যে একটি এবং কেবল একটি সম্পর্ক খাটে — ছোট, সমান বা বড়; আর দুই পাশে একই কাজ করলে অসমতা টিকে থাকে।",
+    "en": "Of any two real numbers exactly one holds — less than, equal or greater than; and the same operation on both sides preserves the inequality."
+   },
+   "expr": "a < b ⟹ a + c < b + c ;   c > 0 হলে a < b ⟹ ac < bc ;   c < 0 হলে ac > bc",
+   "why": {
+    "bn": [
+     "a < b মানে b − a ধনাত্মক।",
+     "উভয় পাশে c যোগ করলে b − a একই থাকে, তাই ক্রম অপরিবর্তিত।",
+     "c > 0 দিয়ে গুণ করলে b − a ধনাত্মক × ধনাত্মক = ধনাত্মক থাকে।",
+     "c < 0 দিয়ে গুণ করলে চিহ্ন উল্টে যায়, তাই অসমতার দিকও উল্টে যায়।"
+    ],
+    "en": [
+     "a < b means b − a is positive.",
+     "Adding c to both sides leaves b − a unchanged, so the order stays.",
+     "Multiplying by c > 0 keeps b − a positive times positive, still positive.",
+     "Multiplying by c < 0 flips every sign, so the inequality also flips."
+    ]
+   },
+   "condition": {
+    "bn": "a, b, c বাস্তব; ঋণাত্মক সংখ্যা দিয়ে গুণ বা ভাগ করলে অসমতার চিহ্ন উল্টে দিতে হবে।",
+    "en": "a, b, c real; multiplying or dividing by a negative number reverses the inequality sign."
+   },
+   "example": {
+    "bn": "৩ < ৫, আবার (−২) দিয়ে গুণ করলে −৬ > −১০।",
+    "en": "3 < 5, but multiplying by (−2) gives −6 > −10."
+   },
+   "pitfall": {
+    "bn": "ঋণাত্মক দিয়ে গুণ করে চিহ্ন না উল্টানো সবচেয়ে সাধারণ ভুল।",
+    "en": "The commonest error is forgetting to reverse the sign after multiplying by a negative."
+   }
+  },
+  {
+   "id": "CH01-L003",
+   "page": 4,
+   "topic": "CH01-T03",
+   "title": {
+    "bn": "√২ অমূলদ: বিরোধ পদ্ধতি",
+    "en": "√2 is irrational: proof by contradiction"
+   },
+   "statement": {
+    "bn": "√২-কে দুইটি সহমৌল পূর্ণসংখ্যার অনুপাত হিসেবে লেখা যায় না, তাই এটি অমূলদ।",
+    "en": "√2 cannot be written as a ratio of two co-prime integers, so it is irrational."
+   },
+   "expr": "√2 = p/q (p, q সহমৌল) ⟹ 2q² = p² ⟹ বিরোধ",
+   "why": {
+    "bn": [
+     "ধরি √2 মূলদ, অর্থাৎ √2 = p/q, যেখানে p, q সহমৌল ও q > 1।",
+     "বর্গ করলে 2 = p²/q², অর্থাৎ p² = 2q²; তাই p² জোড়, ফলে p-ও জোড়।",
+     "p = 2m বসালে 4m² = 2q², অর্থাৎ q² = 2m²; তাই q-ও জোড়।",
+     "তাহলে p ও q উভয়েই ২ দ্বারা বিভাজ্য, যা সহমৌল হওয়ার শর্তের বিরোধ।"
+    ],
+    "en": [
+     "Suppose √2 is rational, so √2 = p/q with p, q co-prime and q > 1.",
+     "Squaring gives p² = 2q², so p² is even and therefore p is even.",
+     "Writing p = 2m gives 4m² = 2q², so q² = 2m² and q is even too.",
+     "Then p and q share the factor 2, contradicting the assumption that they are co-prime."
+    ]
+   },
+   "condition": {
+    "bn": "এই যুক্তি কাজ করে কারণ বর্গমূলের মান ধনাত্মক; p ও q পরস্পর সহমৌল ধরা হয়েছে।",
+    "en": "The argument uses that the root is positive and that p and q were chosen co-prime."
+   },
+   "example": {
+    "bn": "একই পদ্ধতিতে √৩, √৫, √৭-ও অমূলদ প্রমাণ করা যায়।",
+    "en": "The same method proves √3, √5 and √7 irrational."
+   },
+   "pitfall": {
+    "bn": "‘p জোড় হলে p² জোড়’ থেকে উল্টো দিকটি (q জোড়) বাদ দেওয়া যাবে না — দুটোই দরকার।",
+    "en": "Both steps are needed: showing p is even is not enough, q must be even as well to reach the contradiction."
+   }
+  },
+  {
+   "id": "CH01-L004",
+   "page": 8,
+   "topic": "CH01-T05",
+   "title": {
+    "bn": "শুদ্ধ আবৃত্ত দশমিকের ভগ্নাংশ",
+    "en": "Pure recurring decimal to fraction"
+   },
+   "statement": {
+    "bn": "শুদ্ধ আবৃত্ত দশমিকে যতটি অঙ্ক আবৃত্ত হয়, হরে ততটি ৯ বসে এবং লবে আবৃত্ত অংশটিই বসে।",
+    "en": "For a pure recurring decimal the denominator gets as many 9s as there are recurring digits and the numerator is the recurring block."
+   },
+   "expr": "0.aaa… = a/9 ;   0.abab… = ab/99 ;   0.abcabc… = abc/999",
+   "why": {
+    "bn": [
+     "ধরি x = 0.555…; দুই পাশে ১০ দিয়ে গুণ করলে 10x = 5.555…।",
+     "দুই সমীকরণ বিয়োগ করলে 9x = 5, অর্থাৎ x = 5/9।",
+     "আবৃত্ত অংশের অঙ্কসংখ্যা n হলে ১০ⁿ দিয়ে গুণ করলে ঠিক nটি অঙ্ক ডানে সরে যায়, তাই হরে ১০ⁿ − ১ = ৯৯…৯ আসে।"
+    ],
+    "en": [
+     "Let x = 0.555…; multiplying both sides by 10 gives 10x = 5.555….",
+     "Subtracting the two equations gives 9x = 5, so x = 5/9.",
+     "With n recurring digits, multiplying by 10ⁿ shifts exactly n digits, so the denominator is 10ⁿ − 1, a string of n nines."
+    ]
+   },
+   "condition": {
+    "bn": "দশমিক বিন্দুর পরপরই আবৃত্ত অংশ শুরু হলে (শুদ্ধ আবৃত্ত); মিশ্র আবৃত্তের জন্য আলাদা নিয়ম।",
+    "en": "The recurring block must start immediately after the point; mixed recurring decimals need the other rule."
+   },
+   "example": {
+    "bn": "0.3636… = 36/99 = 4/11; 0.777… = 7/9।",
+    "en": "0.3636… = 36/99 = 4/11; and 0.777… = 7/9."
+   },
+   "pitfall": {
+    "bn": "হরে ১০ বসানো ভুল; পুনরাবৃত্ত অংশের জন্য ৯, ৯৯, ৯৯৯ বসে।",
+    "en": "The denominator is not 10: it is 9, 99, 999 according to the length of the recurring block."
+   }
+  },
+  {
+   "id": "CH01-L005",
+   "page": 8,
+   "topic": "CH01-T05",
+   "title": {
+    "bn": "মিশ্র আবৃত্ত দশমিকের ভগ্নাংশ",
+    "en": "Mixed recurring decimal to fraction"
+   },
+   "statement": {
+    "bn": "মিশ্র আবৃত্ত দশমিকে অনাবৃত্ত অংশ বাদ দিয়ে পূর্ণ সংখ্যা থেকে অনাবৃত্ত অংশ বিয়োগ করে লব পাওয়া যায়।",
+    "en": "For a mixed recurring decimal the numerator is the whole number up to the end of the block minus the non-recurring part."
+   },
+   "expr": "0.abbb… = (ab − a)/(90) ;   0.abcbc… = (abc − a)/(990)",
+   "why": {
+    "bn": [
+     "x = 0.4777… ধরে ১০x = 4.777… এবং ১০০x = 47.777…।",
+     "বিয়োগ করলে ৯০x = 47 − 4 = 43, তাই x = 43/90।",
+     "হরে একটি ৯ (আবৃত্ত অঙ্কের জন্য) এবং একটি ০ (অনাবৃত্ত অঙ্কের জন্য) বসে।"
+    ],
+    "en": [
+     "Take x = 0.4777…; then 10x = 4.777… and 100x = 47.777….",
+     "Subtracting gives 90x = 47 − 4 = 43, so x = 43/90.",
+     "The denominator holds one 9 for the recurring digit and one 0 for the non-recurring digit."
+    ]
+   },
+   "condition": {
+    "bn": "আবৃত্ত অংশের আগে এক বা একাধিক অনাবৃত্ত অঙ্ক থাকলে; হরে আবৃত্ত অঙ্কের সংখ্যা ৯ ও অনাবৃত্ত অঙ্কের সংখ্যা ০ বসে।",
+    "en": "Used when non-recurring digits come before the block: the denominator takes a 9 per recurring digit and a 0 per non-recurring digit."
+   },
+   "example": {
+    "bn": "0.23636… = (236 − 2)/990 = 234/990 = 13/55।",
+    "en": "0.23636… = (236 − 2)/990 = 234/990 = 13/55."
+   },
+   "pitfall": {
+    "bn": "শুধু ‘ab’ বিয়োগ না করে ভুল অংশ বিয়োগ করা; বিয়োগ করতে হয় আবৃত্ত অংশের আগ পর্যন্ত পূর্ণ সংখ্যাটি।",
+    "en": "Subtract the whole number up to the start of the block, not an arbitrary part of it."
+   }
+  },
+  {
+   "id": "CH01-L006",
+   "page": 8,
+   "topic": "CH01-T05",
+   "title": {
+    "bn": "রূপান্তরের সাধারণ নিয়ম",
+    "en": "The general conversion rule"
+   },
+   "statement": {
+    "bn": "যেকোনো আবৃত্ত দশমিককে একটি সমীকরণ সাজিয়ে ভগ্নাংশে পরিণত করা যায়; হর সর্বদা ১০-এর দুই ঘাতের বিয়োগফল।",
+    "en": "Any recurring decimal becomes a fraction by setting up one equation; the denominator is always a difference of two powers of 10."
+   },
+   "expr": "x = N/(10ⁿ − 10ᵐ)",
+   "why": {
+    "bn": [
+     "n হলো দশমিক বিন্দুর পর মোট অঙ্কসংখ্যা, m হলো অনাবৃত্ত অঙ্কসংখ্যা।",
+     "১০ⁿx − 10ᵐx = N পূর্ণসংখ্যা, কারণ ডান পাশের আবৃত্ত অংশ কেটে যায়।",
+     "তাই x = N/(10ⁿ − 10ᵐ), যা শুদ্ধ ও মিশ্র দুই ক্ষেত্রেই খাটে।"
+    ],
+    "en": [
+     "n is the total number of digits after the point and m the number of non-recurring digits.",
+     "10ⁿx − 10ᵐx = N is an integer because the recurring tails cancel.",
+     "So x = N/(10ⁿ − 10ᵐ), which covers both the pure and the mixed case."
+    ]
+   },
+   "condition": {
+    "bn": "N হলো বিয়োগফলের পূর্ণসংখ্যা; m = 0 হলে নিয়মটি শুদ্ধ আবৃত্তের নিয়মে পরিণত হয়।",
+    "en": "N is the integer obtained by the subtraction; with m = 0 the rule becomes the pure recurring rule."
+   },
+   "example": {
+    "bn": "0.123123… → n = 3, m = 0, x = 123/(1000 − 1) = 123/999 = 41/333।",
+    "en": "0.123123… → n = 3, m = 0, so x = 123/(1000 − 1) = 123/999 = 41/333."
+   },
+   "pitfall": {
+    "bn": "n ও m গুলিয়ে ফেলা; n সর্বদা মোট অঙ্ক, m কেবল অনাবৃত্ত অঙ্ক।",
+    "en": "Do not swap n and m: n counts all digits after the point, m only the non-recurring ones."
+   }
+  },
+  {
+   "id": "CH01-L007",
+   "page": 10,
+   "topic": "CH01-T06",
+   "title": {
+    "bn": "সদৃশ আবৃত্ত দশমিক তৈরির নিয়ম",
+    "en": "Rule for building similar recurring decimals"
+   },
+   "statement": {
+    "bn": "যোগ-বিয়োগের আগে আবৃত্ত দশমিকগুলোকে সদৃশ করতে হয়: অনাবৃত্ত অংশ সর্বোচ্চ অঙ্কসংখ্যার এবং আবৃত্ত অংশ ল.সা.গু. অঙ্কসংখ্যার।",
+    "en": "Before adding or subtracting, make recurring decimals similar: the non-recurring part takes the largest digit count and the recurring part takes the LCM digit count."
+   },
+   "expr": "nonrec = max(n_i) ;  rec = LCM(r_i)",
+   "why": {
+    "bn": [
+     "অসদৃশ অবস্থায় অঙ্কগুলো একই স্থানে না থাকায় যোগ-বিয়োগে ভুল হয়।",
+     "সদৃশ করলে প্রতিটি সংখ্যার মান অপরিবর্তিত থাকে, শুধু লেখার দৈর্ঘ্য বাড়ে।",
+     "এতে অঙ্কভিত্তিক যোগ-বিয়োগ নির্ভুল হয়।"
+    ],
+    "en": [
+     "When the decimals are dissimilar the digits do not line up, so adding or subtracting goes wrong.",
+     "Making them similar leaves every value unchanged; only the written length grows.",
+     "Digit-by-digit addition and subtraction then become exact."
+    ]
+   },
+   "condition": {
+    "bn": "দুই বা ততোধিক আবৃত্ত দশমিক নিয়ে যোগ বা বিয়োগ করতে হবে।",
+    "en": "Two or more recurring decimals are to be added or subtracted."
+   },
+   "example": {
+    "bn": "5.6…, 7.345…, 10.78423… → আবৃত্ত অংশ ৬ ঘর (১, ২, ৩ এর ল.সা.গু.)।",
+    "en": "5.6…, 7.345…, 10.78423… → recurring part of 6 digits (LCM of 1, 2, 3)."
+   },
+   "pitfall": {
+    "bn": "ল.সা.গু.-এর বদলে যোগফল ব্যবহার করা ভুল।",
+    "en": "Using the sum of the block lengths instead of their LCM is wrong."
+   }
+  },
+  {
+   "id": "CH01-L008",
+   "page": 12,
+   "topic": "CH01-T07",
+   "title": {
+    "bn": "আবৃত্ত দশমিকের যোগ-বিয়োগের ফল",
+    "en": "The result of adding or subtracting recurring decimals"
+   },
+   "statement": {
+    "bn": "আবৃত্ত দশমিকের যোগফল বা বিয়োগফলও আবৃত্ত দশমিক; ফলের অনাবৃত্ত অংশ সর্বোচ্চ এবং আবৃত্ত অংশ ল.সা.গু. অঙ্কবিশিষ্ট।",
+    "en": "The sum or difference of recurring decimals is again recurring; the result's non-recurring part is the largest and its recurring part has the LCM number of digits."
+   },
+   "expr": "sum, difference ∈ recurring decimals",
+   "why": {
+    "bn": [
+     "সদৃশ করার পর অঙ্কভিত্তিক যোগ-বিয়োগে পুনরাবৃত্ত প্যাটার্ন অটুট থাকে।",
+     "তাই ফলেও একই দৈর্ঘ্যের আবৃত্ত অংশ পাওয়া যায়।",
+     "সসীম দশমিক থাকলে সেটিকে শূন্য দিয়ে পূর্ণ করে নেওয়া হয়।"
+    ],
+    "en": [
+     "After making the decimals similar, digit-wise addition keeps the repeating pattern intact.",
+     "So the result also has a recurring part of that length.",
+     "A finite decimal is padded with zeros to fit the same length."
+    ]
+   },
+   "condition": {
+    "bn": "সব পদ আগে সদৃশ আবৃত্ত দশমিকে রূপান্তরিত হতে হবে।",
+    "en": "All terms must first be converted to similar recurring decimals."
+   },
+   "example": {
+    "bn": "3.89… + 2.178… + 5.89798… = 11.97576576…।",
+    "en": "3.89… + 2.178… + 5.89798… = 11.97576576…."
+   },
+   "pitfall": {
+    "bn": "সদৃশ না করেই সরাসরি যোগ করলে অঙ্ক সরে গিয়ে ভুল ফল আসে।",
+    "en": "Adding without making them similar shifts the digits and gives a wrong result."
+   }
+  },
+  {
+   "id": "CH01-L009",
+   "page": 17,
+   "topic": "CH01-T08",
+   "title": {
+    "bn": "আসন্ন মানের রাউন্ডিং নিয়ম",
+    "en": "Rounding rule for an approximate value"
+   },
+   "statement": {
+    "bn": "নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মানে পরের অঙ্ক ৫ বা তার বেশি হলে শেষ ঘরে ১ যোগ হয়, কম হলে অপরিবর্তিত থাকে।",
+    "en": "For an approximate value at a given decimal place, if the next digit is 5 or more add 1 to the last place; otherwise leave it unchanged."
+   },
+   "expr": "next digit ≥ 5 → +1 ;  next digit ≤ 4 → keep",
+   "why": {
+    "bn": [
+     "আসন্ন মানের উদ্দেশ্য সংখ্যাটিকে কাছাকাছি সরল রূপে প্রকাশ করা।",
+     "পরের অঙ্ক ৫ হলে উপরের ঘরই সংখ্যার বেশি কাছাকাছি হয়।",
+     "নিয়মটি সব দশমিকে একইভাবে প্রযোজ্য।"
+    ],
+    "en": [
+     "The purpose of an approximate value is to express the number in a nearby simple form.",
+     "When the next digit is 5 or more, the upper place is the nearer one.",
+     "The rule applies in the same way to every decimal."
+    ]
+   },
+   "condition": {
+    "bn": "যে ঘর পর্যন্ত মান চাই, তার পরের অঙ্কই নির্ণায়ক।",
+    "en": "The digit immediately after the required place is the deciding digit."
+   },
+   "example": {
+    "bn": "4.4623845… এর চার দশমিক স্থান পর্যন্ত আসন্ন মান 4.4624।",
+    "en": "4.4623845… to four decimal places (approximate) is 4.4624."
+   },
+   "pitfall": {
+    "bn": "শুধু পরের একটি অঙ্ক দেখা হয়; তার পরের অঙ্কগুলো গণনায় নেওয়া হয় না।",
+    "en": "Only the single next digit is examined; the digits after it do not matter."
+   }
+  }
+ ]
 }

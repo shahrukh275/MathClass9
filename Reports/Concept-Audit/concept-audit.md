@@ -6,23 +6,24 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 01 — বাস্তব সংখ্যা / Real Numbers
 
-* Textbook pages: 1–20 (20 pages), pages actually read: 8 (40%)
+* Textbook pages: 1–20 (20 pages), pages actually read: 20 (100%)
 
-* Concept detail slides: 0 of 20 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 30 concepts; signs and symbols: 6
 
-* Items: 20 concepts, 3 formulas, 6 laws with reasoning, 1 theorems, 4 worked examples, 5 questions
+* Items: 30 concepts, 3 formulas, 9 laws with reasoning, 1 theorems, 18 worked examples, 15 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH01-T03 (অমূলদ সংখ্যা প্রমাণ) has no concept carrying its own id prefix
 * note: CH01-T04 (দশমিক ভগ্নাংশ) has no concept carrying its own id prefix
 * note: CH01-T05 (আবৃত্ত দশমিককে সাধারণ ভগ্নাংশে রূপান্তর) has no concept carrying its own id prefix
+* note: CH01-T06 (সদৃশ ও অসদৃশ আবৃত্ত দশমিক ভগ্নাংশ) has no concept carrying its own id prefix
+* note: CH01-T07 (আবৃত্ত দশমিকের যোগ, বিয়োগ, গুণ ও ভাগ) has no concept carrying its own id prefix
+* note: CH01-T08 (অসীম দশমিক ভগ্নাংশ ও আসন্ন মান) has no concept carrying its own id prefix
+* note: CH01-T09 (বর্গমূল নির্ণয় ও অনুশীলনী) has no concept carrying its own id prefix
 
 ### Chapter 02 — সেট ও ফাংশন / Sets and Functions
 
