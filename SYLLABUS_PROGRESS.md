@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 233 |
+| Stored questions | 235 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 51 |
-| — model / board-pattern / supplementary | 172 |
+| — board-attributed (printed tag read from a source) | 53 |
+| — model / board-pattern / supplementary | 174 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -41,7 +41,7 @@ do not edit the tables by hand.
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 7 | 6 |
 | 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 16 | 4 | 22 | 6 |
 | 12 | Simple Simultaneous Equations in Two Variables | COMPLETE | 25/25 | 15 | 7 | 0 | 8 | 13 | 0 | 15 | 6 |
-| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 8 | 0 | 13 | 6 |
+| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 10 | 2 | 13 | 6 |
 | 14 | Ratio, Similarity and Symmetry | COMPLETE | 19/19 | 15 | 8 | 7 | 7 | 10 | 0 | 15 | 6 |
 | 15 | Area Related Theorems and Constructions | COMPLETE | 9/9 | 9 | 7 | 4 | 3 | 11 | 0 | 9 | 6 |
 | 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 23 | 13 | 23 | 6 |

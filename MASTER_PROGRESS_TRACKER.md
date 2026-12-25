@@ -15,8 +15,8 @@ script after any data or deck change.
 | Laws | 136 |
 | Theorems | 36 |
 | Worked examples | 147 |
-| Stored questions | 233 |
-| — board-attributed | 51 |
+| Stored questions | 235 |
+| — board-attributed | 53 |
 | — textbook / model / pattern | 182 |
 | Bangla decks | 17 |
 | English decks | 17 |
@@ -37,7 +37,7 @@ script after any data or deck change.
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 85 | 85 | PASS | COMPLETE |
 | 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 16 | 4 | 152 | 152 | PASS | COMPLETE |
 | 12 | Simple Simultaneous Equations in Two Variables | COMPLETE | 25/25 | 15 | 7 | 0 | 8 | 13 | 0 | 119 | 119 | PASS | COMPLETE |
-| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 8 | 0 | 96 | 96 | PASS | COMPLETE |
+| 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 10 | 2 | 104 | 104 | PASS | COMPLETE |
 | 14 | Ratio, Similarity and Symmetry | COMPLETE | 19/19 | 15 | 8 | 7 | 7 | 10 | 0 | 114 | 114 | PASS | COMPLETE |
 | 15 | Area Related Theorems and Constructions | COMPLETE | 9/9 | 9 | 7 | 4 | 3 | 11 | 0 | 97 | 97 | PASS | COMPLETE |
 | 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 23 | 13 | 198 | 198 | PASS | COMPLETE |

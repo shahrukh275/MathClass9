@@ -432,3 +432,18 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   `−4` and say in the check line that the book prints it barred.
 * **PDF page numbers here are US Letter 612 × 792 pt and the pages are digital,
   not scans**, so 300 dpi is enough for the body and 700 dpi for the fine print.
+
+## Notes added after the Rajshahi 2023 paper (2026-12-25)
+
+* **One Newton paper spans many chapters, so read it whole and split it.** Rajshahi
+  2023 (book p. 8) touched NCTB 2, 3, 8, 9, 13, 16 and 17; only ch13 needed
+  items, so it gained `CH13-Q0009` (25th term of `a − a + a − …` = `a`) and
+  `CH13-Q0010` (ratio of `1/√3 − 1 + √3 − …` = `−√3`).
+* **Some papers carry nothing for the six chapters still empty** (1, 5, 10, 12,
+  14, 15). Check the split before assuming a paper will help; ch10 (দূরত্ব ও
+  উচ্চতা) and ch15 in particular appear rarely.
+* **A defective item on p. 8:** MCQ 21 asks which side set makes an acute
+  triangle and both 4,5,6 and 5,6,7 qualify. Rejected and logged.
+* **Zoom the item before transcribing a series.** At 300 dpi `1/√3 − 1 + √3`
+  reads as `1/√3 + 1 − √3`, which flips the sign of the ratio; only the 800 dpi
+  crop settled it as `−√3`.

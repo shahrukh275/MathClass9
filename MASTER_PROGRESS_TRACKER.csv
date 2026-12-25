@@ -11,7 +11,7 @@ chapter,title_en,coverage_status,pages_read,concepts,laws,theorems,examples,ques
 10,Distance and Elevation,COMPLETE,8,7,4,0,7,10,0,6,85,85,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 11,Algebraic Ratio and Proportion,COMPLETE,19,22,12,2,8,16,4,6,152,152,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 12,Simple Simultaneous Equations in Two Variables,COMPLETE,25,15,7,0,8,13,0,6,119,119,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
-13,Finite Series,COMPLETE,17,13,9,0,8,8,0,6,96,96,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
+13,Finite Series,COMPLETE,17,13,9,0,8,10,2,6,104,104,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 14,"Ratio, Similarity and Symmetry",COMPLETE,19,15,8,7,7,10,0,6,114,114,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 15,Area Related Theorems and Constructions,COMPLETE,9,9,7,4,3,11,0,6,97,97,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 16,Mensuration,COMPLETE,32,23,11,4,20,23,13,6,198,198,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE

@@ -3,6 +3,8 @@
 `main` branch only; no pull requests. Generated from `git log` by
 `Scripts/validation/build_docs.py`.
 
+- `9095870` (2026-12-25) — Record the Newton mapping as done and add the paper-by-paper mining task
+- `ca81633` (2026-12-25) — Map the Newton SSC paper source and add two chapter 4 board MCQs
 - `499100e` (2026-12-25) — Add the persistent knowledge base and chapter 11 board CQ parts
 - `0394a75` (2026-12-25) — Add 12 board MCQs to chapters 7 and 8, fix three chapter-7 attributions
 - `3070d0e` (2026-12-25) — Add 13 verified board MCQs to chapter 16 from bank pp. 214-215
@@ -26,5 +28,3 @@
 - `652f832` (2026-12-24) — Read chapter 5 (equations in one variable, pp. 93-110) and rebuild both decks
 - `08593cf` (2026-12-24) — Read chapter 4 (exponents and logarithms, pp. 75-92) and rebuild both decks
 - `080b1d3` (2026-12-24) — Record that the eGovCloud direct PDF links answer intermittently
-- `e5c70cf` (2026-12-24) — Read chapter 13 (finite series, pp. 249-265) and rebuild both decks
-- `195be3f` (2026-12-24) — Read chapter 7 (practical geometry, pp. 136-151) and rebuild both decks

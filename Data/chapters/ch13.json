@@ -1292,6 +1292,179 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH13-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ৮ — রাজশাহী বোর্ড ২০২৩ (সেট খ), বহুনির্বাচনি ১৪",
+     "en": "Newton Publications SSC paper supplement, p. 8 — Rajshahi Board 2023 (Set Kha), MCQ 14"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড ২০২৩",
+     "en": "Rajshahi Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 8,
+    "pdf_page": 8
+   },
+   "concept_ids": [
+    "CH13-CON002",
+    "CH13-CON010"
+   ],
+   "text": {
+    "bn": "a − a + a − a + ......... ধারাটির ২৫ তম পদ কত? (ক) −২৫a (খ) −a (গ) a (ঘ) ২৫a",
+    "en": "What is the 25th term of the series a − a + a − a + ...? (a) −25a (b) −a (c) a (d) 25a"
+   },
+   "solution": {
+    "given": {
+     "bn": "ধারা: a − a + a − a + ...",
+     "en": "the series a − a + a − a + ..."
+    },
+    "required": {
+     "bn": "২৫ তম পদ।",
+     "en": "the 25th term."
+    },
+    "concept": {
+     "bn": "এটি গুণোত্তর ধারা, প্রথম পদ a এবং সাধারণ অনুপাত r = −a ÷ a = −১; পদগুলো a, −a, a, −a, ... এভাবে চলে।",
+     "en": "This is a geometric series with first term a and common ratio r = −a ÷ a = −1, so the terms alternate a, −a, a, −a, ..."
+    },
+    "formula": {
+     "bn": "n তম পদ = a·r^(n−১)",
+     "en": "nth term = a·r^(n−1)"
+    },
+    "steps": {
+     "bn": [
+      "প্রথম পদ a = a, সাধারণ অনুপাত r = −১।",
+      "২৫ তম পদ = a·(−১)^(২৫−১) = a·(−১)^২৪।",
+      "(−১)^২৪ = ১ (জোড় ঘাত), ∴ ২৫ তম পদ = a ⇒ (গ)।"
+     ],
+     "en": [
+      "First term a = a and common ratio r = −1.",
+      "25th term = a·(−1)^(25−1) = a·(−1)^24.",
+      "(−1)^24 = 1 because the exponent is even, ∴ the 25th term = a ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) a",
+     "en": "(c) a"
+    },
+    "check": {
+     "bn": "SymPy: a·(−১)^(২৫−১) = a; বিজোড় অবস্থানে সব পদই +a, ∴ ২৫ তম পদ a।",
+     "en": "SymPy: a·(−1)^(25−1) = a; every odd position carries +a, so the 25th term is a."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: জোড়-বিজোড় নিয়মে",
+      "en": "Alternative: odd-even parity"
+     },
+     "steps": {
+      "bn": [
+       "১ম, ৩য়, ৫ম ... অর্থাৎ বিজোড় অবস্থানের পদ +a; জোড় অবস্থানের পদ −a।",
+       "২৫ বিজোড়, ∴ ২৫ তম পদ = a ⇒ (গ)।"
+      ],
+      "en": [
+       "Terms in odd positions (1st, 3rd, 5th, ...) are +a and even positions are −a.",
+       "25 is odd, ∴ the 25th term is a ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "a",
+      "en": "a"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH13-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ৮ — রাজশাহী বোর্ড ২০২৩ (সেট খ), বহুনির্বাচনি ২৪",
+     "en": "Newton Publications SSC paper supplement, p. 8 — Rajshahi Board 2023 (Set Kha), MCQ 24"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড ২০২৩",
+     "en": "Rajshahi Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 8,
+    "pdf_page": 8
+   },
+   "concept_ids": [
+    "CH13-CON010"
+   ],
+   "text": {
+    "bn": "১/√৩ − ১ + √৩ − ...... ধারাটির সাধারণ অনুপাত কত? (ক) −১/√৩ (খ) −১ (গ) −√৩ (ঘ) √৩",
+    "en": "What is the common ratio of the series 1/√3 − 1 + √3 − ...? (a) −1/√3 (b) −1 (c) −√3 (d) √3"
+   },
+   "solution": {
+    "given": {
+     "bn": "ধারা: ১/√৩ − ১ + √৩ − ...",
+     "en": "the series 1/√3 − 1 + √3 − ..."
+    },
+    "required": {
+     "bn": "সাধারণ অনুপাত।",
+     "en": "the common ratio."
+    },
+    "concept": {
+     "bn": "গুণোত্তর ধারায় সাধারণ অনুপাত r = পরবর্তী পদ ÷ পূর্ববর্তী পদ; চিহ্নও হিসাব করতে হয়।",
+     "en": "In a geometric series the common ratio is r = next term ÷ previous term, and the sign counts."
+    },
+    "formula": {
+     "bn": "r = a₂/a₁ = a₃/a₂",
+     "en": "r = a2/a1 = a3/a2"
+    },
+    "steps": {
+     "bn": [
+      "r = (−১) ÷ (১/√৩) = −√৩।",
+      "যাচাই: √৩ ÷ (−১) = −√৩ — দুই অনুপাত সমান, ∴ ধারাটি গুণোত্তর।",
+      "∴ সাধারণ অনুপাত = −√৩ ⇒ (গ)।"
+     ],
+     "en": [
+      "r = (−1) ÷ (1/√3) = −√3.",
+      "Check: √3 ÷ (−1) = −√3; both ratios agree, so the series is geometric.",
+      "∴ the common ratio is −√3 ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) −√৩",
+     "en": "(c) −√3"
+    },
+    "check": {
+     "bn": "SymPy: (−১)/(১/√৩) = −√৩ এবং √৩/(−১) = −√৩ — দুটোই এক, ∴ উত্তর নিশ্চিত।",
+     "en": "SymPy: (−1)/(1/√3) = −√3 and √3/(−1) = −√3 — identical, so the answer is certain."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: চিহ্ন বাদ দিয়ে আগে মান",
+      "en": "Alternative: size first, sign second"
+     },
+     "steps": {
+      "bn": [
+       "পদের পরম মান ১/√৩, ১, √৩ — প্রতিবার √৩ গুণ হচ্ছে, ∴ |r| = √৩।",
+       "পদগুলোর চিহ্ন একাদিক্রমে + − + −, ∴ r ঋণাত্মক; ∴ r = −√৩ ⇒ (গ)।"
+      ],
+      "en": [
+       "The sizes are 1/√3, 1, √3 — each is √3 times the previous, so |r| = √3.",
+       "The signs alternate + − + −, so r is negative, ∴ r = −√3 ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "−√৩",
+      "en": "−√3"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

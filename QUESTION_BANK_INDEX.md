@@ -62,6 +62,7 @@ chapters still carry only textbook-exercise and model questions.
 | 8 | 6 MCQ (bank p. 111, MCQ 2–7) | `CH08-Q0010` … `CH08-Q0015` | Dhaka & Sylhet 2025 (MCQ 2); Rajshahi, Chattogram & Barishal 2025 (MCQ 3); Rajshahi 2025, Jashore 2024, Dhaka 2023 & 2022, Cumilla 2020, Barishal 2019 & 2017 (MCQ 4); Rajshahi 2025 (MCQ 5); Rajshahi 2025, Jashore & Mymensingh 2023 (MCQ 6); Chattogram & Mymensingh 2025 (MCQ 7) |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
 | 11 | 4 CQ parts (bank pp. 165, 171) | `CH11-Q0013` … `CH11-Q0016` | p. 171 item 13(ক) `[চ.বো. '১৯]` Chattogram 2019; p. 165 item 13(ক) and 13(খ) `[ঢ.বো. '২৫, '২০]` Dhaka 2025 & 2020; p. 165 item 14(গ) `[ম.বো. '২৫; সি.বো., য.বো. '১৮]` Mymensingh 2025, Sylhet & Jashore 2018. **This chapter has no MCQ section in the bank** — p. 164 opens the CQ theory section directly |
+| 13 | 2 MCQ (Newton p. 8, Rajshahi 2023 MCQ 14, 24) | `CH13-Q0009`, `CH13-Q0010` | **রাজশাহী বোর্ড ২০২৩, সেট খ** from the paper header |
 | 16 | 13 MCQ (bank pp. 214–215, MCQ 1–11, 13–15) | `Data/chapters/ch16.json` ids `CH16-Q0011` … `CH16-Q0023` | Dhaka, Chattogram, Sylhet, Barishal, Jashore, Cumilla, Dinajpur and Rajshahi 2025, plus Dinajpur 2023/2024, Dhaka 2022/2023, Barishal 2022/2024, Sylhet 2019/2020/2022, Jashore 2019, Cumilla 2024, all boards 2018 — each item keeps its own printed tag |
 | 17 | 3 MCQ (bank p. 266, MCQ 75, 77, 78) | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 
@@ -87,6 +88,18 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Rajshahi 2023 paper read in full (2026-12-25)
+
+Newton p. 8 was read end to end (30 MCQ items) and split by NCTB chapter. It
+yields items for ch2, 3, 8, 9, 13, 16 and 17 — of which only chapter 13 was
+still without board questions, so it gained two: MCQ 14 (25th term of
+`a − a + a − …` = `a`) and MCQ 24 (common ratio of `1/√3 − 1 + √3 − …` = `−√3`).
+
+The paper contains **no** item for NCTB 1, 5, 10, 12, 14 or 15, and its MCQ 21
+("which set of sides forms an acute triangle", options 2,3,4 / 3,4,5 / 4,5,6 /
+5,6,7) has **two correct options** — 4,5,6 and 5,6,7 both satisfy
+`a² + b² > c²` — so it is rejected and logged in `UNRESOLVED_ISSUES.md`.
 
 ### Second bank: Newton Publications, SSC papers (2026-12-25)
 

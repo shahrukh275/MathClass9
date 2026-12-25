@@ -75,6 +75,13 @@ The Newton answer table marks the correct option with a circle that cannot be
 distinguished at 700 dpi, so neither answer was taken from it — both were
 derived, which is why this source is safe to use.
 
+### Chapter 13 — 2 board MCQs, Newton p. 8 (Rajshahi Board 2023)
+| Item | Recomputed | Result |
+|---|---|---|
+| MCQ 14, 25th term of `a − a + a − …` | `a·(−1)^24 = a` (even exponent ⇒ +1) | PASS |
+| MCQ 24, common ratio of `1/√3 − 1 + √3 − …` | `(−1)/(1/√3) = −√3` and `√3/(−1) = −√3`, the two ratios agree | PASS |
+| (checked, rejected) MCQ 21, acute-triangle sides | 4,5,6 → 41 > 36 and 5,6,7 → 61 > 49, **both** acute | FAIL — item defective, not used |
+
 ### Chapter 9 — 11 board MCQs (earlier batch)
 Each item was recomputed with SymPy before entry; the printed keys were
 confirmed and the values are in commit `db0d324`.
