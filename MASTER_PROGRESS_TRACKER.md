@@ -15,8 +15,8 @@ script after any data or deck change.
 | Laws | 136 |
 | Theorems | 36 |
 | Worked examples | 147 |
-| Stored questions | 231 |
-| — board-attributed | 49 |
+| Stored questions | 233 |
+| — board-attributed | 51 |
 | — textbook / model / pattern | 182 |
 | Bangla decks | 17 |
 | English decks | 17 |
@@ -28,7 +28,7 @@ script after any data or deck change.
 | 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 15 | 0 | 173 | 173 | PASS | COMPLETE |
 | 2 | Sets and Functions | COMPLETE | 22/22 | 30 | 9 | 1 | 15 | 14 | 2 | 162 | 162 | PASS | COMPLETE |
 | 3 | Algebraic Expressions | COMPLETE | 32/32 | 20 | 8 | 1 | 9 | 19 | 2 | 157 | 157 | PASS | COMPLETE |
-| 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 9 | 0 | 108 | 108 | PASS | COMPLETE |
+| 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 11 | 2 | 116 | 116 | PASS | COMPLETE |
 | 5 | Equations in One Variable | COMPLETE | 18/18 | 14 | 6 | 0 | 8 | 9 | 0 | 97 | 97 | PASS | COMPLETE |
 | 6 | Lines, Angles and Triangles | COMPLETE | 25/25 | 25 | 9 | 5 | 6 | 9 | 0 | 128 | 128 | PASS | COMPLETE |
 | 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 19 | 11 | 132 | 132 | PASS | COMPLETE |

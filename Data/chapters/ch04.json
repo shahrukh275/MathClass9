@@ -1470,6 +1470,179 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH04-Q0010",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ৭ — ঢাকা বোর্ড ২০২৩ (সেট ঘ), বহুনির্বাচনি ২৯",
+     "en": "Newton Publications SSC paper supplement, p. 7 — Dhaka Board 2023 (Set Gha), MCQ 29"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড ২০২৩",
+     "en": "Dhaka Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH04-CON008",
+    "CH04-CON012"
+   ],
+   "text": {
+    "bn": "log_x 64 = −৬ হলে x এর মান কত? (ক) −২ (খ) −১/২ (গ) ১/২ (ঘ) ২",
+    "en": "If log_x 64 = −6, what is the value of x? (a) −2 (b) −1/2 (c) 1/2 (d) 2"
+   },
+   "solution": {
+    "given": {
+     "bn": "log_x 64 = −৬",
+     "en": "log_x 64 = −6"
+    },
+    "required": {
+     "bn": "x এর মান।",
+     "en": "the value of x."
+    },
+    "concept": {
+     "bn": "লগারিদমের সংজ্ঞা: log_x N = p ⇒ x^p = N, যেখানে x > ০, x ≠ ১ এবং N > ০।",
+     "en": "By definition log_x N = p means x^p = N, with x > 0, x ≠ 1 and N > 0."
+    },
+    "formula": {
+     "bn": "log_x N = p ⟺ x^p = N",
+     "en": "log_x N = p ⟺ x^p = N"
+    },
+    "steps": {
+     "bn": [
+      "সংজ্ঞা অনুযায়ী x^(−৬) = ৬৪।",
+      "৬৪ = ২^৬, ∴ x^(−৬) = ২^৬ ⇒ (১/x)^৬ = ২^৬ ⇒ ১/x = ২।",
+      "∴ x = ১/২ ⇒ (গ)।"
+     ],
+     "en": [
+      "By definition x^(−6) = 64.",
+      "64 = 2^6, so x^(−6) = 2^6 ⇒ (1/x)^6 = 2^6 ⇒ 1/x = 2.",
+      "∴ x = 1/2 ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ১/২",
+     "en": "(c) 1/2"
+    },
+    "check": {
+     "bn": "SymPy: log(৬৪, x) = −৬ সমাধান করলে x = ১/২; যাচাই log_(১/২) ৬৪ = −৬ ✓ (ভিত্তি ধনাত্মক ও ১ নয়, শর্ত পূরণ)।",
+     "en": "SymPy: solving log(64, x) = −6 gives x = 1/2; checking log_(1/2) 64 = −6 ✓ (the base is positive and not 1, so the definition applies)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভিত্তি পরিবর্তন সূত্রে",
+      "en": "Alternative: change of base"
+     },
+     "steps": {
+      "bn": [
+       "log_x ৬৪ = log ৬৪ ÷ log x = −৬ ⇒ log x = −(log ৬৪)/৬।",
+       "log ৬৪ = ৬ log ২, ∴ log x = −log ২ ⇒ x = ২^(−১) = ১/২ ⇒ (গ)।"
+      ],
+      "en": [
+       "log_x 64 = log 64 ÷ log x = −6 ⇒ log x = −(log 64)/6.",
+       "log 64 = 6 log 2, so log x = −log 2 ⇒ x = 2^(−1) = 1/2 ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "১/২",
+      "en": "1/2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH04-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ৭ — ঢাকা বোর্ড ২০২৩ (সেট ঘ), বহুনির্বাচনি ৩০",
+     "en": "Newton Publications SSC paper supplement, p. 7 — Dhaka Board 2023 (Set Gha), MCQ 30"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড ২০২৩",
+     "en": "Dhaka Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 7,
+    "pdf_page": 7
+   },
+   "concept_ids": [
+    "CH04-CON015"
+   ],
+   "text": {
+    "bn": "০.০০০৪৫ সংখ্যাটির সাধারণ লগের পূর্ণক কত? (ক) −৩ (খ) ৩ (গ) −৪ (ঘ) ৪",
+    "en": "What is the characteristic of the common logarithm of 0.00045? (a) −3 (b) 3 (c) −4 (d) 4"
+   },
+   "solution": {
+    "given": {
+     "bn": "সংখ্যাটি ০.০০০৪৫ = ৪.৫ × ১০⁻⁴",
+     "en": "the number 0.00045 = 4.5 × 10⁻⁴"
+    },
+    "required": {
+     "bn": "সাধারণ লগের পূর্ণক।",
+     "en": "the characteristic of its common logarithm."
+    },
+    "concept": {
+     "bn": "সংখ্যাটিকে বৈজ্ঞানিক আকার N × ১০^n (১ ≤ N < ১০) এ লিখলে সাধারণ লগের পূর্ণক হয় n; আর শূন্যের চেয়ে ছোট সংখ্যার ক্ষেত্রে পূর্ণক ঋণাত্মক।",
+     "en": "Written in scientific form N × 10^n with 1 ≤ N < 10, the common logarithm has characteristic n, which is negative for a number below 1."
+    },
+    "formula": {
+     "bn": "log(৪.৫ × ১০⁻⁴) = −৪ + log ৪.৫, ∴ পূর্ণক = −৪",
+     "en": "log(4.5 × 10⁻⁴) = −4 + log 4.5, so the characteristic is −4"
+    },
+    "steps": {
+     "bn": [
+      "০.০০০৪৫ = ৪.৫ × ১০⁻⁴ (দশমিক বিন্দু ৪ ঘর ডানে সরানো হয়েছে)।",
+      "∴ log ০.০০০৪৫ = log ৪.৫ − ৪; log ৪.৫ ≈ ০.৬৫৩ একটি প্রকৃত ভগ্নাংশ।",
+      "∴ পূর্ণক = −৪ (বইয়ে ৪̄ আকারে ছাপা) ⇒ (গ)।"
+     ],
+     "en": [
+      "0.00045 = 4.5 × 10⁻⁴ (the point moves four places right).",
+      "So log 0.00045 = log 4.5 − 4, and log 4.5 ≈ 0.653 is a proper fraction.",
+      "∴ the characteristic is −4 (printed as 4-bar in the book) ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) −৪",
+     "en": "(c) −4"
+    },
+    "check": {
+     "bn": "SymPy: log₁₀(০.০০০৪৫) = −৩.৩৪৬৮, ∴ পূর্ণক −৪ ও ম্যান্টিসা ০.৬৫৩২ ✓ পূর্ণক + ম্যান্টিসা = −৩.৩৪৬৮।",
+     "en": "SymPy: log10(0.00045) = −3.34679, so characteristic −4 and mantissa 0.6532 ✓ and they add back to −3.34679."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শূন্য গোনার নিয়ম",
+      "en": "Alternative: count the leading zeros"
+     },
+     "steps": {
+      "bn": [
+       "১-এর কম সংখ্যায় দশমিক বিন্দুর পর প্রথম অশূন্য অঙ্কের আগে শূন্যের সংখ্যা গুনি — এখানে ৩টি।",
+       "∴ পূর্ণক = −(৩ + ১) = −৪ ⇒ (গ)।"
+      ],
+      "en": [
+       "For a number below 1, count the zeros between the point and the first non-zero digit — here three.",
+       "∴ characteristic = −(3 + 1) = −4 ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "−৪",
+      "en": "−4"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [

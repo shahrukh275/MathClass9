@@ -3,6 +3,7 @@
 `main` branch only; no pull requests. Generated from `git log` by
 `Scripts/validation/build_docs.py`.
 
+- `499100e` (2026-12-25) — Add the persistent knowledge base and chapter 11 board CQ parts
 - `0394a75` (2026-12-25) — Add 12 board MCQs to chapters 7 and 8, fix three chapter-7 attributions
 - `3070d0e` (2026-12-25) — Add 13 verified board MCQs to chapter 16 from bank pp. 214-215
 - `db0d324` (2026-12-25) — Audit board attributions, add 11 chapter-9 board MCQs, fix two builder bugs
@@ -27,4 +28,3 @@
 - `080b1d3` (2026-12-24) — Record that the eGovCloud direct PDF links answer intermittently
 - `e5c70cf` (2026-12-24) — Read chapter 13 (finite series, pp. 249-265) and rebuild both decks
 - `195be3f` (2026-12-24) — Read chapter 7 (practical geometry, pp. 136-151) and rebuild both decks
-- `f20c051` (2026-12-24) — Read chapters 8, 16 and 17 from the NCTB book and rebuild both decks

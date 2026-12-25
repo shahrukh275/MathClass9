@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 231 |
+| Stored questions | 233 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 49 |
-| — model / board-pattern / supplementary | 170 |
+| — board-attributed (printed tag read from a source) | 51 |
+| — model / board-pattern / supplementary | 172 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -32,7 +32,7 @@ do not edit the tables by hand.
 | 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 15 | 0 | 30 | 6 |
 | 2 | Sets and Functions | COMPLETE | 22/22 | 30 | 9 | 1 | 15 | 14 | 2 | 30 | 6 |
 | 3 | Algebraic Expressions | COMPLETE | 32/32 | 20 | 8 | 1 | 9 | 19 | 2 | 20 | 6 |
-| 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 9 | 0 | 16 | 6 |
+| 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 11 | 2 | 16 | 6 |
 | 5 | Equations in One Variable | COMPLETE | 18/18 | 14 | 6 | 0 | 8 | 9 | 0 | 14 | 6 |
 | 6 | Lines, Angles and Triangles | COMPLETE | 25/25 | 25 | 9 | 5 | 6 | 9 | 0 | 25 | 6 |
 | 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 19 | 11 | 12 | 6 |

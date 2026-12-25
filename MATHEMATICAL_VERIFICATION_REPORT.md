@@ -65,6 +65,16 @@ contradicts the printed key 120° of bank p. 111 MCQ 1 — the item stays
 | 13(b) | x = 6ab/(a+b) ⇒ sum of the two fractions simplifies to exactly 2 | PASS |
 | 14(c) | p = 8ab/(a+b) ⇒ sum simplifies to exactly 2 | PASS |
 
+### Chapter 4 — 2 board MCQs, Newton p. 7 (Dhaka Board 2023)
+| Item | Recomputed | Printed key | Result |
+|---|---|---|---|
+| MCQ 29 `log_x 64 = −6` | `solve(log(64,x) = −6)` → x = 1/2; back-check `log_{1/2} 64 = −6` | not legible | PASS |
+| MCQ 30 characteristic of `log 0.00045` | `log10(0.00045) = −3.34679` ⇒ characteristic −4, mantissa 0.6532 | not legible | PASS |
+
+The Newton answer table marks the correct option with a circle that cannot be
+distinguished at 700 dpi, so neither answer was taken from it — both were
+derived, which is why this source is safe to use.
+
 ### Chapter 9 — 11 board MCQs (earlier batch)
 Each item was recomputed with SymPy before entry; the printed keys were
 confirmed and the values are in commit `db0d324`.

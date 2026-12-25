@@ -413,3 +413,22 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   route for the nine chapters the Udvash bank does not cover.
 * **Deck sizes** (slides per language): 173, 162, 157, 108, 97, 128, 132, 131,
   148, 85, 152, 119, 96, 114, 97, 198, 120 — 2,217 each side, 4,434 total.
+
+## Notes added after the Newton-source wave (2026-12-25)
+
+* **`.tmp/newton.pdf` is a second, stronger source** (6.36 MB, 158 pp): one
+  **board-year MCQ paper per page**, board + year printed in the paper header,
+  `pdf index = book page − 1`. MCQ papers pp. 7–50 (2023 boards pp. 7–14, 2022
+  pp. 16–24, 2020 pp. 25–33, 2019 pp. 34–41, all boards 2018 p. 42, 2017
+  pp. 43–50); CQ papers from p. 51. Full map in `SOURCE_REFERENCES.md`.
+* **Do not trust its answer table.** The correct option is marked with a circle
+  that stays ambiguous at 700 dpi. Derive every answer instead — that is how
+  `CH04-Q0010` (x = 1/2) and `CH04-Q0011` (characteristic −4) were done.
+* **This is the route for the nine chapters the Udvash bank omits** (1, 4, 5, 6,
+  10, 12, 13, 14, 15). Each paper carries items from every chapter, so one page
+  read fills several chapters at once — read a paper, then split its items by
+  chapter.
+* **Barred numbers (`3̄`, `4̄`) do not render.** Write the characteristic as
+  `−4` and say in the check line that the book prints it barred.
+* **PDF page numbers here are US Letter 612 × 792 pt and the pages are digital,
+  not scans**, so 300 dpi is enough for the body and 700 dpi for the fine print.

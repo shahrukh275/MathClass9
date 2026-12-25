@@ -36,9 +36,13 @@ Chapter 17 note: its first page is book page 326 = pdf index 330, i.e. the
 |---|---|
 | URL | https://newtonpublications.com/ebook/ssc_supplement/common/Mathematics.pdf |
 | Probe 2026-12-25 | HTTP 206, `application/pdf`, content-length 6,363,347 |
-| Status | DOWNLOADED (`.tmp/newton.pdf`, 158 pp) and **NOT YET INSPECTED** beyond p. 1 |
-| Structure | Board question papers + model tests + top-school papers, chapter-wise appendix; text layer exists but is **legacy Bijoy encoding** (`WvDb‡jvW`), so text extraction is unusable and pages must be read as images |
-| Plan | use it for the nine chapters the Udvash bank does not cover; each board/year tag must be read off the paper header at ≥300 dpi before any attribution |
+| Status | DOWNLOADED (`.tmp/newton.pdf`, 158 pp) and INSPECTED: contents pp. 2–3, and the full Dhaka 2023 MCQ paper on p. 7 |
+| Structure | **One board-year MCQ paper per page.** Text layer exists but is legacy Bijoy (`WvDb‡jvW`), so text extraction is unusable — pages must be read as images at 300 dpi |
+| Printed map | *MCQ papers, pp. 7–50*: 2023 boards pp. 7–14 (Dhaka 7, Rajshahi 8, Jashore 9, Cumilla 10, Chattogram 11, Sylhet 12, Barishal 13, Dinajpur 14) · 2022 pp. 16–24 · 2020 pp. 25–33 · 2019 pp. 34–41 · all boards 2018 p. 42 · 2017 pp. 43–50. *CQ papers start at p. 51* (2023 boards pp. 51–59, 2022 pp. 60–68, 2020 pp. 69–70 onward). Pages 95–158 were not yet opened. |
+| Page mapping | `pdf index = book page − 1` (verified: contents says Dhaka 2023 MCQ = p. 7, and pdf index 6 carries that header) |
+| Value | This is the **answer to the coverage gap**: every chapter, including the nine the Udvash bank does not cover, appears in each paper, and the board + year is printed in the paper's own header — the strongest attribution available |
+| Caveat | The answer table at the foot of each page marks the correct option with a distinguishing circle; at 700 dpi the marks are not reliably distinguishable, so answers are **derived mathematically** and the key is not used as evidence |
+| Used so far | Dhaka 2023 MCQ 29 and 30 → `CH04-Q0010`, `CH04-Q0011` |
 
 ## 4. 10 Minute School — SSC General Mathematics 2018
 

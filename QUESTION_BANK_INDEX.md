@@ -57,6 +57,7 @@ chapters still carry only textbook-exercise and model questions.
 | 3 | 2 MCQ (bank p. 66, MCQ 122–123) | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` Rajshahi Board 2017 |
 | 3 | 4 MCQ (bank p. 67, MCQ 136–139) | ids `CH03-Q0012` … `CH03-Q0015` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 | 3 | 2 CQ | ids `CH03-Q0016`, `CH03-Q0017` | **attribution withdrawn 2026-12-25** — the cited p. 30 holds chapter-2 MCQ 59–71 and chapter 3 has only five CQs (pp. 52–54) |
+| 4 | 2 MCQ (Newton p. 7, Dhaka 2023 MCQ 29–30) | `Data/chapters/ch04.json` ids `CH04-Q0010`, `CH04-Q0011` | printed header of the paper itself: **ঢাকা বোর্ড ২০২৩, সেট ঘ** |
 | 7 | 11 MCQ (bank p. 83, MCQ 1–9) | `CH07-Q0009` … `CH07-Q0019` | Dhaka 2025 & Sylhet 2017 (MCQ 1); Rajshahi, Chattogram & Mymensingh 2025, Dinajpur 2023 & 2016, Rajshahi 2020/2017/2015, Barishal 2017, Sylhet/Jashore/Cumilla 2016 (MCQ 2); Rajshahi & Dinajpur 2025 (MCQ 3); Sylhet 2025 (MCQ 4, 5); Barishal 2025 (MCQ 6, 7); Cumilla 2025 & 2024 (MCQ 8); Dinajpur 2025 (MCQ 9) |
 | 8 | 6 MCQ (bank p. 111, MCQ 2–7) | `CH08-Q0010` … `CH08-Q0015` | Dhaka & Sylhet 2025 (MCQ 2); Rajshahi, Chattogram & Barishal 2025 (MCQ 3); Rajshahi 2025, Jashore 2024, Dhaka 2023 & 2022, Cumilla 2020, Barishal 2019 & 2017 (MCQ 4); Rajshahi 2025 (MCQ 5); Rajshahi 2025, Jashore & Mymensingh 2023 (MCQ 6); Chattogram & Mymensingh 2025 (MCQ 7) |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
@@ -86,6 +87,23 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Second bank: Newton Publications, SSC papers (2026-12-25)
+
+`.tmp/newton.pdf` is a different kind of source: one **board-year MCQ paper per
+page**, with the board and year printed in the paper header. Its printed map is
+in `SOURCE_REFERENCES.md`. This is the route for the nine chapters the Udvash
+bank does not cover, and it overlaps the Udvash years (2017–2023) rather than
+repeating them.
+
+First items taken: `CH04-Q0010` (`log_x 64 = −6`) and `CH04-Q0011`
+(characteristic of log 0.00045), both from the **Dhaka Board 2023** paper on
+p. 7, MCQ 29 and 30.
+
+Reading rule for this source: the answer table at the foot of the page marks the
+correct option with a distinguishing circle that is **not reliably legible even
+at 700 dpi**. Do not treat it as evidence — derive each answer and let the
+mathematics decide, exactly as for the Udvash bank.
 
 ### Chapter 11 has no MCQ section (2026-12-25)
 
