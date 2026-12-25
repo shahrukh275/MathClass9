@@ -371,3 +371,23 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   card (11.6 × 2.32 in at 18 pt), so three-statement MCQ stems are safe; `check_layout.py`
   is the arbiter, not a character guess.
 * **Chapter 16 deck is now 198 slides per language** (was 146): 13 × 4 slides.
+
+## Notes added after the chapter 7 and 8 extraction (2026-12-25)
+
+* **Chapters 7 and 8 now carry 11 and 6 board MCQs** — `CH07-Q0012`…`Q0019`
+  (bank p. 83, MCQ 1, 3–9) and `CH08-Q0012`…`Q0015` (bank p. 111, MCQ 4–7).
+  Both bank pages are pure construction/geometry reasoning, so no figure is
+  needed and the items are text-faithful.
+* **Three older chapter-7 attributions were wrong and are fixed**: `CH07-Q0009`
+  listed Sylhet/Jashore/Cumilla **2014**, but the tag reads `'১৬` (and 2014 is
+  outside the bank's own 2015–2025 window); `CH07-Q0010` and `Q0011` said Sylhet
+  **2024** where both tags read `[সি.বো. '২৫]`.
+* **Do not guess crop coordinates.** Percentages estimated from a 150 dpi view
+  drifted by 2–4 % and produced four wasted crops. Detect the tag rows by colour
+  instead: render at 200 dpi, mask `R>110 & R−G>50 & R−B>40`, group the rows, and
+  crop those bands at 800–900 dpi. One pass, every tag.
+* **`♦` is not in the whitelist.** A "count the vertices" check line used it;
+  replaced with `।` / `;` before the build.
+* **Bank p. 111 MCQ 01 stays rejected.** Chord 30 with r = 17 forces
+  ∠POQ = 2·arcsin(15/17) = 123.86°, but the key says 120°. The gap in chapter-8
+  ids (`CH08-Q0009` missing) is that rejected item — do not "fill" it.

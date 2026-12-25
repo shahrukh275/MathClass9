@@ -1128,8 +1128,8 @@
      "en": "Udvash SSC 2026 question bank, p. 83, MCQ 2 — [Rajshahi, Chattogram, Mymensingh 2025]"
     },
     "board": {
-     "bn": "রাজশাহী, চট্টগ্রাম ও ময়মনসিংহ ২০২৫; দিনাজপুর ২০২৩, ২০১৬; রাজশাহী ২০২০, ২০১৭, ২০১৫; বরিশাল ২০১৭; সিলেট, যশোর ও কুমিল্লা ২০১৪",
-     "en": "Rajshahi, Chattogram and Mymensingh 2025; Dinajpur 2023, 2016; Rajshahi 2020, 2017, 2015; Barishal 2017; Sylhet, Jashore and Cumilla 2014"
+     "bn": "রাজশাহী, চট্টগ্রাম ও ময়মনসিংহ ২০২৫; দিনাজপুর ২০২৩, ২০১৬; রাজশাহী ২০২০, ২০১৭, ২০১৫; বরিশাল ২০১৭; সিলেট, যশোর ও কুমিল্লা ২০১৬",
+     "en": "Rajshahi, Chattogram and Mymensingh 2025; Dinajpur 2023, 2016; Rajshahi 2020, 2017, 2015; Barishal 2017; Sylhet, Jashore and Cumilla 2016"
     },
     "year": null,
     "verified": true,
@@ -1208,14 +1208,14 @@
    "source": {
     "type": "board",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — [সি.বো. '২৪]",
-     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — [Sylhet Board 2024]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — [সি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — [Sylhet Board 2025]"
     },
     "board": {
      "bn": "সিলেট বোর্ড",
      "en": "Sylhet Board"
     },
-    "year": "2024",
+    "year": "2025",
     "verified": true,
     "book_page": 83,
     "pdf_page": 89
@@ -1292,14 +1292,14 @@
    "source": {
     "type": "board",
     "ref": {
-     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — [সি.বো. '২৪]",
-     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — [Sylhet Board 2024]"
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — [সি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — [Sylhet Board 2025]"
     },
     "board": {
      "bn": "সিলেট বোর্ড",
      "en": "Sylhet Board"
     },
-    "year": "2024",
+    "year": "2025",
     "verified": true,
     "book_page": 83,
     "pdf_page": 89
@@ -1368,6 +1368,699 @@
      "answer": {
       "bn": "8",
       "en": "8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০১ — ঢা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 1 — Dhaka Board 2025"
+    },
+    "board": {
+     "bn": "ঢাকা ২০২৫; সিলেট ২০১৭",
+     "en": "Dhaka 2025; Sylhet 2017"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON002"
+   ],
+   "text": {
+    "bn": "ΔPQR আঁকার জন্য নিচের কোন তথ্যগুলো প্রযোজ্য হবে? (ক) ∠P = ৬০°, ∠Q = ৫০°, ∠R = ৭০° (খ) ∠P = ৫০°, ∠Q = ৫০°, ∠R = ৮০° (গ) PQ = ৪ সে.মি., QR = ৭ সে.মি., PR = ১১ সে.মি. (ঘ) PQ = ৬ সে.মি., QR = ৯ সে.মি., PR = ১২ সে.মি.",
+    "en": "Which data will actually construct ΔPQR? (a) ∠P = 60°, ∠Q = 50°, ∠R = 70° (b) ∠P = 50°, ∠Q = 50°, ∠R = 80° (c) PQ = 4 cm, QR = 7 cm, PR = 11 cm (d) PQ = 6 cm, QR = 9 cm, PR = 12 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি বিকল্প উপাত্ত",
+     "en": "four alternative data sets"
+    },
+    "required": {
+     "bn": "কোন উপাত্তে ΔPQR নির্দিষ্টভাবে আঁকা যায়।",
+     "en": "which set fixes ΔPQR."
+    },
+    "concept": {
+     "bn": "কেবল কোণ দিলে আকৃতি নির্দিষ্ট হয় না, কারণ অসংখ্য সদৃশ ত্রিভুজ আঁকা যায়; আর তিন বাহু দিলে ত্রিভুজ অসমতা মেনে চলতে হয়।",
+     "en": "Angles alone fix the shape only up to similarity, so infinitely many triangles fit; and three sides must satisfy the triangle inequality."
+    },
+    "formula": {
+     "bn": "ত্রিভুজ অসমতা: a + b > c, b + c > a, c + a > b",
+     "en": "triangle inequality: a + b > c, b + c > a, c + a > b"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ও (খ)-তে কেবল তিনটি কোণ আছে, কোনো বাহু নেই — তাই একই আকৃতির অসংখ্য ত্রিভুজ হয়, ΔPQR নির্দিষ্ট নয়।",
+      "(গ)-তে ৪ + ৭ = ১১ = PR, ∴ তিনটি বিন্দু এক সরলরেখায় পড়ে, ত্রিভুজই তৈরি হয় না।",
+      "(ঘ)-তে ৬ + ৯ = ১৫ > ১২, ৬ + ১২ > ৯ এবং ৯ + ১২ > ৬ — তিনটি শর্তই সত্য, ∴ (ঘ) সঠিক।"
+     ],
+     "en": [
+      "(a) and (b) give three angles and no side, so infinitely many similar triangles fit and ΔPQR is not fixed.",
+      "In (c), 4 + 7 = 11 = PR, so the three points are collinear and no triangle exists.",
+      "In (d), 6 + 9 = 15 > 12, 6 + 12 > 9 and 9 + 12 > 6 all hold, ∴ (d) is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) PQ = ৬, QR = ৯, PR = ১২ সে.মি.",
+     "en": "(d) PQ = 6, QR = 9, PR = 12 cm"
+    },
+    "check": {
+     "bn": "SymPy দিয়ে যাচাই: (৬,৯,১২) তিনটি অসমতাই সত্য; (৪,৭,১১)-এ ৪+৭ > ১১ মিথ্যা।",
+     "en": "SymPy check: for (6, 9, 12) all three inequalities hold; for (4, 7, 11) the test 4 + 7 > 11 fails."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: শুধু অসমতা দিয়ে বাদ দেওয়া",
+      "en": "Alternative: eliminate by inequality alone"
+     },
+     "steps": {
+      "bn": [
+       "(ক) ও (খ) বাদ, কারণ বাহু নেই। (গ)-তে ৪ + ৭ = ১১, তাই বাদ।",
+       "বাকি থাকে কেবল (ঘ) — ∴ উত্তর (ঘ)।"
+      ],
+      "en": [
+       "Drop (a) and (b) because no side is given; drop (c) because 4 + 7 = 11.",
+       "Only (d) remains — ∴ the answer is (d)."
+      ]
+     },
+     "answer": {
+      "bn": "(ঘ)",
+      "en": "(d)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0013",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৩ — রা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 3 — Rajshahi Board 2025"
+    },
+    "board": {
+     "bn": "রাজশাহী ২০২৫; দিনাজপুর ২০২৫",
+     "en": "Rajshahi 2025; Dinajpur 2025"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON011",
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "পরিসীমা ও একটি কোণ দেয়া থাকলে নিচের কোনটি আঁকা সম্ভব? (ক) রম্বস (খ) আয়ত (গ) সামান্তরিক (ঘ) ট্রাপিজিয়াম",
+    "en": "If the perimeter and one angle are given, which figure can be constructed? (a) rhombus (b) rectangle (c) parallelogram (d) trapezium"
+   },
+   "solution": {
+    "given": {
+     "bn": "পরিসীমা ও একটি কোণ",
+     "en": "a perimeter and one angle"
+    },
+    "required": {
+     "bn": "কোন চিত্রটি নিশ্চিতভাবে আঁকা যায়।",
+     "en": "which figure is thereby determined."
+    },
+    "concept": {
+     "bn": "রম্বসের চার বাহু সমান, তাই পরিসীমা থেকেই বাহু পাওয়া যায়; একটি কোণ যোগ হলে আকৃতি সম্পূর্ণ নির্দিষ্ট হয়।",
+     "en": "A rhombus has four equal sides, so the perimeter gives the side at once; one angle then fixes the shape completely."
+    },
+    "formula": {
+     "bn": "রম্বসের বাহু = পরিসীমা ÷ ৪",
+     "en": "rhombus side = perimeter ÷ 4"
+    },
+    "steps": {
+     "bn": [
+      "রম্বস: বাহু = P ÷ ৪, ∴ বাহু জানা যায়; সঙ্গে একটি কোণ দিলে রম্বসটি নির্দিষ্ট (CON011)।",
+      "আয়ত, সামান্তরিক ও ট্রাপিজিয়ামে বাহুগুলোর অনুপাত অজানা, ∴ একই পরিসীমায় অসংখ্য আকৃতি আঁকা যায়।",
+      "∴ (ক) রম্বস সঠিক।"
+     ],
+     "en": [
+      "Rhombus: side = P ÷ 4 is known, and one angle then fixes the rhombus (CON011).",
+      "For a rectangle, parallelogram or trapezium the side ratios stay unknown, so one perimeter allows infinitely many shapes.",
+      "∴ (a) rhombus is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) রম্বস",
+     "en": "(a) rhombus"
+    },
+    "check": {
+     "bn": "P = ২০ একক, কোণ ৬০° নিলে বাহু ৫ এবং কর্ণ ৫ ও ৫√৩ — একটিই আকৃতি (SymPy)।",
+     "en": "With P = 20 units and a 60° angle the side is 5 and the diagonals are 5 and 5√3 — a single shape (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: স্বাধীন উপাত্ত গুনে",
+      "en": "Alternative: count the independent data"
+     },
+     "steps": {
+      "bn": [
+       "রম্বসে কেবল দুটি অজানা (বাহু ও কোণ); পরিসীমা ও কোণ ঠিক দুটি তথ্য দেয়, ∴ নির্ণেয়।",
+       "আয়ত/সামান্তরিক/ট্রাপিজিয়ামে তিনটি বা তার বেশি স্বাধীন রাশি থাকে, ∴ দুটি তথ্য যথেষ্ট নয়।"
+      ],
+      "en": [
+       "A rhombus has only two unknowns (side and angle), and perimeter plus angle supply exactly two facts, ∴ determined.",
+       "A rectangle, parallelogram or trapezium carries three or more independent quantities, so two facts are not enough."
+      ]
+     },
+     "answer": {
+      "bn": "রম্বস",
+      "en": "rhombus"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৪ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 4 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড ২০২৫",
+     "en": "Sylhet Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "একটি কর্ণের দৈর্ঘ্য দেয়া থাকলে নিচের কোনটি আঁকা যাবে? (ক) রম্বস (খ) বর্গ (গ) আয়ত (ঘ) সামান্তরিক",
+    "en": "If one diagonal is given, which figure can be constructed? (a) rhombus (b) square (c) rectangle (d) parallelogram"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি কর্ণের দৈর্ঘ্য",
+     "en": "the length of one diagonal"
+    },
+    "required": {
+     "bn": "কোন চিত্রটি নির্দিষ্টভাবে আঁকা যায়।",
+     "en": "which figure is thereby determined."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণ দিলে বাহু = কর্ণ ÷ √২ নির্দিষ্ট হয়; অন্যদের ক্ষেত্রে একই কর্ণে অসংখ্য আকৃতি সম্ভব।",
+     "en": "For a square the diagonal fixes the side as diagonal ÷ √2; the other figures admit infinitely many shapes on the same diagonal."
+    },
+    "formula": {
+     "bn": "বর্গের বাহু = d ÷ √২",
+     "en": "square side = d ÷ √2"
+    },
+    "steps": {
+     "bn": [
+      "বর্গ: কর্ণ d হলে বাহু = d/√২, ∴ চিত্রটি সম্পূর্ণ নির্দিষ্ট।",
+      "রম্বসে কর্ণ দুটির অনুপাত ও কোণ অজানা; আয়ত ও সামান্তরিকে অন্য কর্ণের দৈর্ঘ্য অজানা — ∴ নির্দিষ্ট নয়।",
+      "∴ (খ) বর্গ সঠিক।"
+     ],
+     "en": [
+      "Square: from a diagonal d the side is d/√2, so the figure is fully fixed.",
+      "For a rhombus the ratio of the diagonals is unknown, and for a rectangle or parallelogram the other diagonal is unknown — ∴ not fixed.",
+      "∴ (b) square is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) বর্গ",
+     "en": "(b) square"
+    },
+    "check": {
+     "bn": "d = ১০ হলে বাহু = ৭.০৭১ এবং √২ × ৭.০৭১ = ১০ — কর্ণ মিলে যায় (SymPy)।",
+     "en": "With d = 10 the side is 7.071 and √2 × 7.071 = 10, so the diagonal checks out (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বর্গের কর্ণই নির্দেশক",
+      "en": "Alternative: the square is the only fit"
+     },
+     "steps": {
+      "bn": [
+       "চারটি চিত্রের মধ্যে কেবল বর্গের আকৃতি একটি মাত্র সংখ্যা (বাহু) দিয়েই সম্পূর্ণ বর্ণিত হয়।",
+       "∴ একটি কর্ণই বর্গ আঁকতে যথেষ্ট ⇒ (খ)।"
+      ],
+      "en": [
+       "Of the four, only the square is completely described by a single number (its side).",
+       "∴ one diagonal is enough to draw a square ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "বর্গ",
+      "en": "square"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৫ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 5 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড ২০২৫",
+     "en": "Sylhet Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON002"
+   ],
+   "text": {
+    "bn": "একটি ত্রিভুজের দুইটি বাহুর দৈর্ঘ্য ৪ সে.মি. এবং ১০ সে.মি. হলে তৃতীয় বাহুর দৈর্ঘ্য কত সে.মি.? (ক) ৫ (খ) ৬ (গ) ৮ (ঘ) ১৪",
+    "en": "Two sides of a triangle are 4 cm and 10 cm. What can the third side be, in cm? (a) 5 (b) 6 (c) 8 (d) 14"
+   },
+   "solution": {
+    "given": {
+     "bn": "দুই বাহু ৪ ও ১০ সে.মি.",
+     "en": "two sides 4 cm and 10 cm"
+    },
+    "required": {
+     "bn": "তৃতীয় বাহুর সম্ভাব্য দৈর্ঘ্য।",
+     "en": "a possible third side."
+    },
+    "concept": {
+     "bn": "যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় হতে হবে; সমান হলে ত্রিভুজ সরলরেখায় পরিণত হয়।",
+     "en": "Any two sides must add up to more than the third; equality collapses the triangle into a line."
+    },
+    "formula": {
+     "bn": "৪ + ১০ > c, ৪ + c > ১০, ১০ + c > ৪",
+     "en": "4 + 10 > c, 4 + c > 10, 10 + c > 4"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ৪ + ৫ = ৯ < ১০ — ত্রিভুজ হয় না।",
+      "(খ) ৪ + ৬ = ১০ — সমান, ∴ সরলরেখা, ত্রিভুজ নয়; (ঘ) ৪ + ১০ = ১৪ — তাও সমান।",
+      "(গ) ৪ + ৮ = ১২ > ১০ এবং ৮ + ১০ > ৪ — শর্ত পূরণ হয়, ∴ তৃতীয় বাহু ৮ ⇒ (গ)।"
+     ],
+     "en": [
+      "(a) 4 + 5 = 9 < 10 — no triangle.",
+      "(b) 4 + 6 = 10 — equality, so a straight line; (d) 4 + 10 = 14 — equality again.",
+      "(c) 4 + 8 = 12 > 10 and 8 + 10 > 4 — the conditions hold, ∴ the third side is 8 ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ৮ সে.মি.",
+     "en": "(c) 8 cm"
+    },
+    "check": {
+     "bn": "SymPy দিয়ে তিনটি অসমতাই যাচাই: (৪,৮,১০) সত্য, (৪,৫,১০), (৪,৬,১০), (৪,১০,১৪) মিথ্যা।",
+     "en": "SymPy confirms all three inequalities: (4, 8, 10) true; (4, 5, 10), (4, 6, 10) and (4, 10, 14) false."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সীমা বের করে",
+      "en": "Alternative: find the allowed range"
+     },
+     "steps": {
+      "bn": [
+       "১০ − ৪ < c < ১০ + ৪ ⇒ ৬ < c < ১৪।",
+       "এই সীমার ভেতরে কেবল ৮ আছে ⇒ (গ)।"
+      ],
+      "en": [
+       "10 − 4 < c < 10 + 4 ⇒ 6 < c < 14.",
+       "Only 8 lies inside that range ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "৮ সে.মি.",
+      "en": "8 cm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0016",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৬ — ব.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 6 — Barishal Board 2025"
+    },
+    "board": {
+     "bn": "বরিশাল বোর্ড ২০২৫",
+     "en": "Barishal Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON002"
+   ],
+   "text": {
+    "bn": "নিচের কোন দৈর্ঘ্যের বাহুগুলো দিয়ে ত্রিভুজ অঙ্কন করা সম্ভব? (ক) ২ সে.মি., ৩ সে.মি., ৬ সে.মি. (খ) ২ সে.মি., ৪ সে.মি., ৫ সে.মি. (গ) ৩ সে.মি., ৫ সে.মি., ৮ সে.মি. (ঘ) ৩ সে.মি., ৪ সে.মি., ৮ সে.মি.",
+    "en": "Which triple of sides can form a triangle? (a) 2 cm, 3 cm, 6 cm (b) 2 cm, 4 cm, 5 cm (c) 3 cm, 5 cm, 8 cm (d) 3 cm, 4 cm, 8 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি বাহুত্রয়",
+     "en": "four triples of sides"
+    },
+    "required": {
+     "bn": "কোনটি দিয়ে ত্রিভুজ আঁকা যায়।",
+     "en": "which triple forms a triangle."
+    },
+    "concept": {
+     "bn": "ত্রিভুজের যেকোনো দুই বাহুর সমষ্টি তৃতীয় বাহুর চেয়ে বড় হতে হবে; ছোট দুই বাহুর সমষ্টিই এখানে নির্ণায়ক।",
+     "en": "Any two sides must sum to more than the third; it is enough to test the two shorter sides."
+    },
+    "formula": {
+     "bn": "a + b > c (a ≤ b ≤ c)",
+     "en": "a + b > c with a ≤ b ≤ c"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ২ + ৩ = ৫ < ৬ — সম্ভব নয়।",
+      "(খ) ২ + ৪ = ৬ > ৫ — সম্ভব; (গ) ৩ + ৫ = ৮ — সমান, ∴ ত্রিভুজ নয়।",
+      "(ঘ) ৩ + ৪ = ৭ < ৮ — সম্ভব নয়, ∴ (খ) সঠিক।"
+     ],
+     "en": [
+      "(a) 2 + 3 = 5 < 6 — impossible.",
+      "(b) 2 + 4 = 6 > 5 — possible; (c) 3 + 5 = 8 — equality, so no triangle.",
+      "(d) 3 + 4 = 7 < 8 — impossible, ∴ (b) is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ২, ৪ ও ৫ সে.মি.",
+     "en": "(b) 2, 4 and 5 cm"
+    },
+    "check": {
+     "bn": "SymPy: (২,৪,৫) তিনটি অসমতাই সত্য; বাকি তিনটি ক্ষেত্রে ছোট দুই বাহুর সমষ্টি ≤ তৃতীয় বাহু।",
+     "en": "SymPy: (2, 4, 5) satisfies all three inequalities; in the other three the two shorter sides sum to ≤ the third."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কেবল ছোট দুই বাহু যোগ",
+      "en": "Alternative: add only the two shorter sides"
+     },
+     "steps": {
+      "bn": [
+       "(ক) ৫ < ৬, (গ) ৮ = ৮, (ঘ) ৭ < ৮ — তিনটিই বাদ।",
+       "(খ) ৬ > ৫ — একমাত্র এটিই শর্ত পূরণ করে ⇒ (খ)।"
+      ],
+      "en": [
+       "(a) 5 < 6, (c) 8 = 8, (d) 7 < 8 — all three fail.",
+       "(b) 6 > 5 — the only triple that passes ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "(খ)",
+      "en": "(b)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0017",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৭ — ব.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 7 — Barishal Board 2025"
+    },
+    "board": {
+     "bn": "বরিশাল বোর্ড ২০২৫",
+     "en": "Barishal Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "একটি চতুর্ভুজ আঁকতে কোনটি প্রয়োজন? (ক) তিনটি বাহু ও একটি কর্ণ (খ) চারটি বাহু ও দুইটি কর্ণ (গ) তিনটি বাহু ও এদের অন্তর্ভুক্ত দুইটি কোণ (ঘ) একটি বাহু ও তিনটি কোণ",
+    "en": "Which data are needed to construct a quadrilateral? (a) three sides and one diagonal (b) four sides and two diagonals (c) three sides and the two included angles (d) one side and three angles"
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি বিকল্প উপাত্ত",
+     "en": "four alternative data sets"
+    },
+    "required": {
+     "bn": "চতুর্ভুজ আঁকতে যথেষ্ট স্বাধীন উপাত্ত।",
+     "en": "a sufficient set of independent data."
+    },
+    "concept": {
+     "bn": "নির্দিষ্ট চতুর্ভুজ আঁকতে পাঁচটি স্বাধীন উপাত্ত লাগে (পাঠ্যপুস্তক, ধারণা CON007)।",
+     "en": "A definite quadrilateral needs five independent data (textbook, concept CON007)."
+    },
+    "formula": {
+     "bn": "স্বাধীন উপাত্ত = ৫",
+     "en": "independent data = 5"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ৩ বাহু + ১ কর্ণ = ৪ উপাত্ত এবং (ঘ) ১ বাহু + ৩ কোণ = ৪ উপাত্ত — পাঁচের কম, ∴ আকৃতি নির্দিষ্ট হয় না।",
+      "(খ) ৪ বাহু + ২ কর্ণ = ৬ উপাত্ত — প্রয়োজনের বেশি, সামঞ্জস্য না মিললে আঁকাই যায় না।",
+      "(গ) ৩ বাহু + এদের অন্তর্ভুক্ত ২ কোণ = ৫ উপাত্ত — ঠিক যথেষ্ট, ∴ (গ) সঠিক।"
+     ],
+     "en": [
+      "(a) three sides + one diagonal = 4 data and (d) one side + three angles = 4 data — both below five, so the shape is not fixed.",
+      "(b) four sides + two diagonals = 6 data — more than needed, and inconsistent values make the figure impossible.",
+      "(c) three sides + their two included angles = 5 data — exactly enough, ∴ (c) is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) তিনটি বাহু ও এদের অন্তর্ভুক্ত দুইটি কোণ",
+     "en": "(c) three sides and the two included angles"
+    },
+    "check": {
+     "bn": "উপাত্ত গুনে যাচাই: (ক) ৪, (খ) ৬, (গ) ৫, (ঘ) ৪ — কেবল (গ)-তেই ৫ মেলে।",
+     "en": "Counting the data: (a) 4, (b) 6, (c) 5, (d) 4 — only (c) gives five."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ত্রিভুজে ভেঙে দেখা",
+      "en": "Alternative: split into two triangles"
+     },
+     "steps": {
+      "bn": [
+       "চতুর্ভুজকে একটি কর্ণ দিয়ে দুই ত্রিভুজে ভাগ করা যায়; প্রথম ত্রিভুজে ৩ বাহু, দ্বিতীয়টিতে বাকি তথ্য।",
+       "তিন বাহু ও দুই অন্তর্ভুক্ত কোণ দিলে প্রথম ত্রিভুজ সম্পূর্ণ এবং দ্বিতীয়টিও নির্দিষ্ট হয় ⇒ (গ)।"
+      ],
+      "en": [
+       "A diagonal splits the quadrilateral into two triangles: three sides fix the first, the remaining data the second.",
+       "Three sides plus the two included angles fix the first triangle and hence the second ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "(গ)",
+      "en": "(c)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0018",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৮ — কু.বো. '২৫,২৪",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 8 — Cumilla Board 2025, 2024"
+    },
+    "board": {
+     "bn": "কুমিল্লা বোর্ড ২০২৫ ও ২০২৪",
+     "en": "Cumilla Board 2025 and 2024"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON008",
+    "CH07-CON009"
+   ],
+   "text": {
+    "bn": "সর্বনিম্ন কয়টি উপাত্ত জানা থাকলে একটি সামান্তরিক অঙ্কন সম্ভব? (ক) ৬ (খ) ৫ (গ) ৪ (ঘ) ৩",
+    "en": "What is the minimum number of data needed to construct a parallelogram? (a) 6 (b) 5 (c) 4 (d) 3"
+   },
+   "solution": {
+    "given": {
+     "bn": "সামান্তরিকের স্বাধীন রাশি",
+     "en": "the independent quantities of a parallelogram"
+    },
+    "required": {
+     "bn": "সর্বনিম্ন উপাত্ত সংখ্যা।",
+     "en": "the minimum number of data."
+    },
+    "concept": {
+     "bn": "সামান্তরিকের বিপরীত বাহু ও বিপরীত কোণ সমান, ∴ দুই সন্নিহিত বাহু ও অন্তর্ভুক্ত কোণ জানলেই পুরো চিত্র নির্ধারিত হয়।",
+     "en": "Opposite sides and angles of a parallelogram are equal, so two adjacent sides and the included angle determine the whole figure."
+    },
+    "formula": {
+     "bn": "উপাত্ত = ২ বাহু + ১ কোণ = ৩",
+     "en": "data = 2 sides + 1 angle = 3"
+    },
+    "steps": {
+     "bn": [
+      "দুই সন্নিহিত বাহু a ও b জানলে বাকি দুই বাহুও a ও b — এতে ২টি উপাত্ত।",
+      "অন্তর্ভুক্ত কোণ θ জানলে বাকি তিন কোণও নির্দিষ্ট — ৩য় উপাত্ত।",
+      "∴ সর্বনিম্ন ৩টি উপাত্তই যথেষ্ট ⇒ (ঘ)।"
+     ],
+     "en": [
+      "Two adjacent sides a and b fix the other two as well — that is 2 data.",
+      "The included angle θ then fixes the remaining three angles — the 3rd datum.",
+      "∴ three data suffice and no fewer ⇒ (d)."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) ৩",
+     "en": "(d) 3"
+    },
+    "check": {
+     "bn": "a = ৫, b = ৩, θ = ৬০° নিলে কর্ণ ৭ ও ৪.৩৫৯ এবং ক্ষেত্রফল ১২.৯৯ — সবই নির্দিষ্ট (SymPy)।",
+     "en": "With a = 5, b = 3, θ = 60° the diagonals are 7 and 4.359 and the area is 12.99 — all fixed (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অতিরিক্ত তথ্য বাদ দিয়ে",
+      "en": "Alternative: strip redundant data"
+     },
+     "steps": {
+      "bn": [
+       "সামান্তরিকের মোট চার বাহু ও চার কোণ, কিন্তু স্বাধীন নয় — সমানতায় তিনটি বাহু ও তিনটি কোণ বাধ্যতামূলকভাবে নির্ধারিত।",
+       "∴ স্বাধীন উপাত্ত কেবল ২ বাহু + ১ কোণ = ৩ ⇒ (ঘ)।"
+      ],
+      "en": [
+       "A parallelogram has four sides and four angles, but they are not independent — equality forces three of each.",
+       "∴ only 2 sides + 1 angle = 3 are independent ⇒ (d)."
+      ]
+     },
+     "answer": {
+      "bn": "৩",
+      "en": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH07-Q0019",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ৮৩, MCQ ০৯ — দি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 83, MCQ 9 — Dinajpur Board 2025"
+    },
+    "board": {
+     "bn": "দিনাজপুর বোর্ড ২০২৫",
+     "en": "Dinajpur Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 83,
+    "pdf_page": 89
+   },
+   "concept_ids": [
+    "CH07-CON008",
+    "CH07-CON007"
+   ],
+   "text": {
+    "bn": "সামান্তরিক অঙ্কনের জন্য নিচের কোন উপাত্তটি সঠিক? (ক) চারটি বাহু ও একটি কোণ (খ) দুইটি সন্নিহিত বাহু ও এদের অন্তর্ভুক্ত কোণ (গ) চারটি বাহু ও একটি কর্ণ (ঘ) দুইটি বাহু ও তিনটি কোণ",
+    "en": "Which data set correctly constructs a parallelogram? (a) four sides and one angle (b) two adjacent sides and their included angle (c) four sides and one diagonal (d) two sides and three angles"
+   },
+   "solution": {
+    "given": {
+     "bn": "চারটি বিকল্প উপাত্ত",
+     "en": "four alternative data sets"
+    },
+    "required": {
+     "bn": "সামান্তরিকের জন্য সঠিক উপাত্ত।",
+     "en": "the correct data set for a parallelogram."
+    },
+    "concept": {
+     "bn": "সামান্তরিকে বিপরীত বাহু সমান, ∴ দুই সন্নিহিত বাহুই চার বাহু ঠিক করে; অন্তর্ভুক্ত কোণ আকৃতি নির্দিষ্ট করে।",
+     "en": "Opposite sides are equal, so two adjacent sides settle all four; the included angle fixes the shape."
+    },
+    "formula": {
+     "bn": "সন্নিহিত বাহু a, b ও কোণ θ",
+     "en": "adjacent sides a, b and angle θ"
+    },
+    "steps": {
+     "bn": [
+      "(ক) ও (গ)-তে চারটি বাহু দেওয়া — সামান্তরিকে তা অসম্ভব/অতিরিক্ত, কারণ বিপরীত বাহু সমান হওয়া বাধ্যতামূলক।",
+      "(ঘ)-তে দুই বাহু ও তিন কোণ — কোণ তিনটি স্বাধীন নয়, তথ্য পরস্পরবিরোধী হতে পারে।",
+      "(খ) দুই সন্নিহিত বাহু ও অন্তর্ভুক্ত কোণ = ঠিক ৩টি স্বাধীন উপাত্ত, ∴ (খ) সঠিক।"
+     ],
+     "en": [
+      "(a) and (c) give four sides, which for a parallelogram is impossible or redundant because opposite sides must be equal.",
+      "(d) gives two sides and three angles, but the angles are not independent and may contradict each other.",
+      "(b) two adjacent sides plus the included angle is exactly three independent data, ∴ (b) is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) দুইটি সন্নিহিত বাহু ও এদের অন্তর্ভুক্ত কোণ",
+     "en": "(b) two adjacent sides and their included angle"
+    },
+    "check": {
+     "bn": "a = ৫, b = ৩, θ = ৬০° ⇒ বাকি বাহু ৫, ৩ এবং কোণ ৬০°, ১২০°, ৬০°, ১২০° — সব নির্দিষ্ট (SymPy)।",
+     "en": "a = 5, b = 3, θ = 60° gives sides 5, 3 and angles 60°, 120°, 60°, 120° — all fixed (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কোন উপাত্ত অসম্ভব তা দিয়ে",
+      "en": "Alternative: rule out the impossible"
+     },
+     "steps": {
+      "bn": [
+       "সামান্তরিকে চার বাহু কখনো স্বাধীন নয়, ∴ (ক) ও (গ) বাদ।",
+       "তিন কোণ দেওয়া মানে একটি কোণ বাধ্যতামূলকভাবে অন্যদের উপর নির্ভরশীল, ∴ (ঘ) বাদ।",
+       "অবশিষ্ট (খ) ⇒ উত্তর (খ)।"
+      ],
+      "en": [
+       "In a parallelogram the four sides are never independent, ∴ drop (a) and (c).",
+       "Three given angles make one of them dependent on the others, ∴ drop (d).",
+       "What remains is (b) ⇒ answer (b)."
+      ]
+     },
+     "answer": {
+      "bn": "(খ)",
+      "en": "(b)"
      }
     }
    ]

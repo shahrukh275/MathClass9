@@ -57,8 +57,8 @@ chapters still carry only textbook-exercise and model questions.
 | 3 | 2 MCQ (bank p. 66, MCQ 122–123) | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` Rajshahi Board 2017 |
 | 3 | 4 MCQ (bank p. 67, MCQ 136–139) | ids `CH03-Q0012` … `CH03-Q0015` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 | 3 | 2 CQ | ids `CH03-Q0016`, `CH03-Q0017` | **attribution withdrawn 2026-12-25** — the cited p. 30 holds chapter-2 MCQ 59–71 and chapter 3 has only five CQs (pp. 52–54) |
-| 7 | 3 MCQ (bank p. 83, MCQ 2, 4, 5) | `Data/chapters/ch07.json` ids `CH07-Q0009` … `CH07-Q0011` | MCQ 2 prints nine board-years (Rajshahi/Chattogram/Mymensingh 2025, Dinajpur 2023 & 2016, Rajshahi 2020/2017/2015, Barishal 2017, Sylhet/Jashore/Cumilla 2014); MCQ 4 and 5 print `[সি.বো. '২৪]` = **Sylhet 2024** |
-| 8 | 2 MCQ (bank p. 111, MCQ 2–3) | `Data/chapters/ch08.json` ids `CH08-Q0010`, `CH08-Q0011` | `[ঢা.বো., সি.বো. '২৫]` Dhaka + Sylhet 2025; `[রা.বো., চ.বো., ব.বো. '২৫]` Rajshahi/Chattogram/Barishal 2025 |
+| 7 | 11 MCQ (bank p. 83, MCQ 1–9) | `CH07-Q0009` … `CH07-Q0019` | Dhaka 2025 & Sylhet 2017 (MCQ 1); Rajshahi, Chattogram & Mymensingh 2025, Dinajpur 2023 & 2016, Rajshahi 2020/2017/2015, Barishal 2017, Sylhet/Jashore/Cumilla 2016 (MCQ 2); Rajshahi & Dinajpur 2025 (MCQ 3); Sylhet 2025 (MCQ 4, 5); Barishal 2025 (MCQ 6, 7); Cumilla 2025 & 2024 (MCQ 8); Dinajpur 2025 (MCQ 9) |
+| 8 | 6 MCQ (bank p. 111, MCQ 2–7) | `CH08-Q0010` … `CH08-Q0015` | Dhaka & Sylhet 2025 (MCQ 2); Rajshahi, Chattogram & Barishal 2025 (MCQ 3); Rajshahi 2025, Jashore 2024, Dhaka 2023 & 2022, Cumilla 2020, Barishal 2019 & 2017 (MCQ 4); Rajshahi 2025 (MCQ 5); Rajshahi 2025, Jashore & Mymensingh 2023 (MCQ 6); Chattogram & Mymensingh 2025 (MCQ 7) |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
 | 11 | 1 short item (bank p. 171, item 13(a)) | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
 | 16 | 13 MCQ (bank pp. 214–215, MCQ 1–11, 13–15) | `Data/chapters/ch16.json` ids `CH16-Q0011` … `CH16-Q0023` | Dhaka, Chattogram, Sylhet, Barishal, Jashore, Cumilla, Dinajpur and Rajshahi 2025, plus Dinajpur 2023/2024, Dhaka 2022/2023, Barishal 2022/2024, Sylhet 2019/2020/2022, Jashore 2019, Cumilla 2024, all boards 2018 — each item keeps its own printed tag |
@@ -86,6 +86,17 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Corrections applied on 2026-12-25 (chapter 7 re-read)
+
+Three stored chapter-7 attributions were wrong; each is now fixed after a
+700–900 dpi crop of the printed tag itself:
+
+| Record | Was | Printed tag | Now |
+|---|---|---|---|
+| `CH07-Q0009` board list | Sylhet, Jashore, Cumilla **2014** | `সি.বো., য.বো., কু.বো. '১৬]` | 2016 (2014 is outside the bank's own 2015–2025 window) |
+| `CH07-Q0010` | `[সি.বো. '২৪]` Sylhet 2024 | `[সি.বো. '২৫]` | Sylhet 2025 |
+| `CH07-Q0011` | `[সি.বো. '২৪]` Sylhet 2024 | `[সি.বো. '২৫]` | Sylhet 2025 |
 
 ### Reading lessons from the chapter 16 extraction (2026-12-25)
 

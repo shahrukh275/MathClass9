@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 216 |
+| Stored questions | 228 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 34 |
-| — model / board-pattern / supplementary | 155 |
+| — board-attributed (printed tag read from a source) | 46 |
+| — model / board-pattern / supplementary | 167 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -35,8 +35,8 @@ do not edit the tables by hand.
 | 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 9 | 0 | 16 | 6 |
 | 5 | Equations in One Variable | COMPLETE | 18/18 | 14 | 6 | 0 | 8 | 9 | 0 | 14 | 6 |
 | 6 | Lines, Angles and Triangles | COMPLETE | 25/25 | 25 | 9 | 5 | 6 | 9 | 0 | 25 | 6 |
-| 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 11 | 3 | 12 | 6 |
-| 8 | Circle | COMPLETE | 22/22 | 18 | 8 | 10 | 0 | 10 | 2 | 18 | 6 |
+| 7 | Practical Geometry | COMPLETE | 16/16 | 12 | 6 | 0 | 4 | 19 | 11 | 12 | 6 |
+| 8 | Circle | COMPLETE | 22/22 | 18 | 8 | 10 | 0 | 14 | 6 | 18 | 6 |
 | 9 | Trigonometric Ratios | COMPLETE | 23/23 | 16 | 6 | 1 | 7 | 20 | 11 | 16 | 6 |
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 7 | 6 |
 | 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 13 | 1 | 22 | 6 |

@@ -1666,6 +1666,351 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH08-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০৪ — রা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 4 — Rajshahi Board 2025"
+    },
+    "board": {
+     "bn": "রাজশাহী ২০২৫, যশোর ২০২৪; ঢাকা ২০২৩, ২০২২; কুমিল্লা ২০২০; বরিশাল ২০১৯, ২০১৭",
+     "en": "Rajshahi 2025, Jashore 2024; Dhaka 2023, 2022; Cumilla 2020; Barishal 2019, 2017"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON010"
+   ],
+   "text": {
+    "bn": "বৃত্তে অন্তর্লিখিত সামান্তরিক একটি- (ক) রম্বস (খ) আয়ত (গ) বর্গ (ঘ) ট্রাপিজিয়াম",
+    "en": "A parallelogram inscribed in a circle must be a- (a) rhombus (b) rectangle (c) square (d) trapezium"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি সামান্তরিক বৃত্তে অন্তর্লিখিত, অর্থাৎ চার শীর্ষবিন্দু বৃত্তের উপর।",
+     "en": "a parallelogram with all four vertices on a circle."
+    },
+    "required": {
+     "bn": "সামান্তরিকটির প্রকৃতি।",
+     "en": "the nature of that parallelogram."
+    },
+    "concept": {
+     "bn": "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণদ্বয় পরস্পর সম্পূরক; আর সামান্তরিকে বিপরীত কোণ সমান।",
+     "en": "Opposite angles of a cyclic quadrilateral are supplementary, while opposite angles of a parallelogram are equal."
+    },
+    "formula": {
+     "bn": "θ + θ = ১৮০° ⇒ θ = ৯০°",
+     "en": "θ + θ = 180° ⇒ θ = 90°"
+    },
+    "steps": {
+     "bn": [
+      "সামান্তরিকের বিপরীত কোণ সমান, ∴ θ = θ।",
+      "বৃত্তস্থ চতুর্ভুজের বিপরীত কোণ সম্পূরক, ∴ θ + θ = ১৮০°।",
+      "⇒ ২θ = ১৮০° ⇒ θ = ৯০°; চার কোণই সমকোণ, ∴ সামান্তরিকটি আয়ত ⇒ (খ)।"
+     ],
+     "en": [
+      "Opposite angles of a parallelogram are equal, ∴ θ = θ.",
+      "Opposite angles of a cyclic quadrilateral are supplementary, ∴ θ + θ = 180°.",
+      "⇒ 2θ = 180° ⇒ θ = 90°; all four angles are right angles, ∴ the parallelogram is a rectangle ⇒ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) আয়ত",
+     "en": "(b) rectangle"
+    },
+    "check": {
+     "bn": "SymPy: θ = ১৮০° − θ সমাধান করলে θ = ৯০° — একমাত্র সমাধান।",
+     "en": "SymPy: solving θ = 180° − θ gives θ = 90°, the only solution."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কর্ণের সমানতা দিয়ে",
+      "en": "Alternative: through the diagonals"
+     },
+     "steps": {
+      "bn": [
+       "সামান্তরিকের কর্ণ দুটি পরস্পরকে সমদ্বিখণ্ডিত করে; বৃত্তস্থ চতুর্ভুজে কেন্দ্রগামী কর্ণ ব্যাস।",
+       "দুই কর্ণই ব্যাস হলে তারা সমান, ∴ সামান্তরিকটি আয়ত ⇒ (খ)।"
+      ],
+      "en": [
+       "The diagonals of a parallelogram bisect each other, and in a cyclic quadrilateral a diagonal through the centre is a diameter.",
+       "Both diagonals being diameters makes them equal, ∴ the parallelogram is a rectangle ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "আয়ত",
+      "en": "rectangle"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH08-Q0013",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০৫ — রা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 5 — Rajshahi Board 2025"
+    },
+    "board": {
+     "bn": "রাজশাহী বোর্ড ২০২৫",
+     "en": "Rajshahi Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON018"
+   ],
+   "text": {
+    "bn": "কোনো ত্রিভুজের কয়টি বহির্বৃত্ত অঙ্কন করা যায়? (ক) ১টি (খ) ২টি (গ) ৩টি (ঘ) ৪টি",
+    "en": "How many excircles can be drawn for a triangle? (a) 1 (b) 2 (c) 3 (d) 4"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি ত্রিভুজের তিনটি বাহু ও তিনটি কোণ।",
+     "en": "a triangle with three sides and three angles."
+    },
+    "required": {
+     "bn": "বহির্বৃত্তের সংখ্যা।",
+     "en": "the number of excircles."
+    },
+    "concept": {
+     "bn": "বহির্বৃত্ত কোনো একটি বাহু ও অপর দুই বাহুর বর্ধিতাংশকে স্পর্শ করে; প্রতিটি কোণের বাইরের কোণের সমদ্বিখণ্ডকের সঙ্গে সংশ্লিষ্ট।",
+     "en": "An excircle touches one side and the extensions of the other two, and belongs to the external bisector of one angle."
+    },
+    "formula": {
+     "bn": "বহির্বৃত্ত = ৩টি (প্রতিটি শীর্ষের জন্য একটি)",
+     "en": "excircles = 3, one per vertex"
+    },
+    "steps": {
+     "bn": [
+      "ত্রিভুজের তিনটি শীর্ষবিন্দু, প্রতিটির জন্য একটিকরে বহিঃকোণের সমদ্বিখণ্ডক পাওয়া যায়।",
+      "প্রতিটি বহিঃসমদ্বিখণ্ডকের সঙ্গে দুই বাহুর বর্ধিতাংশ মিলে একটি বহির্বৃত্ত নির্দিষ্ট করে।",
+      "∴ মোট ৩টি বহির্বৃত্ত ⇒ (গ)।"
+     ],
+     "en": [
+      "A triangle has three vertices, and each vertex gives one pair of external angle bisectors.",
+      "Each external bisector together with the two extended sides fixes one excircle.",
+      "∴ three excircles in all ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ৩টি",
+     "en": "(c) 3"
+    },
+    "check": {
+     "bn": "শীর্ষ গুনে যাচাই: A, B, C — প্রতিটির বিপরীত বহির্বৃত্ত, মোট ৩। পাঠ্যপুস্তকের নির্মাণ ১১ একটিমাত্র বহির্বৃত্ত আঁকতে শেখায়।",
+     "en": "Count the vertices A, B, C — one opposite excircle each, three in all; textbook Construction 11 builds only one of them at a time."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অন্তর্বৃত্তের সঙ্গে তুলনা",
+      "en": "Alternative: compare with the incircle"
+     },
+     "steps": {
+      "bn": [
+       "অন্তর্ভাগের তিন কোণের সমদ্বিখণ্ডক এক বিন্দুতে মেলে, ∴ অন্তর্বৃত্ত ১টি।",
+       "বহিঃভাবে প্রতিটি শীর্ষের জন্য আলাদা বহির্বৃত্ত হয়, ∴ ৩টি ⇒ (গ)।"
+      ],
+      "en": [
+       "The three internal bisectors meet at one point, so there is one incircle.",
+       "Externally each vertex yields its own excircle, ∴ three ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "৩টি",
+      "en": "3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH08-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০৬ — রা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 6 — Rajshahi Board 2025"
+    },
+    "board": {
+     "bn": "রাজশাহী ২০২৫; যশোর ও ময়মনসিংহ ২০২৩",
+     "en": "Rajshahi 2025; Jashore and Mymensingh 2023"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON004"
+   ],
+   "text": {
+    "bn": "৩০ সে.মি. ব্যাসবিশিষ্ট বৃত্তের কেন্দ্র হতে ৯ সে.মি. দূরে অবস্থিত জ্যা এর দৈর্ঘ্য কত সে.মি.? (ক) ১২ (খ) ২১ (গ) ২৪ (ঘ) ৪২",
+    "en": "A 30 cm diameter circle has a chord 9 cm from the centre. What is the chord's length in cm? (a) 12 (b) 21 (c) 24 (d) 42"
+   },
+   "solution": {
+    "given": {
+     "bn": "ব্যাস ৩০ সে.মি., ∴ ব্যাসার্ধ r = ১৫ সে.মি.; কেন্দ্র থেকে দূরত্ব d = ৯ সে.মি.",
+     "en": "diameter 30 cm so r = 15 cm; the distance from the centre is d = 9 cm"
+    },
+    "required": {
+     "bn": "জ্যায়ের দৈর্ঘ্য।",
+     "en": "the length of the chord."
+    },
+    "concept": {
+     "bn": "কেন্দ্র থেকে জ্যায়ের উপর অঙ্কিত লম্ব জ্যায়েকে সমদ্বিখণ্ডিত করে, ∴ অর্ধ-জ্যা পিথাগোরাসে পাওয়া যায়।",
+     "en": "The perpendicular from the centre bisects the chord, so half the chord comes from Pythagoras."
+    },
+    "formula": {
+     "bn": "জ্যা = ২√(r² − d²)",
+     "en": "chord = 2√(r² − d²)"
+    },
+    "steps": {
+     "bn": [
+      "অর্ধ-জ্যা = √(r² − d²) = √(১৫² − ৯²) = √(২২৫ − ৮১)।",
+      "= √১৪৪ = ১২ সে.মি.।",
+      "∴ জ্যা = ২ × ১২ = ২৪ সে.মি. ⇒ (গ)।"
+     ],
+     "en": [
+      "Half the chord = √(r² − d²) = √(15² − 9²) = √(225 − 81).",
+      "= √144 = 12 cm.",
+      "∴ chord = 2 × 12 = 24 cm ⇒ (c)."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ২৪ সে.মি.",
+     "en": "(c) 24 cm"
+    },
+    "check": {
+     "bn": "SymPy: √(২২৫ − ৮১) = ১২, ∴ ২ × ১২ = ২৪ — বিকল্প (ক) ১২ হলো অর্ধ-জ্যা, পুরো জ্যা নয়।",
+     "en": "SymPy: √(225 − 81) = 12, ∴ 2 × 12 = 24; option (a) 12 is only half the chord."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ৮-১৫-১৭ ত্রিভুজ চেনা",
+      "en": "Alternative: recognise the 8-15-17 triangle"
+     },
+     "steps": {
+      "bn": [
+       "r = ১৫, d = ৯ — এটি ৯-১২-১৫ (৩ × ৩-৪-৫) ত্রিভুজ, ∴ অর্ধ-জ্যা ১২।",
+       "জ্যা = ২ × ১২ = ২৪ সে.মি. ⇒ (গ)।"
+      ],
+      "en": [
+       "With r = 15 and d = 9 this is the 9-12-15 triangle (3 × 3-4-5), so half the chord is 12.",
+       "Chord = 2 × 12 = 24 cm ⇒ (c)."
+      ]
+     },
+     "answer": {
+      "bn": "২৪ সে.মি.",
+      "en": "24 cm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH08-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১১১, MCQ ০৭ — চ.বো., ম.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 111, MCQ 7 — Chattogram and Mymensingh 2025"
+    },
+    "board": {
+     "bn": "চট্টগ্রাম ও ময়মনসিংহ বোর্ড ২০২৫",
+     "en": "Chattogram and Mymensingh Boards 2025"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 111,
+    "pdf_page": 117
+   },
+   "concept_ids": [
+    "CH08-CON013",
+    "CH08-CON011"
+   ],
+   "text": {
+    "bn": "চিত্রে O বৃত্তের কেন্দ্র এবং PA ও PB দুইটি স্পর্শক। ∠AOB = ১০০° হলে ∠APB = কত? (ক) ১০০° (খ) ৮০° (গ) ৪০° (ঘ) ৩০°",
+    "en": "O is the centre of the circle and PA, PB are two tangents. If ∠AOB = 100°, what is ∠APB? (a) 100° (b) 80° (c) 40° (d) 30°"
+   },
+   "solution": {
+    "given": {
+     "bn": "PA ও PB স্পর্শক, ∠AOB = ১০০°",
+     "en": "PA and PB are tangents, ∠AOB = 100°"
+    },
+    "required": {
+     "bn": "∠APB।",
+     "en": "∠APB."
+    },
+    "concept": {
+     "bn": "স্পর্শবিন্দুতে ব্যাসার্ধ স্পর্শকের উপর লম্ব, ∴ OAPB চতুর্ভুজের দুই কোণ ৯০° করে।",
+     "en": "The radius is perpendicular to the tangent at the point of contact, so two angles of quadrilateral OAPB are 90° each."
+    },
+    "formula": {
+     "bn": "∠APB = ১৮০° − ∠AOB",
+     "en": "∠APB = 180° − ∠AOB"
+    },
+    "steps": {
+     "bn": [
+      "∠OAP = ∠OBP = ৯০° (স্পর্শবিন্দুতে ব্যাসার্ধ ⊥ স্পর্শক)।",
+      "OAPB চতুর্ভুজের কোণগুলোর সমষ্টি ৩৬০°, ∴ ∠APB = ৩৬০° − ৯০° − ৯০° − ১০০°।",
+      "= ৮০° ⇒ (খ)।"
+     ],
+     "en": [
+      "∠OAP = ∠OBP = 90° (radius ⊥ tangent at the point of contact).",
+      "The angles of quadrilateral OAPB add to 360°, ∴ ∠APB = 360° − 90° − 90° − 100°.",
+      "= 80° ⇒ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ৮০°",
+     "en": "(b) 80°"
+    },
+    "check": {
+     "bn": "৩৬০° − ২৮০° = ৮০°; সূত্র ∠APB = ১৮০° − ∠AOB = ৮০° — দুই পথেই এক (SymPy)।",
+     "en": "360° − 280° = 80°; the formula ∠APB = 180° − ∠AOB gives 80° too — both routes agree (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সরাসরি সূত্র",
+      "en": "Alternative: use the standard result"
+     },
+     "steps": {
+      "bn": [
+       "দুই স্পর্শকের অন্তর্ভুক্ত কোণ = ১৮০° − কেন্দ্রে উৎপন্ন কোণ।",
+       "∠APB = ১৮০° − ১০০° = ৮০° ⇒ (খ)।"
+      ],
+      "en": [
+       "The angle between two tangents = 180° − the central angle they subtend.",
+       "∠APB = 180° − 100° = 80° ⇒ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "৮০°",
+      "en": "80°"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [
