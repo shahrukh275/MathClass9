@@ -15,8 +15,8 @@ script after any data or deck change.
 | Laws | 136 |
 | Theorems | 36 |
 | Worked examples | 147 |
-| Stored questions | 235 |
-| — board-attributed | 53 |
+| Stored questions | 236 |
+| — board-attributed | 54 |
 | — textbook / model / pattern | 182 |
 | Bangla decks | 17 |
 | English decks | 17 |
@@ -25,7 +25,7 @@ script after any data or deck change.
 
 | Ch | Title | Coverage | Pages | Concepts | Laws | Thm | Ex | Questions | Board Q | BN slides | EN slides | Parity | Final |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 15 | 0 | 173 | 173 | PASS | COMPLETE |
+| 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 16 | 1 | 177 | 177 | PASS | COMPLETE |
 | 2 | Sets and Functions | COMPLETE | 22/22 | 30 | 9 | 1 | 15 | 14 | 2 | 162 | 162 | PASS | COMPLETE |
 | 3 | Algebraic Expressions | COMPLETE | 32/32 | 20 | 8 | 1 | 9 | 19 | 2 | 157 | 157 | PASS | COMPLETE |
 | 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 11 | 2 | 116 | 116 | PASS | COMPLETE |

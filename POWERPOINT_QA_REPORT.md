@@ -10,17 +10,17 @@ Last full run: 2026-12-25, at commit `HEAD` of `main`, on all 34 decks.
 | Structure | `Scripts/validation/validate_decks.py` | **PASS** — `TOTAL structural problems: 0` | overlap, spill, out-of-bounds, slide parity, link targets |
 | Bangla/English parity | same | **PASS** — 17/17 chapters equal slide counts | `MASTER_PROGRESS_TRACKER.csv` `parity` column |
 | Chapter QA gate | `Scripts/validation/audit_concepts.py` | **PASS** — `chapter QA gate failures: none` | every item has page + both languages + a slide with ≥120/200 chars |
-| Hyperlinks | `Scripts/validation/audit_links.py` | **PASS** — `internal=14706 external=4466 without r:id=0 broken=0` | one language-switch link per slide (4,466 slides = 4,466 external links) |
+| Hyperlinks | `Scripts/validation/audit_links.py` | **PASS** — `internal=14736 external=4474 without r:id=0 broken=0` | one language-switch link per slide (4,474 slides = 4,474 external links) |
 | Duplicates / naming | `Scripts/validation/audit_duplicates.py` | **PASS** — `decks checked: 34 duplicates: 0 naming problems: 0` | one canonical deck per chapter per language |
 | Script audit | `Scripts/validation/audit_text.py` | **PASS** — `chapters scanned: 34 foreign-script hits: 0` | no CJK/Devanagari/Latin leakage inside Bangla strings |
 | Coverage | `Scripts/validation/build_coverage.py` | **PASS** — `17 chapters, 17 complete` | 344/344 pages |
-| Deck inventory | `python-pptx` walk | 34 decks, **4,466 slides** | per-chapter counts below |
+| Deck inventory | `python-pptx` walk | 34 decks, **4,474 slides** | per-chapter counts below |
 
 ## 2. Deck inventory
 
 | Ch | Bangla | English | | Ch | Bangla | English |
 |---|---|---|---|---|---|---|
-| 1 | 173 | 173 | | 9 | 148 | 148 |
+| 1 | 177 | 177 | | 9 | 148 | 148 |
 | 2 | 162 | 162 | | 10 | 85 | 85 |
 | 3 | 157 | 157 | | 11 | 152 | 152 |
 | 4 | 116 | 116 | | 12 | 119 | 119 |
@@ -29,7 +29,7 @@ Last full run: 2026-12-25, at commit `HEAD` of `main`, on all 34 decks.
 | 7 | 132 | 132 | | 15 | 97 | 97 |
 | 8 | 131 | 131 | | 16 | 198 | 198 |
 | 17 | 120 | 120 | | | | |
-| | | | | **total** | **2,233** | **2,233** |
+| | | | | **total** | **2,237** | **2,237** |
 
 The thin decks follow their content, not a build fault: ch10 (85) carries 10
 concepts and no worked examples in the textbook, ch13 (96) and ch5 (97) are

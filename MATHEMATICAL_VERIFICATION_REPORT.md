@@ -75,6 +75,11 @@ The Newton answer table marks the correct option with a circle that cannot be
 distinguished at 700 dpi, so neither answer was taken from it — both were
 derived, which is why this source is safe to use.
 
+### Chapter 1 — 1 board MCQ, Newton p. 9 (Jashore Board 2023)
+| Item | Recomputed | Result |
+|---|---|---|
+| MCQ 3, `x = √5 + √3` ⇒ `2/x` | `2/(√5+√3) − (√5−√3)` simplifies to exactly **0**; numerically 0.504 both ways | PASS |
+
 ### Chapter 13 — 2 board MCQs, Newton p. 8 (Rajshahi Board 2023)
 | Item | Recomputed | Result |
 |---|---|---|

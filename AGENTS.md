@@ -447,3 +447,10 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Zoom the item before transcribing a series.** At 300 dpi `1/√3 − 1 + √3`
   reads as `1/√3 + 1 − √3`, which flips the sign of the ratio; only the 800 dpi
   crop settled it as `−√3`.
+* **Jashore 2023 (p. 9) gave chapter 1 its first board item**: `CH01-Q0016`,
+  `x = √5 + √3 ⇒ 2/x = √5 − √3` (conjugate rationalisation; SymPy difference 0).
+  That paper also has nothing for chapters 5, 6, 10, 12, 14 or 15.
+* **Chapters still without any board item after two papers: 5, 6, 10, 12, 14,
+  15.** Cumilla (p. 10), Chattogram (p. 11), Sylhet (p. 12), Barishal (p. 13) and
+  Dinajpur (p. 14) are unread; ch5/ch12 (equations) and ch14 (similarity) appear
+  in most papers, so they should come out of the next two or three.

@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 235 |
+| Stored questions | 236 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 53 |
-| — model / board-pattern / supplementary | 174 |
+| — board-attributed (printed tag read from a source) | 54 |
+| — model / board-pattern / supplementary | 175 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -29,7 +29,7 @@ do not edit the tables by hand.
 
 | Ch | Title | Coverage | Pages read | Concepts | Laws | Theorems | Examples | Questions | Board Q | Detail | Symbols |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 15 | 0 | 30 | 6 |
+| 1 | Real Numbers | COMPLETE | 20/20 | 30 | 9 | 1 | 18 | 16 | 1 | 30 | 6 |
 | 2 | Sets and Functions | COMPLETE | 22/22 | 30 | 9 | 1 | 15 | 14 | 2 | 30 | 6 |
 | 3 | Algebraic Expressions | COMPLETE | 32/32 | 20 | 8 | 1 | 9 | 19 | 2 | 20 | 6 |
 | 4 | Exponents and Logarithms | COMPLETE | 18/18 | 16 | 9 | 0 | 9 | 11 | 2 | 16 | 6 |

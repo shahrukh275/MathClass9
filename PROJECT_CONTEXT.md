@@ -74,13 +74,13 @@ Run order after any data change:
 ## 5. Verified state at this checkpoint
 
 - 17/17 chapters page-complete, 344/344 textbook pages recorded as read.
-- 302 concepts, 136 laws, 36 theorems, 147 worked examples, 235 stored
-  questions of which **53 carry a board tag read from a printed page**.
+- 302 concepts, 136 laws, 36 theorems, 147 worked examples, 236 stored
+  questions of which **54 carry a board tag read from a printed page**.
 - 34 decks, bn/en parity PASS on all 17 chapters.
 - 0 layout overflows, 0 structural problems, 0 QA gate failures, 0 broken links
-  (14,706 internal + 4,466 external), 0 foreign-script hits, 16/16 math tests.
+  (14,736 internal + 4,474 external), 0 foreign-script hits, 16/16 math tests.
 
-Board-attributed counts per chapter: 2:2, 3:2, 4:2, 7:11, 8:6, 9:11, 11:4, 13:2, 16:13;
+Board-attributed counts per chapter: 1:1, 2:2, 3:2, 4:2, 7:11, 8:6, 9:11, 11:4, 13:2, 16:13;
 chapters 1, 4, 5, 6, 10, 12, 13, 14, 15, 17 have none — the Udvash bank has no
 question section for them.
 

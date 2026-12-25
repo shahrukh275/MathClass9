@@ -2454,6 +2454,92 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH01-Q0016",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "নিউটন পাবলিকেশন্স, এসএসসি প্রশ্নপত্র ও উত্তরমালা, পৃ. ৯ — যশোর বোর্ড ২০২৩ (সেট ক), বহুনির্বাচনি ৩",
+     "en": "Newton Publications SSC paper supplement, p. 9 — Jashore Board 2023 (Set Ka), MCQ 3"
+    },
+    "board": {
+     "bn": "যশোর বোর্ড ২০২৩",
+     "en": "Jashore Board 2023"
+    },
+    "year": "2023",
+    "verified": true,
+    "book_page": 9,
+    "pdf_page": 9
+   },
+   "concept_ids": [
+    "CH01-CON006"
+   ],
+   "text": {
+    "bn": "x = √৫ + √৩ হলে ২/x = কত? (ক) √৩ − √৫ (খ) √৫ − √৩ (গ) ১/২(√৩ − √৫) (ঘ) ১/২(√৫ − √৩)",
+    "en": "If x = √5 + √3, what is 2/x? (a) √3 − √5 (b) √5 − √3 (c) ½(√3 − √5) (d) ½(√5 − √3)"
+   },
+   "solution": {
+    "given": {
+     "bn": "x = √৫ + √৩",
+     "en": "x = √5 + √3"
+    },
+    "required": {
+     "bn": "২/x এর মান।",
+     "en": "the value of 2/x."
+    },
+    "concept": {
+     "bn": "হরে দুইটি মূলের যোগফল থাকলে অনুবন্ধী রাশি (conjugate) দিয়ে গুণ করে হরকে মূলদ করা হয়: (√a + √b)(√a − √b) = a − b।",
+     "en": "When a denominator holds a sum of two surds, multiply by the conjugate to rationalise it: (√a + √b)(√a − √b) = a − b."
+    },
+    "formula": {
+     "bn": "১/(√a + √b) = (√a − √b)/(a − b)",
+     "en": "1/(√a + √b) = (√a − √b)/(a − b)"
+    },
+    "steps": {
+     "bn": [
+      "২/x = ২/(√৫ + √৩)।",
+      "লব ও হরকে (√৫ − √৩) দিয়ে গুণ করি: = ২(√৫ − √৩) ÷ ((√৫)² − (√৩)²)।",
+      "= ২(√৫ − √৩) ÷ (৫ − ৩) = ২(√৫ − √৩) ÷ ২ = √৫ − √৩ ⇒ (খ)।"
+     ],
+     "en": [
+      "2/x = 2/(√5 + √3).",
+      "Multiply numerator and denominator by (√5 − √3): = 2(√5 − √3) ÷ ((√5)² − (√3)²).",
+      "= 2(√5 − √3) ÷ (5 − 3) = 2(√5 − √3) ÷ 2 = √5 − √3 ⇒ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) √৫ − √৩",
+     "en": "(b) √5 − √3"
+    },
+    "check": {
+     "bn": "SymPy: ২/(√৫ + √৩) − (√৫ − √৩) = ০ — পার্থক্য শূন্য, ∴ মান নিশ্চিত। সংখ্যাগতভাবে ২/৩.৯৬৮ = ০.৫০৪ এবং √৫ − √৩ = ০.৫০৪।",
+     "en": "SymPy: 2/(√5 + √3) − (√5 − √3) = 0, so the value is certain. Numerically 2/3.968 = 0.504 and √5 − √3 = 0.504."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: x এর মান আগে সরল করে",
+      "en": "Alternative: simplify x first"
+     },
+     "steps": {
+      "bn": [
+       "১/x = (√৫ − √৩)/২, ∴ ২/x = √৫ − √৩ ⇒ (খ)।",
+       "এই পথে একই অনুবন্ধী ব্যবহার হয়, শুধু ২ আগে কাটা যায়।"
+      ],
+      "en": [
+       "1/x = (√5 − √3)/2, so 2/x = √5 − √3 ⇒ (b).",
+       "The same conjugate is used; the 2 simply cancels earlier."
+      ]
+     },
+     "answer": {
+      "bn": "√৫ − √৩",
+      "en": "√5 − √3"
+     }
+    }
+   ]
   }
  ],
  "summary": {

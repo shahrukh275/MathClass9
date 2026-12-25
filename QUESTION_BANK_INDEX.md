@@ -53,6 +53,7 @@ chapters still carry only textbook-exercise and model questions.
 
 | NCTB chapter | Items | Where they are | Printed tag → attribution |
 |---|---|---|---|
+| 1 | 1 MCQ (Newton p. 9, Jashore 2023 MCQ 3) | `Data/chapters/ch01.json` id `CH01-Q0016` | printed header of the paper: **যশোর বোর্ড ২০২৩, সেট ক** |
 | 2 | 2 MCQ (bank p. 27, MCQ 27–28) | `Data/chapters/ch02.json` ids `CH02-Q0013`, `CH02-Q0014` | `[দি.বো. '২৪]` Dinajpur 2024; `[ম.বো. '২৪]` Mymensingh 2024 |
 | 3 | 2 MCQ (bank p. 66, MCQ 122–123) | `Data/chapters/ch03.json` ids `CH03-Q0018`, `CH03-Q0019` | `[রা.বো. '১৭]` Rajshahi Board 2017 |
 | 3 | 4 MCQ (bank p. 67, MCQ 136–139) | ids `CH03-Q0012` … `CH03-Q0015` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
@@ -88,6 +89,13 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Jashore 2023 paper read in full (2026-12-25)
+
+Newton p. 9 (যশোর বোর্ড ২০২৩, সেট ক) was read whole and split by chapter: it
+carries items for chapters 1, 2, 3, 4, 8, 9, 11, 13, 16 and 17, and none for 5,
+6, 10, 12, 14 or 15. Chapter 1 was still empty, so it gained `CH01-Q0016`:
+with `x = √5 + √3`, `2/x = √5 − √3` by rationalising with the conjugate.
 
 ### Rajshahi 2023 paper read in full (2026-12-25)
 

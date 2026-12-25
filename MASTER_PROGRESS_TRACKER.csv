@@ -1,5 +1,5 @@
 chapter,title_en,coverage_status,pages_read,concepts,laws,theorems,examples,questions,board_questions,symbols,bn_slides,en_slides,parity,math_qa,presentation_qa,final_status
-1,Real Numbers,COMPLETE,20,30,9,1,18,15,0,6,173,173,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
+1,Real Numbers,COMPLETE,20,30,9,1,18,16,1,6,177,177,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 2,Sets and Functions,COMPLETE,22,30,9,1,15,14,2,6,162,162,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 3,Algebraic Expressions,COMPLETE,32,20,8,1,9,19,2,6,157,157,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
 4,Exponents and Logarithms,COMPLETE,18,16,9,0,9,11,2,6,116,116,PASS,"PASS (batch verification, see MATHEMATICAL_VERIFICATION_REPORT.md)",PASS (font-metric + structural gates),COMPLETE
