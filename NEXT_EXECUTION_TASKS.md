@@ -6,14 +6,20 @@ finished work.
 
 ## Q-series — board and CQ coverage from the banks
 
-**Q-1 (next unit): open the Newton PDF for the nine uncovered chapters.**
-`.tmp/newton.pdf` is downloaded (158 pp, legacy Bijoy text layer). Render the
-contents pages and the paper headers at 300 dpi, build the map
-"board paper → printed board + year → chapter", and record it in
-`SOURCE_REFERENCES.md` and `QUESTION_BANK_INDEX.md`. Acceptance: a table that
-says, for each of NCTB 1, 4, 5, 6, 10, 12, 13, 14, 15, which Newton pages hold
-its board questions and which years are printed — read off the page, not
-inferred.
+**Q-1: open the Newton PDF for the nine uncovered chapters.** DONE for the map:
+MCQ papers pp. 7–50 by board and year, CQ papers from p. 51, `pdf index =
+book page − 1`, all read off the printed contents pages and confirmed on p. 7.
+Recorded in `SOURCE_REFERENCES.md` §3 and `QUESTION_BANK_INDEX.md`.
+
+**Q-1b (next unit): mine one Newton paper per batch.** Read a whole MCQ paper
+(one page, 300 dpi body / 700 dpi fine print), split its 30 items by NCTB
+chapter, derive each answer, and append the ones belonging to chapters that
+still lack board items. Dhaka 2023 is done (ch4 only). Rajshahi 2023 (p. 8)
+next, then Jashore, Cumilla, Chattogram, Sylhet, Barishal, Dinajpur — eight
+papers cover 2023 for every chapter; the 2022 and 2020 sets (pp. 16–33) then
+deepen it. Acceptance per paper: every extracted item carries the printed
+header's board and year, an id that matches its chapter, and an answer derived
+with SymPy.
 
 **Q-2: enrich chapters 1, 4, 5, 6, 10, 12, 13, 14, 15 with verified board
 items** from whatever Q-1 maps. One chapter per batch: read the page, extract,
