@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 203 |
+| Stored questions | 216 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 21 |
-| — model / board-pattern / supplementary | 142 |
+| — board-attributed (printed tag read from a source) | 34 |
+| — model / board-pattern / supplementary | 155 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -44,7 +44,7 @@ do not edit the tables by hand.
 | 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 8 | 0 | 13 | 6 |
 | 14 | Ratio, Similarity and Symmetry | COMPLETE | 19/19 | 15 | 8 | 7 | 7 | 10 | 0 | 15 | 6 |
 | 15 | Area Related Theorems and Constructions | COMPLETE | 9/9 | 9 | 7 | 4 | 3 | 11 | 0 | 9 | 6 |
-| 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 10 | 0 | 23 | 6 |
+| 16 | Mensuration | COMPLETE | 32/32 | 23 | 11 | 4 | 20 | 23 | 13 | 23 | 6 |
 | 17 | Statistics | COMPLETE | 19/19 | 17 | 8 | 0 | 10 | 12 | 0 | 17 | 6 |
 
 ## What is still open

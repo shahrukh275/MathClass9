@@ -353,3 +353,21 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
   whichever is true for that chapter.
 * **`bn_num()` passes non-digits through.** `marks` is sometimes `—` or `2+4+4`, so
   the digit converter must not call `int()` on every character.
+
+## Notes added after the chapter 16 extraction (2026-12-25)
+
+* **Chapter 16 (পরিমিতি) now carries 13 board MCQs**, `CH16-Q0011`…`CH16-Q0023`,
+  taken from bank pp. 214–215 (MCQ 1–11 and 13–15). Each one records the printed
+  tag in `source.ref` and the full board-year list in `source.board`, with
+  `year: null` whenever more than one year is printed.
+* **A suspected bad key is usually a bad read.** At 150 dpi, bank p. 215 MCQ 12
+  appeared to key ⓑ `½ΔABC` while `½▱ABCD` is provably right. A 420 dpi crop showed
+  the key is ⓐ `½▱ABCD` and the item is sound. Read the key ring, not just the
+  options, at 400 dpi before calling an item defective.
+* **Two tags on one spread were misread at 150 dpi**: `দি.বো. '২৮` was
+  `দি.বো. '২৪, ২৩`, and `ই.বো.` (not a board) was `ঢা.বো. '২৫`. Crop the tag line
+  itself at 400 dpi; a full-page 150 dpi view is only good for locating items.
+* **Question text may run to ~235 characters** without overflowing the question
+  card (11.6 × 2.32 in at 18 pt), so three-statement MCQ stems are safe; `check_layout.py`
+  is the arbiter, not a character guess.
+* **Chapter 16 deck is now 198 slides per language** (was 146): 13 × 4 slides.

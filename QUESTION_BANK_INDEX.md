@@ -61,6 +61,7 @@ chapters still carry only textbook-exercise and model questions.
 | 8 | 2 MCQ (bank p. 111, MCQ 2–3) | `Data/chapters/ch08.json` ids `CH08-Q0010`, `CH08-Q0011` | `[ঢা.বো., সি.বো. '২৫]` Dhaka + Sylhet 2025; `[রা.বো., চ.বো., ব.বো. '২৫]` Rajshahi/Chattogram/Barishal 2025 |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
 | 11 | 1 short item (bank p. 171, item 13(a)) | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
+| 16 | 13 MCQ (bank pp. 214–215, MCQ 1–11, 13–15) | `Data/chapters/ch16.json` ids `CH16-Q0011` … `CH16-Q0023` | Dhaka, Chattogram, Sylhet, Barishal, Jashore, Cumilla, Dinajpur and Rajshahi 2025, plus Dinajpur 2023/2024, Dhaka 2022/2023, Barishal 2022/2024, Sylhet 2019/2020/2022, Jashore 2019, Cumilla 2024, all boards 2018 — each item keeps its own printed tag |
 | 17 | 3 MCQ (bank p. 266, MCQ 75, 77, 78) | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 
 Every item stores `source.book_page` and `source.pdf_page`, and its solution was
@@ -85,6 +86,16 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Reading lessons from the chapter 16 extraction (2026-12-25)
+
+| What looked wrong at 150 dpi | What the 400+ dpi crop shows |
+|---|---|
+| p. 214 MCQ 03 tag read `দি.বো. '২৮` — an impossible 2028 | `দি.বো. '২৪, ২৩` — the ৪ and ৩ blur together |
+| p. 215 MCQ 11 tag read `ই.বো.` — no such board | `ঢা.বো. '২৫` — Dhaka Board 2025 |
+| p. 215 MCQ 12 looked defective (key ⓑ `½ΔABC` while `½▱ABCD` is the true answer) | key is ⓐ `½▱ABCD`, which is correct; the item was kept |
+
+So a suspected bad key must be re-read at 400 dpi before it is called defective.
 
 ### Corrections applied on 2026-12-25 (each one after re-reading the page)
 

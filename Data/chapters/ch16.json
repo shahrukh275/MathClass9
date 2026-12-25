@@ -2239,6 +2239,1115 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH16-Q0011",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৪, MCQ ০১ — ঢা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 214, MCQ 1 — Dhaka Board 2025"
+    },
+    "board": {
+     "bn": "ঢাকা ২০২৫; কুমিল্লা ২০২৪; সিলেট ২০২২ ও ২০১৭; সকল বোর্ড ২০১৮; দিনাজপুর ২০১৭",
+     "en": "Dhaka 2025; Cumilla 2024; Sylhet 2022 and 2017; all boards 2018; Dinajpur 2017"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 214,
+    "pdf_page": 220
+   },
+   "concept_ids": [
+    "CH16-CON015"
+   ],
+   "text": {
+    "bn": "একটি বৃত্তের ব্যাস ১২ সে.মি. হলে এর পরিসীমা কত হবে? (ক) ৩৭.৭০ সে.মি. (খ) ৭৫.৪০ সে.মি. (গ) ১১৩.১০ সে.মি. (ঘ) ৪৫২.৩৯ সে.মি.",
+    "en": "A circle has diameter 12 cm. What is its perimeter? (a) 37.70 cm (b) 75.40 cm (c) 113.10 cm (d) 452.39 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "ব্যাস d = ১২ সে.মি.",
+     "en": "diameter d = 12 cm"
+    },
+    "required": {
+     "bn": "বৃত্তের পরিসীমা (পরিধি)।",
+     "en": "the perimeter (circumference) of the circle."
+    },
+    "concept": {
+     "bn": "ব্যাস থেকে ব্যাসার্ধ অর্ধেক করে নিয়ে পরিধির সূত্র ২πr ব্যবহার করতে হয়।",
+     "en": "Halve the diameter to get the radius, then use the circumference formula 2πr."
+    },
+    "formula": {
+     "bn": "পরিধি = ২πr = πd",
+     "en": "circumference = 2πr = πd"
+    },
+    "steps": {
+     "bn": [
+      "ব্যাস d = ১২ সে.মি., ∴ ব্যাসার্ধ r = ১২ ÷ ২ = ৬ সে.মি.।",
+      "পরিধি = ২πr = ২ × ৩.১৪১৬ × ৬ = ৩৭.৭০ সে.মি.।",
+      "∴ (ক) ৩৭.৭০ সে.মি. সঠিক।"
+     ],
+     "en": [
+      "d = 12 cm, so r = 12 ÷ 2 = 6 cm.",
+      "Circumference = 2πr = 2 × 3.1416 × 6 = 37.70 cm.",
+      "∴ (a) 37.70 cm is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) ৩৭.৭০ সে.মি.",
+     "en": "(a) 37.70 cm"
+    },
+    "check": {
+     "bn": "πd = ৩.১৪১৬ × ১২ = ৩৭.৬৯৯২ ≈ ৩৭.৭০; SymPy-তে ২π × ৬ = ৩৭.৬৯৯১।",
+     "en": "πd = 3.1416 × 12 = 37.6992 ≈ 37.70; SymPy gives 2π × 6 = 37.6991."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: সোজা πd দিয়ে",
+      "en": "Alternative: use πd directly"
+     },
+     "steps": {
+      "bn": [
+       "ব্যাসার্ধ না বেরিয়ে সরাসরি পরিধি = πd = ৩.১৪১৬ × ১২ = ৩৭.৭০ সে.মি.।"
+      ],
+      "en": [
+       "Skip the radius: circumference = πd = 3.1416 × 12 = 37.70 cm."
+      ]
+     },
+     "answer": {
+      "bn": "৩৭.৭০ সে.মি.",
+      "en": "37.70 cm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0012",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৪, MCQ ০৩ — [রা.বো., চ.বো., ব.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 214, MCQ 3 — [Rajshahi, Chattogram, Barishal 2025]"
+    },
+    "board": {
+     "bn": "রাজশাহী, চট্টগ্রাম ও বরিশাল ২০২৫; দিনাজপুর ২০২৪, ২০২৩; ঢাকা ২০২৩, ২০২২; সিলেট ও দিনাজপুর ২০১৯",
+     "en": "Rajshahi, Chattogram and Barishal 2025; Dinajpur 2024, 2023; Dhaka 2023, 2022; Sylhet and Dinajpur 2019"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 214,
+    "pdf_page": 220
+   },
+   "concept_ids": [
+    "CH16-CON023"
+   ],
+   "text": {
+    "bn": "একটি বেলনের ভূমির ব্যাসার্ধ ৫ সে.মি. এবং উচ্চতা ২০ সে.মি.। (i) ভূমির ক্ষেত্রফল ৭৮.৫৪ বর্গ সে.মি. (ii) বক্রপৃষ্ঠের ক্ষেত্রফল ৬২৮.৩২ বর্গ সে.মি. (iii) আয়তন ১৫৭০.৮ ঘন সে.মি. — নিচের কোনটি সঠিক? (ক) i (খ) i, ii (গ) ii, iii (ঘ) i, ii, iii",
+    "en": "A cylinder has base radius 5 cm and height 20 cm. (i) base area 78.54 cm² (ii) curved surface 628.32 cm² (iii) volume 1570.8 cm³ — which are correct? (a) i (b) i, ii (c) ii, iii (d) i, ii, iii"
+   },
+   "solution": {
+    "given": {
+     "bn": "r = ৫ সে.মি., h = ২০ সে.মি.",
+     "en": "r = 5 cm, h = 20 cm"
+    },
+    "required": {
+     "bn": "তিনটি বিবৃতির কোনটি সঠিক তা নির্ণয়।",
+     "en": "which of the three statements hold."
+    },
+    "concept": {
+     "bn": "ভূমি বৃত্ত, তাই ভূমির ক্ষেত্রফল πr²; বক্রতল পরিধি × উচ্চতা = ২πrh; আয়তন = ভূমির ক্ষেত্রফল × উচ্চতা।",
+     "en": "The base is a circle, so its area is πr²; the curved surface is circumference × height = 2πrh; volume = base area × height."
+    },
+    "formula": {
+     "bn": "πr²; ২πrh; πr²h",
+     "en": "πr²; 2πrh; πr²h"
+    },
+    "steps": {
+     "bn": [
+      "(i) ভূমির ক্ষেত্রফল = πr² = ৩.১৪১৬ × ২৫ = ৭৮.৫৪ বর্গ সে.মি. — সঠিক।",
+      "(ii) বক্রপৃষ্ঠ = ২πrh = ২ × ৩.১৪১৬ × ৫ × ২০ = ৬২৮.৩২ বর্গ সে.মি. — সঠিক।",
+      "(iii) আয়তন = πr²h = ৭৮.৫৪ × ২০ = ১৫৭০.৮ ঘন সে.মি. — সঠিক; ∴ (ঘ) i, ii, iii।"
+     ],
+     "en": [
+      "(i) base area = πr² = 3.1416 × 25 = 78.54 cm² — correct.",
+      "(ii) curved surface = 2πrh = 2 × 3.1416 × 5 × 20 = 628.32 cm² — correct.",
+      "(iii) volume = πr²h = 78.54 × 20 = 1570.8 cm³ — correct; ∴ (d) i, ii, iii."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) i, ii, iii",
+     "en": "(d) i, ii, iii"
+    },
+    "check": {
+     "bn": "SymPy: ২৫π = ৭৮.৫৩৯৮, ২০০π = ৬২৮.৩১৯, ৫০০π = ১৫৭০.৮০ — তিনটিই ছাপা মানের সঙ্গে মেলে।",
+     "en": "SymPy: 25π = 78.5398, 200π = 628.319, 500π = 1570.80 — all three match the printed values."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একটিমাত্র ভুল খুঁজে বাদ দেওয়া",
+      "en": "Alternative: eliminate with one check"
+     },
+     "steps": {
+      "bn": [
+       "আয়তন = ভূমির ক্ষেত্রফল × উচ্চতা = ৭৮.৫৪ × ২০ = ১৫৭০.৮, তাই (iii) সঠিক — (ক) ও (খ) বাদ।",
+       "বক্রপৃষ্ঠ = পরিধি × উচ্চতা = ৩১.৪২ × ২০ = ৬২৮.৩২, তাই (ii)-ও সঠিক — ∴ (ঘ)।"
+      ],
+      "en": [
+       "Volume = base area × height = 78.54 × 20 = 1570.8, so (iii) holds and (a), (b) go.",
+       "Curved surface = circumference × height = 31.42 × 20 = 628.32, so (ii) holds too — ∴ (d)."
+      ]
+     },
+     "answer": {
+      "bn": "(ঘ) i, ii, iii",
+      "en": "(d) i, ii, iii"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0013",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৪, MCQ ০৪ — চ.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 214, MCQ 4 — Chattogram Board 2025"
+    },
+    "board": {
+     "bn": "চট্টগ্রাম বোর্ড ২০২৫",
+     "en": "Chattogram Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 214,
+    "pdf_page": 220
+   },
+   "concept_ids": [
+    "CH16-CON009"
+   ],
+   "text": {
+    "bn": "বর্গের বাহুর দৈর্ঘ্য ১০ সে.মি. হলে কর্ণের দৈর্ঘ্য কত সেন্টিমিটার? (ক) √২ (খ) √৩ (গ) ১০√২ (ঘ) ১০√৩",
+    "en": "A square has side 10 cm. What is the length of its diagonal in centimetres? (a) √2 (b) √3 (c) 10√2 (d) 10√3"
+   },
+   "solution": {
+    "given": {
+     "bn": "বাহু a = ১০ সে.মি.",
+     "en": "side a = 10 cm"
+    },
+    "required": {
+     "bn": "কর্ণের দৈর্ঘ্য।",
+     "en": "the diagonal."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণ বাহুর √২ গুণ; কারণ কর্ণ দুই বাহুকে দুই সমকোণী ত্রিভুজে ভাগ করে।",
+     "en": "A square's diagonal is √2 times its side, because the diagonal makes two right triangles."
+    },
+    "formula": {
+     "bn": "কর্ণ = a√২",
+     "en": "diagonal = a√2"
+    },
+    "steps": {
+     "bn": [
+      "কর্ণ = a√২ = ১০√২ সে.মি.।",
+      "মান = ১০ × ১.৪১৪২ = ১৪.১৪ সে.মি. (প্রায়)।",
+      "∴ (গ) ১০√২ সঠিক।"
+     ],
+     "en": [
+      "Diagonal = a√2 = 10√2 cm.",
+      "Value = 10 × 1.4142 = 14.14 cm (approximately).",
+      "∴ (c) 10√2 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ১০√২ সে.মি.",
+     "en": "(c) 10√2 cm"
+    },
+    "check": {
+     "bn": "পিথাগোরাস: √(১০² + ১০²) = √২০০ = ১০√২ = ১৪.১৪২১ ✓ (SymPy)।",
+     "en": "Pythagoras: √(10² + 10²) = √200 = 10√2 = 14.1421 ✓ (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিটি বিকল্প বর্গ করে",
+      "en": "Alternative: square every option"
+     },
+     "steps": {
+      "bn": [
+       "কর্ণ² আবশ্যক ২০০; (ক) ২, (খ) ৩, (গ) ২০০, (ঘ) ৩০০ — কেবল (গ) মেলে।"
+      ],
+      "en": [
+       "The diagonal squared must be 200; (a) 2, (b) 3, (c) 200, (d) 300 — only (c) fits."
+      ]
+     },
+     "answer": {
+      "bn": "(গ) ১০√২",
+      "en": "(c) 10√2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0014",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৪, MCQ ০৫ — সি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 214, MCQ 5 — Sylhet Board 2025"
+    },
+    "board": {
+     "bn": "সিলেট বোর্ড ২০২৫",
+     "en": "Sylhet Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 214,
+    "pdf_page": 220
+   },
+   "concept_ids": [
+    "CH16-CON014",
+    "CH16-CON013"
+   ],
+   "text": {
+    "bn": "সুষম পঞ্চভুজের প্রতিটি বাহুর দৈর্ঘ্য ৪ সে.মি. হলে ক্ষেত্রফল কত বর্গ সেন্টিমিটার? (ক) ৬.৮৮ (খ) ১৪.৫৩ (গ) ১৬.১৮ (ঘ) ২৭.৫৩",
+    "en": "A regular pentagon has each side 4 cm. What is its area in cm²? (a) 6.88 (b) 14.53 (c) 16.18 (d) 27.53"
+   },
+   "solution": {
+    "given": {
+     "bn": "বাহু a = ৪ সে.মি., বাহুর সংখ্যা n = ৫",
+     "en": "side a = 4 cm, number of sides n = 5"
+    },
+    "required": {
+     "bn": "ক্ষেত্রফল।",
+     "en": "the area."
+    },
+    "concept": {
+     "bn": "সুষম বহুভুজকে কেন্দ্র থেকে n সংখ্যক সমান সমদ্বিবাহু ত্রিভুজে ভাগ করা যায়, তাই ক্ষেত্রফলের সূত্রে cot(১৮০°/n) আসে।",
+     "en": "A regular polygon splits into n congruent isosceles triangles from the centre, which is where cot(180°/n) enters the area formula."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = (na²/৪) cot(১৮০°/n)",
+     "en": "area = (na²/4) cot(180°/n)"
+    },
+    "steps": {
+     "bn": [
+      "n = ৫, a = ৪ ∴ na²/৪ = ৫ × ১৬ ÷ ৪ = ২০।",
+      "cot(১৮০°/৫) = cot ৩৬° = ১.৩৭৬৪।",
+      "ক্ষেত্রফল = ২০ × ১.৩৭৬৪ = ২৭.৫৩ বর্গ সে.মি.; ∴ (ঘ)।"
+     ],
+     "en": [
+      "n = 5, a = 4 ∴ na²/4 = 5 × 16 ÷ 4 = 20.",
+      "cot(180°/5) = cot 36° = 1.3764.",
+      "Area = 20 × 1.3764 = 27.53 cm²; ∴ (d)."
+     ]
+    },
+    "answer": {
+     "bn": "(ঘ) ২৭.৫৩ বর্গ সে.মি.",
+     "en": "(d) 27.53 cm²"
+    },
+    "check": {
+     "bn": "SymPy: ২৭.৫২৭৬ — ছাপা উত্তর ২৭.৫৩-এর সঙ্গে মেলে।",
+     "en": "SymPy: 27.5276, which rounds to the printed 27.53."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পাঁচটি ত্রিভুজে ভাগ",
+      "en": "Alternative: split into five triangles"
+     },
+     "steps": {
+      "bn": [
+       "অ্যাপোথেম = (a/২) ÷ tan ৩৬° = ২ ÷ ০.৭২৬৫ = ২.৭৫৩ সে.মি.।",
+       "প্রতি ত্রিভুজ = ½ × ৪ × ২.৭৫৩ = ৫.৫০৬; পাঁচটি = ২৭.৫৩ বর্গ সে.মি.।"
+      ],
+      "en": [
+       "Apothem = (a/2) ÷ tan 36° = 2 ÷ 0.7265 = 2.753 cm.",
+       "Each triangle = ½ × 4 × 2.753 = 5.506; five of them = 27.53 cm²."
+      ]
+     },
+     "answer": {
+      "bn": "২৭.৫৩ বর্গ সে.মি.",
+      "en": "27.53 cm²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0015",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৪, MCQ ০৬ — ব.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 214, MCQ 6 — Barishal Board 2025"
+    },
+    "board": {
+     "bn": "বরিশাল ২০২৫; দিনাজপুর ২০২৩; যশোর ২০১৯",
+     "en": "Barishal 2025; Dinajpur 2023; Jashore 2019"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 214,
+    "pdf_page": 220
+   },
+   "concept_ids": [
+    "CH16-CON016"
+   ],
+   "text": {
+    "bn": "কোনো বৃত্তের ব্যাসার্ধ ১০ সে.মি. হলে, এর যে বৃত্তচাপ কেন্দ্রে ৬০° কোণ তৈরি করে তার দৈর্ঘ্য কত? (ক) ৫π/৩ (খ) ১০π/৩ (গ) ২৫π/৩ (ঘ) ৫০π/৩",
+    "en": "A circle has radius 10 cm. What is the length of the arc that subtends 60° at the centre? (a) 5π/3 (b) 10π/3 (c) 25π/3 (d) 50π/3"
+   },
+   "solution": {
+    "given": {
+     "bn": "r = ১০ সে.মি., θ = ৬০°",
+     "en": "r = 10 cm, θ = 60°"
+    },
+    "required": {
+     "bn": "চাপের দৈর্ঘ্য।",
+     "en": "the arc length."
+    },
+    "concept": {
+     "bn": "চাপ পুরো পরিধির θ/৩৬০ অংশ, তাই s = ২πr × θ/৩৬০ = πrθ/১৮০।",
+     "en": "An arc is the θ/360 part of the whole circumference, so s = 2πr × θ/360 = πrθ/180."
+    },
+    "formula": {
+     "bn": "s = πrθ/১৮০",
+     "en": "s = πrθ/180"
+    },
+    "steps": {
+     "bn": [
+      "s = πrθ/১৮০ = π × ১০ × ৬০ ÷ ১৮০।",
+      "= ১০π/৩ সে.মি.।",
+      "∴ (খ) ১০π/৩ সঠিক।"
+     ],
+     "en": [
+      "s = πrθ/180 = π × 10 × 60 ÷ 180.",
+      "= 10π/3 cm.",
+      "∴ (b) 10π/3 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ১০π/৩ সে.মি.",
+     "en": "(b) 10π/3 cm"
+    },
+    "check": {
+     "bn": "১০π/৩ = ১০.৪৭২; পরিধির ষষ্ঠাংশ ২π × ১০ ÷ ৬ = ১০.৪৭২ — একই (SymPy)।",
+     "en": "10π/3 = 10.472, and a sixth of the circumference 2π × 10 ÷ 6 = 10.472 — the same (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পরিধির ভগ্নাংশ হিসেবে",
+      "en": "Alternative: as a fraction of the circumference"
+     },
+     "steps": {
+      "bn": [
+       "৬০° হলো ৩৬০°-এর ১/৬, ∴ চাপ = পরিধি ÷ ৬ = ২π × ১০ ÷ ৬ = ১০π/৩।"
+      ],
+      "en": [
+       "60° is a sixth of 360°, ∴ arc = circumference ÷ 6 = 2π × 10 ÷ 6 = 10π/3."
+      ]
+     },
+     "answer": {
+      "bn": "১০π/৩",
+      "en": "10π/3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0016",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ০৭ — য.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 7 — Jashore Board 2025"
+    },
+    "board": {
+     "bn": "যশোর বোর্ড ২০২৫",
+     "en": "Jashore Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON009"
+   ],
+   "text": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে ABCD বর্গ অন্তর্লিখিত এবং AC = ৮√২ একক। AB বাহুর দৈর্ঘ্য কত একক? (ক) ২ (খ) ৪ (গ) ৮ (ঘ) ৮√৩",
+    "en": "Square ABCD is inscribed in a circle with centre O, and AC = 8√2 units. What is AB? (a) 2 (b) 4 (c) 8 (d) 8√3"
+   },
+   "solution": {
+    "given": {
+     "bn": "বর্গের কর্ণ AC = ৮√২ একক",
+     "en": "the square's diagonal AC = 8√2 units"
+    },
+    "required": {
+     "bn": "বাহু AB।",
+     "en": "the side AB."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণ = বাহু × √২, তাই বাহু = কর্ণ ÷ √২।",
+     "en": "A square's diagonal is side × √2, so side = diagonal ÷ √2."
+    },
+    "formula": {
+     "bn": "a = কর্ণ ÷ √২",
+     "en": "a = diagonal ÷ √2"
+    },
+    "steps": {
+     "bn": [
+      "AB = AC ÷ √২ = ৮√২ ÷ √২।",
+      "= ৮ একক।",
+      "∴ (গ) ৮ একক সঠিক।"
+     ],
+     "en": [
+      "AB = AC ÷ √2 = 8√2 ÷ √2.",
+      "= 8 units.",
+      "∴ (c) 8 units is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ৮ একক",
+     "en": "(c) 8 units"
+    },
+    "check": {
+     "bn": "৮² + ৮² = ১২৮ = (৮√২)² ✓ — কর্ণের মান মিলে যায় (SymPy)।",
+     "en": "8² + 8² = 128 = (8√2)² ✓ — the diagonal checks out (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পিথাগোরাস দিয়ে",
+      "en": "Alternative: through Pythagoras"
+     },
+     "steps": {
+      "bn": [
+       "AB = BC = a এবং AB² + BC² = AC² ⇒ ২a² = ১২৮।",
+       "⇒ a² = ৬৪ ⇒ a = ৮ একক।"
+      ],
+      "en": [
+       "AB = BC = a and AB² + BC² = AC² ⇒ 2a² = 128.",
+       "⇒ a² = 64 ⇒ a = 8 units."
+      ]
+     },
+     "answer": {
+      "bn": "৮ একক",
+      "en": "8 units"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0017",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ০৮ — [য.বো., কু.বো., দি.বো. '২৫]",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 8 — [Jashore, Cumilla, Dinajpur 2025]"
+    },
+    "board": {
+     "bn": "যশোর, কুমিল্লা ও দিনাজপুর ২০২৫; ঢাকা ২০২৩; সিলেট ২০২০; দিনাজপুর ২০১৯",
+     "en": "Jashore, Cumilla and Dinajpur 2025; Dhaka 2023; Sylhet 2020; Dinajpur 2019"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON017",
+    "CH16-CON009"
+   ],
+   "text": {
+    "bn": "O কেন্দ্রবিশিষ্ট বৃত্তে ABCD বর্গ অন্তর্লিখিত এবং AC = ৮√২ একক। বৃত্তের ক্ষেত্রফল কত বর্গ একক? (ক) ৫০.২৪ (খ) ১০০.৫৩ (গ) ২০০.৯৬ (ঘ) ৪০১.৯২",
+    "en": "Square ABCD is inscribed in a circle with centre O, and AC = 8√2 units. What is the area of the circle? (a) 50.24 (b) 100.53 (c) 200.96 (d) 401.92"
+   },
+   "solution": {
+    "given": {
+     "bn": "বর্গের কর্ণ AC = ৮√২ একক",
+     "en": "the square's diagonal AC = 8√2 units"
+    },
+    "required": {
+     "bn": "বৃত্তের ক্ষেত্রফল।",
+     "en": "the area of the circle."
+    },
+    "concept": {
+     "bn": "বর্গের কর্ণই পরিবৃত্তের ব্যাস, কারণ কর্ণের দুই প্রান্ত বৃত্তের উপর এবং কেন্দ্র কর্ণের midpoint।",
+     "en": "The square's diagonal is the diameter of its circumcircle: both ends lie on the circle and the centre is the diagonal's midpoint."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = πr², ২r = কর্ণ",
+     "en": "area = πr² with 2r = diagonal"
+    },
+    "steps": {
+     "bn": [
+      "২r = ৮√২ ⇒ r = ৪√২ একক।",
+      "ক্ষেত্রফল = πr² = π × ৩২ = ১০০.৫৩ বর্গ একক।",
+      "∴ (খ) ১০০.৫৩ সঠিক।"
+     ],
+     "en": [
+      "2r = 8√2 ⇒ r = 4√2 units.",
+      "Area = πr² = π × 32 = 100.53 cm².",
+      "∴ (b) 100.53 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ১০০.৫৩ বর্গ একক",
+     "en": "(b) 100.53 square units"
+    },
+    "check": {
+     "bn": "৩২π = ১০০.৫৩১ — ছাপা উত্তর মেলে (SymPy)।",
+     "en": "32π = 100.531, matching the printed answer (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ব্যাসের বর্গ দিয়ে",
+      "en": "Alternative: from the diameter"
+     },
+     "steps": {
+      "bn": [
+       "ক্ষেত্রফল = πd²/৪ = π × (৮√২)² ÷ ৪ = π × ১২৮ ÷ ৪ = ৩২π = ১০০.৫৩।"
+      ],
+      "en": [
+       "Area = πd²/4 = π × (8√2)² ÷ 4 = π × 128 ÷ 4 = 32π = 100.53."
+      ]
+     },
+     "answer": {
+      "bn": "১০০.৫৩ বর্গ একক",
+      "en": "100.53 square units"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0018",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ০৯ — য.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 9 — Jashore Board 2025"
+    },
+    "board": {
+     "bn": "যশোর বোর্ড ২০২৫",
+     "en": "Jashore Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON009"
+   ],
+   "text": {
+    "bn": "একটি বর্গের পরিসীমা a/৩ একক হলে এর ক্ষেত্রফল নিচের কোনটি? (ক) a²/৯ (খ) a²/৩৬ (গ) a²/১৪৪ (ঘ) a²/২৫৬",
+    "en": "A square has perimeter a/3 units. Which one is its area? (a) a²/9 (b) a²/36 (c) a²/144 (d) a²/256"
+   },
+   "solution": {
+    "given": {
+     "bn": "পরিসীমা = a/৩ একক",
+     "en": "perimeter = a/3 units"
+    },
+    "required": {
+     "bn": "ক্ষেত্রফল।",
+     "en": "the area."
+    },
+    "concept": {
+     "bn": "বর্গের চার বাহু সমান, তাই বাহু = পরিসীমা ÷ ৪; তারপর বাহুর বর্গই ক্ষেত্রফল।",
+     "en": "All four sides are equal, so side = perimeter ÷ 4; the area is that side squared."
+    },
+    "formula": {
+     "bn": "বাহু = P/৪, ক্ষেত্রফল = বাহু²",
+     "en": "side = P/4, area = side²"
+    },
+    "steps": {
+     "bn": [
+      "বাহু = (a/৩) ÷ ৪ = a/১২ একক।",
+      "ক্ষেত্রফল = (a/১২)² = a²/১৪৪ বর্গ একক।",
+      "∴ (গ) a²/১৪৪ সঠিক।"
+     ],
+     "en": [
+      "Side = (a/3) ÷ 4 = a/12 units.",
+      "Area = (a/12)² = a²/144 square units.",
+      "∴ (c) a²/144 is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) a²/১৪৪",
+     "en": "(c) a²/144"
+    },
+    "check": {
+     "bn": "a = ১২ বসালে পরিসীমা ৪, বাহু ১, ক্ষেত্রফল ১ = ১৪৪/১৪৪ ✓ (SymPy)।",
+     "en": "With a = 12: perimeter 4, side 1, area 1 = 144/144 ✓ (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: পরিসীমা থেকে সোজা সূত্র",
+      "en": "Alternative: straight from the perimeter"
+     },
+     "steps": {
+      "bn": [
+       "বর্গের ক্ষেত্রফল = পরিসীমা² ÷ ১৬ = (a/৩)² ÷ ১৬ = a²/৯ ÷ ১৬ = a²/১৪৪।"
+      ],
+      "en": [
+       "Square area = perimeter² ÷ 16 = (a/3)² ÷ 16 = a²/9 ÷ 16 = a²/144."
+      ]
+     },
+     "answer": {
+      "bn": "a²/১৪৪",
+      "en": "a²/144"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0019",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ১০ — কু.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 10 — Cumilla Board 2025"
+    },
+    "board": {
+     "bn": "কুমিল্লা বোর্ড ২০২৫",
+     "en": "Cumilla Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON009"
+   ],
+   "text": {
+    "bn": "কোনো বর্গক্ষেত্রের ক্ষেত্রফল তার কর্ণের উপর অঙ্কিত বর্গক্ষেত্রের ক্ষেত্রফলের- (ক) অর্ধেক (খ) সমান (গ) দ্বিগুণ (ঘ) চারগুণ",
+    "en": "The area of a square is what fraction of the area of the square drawn on its diagonal? (a) half (b) equal (c) twice (d) four times"
+   },
+   "solution": {
+    "given": {
+     "bn": "একটি বর্গের বাহু s; তার কর্ণের উপর আরেকটি বর্গ।",
+     "en": "a square of side s, and the square on its diagonal."
+    },
+    "required": {
+     "bn": "দুই ক্ষেত্রফলের অনুপাত।",
+     "en": "the ratio of the two areas."
+    },
+    "concept": {
+     "bn": "কর্ণের উপর অঙ্কিত বর্গের বাহু কর্ণের সমান; কর্ণ = s√২, তাই তার ক্ষেত্রফল ২s²।",
+     "en": "The square on the diagonal has the diagonal as its side; the diagonal is s√2, so its area is 2s²."
+    },
+    "formula": {
+     "bn": "কর্ণ = s√২, কর্ণের উপর বর্গের ক্ষেত্রফল = ২s²",
+     "en": "diagonal = s√2, square on it = 2s²"
+    },
+    "steps": {
+     "bn": [
+      "বর্গের ক্ষেত্রফল = s²; কর্ণ = s√২।",
+      "কর্ণের উপর বর্গের ক্ষেত্রফল = (s√২)² = ২s²।",
+      "অনুপাত = s² : ২s² = ১ : ২, ∴ অর্ধেক ⇒ (ক)।"
+     ],
+     "en": [
+      "Square area = s²; diagonal = s√2.",
+      "Square on the diagonal = (s√2)² = 2s².",
+      "Ratio = s² : 2s² = 1 : 2, ∴ half ⇒ (a)."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) অর্ধেক",
+     "en": "(a) half"
+    },
+    "check": {
+     "bn": "s = ১ নিলে ক্ষেত্রফল ১ ও ২; ১ ÷ ২ = ১/২ ✓ (SymPy)।",
+     "en": "With s = 1 the areas are 1 and 2; 1 ÷ 2 = 1/2 ✓ (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: একটি নির্দিষ্ট বর্গ দিয়ে",
+      "en": "Alternative: test one square"
+     },
+     "steps": {
+      "bn": [
+       "বাহু ১ একক ধরি: ক্ষেত্রফল ১; কর্ণ √২; কর্ণের উপর বর্গের ক্ষেত্রফল ২।",
+       "∴ মূল বর্গটি অর্ধেক — (ক)।"
+      ],
+      "en": [
+       "Take side 1: area 1; diagonal √2; the square on it has area 2.",
+       "∴ the original square is half of it — (a)."
+      ]
+     },
+     "answer": {
+      "bn": "অর্ধেক",
+      "en": "half"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0020",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ১১ — ঢা.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 11 — Dhaka Board 2025"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড ২০২৫",
+     "en": "Dhaka Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON017",
+    "CH16-CON008"
+   ],
+   "text": {
+    "bn": "১০ সে.মি. × ৬ সে.মি. আয়তক্ষেত্রের ভেতরে ৬ সে.মি. ব্যাসের একটি বৃত্ত আঁকা আছে। আয়তক্ষেত্রের দাগাঙ্কিত (বৃত্তের বাইরের) অংশের ক্ষেত্রফল কত বর্গ সে.মি.? (ক) ২৮.২৭ (খ) ৩১.৭৩ (গ) ৩৩.২৭ (ঘ) ৬০",
+    "en": "A circle of diameter 6 cm is drawn inside a 10 cm × 6 cm rectangle. What is the area of the shaded part (rectangle outside the circle)? (a) 28.27 (b) 31.73 (c) 33.27 (d) 60"
+   },
+   "solution": {
+    "given": {
+     "bn": "আয়তক্ষেত্র ১০ × ৬ সে.মি., বৃত্তের ব্যাস ৬ সে.মি.",
+     "en": "rectangle 10 × 6 cm, circle diameter 6 cm"
+    },
+    "required": {
+     "bn": "আয়তক্ষেত্র থেকে বৃত্ত বাদ দিলে যে অংশ থাকে তার ক্ষেত্রফল।",
+     "en": "the area left when the circle is removed from the rectangle."
+    },
+    "concept": {
+     "bn": "দাগাঙ্কিত অংশ = আয়তক্ষেত্রের ক্ষেত্রফল − বৃত্তের ক্ষেত্রফল; ব্যাস ৬ হলে r = ৩।",
+     "en": "Shaded area = rectangle area − circle area, with r = 3 for a diameter of 6."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = ab − πr²",
+     "en": "area = ab − πr²"
+    },
+    "steps": {
+     "bn": [
+      "আয়তক্ষেত্রের ক্ষেত্রফল = ১০ × ৬ = ৬০ বর্গ সে.মি.।",
+      "বৃত্তের ক্ষেত্রফল = πr² = ৩.১৪১৬ × ৯ = ২৮.২৭ বর্গ সে.মি.।",
+      "দাগাঙ্কিত = ৬০ − ২৮.২৭ = ৩১.৭৩ বর্গ সে.মি.; ∴ (খ)।"
+     ],
+     "en": [
+      "Rectangle area = 10 × 6 = 60 cm².",
+      "Circle area = πr² = 3.1416 × 9 = 28.27 cm².",
+      "Shaded = 60 − 28.27 = 31.73 cm²; ∴ (b)."
+     ]
+    },
+    "answer": {
+     "bn": "(খ) ৩১.৭৩ বর্গ সে.মি.",
+     "en": "(b) 31.73 cm²"
+    },
+    "check": {
+     "bn": "৬০ − ৯π = ৩১.৭২৫৭ ≈ ৩১.৭৩ ✓ (SymPy)।",
+     "en": "60 − 9π = 31.7257 ≈ 31.73 ✓ (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: π = ৩.১৪ ধরে দ্রুত",
+      "en": "Alternative: quick π = 3.14"
+     },
+     "steps": {
+      "bn": [
+       "বৃত্ত = ৯ × ৩.১৪ = ২৮.২৬; দাগাঙ্কিত = ৬০ − ২৮.২৬ = ৩১.৭৪।",
+       "বিকল্পগুলোর মধ্যে ৩১.৭৩-ই সবচেয়ে কাছে — ∴ (খ)।"
+      ],
+      "en": [
+       "Circle = 9 × 3.14 = 28.26; shaded = 60 − 28.26 = 31.74.",
+       "Of the options only 31.73 is this close — ∴ (b)."
+      ]
+     },
+     "answer": {
+      "bn": "৩১.৭৩ বর্গ সে.মি.",
+      "en": "31.73 cm²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0021",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ১৩ — দি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 13 — Dinajpur Board 2025"
+    },
+    "board": {
+     "bn": "দিনাজপুর বোর্ড ২০২৫",
+     "en": "Dinajpur Board 2025"
+    },
+    "year": "2025",
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON011"
+   ],
+   "text": {
+    "bn": "রম্বসের এক বাহুর দৈর্ঘ্য ৬ সে.মি. হলে, এর পরিসীমা কত? (ক) ৬√২ সে.মি. (খ) ১২ সে.মি. (গ) ২৪ সে.মি. (ঘ) ৩৬ সে.মি.",
+    "en": "A rhombus has one side 6 cm. What is its perimeter? (a) 6√2 cm (b) 12 cm (c) 24 cm (d) 36 cm"
+   },
+   "solution": {
+    "given": {
+     "bn": "রম্বসের বাহু = ৬ সে.মি.",
+     "en": "rhombus side = 6 cm"
+    },
+    "required": {
+     "bn": "পরিসীমা।",
+     "en": "the perimeter."
+    },
+    "concept": {
+     "bn": "রম্বসের চারটি বাহুই সমান, তাই পরিসীমা = ৪ × বাহু।",
+     "en": "All four sides of a rhombus are equal, so perimeter = 4 × side."
+    },
+    "formula": {
+     "bn": "পরিসীমা = ৪a",
+     "en": "perimeter = 4a"
+    },
+    "steps": {
+     "bn": [
+      "পরিসীমা = ৪ × ৬ = ২৪ সে.মি.।",
+      "∴ (গ) ২৪ সে.মি. সঠিক।"
+     ],
+     "en": [
+      "Perimeter = 4 × 6 = 24 cm.",
+      "∴ (c) 24 cm is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ২৪ সে.মি.",
+     "en": "(c) 24 cm"
+    },
+    "check": {
+     "bn": "পাশাপাশি চার বাহু যোগ করলেও ৬ + ৬ + ৬ + ৬ = ২৪ ✓।",
+     "en": "Adding the four sides gives 6 + 6 + 6 + 6 = 24 as well ✓."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কর্ণ থেকে বাহু যাচাই",
+      "en": "Alternative: cross-check with the diagonals"
+     },
+     "steps": {
+      "bn": [
+       "কর্ণ d₁, d₂ জানা থাকলে বাহু = ½√(d₁² + d₂²); এখানে বাহু সরাসরি দেওয়া, তাই কর্ণ লাগে না।",
+       "উদাহরণ: d₁ = ১২, d₂ = ০ হলে বাহু ৬ — তখনও পরিসীমা ২৪।"
+      ],
+      "en": [
+       "If the diagonals are known, side = ½√(d₁² + d₂²); here the side is given, so no diagonal is needed.",
+       "Check: d₁ = 12, d₂ = 0 gives side 6, and again perimeter 24."
+      ]
+     },
+     "answer": {
+      "bn": "২৪ সে.মি.",
+      "en": "24 cm"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0022",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ১৪ — দি.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 14 — Dinajpur Board 2025"
+    },
+    "board": {
+     "bn": "দিনাজপুর ২০২৫; ঢাকা ও যশোর ২০২৩; বরিশাল ২০২২; দিনাজপুর ২০১৯; সকল বোর্ড ২০১৮",
+     "en": "Dinajpur 2025; Dhaka and Jashore 2023; Barishal 2022; Dinajpur 2019; all boards 2018"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON003"
+   ],
+   "text": {
+    "bn": "কোনো ত্রিভুজে PQ = ৮ সে.মি., QR = ৯ সে.মি. এবং ∠PQR = ৩০° হলে ΔPQR এর ক্ষেত্রফল কত বর্গ সে.মি.? (ক) ১৮ (খ) ১৮√৩ (গ) ৩৬ (ঘ) ৩৬√৩",
+    "en": "In triangle PQR, PQ = 8 cm, QR = 9 cm and ∠PQR = 30°. What is the area of ΔPQR in cm²? (a) 18 (b) 18√3 (c) 36 (d) 36√3"
+   },
+   "solution": {
+    "given": {
+     "bn": "PQ = ৮ সে.মি., QR = ৯ সে.মি., অন্তর্ভুক্ত কোণ ∠Q = ৩০°",
+     "en": "PQ = 8 cm, QR = 9 cm, included angle ∠Q = 30°"
+    },
+    "required": {
+     "bn": "ত্রিভুজের ক্ষেত্রফল।",
+     "en": "the area of the triangle."
+    },
+    "concept": {
+     "bn": "দুই বাহু ও তাদের অন্তর্ভুক্ত কোণ জানা থাকলে ক্ষেত্রফল = ½ ab sin C।",
+     "en": "When two sides and the included angle are known, area = ½ ab sin C."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = ½ ab sin C",
+     "en": "area = ½ ab sin C"
+    },
+    "steps": {
+     "bn": [
+      "ক্ষেত্রফল = ½ × PQ × QR × sin ৩০° = ½ × ৮ × ৯ × ½।",
+      "= ৩৬ × ০.৫ = ১৮ বর্গ সে.মি.।",
+      "∴ (ক) ১৮ বর্গ সে.মি. সঠিক।"
+     ],
+     "en": [
+      "Area = ½ × PQ × QR × sin 30° = ½ × 8 × 9 × ½.",
+      "= 36 × 0.5 = 18 cm².",
+      "∴ (a) 18 cm² is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) ১৮ বর্গ সে.মি.",
+     "en": "(a) 18 cm²"
+    },
+    "check": {
+     "bn": "SymPy: ½ × ৮ × ৯ × sin ৩০° = ১৮.০০০ ✓।",
+     "en": "SymPy: ½ × 8 × 9 × sin 30° = 18.000 ✓."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উচ্চতা এঁকে",
+      "en": "Alternative: drop the height"
+     },
+     "steps": {
+      "bn": [
+       "P থেকে QR-এর উপর লম্ব h = PQ sin ৩০° = ৮ × ½ = ৪ সে.মি.।",
+       "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা = ½ × ৯ × ৪ = ১৮ বর্গ সে.মি.।"
+      ],
+      "en": [
+       "The perpendicular from P to QR is h = PQ sin 30° = 8 × ½ = 4 cm.",
+       "Area = ½ × base × height = ½ × 9 × 4 = 18 cm²."
+      ]
+     },
+     "answer": {
+      "bn": "১৮ বর্গ সে.মি.",
+      "en": "18 cm²"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH16-Q0023",
+   "marks": 1,
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ২১৫, MCQ ১৫ — য.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 215, MCQ 15 — Jashore Board 2025"
+    },
+    "board": {
+     "bn": "যশোর ২০২৫; বরিশাল ২০২৪",
+     "en": "Jashore 2025; Barishal 2024"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 215,
+    "pdf_page": 221
+   },
+   "concept_ids": [
+    "CH16-CON007"
+   ],
+   "text": {
+    "bn": "একটি সমদ্বিবাহু সমকোণী ত্রিভুজের সমান সমান বাহুদ্বয়ের প্রতিটির দৈর্ঘ্য ২a সে.মি. হলে ত্রিভুজটির ক্ষেত্রফল কত বর্গ সে.মি.? (ক) a²/২ (খ) a² (গ) ২a² (ঘ) ৪a²",
+    "en": "In an isosceles right triangle each of the two equal sides is 2a cm. What is its area in cm²? (a) a²/2 (b) a² (c) 2a² (d) 4a²"
+   },
+   "solution": {
+    "given": {
+     "bn": "সমান বাহু দুটি = ২a ও ২a, তাদের অন্তর্ভুক্ত কোণ ৯০°",
+     "en": "the equal sides are 2a and 2a with 90° between them"
+    },
+    "required": {
+     "bn": "ক্ষেত্রফল।",
+     "en": "the area."
+    },
+    "concept": {
+     "bn": "সমদ্বিবাহু সমকোণী ত্রিভুজে সমান বাহু দুটিই লম্ব, তাই একটি বাহুকে ভূমি ও অন্যটিকে উচ্চতা ধরা যায়।",
+     "en": "In an isosceles right triangle the two equal sides are perpendicular, so one can be the base and the other the height."
+    },
+    "formula": {
+     "bn": "ক্ষেত্রফল = ½ × ভূমি × উচ্চতা",
+     "en": "area = ½ × base × height"
+    },
+    "steps": {
+     "bn": [
+      "ভূমি = ২a, উচ্চতা = ২a (কারণ বাহু দুটি পরস্পর লম্ব)।",
+      "ক্ষেত্রফল = ½ × ২a × ২a = ২a² বর্গ সে.মি.।",
+      "∴ (গ) ২a² সঠিক।"
+     ],
+     "en": [
+      "Base = 2a, height = 2a (the two sides are perpendicular).",
+      "Area = ½ × 2a × 2a = 2a² cm².",
+      "∴ (c) 2a² is correct."
+     ]
+    },
+    "answer": {
+     "bn": "(গ) ২a²",
+     "en": "(c) 2a²"
+    },
+    "check": {
+     "bn": "a = ১ বসালে বাহু ২ ও ২, ক্ষেত্রফল ২ = ২a² ✓ (SymPy: 2*a**2)।",
+     "en": "With a = 1 the sides are 2 and 2, area 2 = 2a² ✓ (SymPy: 2*a**2)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: বর্গের অর্ধেক হিসেবে",
+      "en": "Alternative: half of a square"
+     },
+     "steps": {
+      "bn": [
+       "সমান বাহু দুটিকে বর্গের দুই বাহু ধরলে বর্গের ক্ষেত্রফল (২a)² = ৪a²।",
+       "কর্ণটি বর্গটিকে দুই সমান ত্রিভুজে ভাগ করে, ∴ ক্ষেত্রফল = ½ × ৪a² = ২a²।"
+      ],
+      "en": [
+       "Treat the two equal sides as sides of a square: its area is (2a)² = 4a².",
+       "The diagonal halves that square, ∴ area = ½ × 4a² = 2a²."
+      ]
+     },
+     "answer": {
+      "bn": "২a²",
+      "en": "2a²"
+     }
+    }
+   ]
   }
  ],
  "concept_check": [
