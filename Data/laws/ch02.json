@@ -1,65 +1,345 @@
 {
-  "chapter": 2,
-  "laws": [
-    {
-      "id": "CH02-L001",
-      "page": 26,
-      "topic": "CH02-T03",
-      "title": {"bn": "সংযোগ, ছেদ ও অন্তর", "en": "Union, intersection and difference"},
-      "statement": {"bn": "সংযোগে দুই সেটের সব সদস্য একত্র হয়, ছেদে কেবল সাধারণ সদস্য থাকে এবং অন্তরে প্রথম সেটের যে সদস্য দ্বিতীয়টিতে নেই তা থাকে।", "en": "The union collects every member of both sets, the intersection keeps only the common members, and the difference keeps the members of the first set that are not in the second."},
-      "expr": "A ∪ B = {x : x ∈ A অথবা x ∈ B} ;  A ∩ B = {x : x ∈ A এবং x ∈ B} ;  A − B = {x : x ∈ A, x ∉ B}",
-      "why": {"bn": ["সংযোগের শর্ত ‘অথবা’ — যেকোনো একটি সেটে থাকলেই সদস্য গণ্য হয়।", "ছেদের শর্ত ‘এবং’ — দুই সেটেই থাকতে হবে।", "অন্তরে কেবল A-এর সদস্য নেওয়া হয় এবং B-এর সদস্য বাদ দেওয়া হয়।"], "en": ["The union uses ‘or’: membership of either set is enough.", "The intersection uses ‘and’: the element must belong to both.", "The difference takes members of A only, removing those that also lie in B."]},
-      "condition": {"bn": "A ও B একই সার্বিক সেট U-এর উপসেট হতে হবে।", "en": "A and B must be subsets of the same universal set U."},
-      "example": {"bn": "A = {১, ২, ৩}, B = {৩, ৪} হলে A ∪ B = {১, ২, ৩, ৪}, A ∩ B = {৩}, A − B = {১, ২}।", "en": "With A = {1, 2, 3} and B = {3, 4}: A ∪ B = {1, 2, 3, 4}, A ∩ B = {3} and A − B = {1, 2}."},
-      "pitfall": {"bn": "A − B আর B − A এক নয়; অন্তর বিনিময়যোগ্য নয়।", "en": "A − B and B − A are different sets; difference is not commutative."}
-    },
-    {
-      "id": "CH02-L002",
-      "page": 28,
-      "topic": "CH02-T03",
-      "title": {"bn": "পাওয়ার সেটের সদস্যসংখ্যা", "en": "Number of members of a power set"},
-      "statement": {"bn": "n সদস্যের একটি সেটের সব উপসেট নিয়ে পাওয়ার সেট গঠিত; তার সদস্যসংখ্যা ২ⁿ।", "en": "The power set consists of all subsets of a set; a set with n members has a power set with 2ⁿ members."},
-      "expr": "n(P(A)) = 2ⁿ",
-      "why": {"bn": ["প্রতিটি সদস্যের জন্য দুইটি স্বাধীন সিদ্ধান্ত: উপসেটে থাকবে কি থাকবে না।", "n সদস্যের জন্য সিদ্ধান্তের সমাবেশ = ২ × ২ × … × ২ (nবার) = ২ⁿ।", "এর মধ্যে ফাঁকা সেট ও সেটটি নিজেও একটি উপসেট হিসেবে ধরা হয়।"], "en": ["Each member gives an independent choice: it is in the subset or it is not.", "For n members the number of choice patterns is 2 × 2 × … × 2, n times, which is 2ⁿ.", "The empty set and the set itself are counted among those subsets."]},
-      "condition": {"bn": "A সসীম সেট; n = n(A)। অসীম সেটের ক্ষেত্রে এই গণনা খাটে না।", "en": "A is a finite set with n = n(A); the count does not apply to infinite sets."},
-      "example": {"bn": "A = {a, b, c} হলে n(P(A)) = ২³ = ৮।", "en": "For A = {a, b, c}, n(P(A)) = 2³ = 8."},
-      "pitfall": {"bn": "উপসেটের সংখ্যায় ফাঁকা সেট ভুলে যাওয়া; ২ⁿ হিসাবেই সেটি ধরা থাকে।", "en": "Do not forget the empty set; the 2ⁿ count already includes it."}
-    },
-    {
-      "id": "CH02-L003",
-      "page": 29,
-      "topic": "CH02-T04",
-      "title": {"bn": "কার্তেসীয় গুণজ ও তার আকার", "en": "Cartesian product and its size"},
-      "statement": {"bn": "দুই সেটের সদস্য দিয়ে গঠিত সব ক্রমজোড়ের সেটই কার্তেসীয় গুণজ; তার সদস্যসংখ্যা দুই সেটের সদস্যসংখ্যার গুণফল।", "en": "The Cartesian product is the set of all ordered pairs drawn from the two sets, and its size is the product of their sizes."},
-      "expr": "A × B = {(x, y) : x ∈ A, y ∈ B} ;   n(A × B) = n(A) × n(B)",
-      "why": {"bn": ["প্রথম স্থানে A-এর যেকোনো একটি সদস্য বসানো যায় — n(A)টি উপায়।", "প্রতিটি উপায়ের জন্য দ্বিতীয় স্থানে B-এর যেকোনো সদস্য বসানো যায় — n(B)টি উপায়।", "গুণন নীতিতে মোট ক্রমজোড় = n(A) × n(B)।"], "en": ["The first position takes any member of A, giving n(A) choices.", "For each choice the second position takes any member of B, giving n(B) choices.", "By the multiplication principle the total number of pairs is n(A) × n(B)."]},
-      "condition": {"bn": "A ও B সসীম সেট; ক্রমজোড়ে ক্রম গুরুত্বপূর্ণ, তাই (x, y) ≠ (y, x)।", "en": "A and B are finite; order matters in a pair, so (x, y) is not (y, x)."},
-      "example": {"bn": "A = {১, ২}, B = {a, b, c} হলে n(A × B) = ২ × ৩ = ৬।", "en": "For A = {1, 2} and B = {a, b, c}, n(A × B) = 2 × 3 = 6."},
-      "pitfall": {"bn": "A × B ও B × A সমান ভাবা ভুল; সদস্যসংখ্যা সমান হলেও ক্রমজোড়গুলো আলাদা।", "en": "A × B is not B × A; the counts match but the pairs differ."}
-    },
-    {
-      "id": "CH02-L004",
-      "page": 30,
-      "topic": "CH02-T03",
-      "title": {"bn": "সংযোগের সদস্যসংখ্যা গণনা", "en": "Counting the members of a union"},
-      "statement": {"bn": "দুই সেটের সংযোগের সদস্যসংখ্যা দুই সেটের সদস্যসংখ্যার যোগফল থেকে ছেদের সদস্যসংখ্যা বাদ দিয়ে পাওয়া যায়।", "en": "The size of a union is the sum of the two sizes minus the size of the intersection."},
-      "expr": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
-      "why": {"bn": ["n(A) + n(B) যোগ করলে ছেদের প্রতিটি সদস্য দুইবার গণনা হয়।", "সুতরাং একবার গণনা করতে হলে ছেদের সদস্যসংখ্যা একবার বিয়োগ করতে হয়।", "ছেদ ফাঁকা হলে n(A ∩ B) = ০, তখন সরল যোগফলই উত্তর।"], "en": ["Adding n(A) and n(B) counts every common member twice.", "To count it once, subtract the size of the intersection once.", "When the sets are disjoint n(A ∩ B) = 0 and the answer is the plain sum."]},
-      "condition": {"bn": "A ও B সসীম সেট; তিন সেটের ক্ষেত্রে আরও দুটি ছেদপদ যোগ-বিয়োগ করতে হয়।", "en": "A and B are finite; for three sets the two-set and three-set intersections must also be added and subtracted."},
-      "example": {"bn": "n(A) = ২০, n(B) = ১৫, n(A ∩ B) = ৫ হলে n(A ∪ B) = ৩০।", "en": "With n(A) = 20, n(B) = 15 and n(A ∩ B) = 5, n(A ∪ B) = 30."},
-      "pitfall": {"bn": "ছেদ বিয়োগ না করে যোগফলকেই উত্তর ধরা — তাতে সাধারণ সদস্য দুইবার গোনা হয়।", "en": "Forgetting the subtraction double-counts the common members."}
-    },
-    {
-      "id": "CH02-L005",
-      "page": 31,
-      "topic": "CH02-T03",
-      "title": {"bn": "ডি মরগানের সূত্র", "en": "De Morgan's laws"},
-      "statement": {"bn": "সংযোগের পূরক ছেদের পূরকগুলোর ছেদ, আর ছেদের পূরক সংযোগের পূরকগুলোর সংযোগ।", "en": "The complement of a union is the intersection of the complements, and the complement of an intersection is the union of the complements."},
-      "expr": "(A ∪ B)′ = A′ ∩ B′ ;   (A ∩ B)′ = A′ ∪ B′",
-      "why": {"bn": ["x ∈ (A ∪ B)′ মানে x সংযোগে নেই, অর্থাৎ x ∉ A এবং x ∉ B।", "‘x ∉ A এবং x ∉ B’ লেখা যায় x ∈ A′ ∩ B′।", "দ্বিতীয় সূত্রে x ∈ (A ∩ B)′ মানে x একসঙ্গে দুই সেটে নেই, অর্থাৎ x ∉ A অথবা x ∉ B।"], "en": ["x ∈ (A ∪ B)′ means x is not in the union, so x ∉ A and x ∉ B.", "‘x ∉ A and x ∉ B’ is exactly x ∈ A′ ∩ B′.", "For the second law, x ∈ (A ∩ B)′ means x is not in both at once, so x ∉ A or x ∉ B."]},
-      "condition": {"bn": "পূরক নেওয়া হয় একই সার্বিক সেট U-এর সাপেক্ষে।", "en": "Both complements are taken with respect to the same universal set U."},
-      "example": {"bn": "U = {১,…,৬}, A = {১, ২}, B = {২, ৩} হলে (A ∪ B)′ = {৪, ৫, ৬} = A′ ∩ B′।", "en": "For U = {1,…,6}, A = {1, 2}, B = {2, 3}: (A ∪ B)′ = {4, 5, 6} = A′ ∩ B′."},
-      "pitfall": {"bn": "চিহ্ন না উল্টে (A ∪ B)′ = A′ ∪ B′ লেখা ভুল।", "en": "Writing (A ∪ B)′ = A′ ∪ B′ is wrong; the operation must also flip."}
-    }
-  ]
+ "chapter": 2,
+ "laws": [
+  {
+   "id": "CH02-L001",
+   "page": 26,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "সংযোগ, ছেদ ও অন্তর",
+    "en": "Union, intersection and difference"
+   },
+   "statement": {
+    "bn": "সংযোগে দুই সেটের সব সদস্য একত্র হয়, ছেদে কেবল সাধারণ সদস্য থাকে এবং অন্তরে প্রথম সেটের যে সদস্য দ্বিতীয়টিতে নেই তা থাকে।",
+    "en": "The union collects every member of both sets, the intersection keeps only the common members, and the difference keeps the members of the first set that are not in the second."
+   },
+   "expr": "A ∪ B = {x : x ∈ A অথবা x ∈ B} ;  A ∩ B = {x : x ∈ A এবং x ∈ B} ;  A − B = {x : x ∈ A, x ∉ B}",
+   "why": {
+    "bn": [
+     "সংযোগের শর্ত ‘অথবা’ — যেকোনো একটি সেটে থাকলেই সদস্য গণ্য হয়।",
+     "ছেদের শর্ত ‘এবং’ — দুই সেটেই থাকতে হবে।",
+     "অন্তরে কেবল A-এর সদস্য নেওয়া হয় এবং B-এর সদস্য বাদ দেওয়া হয়।"
+    ],
+    "en": [
+     "The union uses ‘or’: membership of either set is enough.",
+     "The intersection uses ‘and’: the element must belong to both.",
+     "The difference takes members of A only, removing those that also lie in B."
+    ]
+   },
+   "condition": {
+    "bn": "A ও B একই সার্বিক সেট U-এর উপসেট হতে হবে।",
+    "en": "A and B must be subsets of the same universal set U."
+   },
+   "example": {
+    "bn": "A = {১, ২, ৩}, B = {৩, ৪} হলে A ∪ B = {১, ২, ৩, ৪}, A ∩ B = {৩}, A − B = {১, ২}।",
+    "en": "With A = {1, 2, 3} and B = {3, 4}: A ∪ B = {1, 2, 3, 4}, A ∩ B = {3} and A − B = {1, 2}."
+   },
+   "pitfall": {
+    "bn": "A − B আর B − A এক নয়; অন্তর বিনিময়যোগ্য নয়।",
+    "en": "A − B and B − A are different sets; difference is not commutative."
+   }
+  },
+  {
+   "id": "CH02-L002",
+   "page": 28,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "পাওয়ার সেটের সদস্যসংখ্যা",
+    "en": "Number of members of a power set"
+   },
+   "statement": {
+    "bn": "n সদস্যের একটি সেটের সব উপসেট নিয়ে পাওয়ার সেট গঠিত; তার সদস্যসংখ্যা ২ⁿ।",
+    "en": "The power set consists of all subsets of a set; a set with n members has a power set with 2ⁿ members."
+   },
+   "expr": "n(P(A)) = 2ⁿ",
+   "why": {
+    "bn": [
+     "প্রতিটি সদস্যের জন্য দুইটি স্বাধীন সিদ্ধান্ত: উপসেটে থাকবে কি থাকবে না।",
+     "n সদস্যের জন্য সিদ্ধান্তের সমাবেশ = ২ × ২ × … × ২ (nবার) = ২ⁿ।",
+     "এর মধ্যে ফাঁকা সেট ও সেটটি নিজেও একটি উপসেট হিসেবে ধরা হয়।"
+    ],
+    "en": [
+     "Each member gives an independent choice: it is in the subset or it is not.",
+     "For n members the number of choice patterns is 2 × 2 × … × 2, n times, which is 2ⁿ.",
+     "The empty set and the set itself are counted among those subsets."
+    ]
+   },
+   "condition": {
+    "bn": "A সসীম সেট; n = n(A)। অসীম সেটের ক্ষেত্রে এই গণনা খাটে না।",
+    "en": "A is a finite set with n = n(A); the count does not apply to infinite sets."
+   },
+   "example": {
+    "bn": "A = {a, b, c} হলে n(P(A)) = ২³ = ৮।",
+    "en": "For A = {a, b, c}, n(P(A)) = 2³ = 8."
+   },
+   "pitfall": {
+    "bn": "উপসেটের সংখ্যায় ফাঁকা সেট ভুলে যাওয়া; ২ⁿ হিসাবেই সেটি ধরা থাকে।",
+    "en": "Do not forget the empty set; the 2ⁿ count already includes it."
+   }
+  },
+  {
+   "id": "CH02-L003",
+   "page": 29,
+   "topic": "CH02-T04",
+   "title": {
+    "bn": "কার্তেসীয় গুণজ ও তার আকার",
+    "en": "Cartesian product and its size"
+   },
+   "statement": {
+    "bn": "দুই সেটের সদস্য দিয়ে গঠিত সব ক্রমজোড়ের সেটই কার্তেসীয় গুণজ; তার সদস্যসংখ্যা দুই সেটের সদস্যসংখ্যার গুণফল।",
+    "en": "The Cartesian product is the set of all ordered pairs drawn from the two sets, and its size is the product of their sizes."
+   },
+   "expr": "A × B = {(x, y) : x ∈ A, y ∈ B} ;   n(A × B) = n(A) × n(B)",
+   "why": {
+    "bn": [
+     "প্রথম স্থানে A-এর যেকোনো একটি সদস্য বসানো যায় — n(A)টি উপায়।",
+     "প্রতিটি উপায়ের জন্য দ্বিতীয় স্থানে B-এর যেকোনো সদস্য বসানো যায় — n(B)টি উপায়।",
+     "গুণন নীতিতে মোট ক্রমজোড় = n(A) × n(B)।"
+    ],
+    "en": [
+     "The first position takes any member of A, giving n(A) choices.",
+     "For each choice the second position takes any member of B, giving n(B) choices.",
+     "By the multiplication principle the total number of pairs is n(A) × n(B)."
+    ]
+   },
+   "condition": {
+    "bn": "A ও B সসীম সেট; ক্রমজোড়ে ক্রম গুরুত্বপূর্ণ, তাই (x, y) ≠ (y, x)।",
+    "en": "A and B are finite; order matters in a pair, so (x, y) is not (y, x)."
+   },
+   "example": {
+    "bn": "A = {১, ২}, B = {a, b, c} হলে n(A × B) = ২ × ৩ = ৬।",
+    "en": "For A = {1, 2} and B = {a, b, c}, n(A × B) = 2 × 3 = 6."
+   },
+   "pitfall": {
+    "bn": "A × B ও B × A সমান ভাবা ভুল; সদস্যসংখ্যা সমান হলেও ক্রমজোড়গুলো আলাদা।",
+    "en": "A × B is not B × A; the counts match but the pairs differ."
+   }
+  },
+  {
+   "id": "CH02-L004",
+   "page": 30,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "সংযোগের সদস্যসংখ্যা গণনা",
+    "en": "Counting the members of a union"
+   },
+   "statement": {
+    "bn": "দুই সেটের সংযোগের সদস্যসংখ্যা দুই সেটের সদস্যসংখ্যার যোগফল থেকে ছেদের সদস্যসংখ্যা বাদ দিয়ে পাওয়া যায়।",
+    "en": "The size of a union is the sum of the two sizes minus the size of the intersection."
+   },
+   "expr": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
+   "why": {
+    "bn": [
+     "n(A) + n(B) যোগ করলে ছেদের প্রতিটি সদস্য দুইবার গণনা হয়।",
+     "সুতরাং একবার গণনা করতে হলে ছেদের সদস্যসংখ্যা একবার বিয়োগ করতে হয়।",
+     "ছেদ ফাঁকা হলে n(A ∩ B) = ০, তখন সরল যোগফলই উত্তর।"
+    ],
+    "en": [
+     "Adding n(A) and n(B) counts every common member twice.",
+     "To count it once, subtract the size of the intersection once.",
+     "When the sets are disjoint n(A ∩ B) = 0 and the answer is the plain sum."
+    ]
+   },
+   "condition": {
+    "bn": "A ও B সসীম সেট; তিন সেটের ক্ষেত্রে আরও দুটি ছেদপদ যোগ-বিয়োগ করতে হয়।",
+    "en": "A and B are finite; for three sets the two-set and three-set intersections must also be added and subtracted."
+   },
+   "example": {
+    "bn": "n(A) = ২০, n(B) = ১৫, n(A ∩ B) = ৫ হলে n(A ∪ B) = ৩০।",
+    "en": "With n(A) = 20, n(B) = 15 and n(A ∩ B) = 5, n(A ∪ B) = 30."
+   },
+   "pitfall": {
+    "bn": "ছেদ বিয়োগ না করে যোগফলকেই উত্তর ধরা — তাতে সাধারণ সদস্য দুইবার গোনা হয়।",
+    "en": "Forgetting the subtraction double-counts the common members."
+   }
+  },
+  {
+   "id": "CH02-L005",
+   "page": 31,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "ডি মরগানের সূত্র",
+    "en": "De Morgan's laws"
+   },
+   "statement": {
+    "bn": "সংযোগের পূরক ছেদের পূরকগুলোর ছেদ, আর ছেদের পূরক সংযোগের পূরকগুলোর সংযোগ।",
+    "en": "The complement of a union is the intersection of the complements, and the complement of an intersection is the union of the complements."
+   },
+   "expr": "(A ∪ B)′ = A′ ∩ B′ ;   (A ∩ B)′ = A′ ∪ B′",
+   "why": {
+    "bn": [
+     "x ∈ (A ∪ B)′ মানে x সংযোগে নেই, অর্থাৎ x ∉ A এবং x ∉ B।",
+     "‘x ∉ A এবং x ∉ B’ লেখা যায় x ∈ A′ ∩ B′।",
+     "দ্বিতীয় সূত্রে x ∈ (A ∩ B)′ মানে x একসঙ্গে দুই সেটে নেই, অর্থাৎ x ∉ A অথবা x ∉ B।"
+    ],
+    "en": [
+     "x ∈ (A ∪ B)′ means x is not in the union, so x ∉ A and x ∉ B.",
+     "‘x ∉ A and x ∉ B’ is exactly x ∈ A′ ∩ B′.",
+     "For the second law, x ∈ (A ∩ B)′ means x is not in both at once, so x ∉ A or x ∉ B."
+    ]
+   },
+   "condition": {
+    "bn": "পূরক নেওয়া হয় একই সার্বিক সেট U-এর সাপেক্ষে।",
+    "en": "Both complements are taken with respect to the same universal set U."
+   },
+   "example": {
+    "bn": "U = {১,…,৬}, A = {১, ২}, B = {২, ৩} হলে (A ∪ B)′ = {৪, ৫, ৬} = A′ ∩ B′।",
+    "en": "For U = {1,…,6}, A = {1, 2}, B = {2, 3}: (A ∪ B)′ = {4, 5, 6} = A′ ∩ B′."
+   },
+   "pitfall": {
+    "bn": "চিহ্ন না উল্টে (A ∪ B)′ = A′ ∪ B′ লেখা ভুল।",
+    "en": "Writing (A ∪ B)′ = A′ ∪ B′ is wrong; the operation must also flip."
+   }
+  },
+  {
+   "id": "CH02-L006",
+   "page": 25,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "উপসেট ও প্রকৃত উপসেটের সংখ্যা",
+    "en": "Number of subsets and proper subsets"
+   },
+   "statement": {
+    "bn": "কোনো সেটের উপাদানসংখ্যা n হলে সেই সেটের উপসেটের সংখ্যা 2ⁿ এবং প্রকৃত উপসেটের সংখ্যা 2ⁿ − 1।",
+    "en": "A set with n elements has 2ⁿ subsets and 2ⁿ − 1 proper subsets."
+   },
+   "expr": "subsets = 2^n ;  proper = 2^n − 1",
+   "why": {
+    "bn": [
+     "প্রতিটি উপাদানের জন্য দুইটি সিদ্ধান্ত: সেটে থাকবে কি থাকবে না।",
+     "তাই মোট 2 × 2 × … (n বার) = 2ⁿ উপসেট।",
+     "সেটটি নিজে উপসেট হলেও প্রকৃত উপসেট নয়, তাই 1 বিয়োগ করা হয়।"
+    ],
+    "en": [
+     "Each element has two choices: included or not.",
+     "So there are 2 × 2 × … (n times) = 2ⁿ subsets.",
+     "The set itself is a subset but not a proper subset, so subtract 1."
+    ]
+   },
+   "condition": {
+    "bn": "সেটটি সসীম এবং উপাদানসংখ্যা n।",
+    "en": "The set is finite with n elements."
+   },
+   "example": {
+    "bn": "P = {x, y, z} এর উপসেট 2³ = 8, প্রকৃত উপসেট 7।",
+    "en": "P = {x, y, z} has 2³ = 8 subsets and 7 proper subsets."
+   },
+   "pitfall": {
+    "bn": "প্রকৃত উপসেট গণনায় সেট নিজেকে বাদ দিতে ভুলে যাওয়া।",
+    "en": "Forgetting to exclude the set itself when counting proper subsets."
+   }
+  },
+  {
+   "id": "CH02-L007",
+   "page": 25,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "সেটের সমতার শর্ত",
+    "en": "Condition for set equality"
+   },
+   "statement": {
+    "bn": "A = B যদি এবং কেবল যদি A ⊆ B এবং B ⊆ A হয়।",
+    "en": "A = B if and only if A ⊆ B and B ⊆ A."
+   },
+   "expr": "A = B ⇔ (A ⊆ B and B ⊆ A)",
+   "why": {
+    "bn": [
+     "A ⊆ B মানে A এর প্রতিটি উপাদান B তে আছে।",
+     "B ⊆ A মানে B এর প্রতিটি উপাদান A তে আছে।",
+     "দুটি একসঙ্গে হলে দুই সেটের উপাদান সম্পূর্ণ একই।"
+    ],
+    "en": [
+     "A ⊆ B means every element of A is in B.",
+     "B ⊆ A means every element of B is in A.",
+     "Together they make the two sets have exactly the same elements."
+    ]
+   },
+   "condition": {
+    "bn": "উভয় দিকের অন্তর্ভুক্তি প্রমাণ করতে হবে।",
+    "en": "Both inclusions must be proved."
+   },
+   "example": {
+    "bn": "{3, 5, 7} = {5, 3, 3, 7}।",
+    "en": "{3, 5, 7} = {5, 3, 3, 7}."
+   },
+   "pitfall": {
+    "bn": "শুধু A ⊆ B দেখেই সমতা ঘোষণা করা।",
+    "en": "Declaring equality from A ⊆ B alone."
+   }
+  },
+  {
+   "id": "CH02-L008",
+   "page": 29,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "কার্তেসীয় গুণজের উপাদানসংখ্যা",
+    "en": "Size of a Cartesian product"
+   },
+   "statement": {
+    "bn": "A ও B সেটের উপাদানসংখ্যা m ও n হলে |A × B| = m × n।",
+    "en": "If A and B have m and n elements then |A × B| = m × n."
+   },
+   "expr": "|A × B| = |A| × |B|",
+   "why": {
+    "bn": [
+     "প্রতিটি x ∈ A এর সঙ্গে B এর n টি উপাদানের প্রত্যেকটি জোড়া হয়।",
+     "তাই মোট m × n ক্রমজোড়।"
+    ],
+    "en": [
+     "Each x ∈ A pairs with each of the n elements of B.",
+     "So there are m × n ordered pairs."
+    ]
+   },
+   "condition": {
+    "bn": "A ও B উভয়ই সসীম সেট।",
+    "en": "Both A and B are finite."
+   },
+   "example": {
+    "bn": "A = {1, 2, 3}, B = {3, 4} → |A × B| = 6।",
+    "en": "A = {1, 2, 3}, B = {3, 4} → |A × B| = 6."
+   },
+   "pitfall": {
+    "bn": "A × B ও B × A কে একই সেট ভাবা; উপাদানসংখ্যা সমান হলেও ক্রমজোড় ভিন্ন।",
+    "en": "Treating A × B and B × A as the same set; the count matches but the pairs differ."
+   }
+  },
+  {
+   "id": "CH02-L009",
+   "page": 33,
+   "topic": "CH02-T04",
+   "title": {
+    "bn": "অন্বয়, ডোমেন ও রেঞ্জের সম্পর্ক",
+    "en": "Relation, domain and range"
+   },
+   "statement": {
+    "bn": "A থেকে B এর অন্বয় R হলো A × B এর একটি অশূন্য উপসেট; R এর প্রথম উপাদানগুলোর সেট ডোমেন, দ্বিতীয়গুলোর সেট রেঞ্জ।",
+    "en": "A relation R from A to B is a non-empty subset of A × B; the first elements form the domain and the second elements the range."
+   },
+   "expr": "R ⊆ A × B ;  domain(R) ⊆ A ;  range(R) ⊆ B",
+   "why": {
+    "bn": [
+     "অন্বয়ের প্রতিটি উপাদান একটি ক্রমজোড়।",
+     "ক্রমজোড়ের প্রথম উপাদান A থেকে, দ্বিতীয়টি B থেকে আসে।",
+     "তাই ডোমেন A এর উপসেট এবং রেঞ্জ B এর উপসেট।"
+    ],
+    "en": [
+     "Every element of a relation is an ordered pair.",
+     "The first element comes from A, the second from B.",
+     "So the domain is a subset of A and the range a subset of B."
+    ]
+   },
+   "condition": {
+    "bn": "R অশূন্য হতে হবে।",
+    "en": "R must be non-empty."
+   },
+   "example": {
+    "bn": "R = {(2, 4), (3, 6)} → ডোমেন {2, 3}, রেঞ্জ {4, 6}।",
+    "en": "R = {(2, 4), (3, 6)} → domain {2, 3}, range {4, 6}."
+   },
+   "pitfall": {
+    "bn": "ডোমেন ও রেঞ্জের উপাদান উল্টে ফেলা।",
+    "en": "Swapping the domain and range elements."
+   }
+  }
+ ]
 }

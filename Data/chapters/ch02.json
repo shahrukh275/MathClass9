@@ -1,232 +1,2109 @@
 {
  "chapter": 2,
- "title": {"bn": "সেট ও ফাংশন", "en": "Sets and Functions"},
- "book_pages": [21, 42],
- "pages_inspected": [21, 22, 24, 26, 28, 30, 31, 34, 35],
- "coverage": {"pages_total": 22, "inspected": 9, "status": "PARTIAL"},
+ "title": {
+  "bn": "সেট ও ফাংশন",
+  "en": "Sets and Functions"
+ },
+ "book_pages": [
+  21,
+  42
+ ],
+ "pages_inspected": [
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42
+ ],
+ "coverage": {
+  "pages_total": 22,
+  "inspected": 22,
+  "status": "COMPLETE"
+ },
  "topics": [
-  {"id": "CH02-T01", "bn": "সেট, উপাদান ও প্রকাশের পদ্ধতি", "en": "Sets, Elements and Methods of Description", "pages": [21, 23]},
-  {"id": "CH02-T02", "bn": "সেটের প্রকারভেদ ও ভেনচিত্র", "en": "Types of Sets and Venn Diagrams", "pages": [23, 26]},
-  {"id": "CH02-T03", "bn": "সেট প্রক্রিয়া ও শক্তি সেট", "en": "Set Operations and the Power Set", "pages": [26, 30]},
-  {"id": "CH02-T04", "bn": "ক্রমজোড়, অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ", "en": "Ordered Pairs, Relations, Functions, Domain and Range", "pages": [28, 36]}
+  {
+   "id": "CH02-T01",
+   "bn": "সেট, উপাদান ও প্রকাশের পদ্ধতি",
+   "en": "Sets, Elements and Methods of Description",
+   "pages": [
+    21,
+    23
+   ]
+  },
+  {
+   "id": "CH02-T02",
+   "bn": "সেটের প্রকারভেদ ও ভেনচিত্র",
+   "en": "Types of Sets and Venn Diagrams",
+   "pages": [
+    23,
+    26
+   ]
+  },
+  {
+   "id": "CH02-T03",
+   "bn": "সেট প্রক্রিয়া ও শক্তি সেট",
+   "en": "Set Operations and the Power Set",
+   "pages": [
+    26,
+    30
+   ]
+  },
+  {
+   "id": "CH02-T04",
+   "bn": "ক্রমজোড়, অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ",
+   "en": "Ordered Pairs, Relations, Functions, Domain and Range",
+   "pages": [
+    28,
+    36
+   ]
+  },
+  {
+   "id": "CH02-T05",
+   "bn": "লেখচিত্র অঙ্কন ও অন্বয়ের সমস্যা",
+   "en": "Drawing Graphs and Working with Relations",
+   "pages": [
+    36,
+    39
+   ]
+  },
+  {
+   "id": "CH02-T06",
+   "bn": "অনুশীলনী ২.২ ও নমুনা প্রশ্ন",
+   "en": "Exercise 2.2 and Model Questions",
+   "pages": [
+    40,
+    42
+   ]
+  }
  ],
  "outcomes": {
-  "bn": ["সেট ও উপসেটের ধারণা ব্যাখ্যা করে প্রতীকের সাহায্যে প্রকাশ করতে পারবে।", "সেট প্রকাশের পদ্ধতি বর্ণনা করতে পারবে।", "অসীম সেট ব্যাখ্যা এবং সসীম ও অসীম সেটের পার্থক্য নির্ণয় করতে পারবে।", "সেটের সংযোগ ও ছেদ ব্যাখ্যা এবং যাচাই করতে পারবে।", "শক্তি সেট ব্যাখ্যা এবং দুই ও তিন সদস্যবিশিষ্ট সেটের শক্তি সেট গঠন করতে পারবে।", "ক্রমজোড় ও কার্তেসীয় গুণজ ব্যাখ্যা করতে পারবে।", "ভেনচিত্রের সাহায্যে সেট প্রক্রিয়ার বিধিগুলো প্রমাণ ও প্রয়োগ করতে পারবে।", "অন্বয় ও ফাংশন ব্যাখ্যা ও গঠন করতে পারবে।", "ডোমেন ও রেঞ্জ কী তা ব্যাখ্যা এবং নির্ণয় করতে পারবে।", "ফাংশনের লেখচিত্র অঙ্কন করতে পারবে।"],
-  "en": ["Explain sets and subsets and express them in symbols.", "Describe the methods of describing a set.", "Explain infinite sets and distinguish finite from infinite sets.", "Explain and verify union and intersection of sets.", "Explain power sets and form the power set of sets with two and three members.", "Explain ordered pairs and Cartesian products.", "Prove and apply the laws of set operations with Venn diagrams.", "Explain and construct relations and functions.", "Explain what domain and range are and determine them.", "Draw the graph of a function."]
+  "bn": [
+   "সেট ও উপসেটের ধারণা ব্যাখ্যা করে প্রতীকের সাহায্যে প্রকাশ করতে পারবে।",
+   "সেট প্রকাশের পদ্ধতি বর্ণনা করতে পারবে।",
+   "অসীম সেট ব্যাখ্যা এবং সসীম ও অসীম সেটের পার্থক্য নির্ণয় করতে পারবে।",
+   "সেটের সংযোগ ও ছেদ ব্যাখ্যা এবং যাচাই করতে পারবে।",
+   "শক্তি সেট ব্যাখ্যা এবং দুই ও তিন সদস্যবিশিষ্ট সেটের শক্তি সেট গঠন করতে পারবে।",
+   "ক্রমজোড় ও কার্তেসীয় গুণজ ব্যাখ্যা করতে পারবে।",
+   "ভেনচিত্রের সাহায্যে সেট প্রক্রিয়ার বিধিগুলো প্রমাণ ও প্রয়োগ করতে পারবে।",
+   "অন্বয় ও ফাংশন ব্যাখ্যা ও গঠন করতে পারবে।",
+   "ডোমেন ও রেঞ্জ কী তা ব্যাখ্যা এবং নির্ণয় করতে পারবে।",
+   "ফাংশনের লেখচিত্র অঙ্কন করতে পারবে।",
+   "সসীম ও অসীম সেট এবং সেটের সমতা যাচাই করতে পারবে।",
+   "অন্বয়ের ডোমেন ও রেঞ্জ নির্ণয় করতে পারবে এবং ফাংশনের লেখচিত্র অঙ্কন করতে পারবে।"
+  ],
+  "en": [
+   "Explain sets and subsets and express them in symbols.",
+   "Describe the methods of describing a set.",
+   "Explain infinite sets and distinguish finite from infinite sets.",
+   "Explain and verify union and intersection of sets.",
+   "Explain power sets and form the power set of sets with two and three members.",
+   "Explain ordered pairs and Cartesian products.",
+   "Prove and apply the laws of set operations with Venn diagrams.",
+   "Explain and construct relations and functions.",
+   "Explain what domain and range are and determine them.",
+   "Draw the graph of a function.",
+   "Distinguish finite and infinite sets and test set equality.",
+   "Find the domain and range of a relation and draw the graph of a function."
+  ]
  },
  "prerequisites": {
-  "bn": ["স্বাভাবিক, পূর্ণ, মূলদ ও অমূলদ সংখ্যার ধারণা (অধ্যায় ১)।", "মৌলিক উৎপাদক, গুণনীয়ক ও গুণিতকের ধারণা।", "অসমতা ও শর্তাধীন তালিকা তৈরি করার দক্ষতা।", "স্থানাঙ্ক সমতলে বিন্দু বসানোর প্রাথমিক ধারণা।"],
-  "en": ["Natural, whole, rational and irrational numbers (Chapter 1).", "Prime factors, factors and multiples.", "Inequalities and listing elements under a condition.", "Basic idea of plotting points on a coordinate plane."]
+  "bn": [
+   "স্বাভাবিক, পূর্ণ, মূলদ ও অমূলদ সংখ্যার ধারণা (অধ্যায় ১)।",
+   "মৌলিক উৎপাদক, গুণনীয়ক ও গুণিতকের ধারণা।",
+   "অসমতা ও শর্তাধীন তালিকা তৈরি করার দক্ষতা।",
+   "স্থানাঙ্ক সমতলে বিন্দু বসানোর প্রাথমিক ধারণা।"
+  ],
+  "en": [
+   "Natural, whole, rational and irrational numbers (Chapter 1).",
+   "Prime factors, factors and multiples.",
+   "Inequalities and listing elements under a condition.",
+   "Basic idea of plotting points on a coordinate plane."
+  ]
  },
  "concepts": [
-  {"id": "CH02-CON001", "kind": "definition", "page": 21,
-   "title": {"bn": "সেট", "en": "Set"},
-   "body": {"bn": "বাস্তব বা চিন্তা জগতের সুসংজ্ঞায়িত বস্তুর সমাবেশ বা সংগ্ৰহকে সেট বলে। যেমন নবম-দশম শ্রেণির বাংলা, ইংরেজি ও গণিত বিষয়ে তিনটি পাঠ্য বইয়ের সেট; স্বাভাবিক সংখ্যার সেট; মূলদ সংখ্যার সেট। সেটকে সাধারণত ইংরেজি বর্ণমালার বড় হাতের অক্ষর A, B, C, …, X, Y, Z দ্বারা প্রকাশ করা হয়।",
-            "en": "A collection of well-defined objects of the real or conceptual world is called a set. For example the set of the three textbooks Bangla, English and Mathematics for Class 9–10; the set of natural numbers; the set of rational numbers. Sets are usually denoted by capital letters A, B, C, …, X, Y, Z."}},
-  {"id": "CH02-CON002", "kind": "definition", "page": 22,
-   "title": {"bn": "উপাদান ও ∈, ∉ প্রতীক", "en": "Elements and the Symbols ∈, ∉"},
-   "body": {"bn": "সেটের প্রত্যেক বস্তু বা সদস্যকে সেটের উপাদান (element) বলা হয়। যেমন 2, 4, 6 সংখ্যা তিনটির সেট A = {2, 4, 6}। B = {a, b} হলে a ও b হলো B সেটের উপাদান: a ∈ B (a, B এর সদস্য) এবং b ∈ B। উপরের B সেটে c উপাদান নেই, তাই c ∉ B (c, B এর সদস্য নয়)।",
-            "en": "Each object or member of a set is called an element of the set, e.g. the set of the three numbers 2, 4, 6 is A = {2, 4, 6}. If B = {a, b} then a and b are elements of B: a ∈ B (a belongs to B) and b ∈ B. The set B above has no element c, so c ∉ B (c does not belong to B)."}},
-  {"id": "CH02-CON003", "kind": "method", "page": 22,
-   "title": {"bn": "তালিকা পদ্ধতি", "en": "Roster (Tabular) Method"},
-   "body": {"bn": "এই পদ্ধতিতে সেটের সকল উপাদান সুনির্দিষ্টভাবে উল্লেখ করে দ্বিতীয় বন্ধনী {} এর মধ্যে আবদ্ধ করা হয় এবং একাধিক উপাদান থাকলে 'কমা' ব্যবহার করে উপাদানগুলোকে আলাদা করা হয়। যেমন A = {a, b}, B = {2, 4, 6}, C = {নিলয়, তিশা, শুভ্রা}।",
-            "en": "In this method every element of the set is listed explicitly inside braces {} and multiple elements are separated by commas. For example A = {a, b}, B = {2, 4, 6}, C = {Niloy, Tisha, Shubhra}."}},
-  {"id": "CH02-CON004", "kind": "method", "page": 22,
-   "title": {"bn": "সেট গঠন পদ্ধতি", "en": "Set Builder Method"},
-   "body": {"bn": "এই পদ্ধতিতে সেটের সকল উপাদান সুনির্দিষ্টভাবে উল্লেখ না করে উপাদান নির্ধারণের জন্য সাধারণ ধর্মের উল্লেখ থাকে। যেমন A = {x : x স্বাভাবিক বিজোড় সংখ্যা}, B = {x : x নবম শ্রেণির প্রথম পাঁচজন শিক্ষার্থী}। এখানে ':' দ্বারা 'এরূপ যে' বোঝায়। যেহেতু এ পদ্ধতিতে উপাদান নির্ধারণের জন্য শর্ত বা নিয়ম দেওয়া থাকে, এজন্য একে Rule Method-ও বলা হয়।",
-            "en": "In this method the elements are not listed; instead a common property that determines them is stated. For example A = {x : x is an odd natural number}, B = {x : x is one of the first five students of Class 9}. Here ':' means 'such that'. Because a rule or condition determines the elements, this is also called the Rule Method."}},
-  {"id": "CH02-CON005", "kind": "definition", "page": 24,
-   "title": {"bn": "ফাঁকা সেট", "en": "Empty Set"},
-   "body": {"bn": "যে সেটের কোনো উপাদান নেই তাকে ফাঁকা সেট বলে। ফাঁকা সেটকে ∅ অথবা {} দ্বারা প্রকাশ করা হয়। যেমন: একটি বালিকা বিদ্যালয়ের তিনজন ছাত্রের সেট; {x ∈ N : 10 < x < 11}; {x ∈ N : x মৌলিক সংখ্যা এবং 23 < x < 29}।",
-            "en": "A set with no element is called an empty set, written ∅ or {}. For example the set of three male students in a girls' school; {x ∈ N : 10 < x < 11}; {x ∈ N : x is prime and 23 < x < 29}."}},
-  {"id": "CH02-CON006", "kind": "definition", "page": 24,
-   "title": {"bn": "ভেনচিত্র", "en": "Venn Diagram"},
-   "body": {"bn": "জন ভেন (১৮৩৪–১৯২৩) সেটের কার্যবিধি চিত্রের সাহায্যে প্রকাশ করেন। এতে বিবেচনাধীন সেটগুলোকে সমতলে অবস্থিত বিভিন্ন আকারের জ্যামিতিক চিত্র যেমন আয়ত, বৃত্ত এবং ত্রিভুজ ব্যবহার করা হয়। ভেনের নামানুসারে চিত্রগুলো ভেনচিত্র নামে পরিচিত।",
-            "en": "John Venn (1834–1923) represented set operations with diagrams. The sets under consideration are drawn as geometrical figures on a plane — rectangles, circles and triangles. After Venn, such figures are called Venn diagrams."}},
-  {"id": "CH02-CON007", "kind": "definition", "page": 24,
-   "title": {"bn": "উপসেট", "en": "Subset"},
-   "body": {"bn": "A = {a, b} সেট থেকে {a, b}, {a}, {b} এবং ∅ সেট গঠন করা যায়। এদের প্রত্যেকটি A সেটের উপসেট। উপসেটের প্রতীক ⊆। B, A এর উপসেট হলে B ⊆ A লেখা হয়। প্রত্যেকটি সেট নিজের উপসেট, অর্থাৎ A ⊆ A। আবার যেকোনো সেট থেকে ∅ সেট গঠন করা যায়, তাই ∅ যেকোনো সেটের উপসেট।",
-            "en": "From A = {a, b} the sets {a, b}, {a}, {b} and ∅ can be formed; each is a subset of A. The symbol for subset is ⊆; if B is a subset of A we write B ⊆ A. Every set is a subset of itself, A ⊆ A, and ∅ can be formed from any set, so ∅ is a subset of every set."}},
-  {"id": "CH02-CON008", "kind": "definition", "page": 24,
-   "title": {"bn": "প্রকৃত উপসেট", "en": "Proper Subset"},
-   "body": {"bn": "কোনো সেট থেকে গঠিত উপসেটগুলোর মধ্যে যে উপসেটগুলোর উপাদান সংখ্যা প্রদত্ত সেটের উপাদান সংখ্যা অপেক্ষা কম সেগুলোকে প্রকৃত উপসেট বলে। যেমন A = {3, 4, 5, 6} এবং B = {3, 5} হলে B ⊂ A।",
-            "en": "Among the subsets of a set, those whose number of elements is less than that of the given set are called proper subsets. For example if A = {3, 4, 5, 6} and B = {3, 5} then B ⊂ A."}},
-  {"id": "CH02-CON009", "kind": "definition", "page": 26,
-   "title": {"bn": "সার্বিক সেট", "en": "Universal Set"},
-   "body": {"bn": "আলোচনায় সংশ্লিষ্ট সকল সেট একটি নির্দিষ্ট সেটের উপসেট হলে সেই নির্দিষ্ট সেটকে উপসেটগুলোর সাপেক্ষে সার্বিক সেট বলে। সার্বিক সেটকে সাধারণত U দ্বারা প্রকাশ করা হয়। যেমন সকল জোড় স্বাভাবিক সংখ্যার সেট C = {2, 4, 6, …} এবং সকল স্বাভাবিক সংখ্যার সেট N = {1, 2, 3, 4, …} হলে C সেটের সাপেক্ষে সার্বিক সেট হবে N।",
-            "en": "If every set under discussion is a subset of one particular set, that set is called the universal set for those subsets, usually denoted U. For example if C = {2, 4, 6, …} is the set of even natural numbers and N = {1, 2, 3, 4, …} the set of natural numbers, then N is the universal set for C."}},
-  {"id": "CH02-CON010", "kind": "definition", "page": 26,
-   "title": {"bn": "পূরক সেট", "en": "Complement of a Set"},
-   "body": {"bn": "U সার্বিক সেট এবং A সেটটি U এর উপসেট। A সেটের বহির্ভূত সকল উপাদান নিয়ে গঠিত সেটকে A সেটের পূরক সেট বলে। A এর পূরক সেটকে A′ বা Aᶜ দ্বারা প্রকাশ করা হয় এবং গাণিতিকভাবে Aᶜ = U \\ A। যেমন U = {1, 2, 3, 4, 5, 6, 7} এবং A = {2, 4, 6, 7} হলে Aᶜ = {1, 3, 5}।",
-            "en": "Let U be the universal set and A ⊆ U. The set of all elements of U that are not in A is called the complement of A, written A′ or Aᶜ, and Aᶜ = U \\ A. For example if U = {1, 2, 3, 4, 5, 6, 7} and A = {2, 4, 6, 7} then Aᶜ = {1, 3, 5}."}},
-  {"id": "CH02-CON011", "kind": "definition", "page": 26,
-   "title": {"bn": "সংযোগ সেট", "en": "Union of Sets"},
-   "body": {"bn": "দুই বা ততোধিক সেটের সকল উপাদান নিয়ে গঠিত সেটকে সংযোগ সেট বলা হয়। A ও B সেটের সংযোগ A ∪ B দ্বারা প্রকাশ করা হয় এবং A ∪ B = {x : x ∈ A অথবা x ∈ B}। সাধারণ উপাদানগুলো একবারই লেখা হয়।",
-            "en": "The set formed from all the elements of two or more sets is called their union. The union of A and B is written A ∪ B and A ∪ B = {x : x ∈ A or x ∈ B}; common elements are written once."}},
-  {"id": "CH02-CON012", "kind": "definition", "page": 29,
-   "title": {"bn": "ছেদ সেট", "en": "Intersection of Sets"},
-   "body": {"bn": "দুই বা ততোধিক সেটের সাধারণ উপাদানগুলো নিয়ে গঠিত সেটকে ছেদ সেট বলা হয়। A ∩ B = {x : x ∈ A এবং x ∈ B}। যেমন A = {2, 3, 4} ও B = {1, 2, a} হলে A ∩ B = {2}।",
-            "en": "The set of the common elements of two or more sets is called their intersection: A ∩ B = {x : x ∈ A and x ∈ B}. For example if A = {2, 3, 4} and B = {1, 2, a} then A ∩ B = {2}."}},
-  {"id": "CH02-CON013", "kind": "definition", "page": 26,
-   "title": {"bn": "অন্তর সেট", "en": "Difference of Sets"},
-   "body": {"bn": "P সেটের যেসব উপাদান Q সেটের উপাদান নয়, ঐ উপাদানগুলোর সেটকে P এর সাপেক্ষে Q এর পূরক সেট বা P ও Q এর অন্তর সেট বলা হয় এবং P \\ Q বা P − Q লেখা হয়। P − Q = {x : x ∈ P এবং x ∉ Q}। যেমন P = {1, 2, 3, 4, 6, 12} এবং Q = {3, 6, 9, 12} হলে P − Q = {1, 2, 4}।",
-            "en": "The set of the elements of P that are not elements of Q is called the complement of Q with respect to P, or the difference P − Q: P − Q = {x : x ∈ P and x ∉ Q}. For example if P = {1, 2, 3, 4, 6, 12} and Q = {3, 6, 9, 12} then P − Q = {1, 2, 4}."}},
-  {"id": "CH02-CON014", "kind": "definition", "page": 28,
-   "title": {"bn": "শক্তি সেট", "en": "Power Set"},
-   "body": {"bn": "A = {m, n} সেটের উপসেটসমূহ হলো {m, n}, {m}, {n}, ∅। উপসেটসমূহের সেট {{m, n}, {m}, {n}, ∅} কে A সেটের শক্তি সেট বলা হয় এবং P(A) দ্বারা প্রকাশ করা হয়। কোনো সেটের সকল উপসেট দ্বারা গঠিত সেটই তার শক্তি সেট।",
-            "en": "The subsets of A = {m, n} are {m, n}, {m}, {n} and ∅. The set of these subsets, {{m, n}, {m}, {n}, ∅}, is the power set of A, written P(A). The power set of a set is the set of all its subsets."}},
-  {"id": "CH02-CON015", "kind": "definition", "page": 28,
-   "title": {"bn": "ক্রমজোড়", "en": "Ordered Pair"},
-   "body": {"bn": "একজোড়া উপাদানের মধ্যে কোনটি প্রথম অবস্থানে আর কোনটি দ্বিতীয় অবস্থানে থাকবে, তা নির্দিষ্ট করে জোড়া আকারে প্রকাশকে ক্রমজোড় বলা হয়। প্রথম উপাদান x ও দ্বিতীয় উপাদান y হলে ক্রমজোড়টি (x, y)। (x, y) ও (a, b) সমান হবে যদি ও কেবল যদি x = a এবং y = b হয়।",
-            "en": "An ordered pair states explicitly which of two elements is in the first position and which in the second. If the first element is x and the second is y the pair is (x, y). Two ordered pairs are equal, (x, y) = (a, b), if and only if x = a and y = b."}},
-  {"id": "CH02-CON016", "kind": "definition", "page": 29,
-   "title": {"bn": "কার্তেসীয় গুণজ", "en": "Cartesian Product"},
-   "body": {"bn": "A ও B সেটের উপাদান দিয়ে গঠিত সকল ক্রমজোড়ের সেটকে A ও B এর কার্তেসীয় গুণজ বলা হয় এবং A × B দ্বারা প্রকাশ করা হয়: A × B = {(x, y) : x ∈ A, y ∈ B}। আর অন্বয় R হলো A × B এর একটি উপসেট, অর্থাৎ R ⊆ A × B।",
-            "en": "The set of all ordered pairs formed from the elements of A and B is called the Cartesian product of A and B, written A × B = {(x, y) : x ∈ A, y ∈ B}. A relation R is a subset of A × B, that is R ⊆ A × B."}},
-  {"id": "CH02-CON017", "kind": "definition", "page": 34,
-   "title": {"bn": "ফাংশন", "en": "Function"},
-   "body": {"bn": "দুইটি চলক x এবং y এমনভাবে সম্পর্কযুক্ত যেন x এর যেকোনো একটি মানের জন্য y এর একটি মাত্র মান পাওয়া যায়, তবে y কে x এর ফাংশন বলা হয়। x এর যে কোনো একটি মানের জন্য y এর একটি মাত্র মান পাওয়া যায় — এই শর্তই ফাংশনের মূল শর্ত। ফাংশনকে সাধারণত y, f(x), g(x), F(x) ইত্যাদি দ্বারা প্রকাশ করা হয়। এখানে x স্বাধীন চলক এবং y অধীন চলক। যেমন y = x² − 2x + 3 একটি ফাংশন।",
-            "en": "If two variables x and y are related so that for each value of x there is exactly one value of y, then y is called a function of x. This single-valued condition is the essential condition of a function. Functions are written y, f(x), g(x), F(x). Here x is the independent variable and y the dependent variable. For example y = x² − 2x + 3 is a function."}},
-  {"id": "CH02-CON018", "kind": "definition", "page": 35,
-   "title": {"bn": "ডোমেন ও রেঞ্জ", "en": "Domain and Range"},
-   "body": {"bn": "কোনো অন্বয়ের ক্রমজোড়গুলোর প্রথম উপাদানসমূহের সেটকে এর ডোমেন এবং দ্বিতীয় উপাদানসমূহের সেটকে এর রেঞ্জ বলা হয়। মনে করি, A সেট থেকে B সেটে R একটি অন্বয় অর্থাৎ R ⊆ A × B। R এ অন্তর্ভুক্ত ক্রমজোড়গুলোর প্রথম উপাদানসমূহের সেট হবে R এর ডোমেন এবং দ্বিতীয় উপাদানসমূহের সেট হবে R এর রেঞ্জ।",
-            "en": "The set of first elements of the ordered pairs of a relation is its domain and the set of second elements is its range. Let R be a relation from A to B, that is R ⊆ A × B. Then the set of first elements of the pairs in R is the domain of R and the set of second elements is the range of R."}},
-  {"id": "CH02-CON019", "kind": "definition", "page": 35,
-   "title": {"bn": "ফাংশনের লেখচিত্র", "en": "Graph of a Function"},
-   "body": {"bn": "ফাংশনের চিত্ররূপকে লেখচিত্র বলা হয়। ফাংশনের ধারণা সুস্পষ্ট করার ক্ষেত্রে লেখচিত্রের গুরুত্ব অপরিসীম। ফরাসি দার্শনিক ও গণিতবিদ রেনে দেকার্ত (Rene Descartes: 1596–1650) সর্বপ্রথম বীজগণিত ও জ্যামিতির মধ্যে সম্পর্ক স্থাপনে অগ্রণী ভূমিকা পালন করেন। তিনি কোনো সমতলে পরস্পর লম্বভাবে ছেদী দুইটি রেখার সাহায্যে বিন্দুর অবস্থান সুনির্দিষ্টভাবে নির্ণয়ের মাধ্যমে সমতলীয় স্থানাঙ্কের ধারণা দেন।",
-            "en": "The pictorial form of a function is its graph. Graphs are essential for making the idea of a function clear. The French philosopher and mathematician René Descartes (1596–1650) first established the link between algebra and geometry, fixing the position of a point by two perpendicular intersecting lines and so introducing plane coordinates."}}
+  {
+   "id": "CH02-CON001",
+   "kind": "definition",
+   "page": 21,
+   "title": {
+    "bn": "সেট",
+    "en": "Set"
+   },
+   "body": {
+    "bn": "বাস্তব বা চিন্তা জগতের সুসংজ্ঞায়িত বস্তুর সমাবেশ বা সংগ্ৰহকে সেট বলে। যেমন নবম-দশম শ্রেণির বাংলা, ইংরেজি ও গণিত বিষয়ে তিনটি পাঠ্য বইয়ের সেট; স্বাভাবিক সংখ্যার সেট; মূলদ সংখ্যার সেট। সেটকে সাধারণত ইংরেজি বর্ণমালার বড় হাতের অক্ষর A, B, C, …, X, Y, Z দ্বারা প্রকাশ করা হয়।",
+    "en": "A collection of well-defined objects of the real or conceptual world is called a set. For example the set of the three textbooks Bangla, English and Mathematics for Class 9–10; the set of natural numbers; the set of rational numbers. Sets are usually denoted by capital letters A, B, C, …, X, Y, Z."
+   }
+  },
+  {
+   "id": "CH02-CON002",
+   "kind": "definition",
+   "page": 22,
+   "title": {
+    "bn": "উপাদান ও ∈, ∉ প্রতীক",
+    "en": "Elements and the Symbols ∈, ∉"
+   },
+   "body": {
+    "bn": "সেটের প্রত্যেক বস্তু বা সদস্যকে সেটের উপাদান (element) বলা হয়। যেমন 2, 4, 6 সংখ্যা তিনটির সেট A = {2, 4, 6}। B = {a, b} হলে a ও b হলো B সেটের উপাদান: a ∈ B (a, B এর সদস্য) এবং b ∈ B। উপরের B সেটে c উপাদান নেই, তাই c ∉ B (c, B এর সদস্য নয়)।",
+    "en": "Each object or member of a set is called an element of the set, e.g. the set of the three numbers 2, 4, 6 is A = {2, 4, 6}. If B = {a, b} then a and b are elements of B: a ∈ B (a belongs to B) and b ∈ B. The set B above has no element c, so c ∉ B (c does not belong to B)."
+   }
+  },
+  {
+   "id": "CH02-CON003",
+   "kind": "method",
+   "page": 22,
+   "title": {
+    "bn": "তালিকা পদ্ধতি",
+    "en": "Roster (Tabular) Method"
+   },
+   "body": {
+    "bn": "এই পদ্ধতিতে সেটের সকল উপাদান সুনির্দিষ্টভাবে উল্লেখ করে দ্বিতীয় বন্ধনী {} এর মধ্যে আবদ্ধ করা হয় এবং একাধিক উপাদান থাকলে 'কমা' ব্যবহার করে উপাদানগুলোকে আলাদা করা হয়। যেমন A = {a, b}, B = {2, 4, 6}, C = {নিলয়, তিশা, শুভ্রা}।",
+    "en": "In this method every element of the set is listed explicitly inside braces {} and multiple elements are separated by commas. For example A = {a, b}, B = {2, 4, 6}, C = {Niloy, Tisha, Shubhra}."
+   }
+  },
+  {
+   "id": "CH02-CON004",
+   "kind": "method",
+   "page": 22,
+   "title": {
+    "bn": "সেট গঠন পদ্ধতি",
+    "en": "Set Builder Method"
+   },
+   "body": {
+    "bn": "এই পদ্ধতিতে সেটের সকল উপাদান সুনির্দিষ্টভাবে উল্লেখ না করে উপাদান নির্ধারণের জন্য সাধারণ ধর্মের উল্লেখ থাকে। যেমন A = {x : x স্বাভাবিক বিজোড় সংখ্যা}, B = {x : x নবম শ্রেণির প্রথম পাঁচজন শিক্ষার্থী}। এখানে ':' দ্বারা 'এরূপ যে' বোঝায়। যেহেতু এ পদ্ধতিতে উপাদান নির্ধারণের জন্য শর্ত বা নিয়ম দেওয়া থাকে, এজন্য একে Rule Method-ও বলা হয়।",
+    "en": "In this method the elements are not listed; instead a common property that determines them is stated. For example A = {x : x is an odd natural number}, B = {x : x is one of the first five students of Class 9}. Here ':' means 'such that'. Because a rule or condition determines the elements, this is also called the Rule Method."
+   }
+  },
+  {
+   "id": "CH02-CON005",
+   "kind": "definition",
+   "page": 24,
+   "title": {
+    "bn": "ফাঁকা সেট",
+    "en": "Empty Set"
+   },
+   "body": {
+    "bn": "যে সেটের কোনো উপাদান নেই তাকে ফাঁকা সেট বলে। ফাঁকা সেটকে ∅ অথবা {} দ্বারা প্রকাশ করা হয়। যেমন: একটি বালিকা বিদ্যালয়ের তিনজন ছাত্রের সেট; {x ∈ N : 10 < x < 11}; {x ∈ N : x মৌলিক সংখ্যা এবং 23 < x < 29}।",
+    "en": "A set with no element is called an empty set, written ∅ or {}. For example the set of three male students in a girls' school; {x ∈ N : 10 < x < 11}; {x ∈ N : x is prime and 23 < x < 29}."
+   }
+  },
+  {
+   "id": "CH02-CON006",
+   "kind": "definition",
+   "page": 24,
+   "title": {
+    "bn": "ভেনচিত্র",
+    "en": "Venn Diagram"
+   },
+   "body": {
+    "bn": "জন ভেন (১৮৩৪–১৯২৩) সেটের কার্যবিধি চিত্রের সাহায্যে প্রকাশ করেন। এতে বিবেচনাধীন সেটগুলোকে সমতলে অবস্থিত বিভিন্ন আকারের জ্যামিতিক চিত্র যেমন আয়ত, বৃত্ত এবং ত্রিভুজ ব্যবহার করা হয়। ভেনের নামানুসারে চিত্রগুলো ভেনচিত্র নামে পরিচিত।",
+    "en": "John Venn (1834–1923) represented set operations with diagrams. The sets under consideration are drawn as geometrical figures on a plane — rectangles, circles and triangles. After Venn, such figures are called Venn diagrams."
+   }
+  },
+  {
+   "id": "CH02-CON007",
+   "kind": "definition",
+   "page": 24,
+   "title": {
+    "bn": "উপসেট",
+    "en": "Subset"
+   },
+   "body": {
+    "bn": "A = {a, b} সেট থেকে {a, b}, {a}, {b} এবং ∅ সেট গঠন করা যায়। এদের প্রত্যেকটি A সেটের উপসেট। উপসেটের প্রতীক ⊆। B, A এর উপসেট হলে B ⊆ A লেখা হয়। প্রত্যেকটি সেট নিজের উপসেট, অর্থাৎ A ⊆ A। আবার যেকোনো সেট থেকে ∅ সেট গঠন করা যায়, তাই ∅ যেকোনো সেটের উপসেট।",
+    "en": "From A = {a, b} the sets {a, b}, {a}, {b} and ∅ can be formed; each is a subset of A. The symbol for subset is ⊆; if B is a subset of A we write B ⊆ A. Every set is a subset of itself, A ⊆ A, and ∅ can be formed from any set, so ∅ is a subset of every set."
+   }
+  },
+  {
+   "id": "CH02-CON008",
+   "kind": "definition",
+   "page": 24,
+   "title": {
+    "bn": "প্রকৃত উপসেট",
+    "en": "Proper Subset"
+   },
+   "body": {
+    "bn": "কোনো সেট থেকে গঠিত উপসেটগুলোর মধ্যে যে উপসেটগুলোর উপাদান সংখ্যা প্রদত্ত সেটের উপাদান সংখ্যা অপেক্ষা কম সেগুলোকে প্রকৃত উপসেট বলে। যেমন A = {3, 4, 5, 6} এবং B = {3, 5} হলে B ⊂ A।",
+    "en": "Among the subsets of a set, those whose number of elements is less than that of the given set are called proper subsets. For example if A = {3, 4, 5, 6} and B = {3, 5} then B ⊂ A."
+   }
+  },
+  {
+   "id": "CH02-CON009",
+   "kind": "definition",
+   "page": 26,
+   "title": {
+    "bn": "সার্বিক সেট",
+    "en": "Universal Set"
+   },
+   "body": {
+    "bn": "আলোচনায় সংশ্লিষ্ট সকল সেট একটি নির্দিষ্ট সেটের উপসেট হলে সেই নির্দিষ্ট সেটকে উপসেটগুলোর সাপেক্ষে সার্বিক সেট বলে। সার্বিক সেটকে সাধারণত U দ্বারা প্রকাশ করা হয়। যেমন সকল জোড় স্বাভাবিক সংখ্যার সেট C = {2, 4, 6, …} এবং সকল স্বাভাবিক সংখ্যার সেট N = {1, 2, 3, 4, …} হলে C সেটের সাপেক্ষে সার্বিক সেট হবে N।",
+    "en": "If every set under discussion is a subset of one particular set, that set is called the universal set for those subsets, usually denoted U. For example if C = {2, 4, 6, …} is the set of even natural numbers and N = {1, 2, 3, 4, …} the set of natural numbers, then N is the universal set for C."
+   }
+  },
+  {
+   "id": "CH02-CON010",
+   "kind": "definition",
+   "page": 26,
+   "title": {
+    "bn": "পূরক সেট",
+    "en": "Complement of a Set"
+   },
+   "body": {
+    "bn": "U সার্বিক সেট এবং A সেটটি U এর উপসেট। A সেটের বহির্ভূত সকল উপাদান নিয়ে গঠিত সেটকে A সেটের পূরক সেট বলে। A এর পূরক সেটকে A′ বা Aᶜ দ্বারা প্রকাশ করা হয় এবং গাণিতিকভাবে Aᶜ = U \\ A। যেমন U = {1, 2, 3, 4, 5, 6, 7} এবং A = {2, 4, 6, 7} হলে Aᶜ = {1, 3, 5}।",
+    "en": "Let U be the universal set and A ⊆ U. The set of all elements of U that are not in A is called the complement of A, written A′ or Aᶜ, and Aᶜ = U \\ A. For example if U = {1, 2, 3, 4, 5, 6, 7} and A = {2, 4, 6, 7} then Aᶜ = {1, 3, 5}."
+   }
+  },
+  {
+   "id": "CH02-CON011",
+   "kind": "definition",
+   "page": 26,
+   "title": {
+    "bn": "সংযোগ সেট",
+    "en": "Union of Sets"
+   },
+   "body": {
+    "bn": "দুই বা ততোধিক সেটের সকল উপাদান নিয়ে গঠিত সেটকে সংযোগ সেট বলা হয়। A ও B সেটের সংযোগ A ∪ B দ্বারা প্রকাশ করা হয় এবং A ∪ B = {x : x ∈ A অথবা x ∈ B}। সাধারণ উপাদানগুলো একবারই লেখা হয়।",
+    "en": "The set formed from all the elements of two or more sets is called their union. The union of A and B is written A ∪ B and A ∪ B = {x : x ∈ A or x ∈ B}; common elements are written once."
+   }
+  },
+  {
+   "id": "CH02-CON012",
+   "kind": "definition",
+   "page": 29,
+   "title": {
+    "bn": "ছেদ সেট",
+    "en": "Intersection of Sets"
+   },
+   "body": {
+    "bn": "দুই বা ততোধিক সেটের সাধারণ উপাদানগুলো নিয়ে গঠিত সেটকে ছেদ সেট বলা হয়। A ∩ B = {x : x ∈ A এবং x ∈ B}। যেমন A = {2, 3, 4} ও B = {1, 2, a} হলে A ∩ B = {2}।",
+    "en": "The set of the common elements of two or more sets is called their intersection: A ∩ B = {x : x ∈ A and x ∈ B}. For example if A = {2, 3, 4} and B = {1, 2, a} then A ∩ B = {2}."
+   }
+  },
+  {
+   "id": "CH02-CON013",
+   "kind": "definition",
+   "page": 26,
+   "title": {
+    "bn": "অন্তর সেট",
+    "en": "Difference of Sets"
+   },
+   "body": {
+    "bn": "P সেটের যেসব উপাদান Q সেটের উপাদান নয়, ঐ উপাদানগুলোর সেটকে P এর সাপেক্ষে Q এর পূরক সেট বা P ও Q এর অন্তর সেট বলা হয় এবং P \\ Q বা P − Q লেখা হয়। P − Q = {x : x ∈ P এবং x ∉ Q}। যেমন P = {1, 2, 3, 4, 6, 12} এবং Q = {3, 6, 9, 12} হলে P − Q = {1, 2, 4}।",
+    "en": "The set of the elements of P that are not elements of Q is called the complement of Q with respect to P, or the difference P − Q: P − Q = {x : x ∈ P and x ∉ Q}. For example if P = {1, 2, 3, 4, 6, 12} and Q = {3, 6, 9, 12} then P − Q = {1, 2, 4}."
+   }
+  },
+  {
+   "id": "CH02-CON014",
+   "kind": "definition",
+   "page": 28,
+   "title": {
+    "bn": "শক্তি সেট",
+    "en": "Power Set"
+   },
+   "body": {
+    "bn": "A = {m, n} সেটের উপসেটসমূহ হলো {m, n}, {m}, {n}, ∅। উপসেটসমূহের সেট {{m, n}, {m}, {n}, ∅} কে A সেটের শক্তি সেট বলা হয় এবং P(A) দ্বারা প্রকাশ করা হয়। কোনো সেটের সকল উপসেট দ্বারা গঠিত সেটই তার শক্তি সেট।",
+    "en": "The subsets of A = {m, n} are {m, n}, {m}, {n} and ∅. The set of these subsets, {{m, n}, {m}, {n}, ∅}, is the power set of A, written P(A). The power set of a set is the set of all its subsets."
+   }
+  },
+  {
+   "id": "CH02-CON015",
+   "kind": "definition",
+   "page": 28,
+   "title": {
+    "bn": "ক্রমজোড়",
+    "en": "Ordered Pair"
+   },
+   "body": {
+    "bn": "একজোড়া উপাদানের মধ্যে কোনটি প্রথম অবস্থানে আর কোনটি দ্বিতীয় অবস্থানে থাকবে, তা নির্দিষ্ট করে জোড়া আকারে প্রকাশকে ক্রমজোড় বলা হয়। প্রথম উপাদান x ও দ্বিতীয় উপাদান y হলে ক্রমজোড়টি (x, y)। (x, y) ও (a, b) সমান হবে যদি ও কেবল যদি x = a এবং y = b হয়।",
+    "en": "An ordered pair states explicitly which of two elements is in the first position and which in the second. If the first element is x and the second is y the pair is (x, y). Two ordered pairs are equal, (x, y) = (a, b), if and only if x = a and y = b."
+   }
+  },
+  {
+   "id": "CH02-CON016",
+   "kind": "definition",
+   "page": 29,
+   "title": {
+    "bn": "কার্তেসীয় গুণজ",
+    "en": "Cartesian Product"
+   },
+   "body": {
+    "bn": "A ও B সেটের উপাদান দিয়ে গঠিত সকল ক্রমজোড়ের সেটকে A ও B এর কার্তেসীয় গুণজ বলা হয় এবং A × B দ্বারা প্রকাশ করা হয়: A × B = {(x, y) : x ∈ A, y ∈ B}। আর অন্বয় R হলো A × B এর একটি উপসেট, অর্থাৎ R ⊆ A × B।",
+    "en": "The set of all ordered pairs formed from the elements of A and B is called the Cartesian product of A and B, written A × B = {(x, y) : x ∈ A, y ∈ B}. A relation R is a subset of A × B, that is R ⊆ A × B."
+   }
+  },
+  {
+   "id": "CH02-CON017",
+   "kind": "definition",
+   "page": 34,
+   "title": {
+    "bn": "ফাংশন",
+    "en": "Function"
+   },
+   "body": {
+    "bn": "দুইটি চলক x এবং y এমনভাবে সম্পর্কযুক্ত যেন x এর যেকোনো একটি মানের জন্য y এর একটি মাত্র মান পাওয়া যায়, তবে y কে x এর ফাংশন বলা হয়। x এর যে কোনো একটি মানের জন্য y এর একটি মাত্র মান পাওয়া যায় — এই শর্তই ফাংশনের মূল শর্ত। ফাংশনকে সাধারণত y, f(x), g(x), F(x) ইত্যাদি দ্বারা প্রকাশ করা হয়। এখানে x স্বাধীন চলক এবং y অধীন চলক। যেমন y = x² − 2x + 3 একটি ফাংশন।",
+    "en": "If two variables x and y are related so that for each value of x there is exactly one value of y, then y is called a function of x. This single-valued condition is the essential condition of a function. Functions are written y, f(x), g(x), F(x). Here x is the independent variable and y the dependent variable. For example y = x² − 2x + 3 is a function."
+   }
+  },
+  {
+   "id": "CH02-CON018",
+   "kind": "definition",
+   "page": 35,
+   "title": {
+    "bn": "ডোমেন ও রেঞ্জ",
+    "en": "Domain and Range"
+   },
+   "body": {
+    "bn": "কোনো অন্বয়ের ক্রমজোড়গুলোর প্রথম উপাদানসমূহের সেটকে এর ডোমেন এবং দ্বিতীয় উপাদানসমূহের সেটকে এর রেঞ্জ বলা হয়। মনে করি, A সেট থেকে B সেটে R একটি অন্বয় অর্থাৎ R ⊆ A × B। R এ অন্তর্ভুক্ত ক্রমজোড়গুলোর প্রথম উপাদানসমূহের সেট হবে R এর ডোমেন এবং দ্বিতীয় উপাদানসমূহের সেট হবে R এর রেঞ্জ।",
+    "en": "The set of first elements of the ordered pairs of a relation is its domain and the set of second elements is its range. Let R be a relation from A to B, that is R ⊆ A × B. Then the set of first elements of the pairs in R is the domain of R and the set of second elements is the range of R."
+   }
+  },
+  {
+   "id": "CH02-CON019",
+   "kind": "definition",
+   "page": 35,
+   "title": {
+    "bn": "ফাংশনের লেখচিত্র",
+    "en": "Graph of a Function"
+   },
+   "body": {
+    "bn": "ফাংশনের চিত্ররূপকে লেখচিত্র বলা হয়। ফাংশনের ধারণা সুস্পষ্ট করার ক্ষেত্রে লেখচিত্রের গুরুত্ব অপরিসীম। ফরাসি দার্শনিক ও গণিতবিদ রেনে দেকার্ত (Rene Descartes: 1596–1650) সর্বপ্রথম বীজগণিত ও জ্যামিতির মধ্যে সম্পর্ক স্থাপনে অগ্রণী ভূমিকা পালন করেন। তিনি কোনো সমতলে পরস্পর লম্বভাবে ছেদী দুইটি রেখার সাহায্যে বিন্দুর অবস্থান সুনির্দিষ্টভাবে নির্ণয়ের মাধ্যমে সমতলীয় স্থানাঙ্কের ধারণা দেন।",
+    "en": "The pictorial form of a function is its graph. Graphs are essential for making the idea of a function clear. The French philosopher and mathematician René Descartes (1596–1650) first established the link between algebra and geometry, fixing the position of a point by two perpendicular intersecting lines and so introducing plane coordinates."
+   }
+  },
+  {
+   "id": "CH02-CON020",
+   "kind": "definition",
+   "page": 23,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "সসীম সেট",
+    "en": "Finite set"
+   },
+   "body": {
+    "bn": "যে সেটের উপাদান সংখ্যা গণনা করে নির্ধারণ করা যায়, তাকে সসীম সেট বলে। যেমন D = {x, y, z}, E = {3, 6, 9, …, 60}, F = {x : x মৌলিক সংখ্যা এবং 30 < x < 70} ইত্যাদি সসীম সেট; এখানে D সেটে 3টি, E সেটে 20টি এবং F সেটে 9টি উপাদান আছে।",
+    "en": "A set whose number of elements can be counted and fixed is called a finite set. For example D = {x, y, z}, E = {3, 6, 9, …, 60}, F = {x : x is prime and 30 < x < 70} are finite sets; D has 3 elements, E has 20 and F has 9."
+   }
+  },
+  {
+   "id": "CH02-CON021",
+   "kind": "definition",
+   "page": 23,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "অসীম সেট",
+    "en": "Infinite set"
+   },
+   "body": {
+    "bn": "যে সেটের উপাদান সংখ্যা গণনা করে শেষ করা যায় না, তাকে অসীম সেট বলে। যেমন A = {x : x বিজোড় স্বাভাবিক সংখ্যা}, স্বাভাবিক সংখ্যার সেট N = {1, 2, 3, 4, …}, পূর্ণসংখ্যার সেট Z = {…, −3, −2, −1, 0, 1, 2, 3, …}, মূলদ সংখ্যার সেট Q = {a/b : a ও b পূর্ণসংখ্যা এবং b ≠ 0}, বাস্তব সংখ্যার সেট R ইত্যাদি অসীম সেট।",
+    "en": "A set whose elements cannot be counted to an end is called an infinite set. For example A = {x : x is an odd natural number}, the set of natural numbers N = {1, 2, 3, 4, …}, the set of integers Z = {…, −3, −2, −1, 0, 1, 2, 3, …}, the set of rationals Q = {a/b : a, b integers, b ≠ 0} and the set of reals R are infinite sets."
+   }
+  },
+  {
+   "id": "CH02-CON022",
+   "kind": "definition",
+   "page": 25,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "সেটের সমতা",
+    "en": "Equal sets"
+   },
+   "body": {
+    "bn": "দুইটি সেটের উপাদান একই হলে, সেট দুইটিকে সমান বলা হয়। যেমন A = {3, 5, 7} এবং B = {5, 3, 3, 7} দুইটি সমান সেট এবং A = B চিহ্ন দ্বারা লেখা হয়। লক্ষ করি A = B যদি এবং কেবল যদি A ⊆ B এবং B ⊆ A হয়। আবার A = {3, 5, 7}, B = {5, 3, 3, 7} এবং C = {7, 7, 3, 5, 5} হলে A, B ও C সেট তিনটি সমতা বোঝায়; অর্থাৎ A = B = C।",
+    "en": "Two sets are equal when their elements are the same. For example A = {3, 5, 7} and B = {5, 3, 3, 7} are equal sets, written A = B. Note that A = B if and only if A ⊆ B and B ⊆ A. Also A = {3, 5, 7}, B = {5, 3, 3, 7} and C = {7, 7, 3, 5, 5} mean A = B = C."
+   }
+  },
+  {
+   "id": "CH02-CON023",
+   "kind": "property",
+   "page": 25,
+   "topic": "CH02-T02",
+   "title": {
+    "bn": "সেটে ক্রম ও পুনরাবৃত্তির প্রভাব",
+    "en": "Order and repetition in a set"
+   },
+   "body": {
+    "bn": "সেটের উপাদানগুলোর ক্রম বদলালে বা কোনো উপাদান পুনরাবৃত্তি করলে সেটের কোনো পরিবর্তন হয় না। তাই {3, 5, 7} = {5, 7, 3} এবং {3, 3, 5, 7, 7} = {3, 5, 7}। সেটের উপাদানগুলো সাধারণত ভিন্ন ভিন্ন হিসেবে ধরা হয়।",
+    "en": "Changing the order of the elements of a set, or repeating an element, does not change the set. So {3, 5, 7} = {5, 7, 3} and {3, 3, 5, 7, 7} = {3, 5, 7}. The elements of a set are normally taken as distinct."
+   }
+  },
+  {
+   "id": "CH02-CON024",
+   "kind": "definition",
+   "page": 27,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "নিশ্ছেদ সেট",
+    "en": "Disjoint sets"
+   },
+   "body": {
+    "bn": "দুইটি সেটের মধ্যে যদি কোনো সাধারণ উপাদান না থাকে তবে সেট দুইটিকে পরস্পর নিশ্ছেদ সেট বলে। মনে করি, A ও B দুইটি সেট; A ∩ B = ∅ হলে A ও B পরস্পর নিশ্ছেদ সেট হবে। যেমন A = {1, 2, 3} ও B = {4, 5} সেট দুইটির মধ্যে কোনো সাধারণ উপাদান নেই, তাই A ও B পরস্পর নিশ্ছেদ সেট।",
+    "en": "If two sets have no common element, they are called disjoint sets. Let A and B be two sets; if A ∩ B = ∅ then A and B are disjoint. For example A = {1, 2, 3} and B = {4, 5} share no element, so they are disjoint."
+   }
+  },
+  {
+   "id": "CH02-CON025",
+   "kind": "rule",
+   "page": 29,
+   "topic": "CH02-T03",
+   "title": {
+    "bn": "কার্তেসীয় গুণজের উপাদান সংখ্যা",
+    "en": "Number of elements in a Cartesian product"
+   },
+   "body": {
+    "bn": "A ও B দুইটি সেটের উপাদানসংখ্যা যথাক্রমে m ও n হলে, A × B সেটের উপাদানসংখ্যা হবে m × n। কারণ A × B = {(x, y) : x ∈ A এবং y ∈ B} এ প্রতিটি x ∈ A এর সঙ্গে B এর প্রতিটি y ∈ B জুড়ে একটি করে ক্রমজোড় তৈরি হয়। যেমন A = {1, 2, 3}, B = {3, 4} হলে |A × B| = 3 × 2 = 6।",
+    "en": "If sets A and B have m and n elements, then A × B has m × n elements. Because A × B = {(x, y) : x ∈ A and y ∈ B} pairs every x ∈ A with every y ∈ B. For example A = {1, 2, 3}, B = {3, 4} gives |A × B| = 3 × 2 = 6."
+   }
+  },
+  {
+   "id": "CH02-CON026",
+   "kind": "definition",
+   "page": 33,
+   "topic": "CH02-T04",
+   "title": {
+    "bn": "অন্বয়",
+    "en": "Relation"
+   },
+   "body": {
+    "bn": "যদি A ও B দুইটি সেট হয় তবে সেটদ্বয়ের কার্তেসীয় গুণজ A × B সেটের অন্তর্গত ক্রমজোড়গুলোর অশূন্য উপসেট R কে A সেট হতে B সেটের একটি অন্বয় বা সম্পর্ক বলা হয়। এখানে R সেট A × B সেটের একটি উপসেট অর্থাৎ R ⊆ A × B। যেমন A = {3, 5}, B = {2, 4} হলে A × B = {(3, 2), (3, 4), (5, 2), (5, 4)}; এর একটি অন্বয় R = {(3, 2), (5, 4)}।",
+    "en": "If A and B are two sets, any non-empty subset R of the Cartesian product A × B is called a relation from A to B. Here R ⊆ A × B. For example A = {3, 5}, B = {2, 4} gives A × B = {(3, 2), (3, 4), (5, 2), (5, 4)}; one relation is R = {(3, 2), (5, 4)}."
+   }
+  },
+  {
+   "id": "CH02-CON027",
+   "kind": "definition",
+   "page": 33,
+   "topic": "CH02-T04",
+   "title": {
+    "bn": "অন্বয়ের ডোমেন ও রেঞ্জ",
+    "en": "Domain and range of a relation"
+   },
+   "body": {
+    "bn": "কোনো অন্বয় R এর অন্তর্গত ক্রমজোড়গুলোর প্রথম উপাদানগুলোর সেটকে R এর ডোমেন এবং দ্বিতীয় উপাদানগুলোর সেটকে রেঞ্জ বলা হয়। যেমন R = {(2, 4), (3, 6)} হলে ডোমেন = {2, 3} এবং রেঞ্জ = {4, 6}। ডোমেনের প্রতিটি উপাদানের জন্য রেঞ্জে এর অনুরূপ উপাদান থাকে।",
+    "en": "For a relation R, the set of first elements of its ordered pairs is the domain and the set of second elements is the range. For example for R = {(2, 4), (3, 6)}, domain = {2, 3} and range = {4, 6}. Each element of the domain has a corresponding element in the range."
+   }
+  },
+  {
+   "id": "CH02-CON028",
+   "kind": "definition",
+   "page": 36,
+   "topic": "CH02-T05",
+   "title": {
+    "bn": "কার্তেসীয় স্থানাঙ্ক",
+    "en": "Cartesian coordinates"
+   },
+   "body": {
+    "bn": "দুইটি অক্ষের সমতলে অবস্থিত কোনো বিন্দু থেকে অক্ষদ্বয়ের লম্ব দূরত্বের যথাযথ চিহ্নযুক্ত সংখ্যাকে ঐ বিন্দুর স্থানাঙ্ক বলা হয়। অনুভূমিক রেখা XOX′ কে x-অক্ষ, উল্লম্ব রেখা YOY′ কে y-অক্ষ এবং ছেদবিন্দু O কে মূলবিন্দু বলা হয়। P বিন্দুর অবস্থান (x, y) দ্বারা প্রকাশ করা হয়; x কে ভুজ (abscissa) বা x স্থানাঙ্ক এবং y কে কোটি (ordinate) বা y স্থানাঙ্ক বলা হয়।",
+    "en": "The signed perpendicular distances of a point in the plane from the two axes are its coordinates. The horizontal line XOX′ is the x-axis, the vertical line YOY′ is the y-axis, and their intersection O is the origin. The position of a point P is written (x, y); x is the abscissa (x-coordinate) and y is the ordinate (y-coordinate)."
+   }
+  },
+  {
+   "id": "CH02-CON029",
+   "kind": "method",
+   "page": 36,
+   "topic": "CH02-T05",
+   "title": {
+    "bn": "ফাংশনের লেখচিত্র অঙ্কন",
+    "en": "Drawing the graph of a function"
+   },
+   "body": {
+    "bn": "y = f(x) ফাংশনের লেখচিত্র অঙ্কনের জন্য ডোমেন থেকে স্বাধীন চলক x এর কয়েকটি মানের জন্য অধীন চলক y এর অনুরূপ মানগুলো বের করে ক্রমজোড় তৈরি করি; অতঃপর ক্রমজোড়গুলো উক্ত তলে স্থাপন করি এবং প্রাপ্ত বিন্দুগুলো রেখা টেনে যুক্ত করি। প্রাপ্ত বিন্দুগুলো সরলরেখা বা বক্ররেখার কোনো একটি দ্বারা সংযুক্ত হলেই তা প্রদত্ত ফাংশনের প্রকৃতির উপর নির্ভর করে। যেমন y = 2x এর লেখচিত্রে (−3, −6) থেকে (3, 6) পর্যন্ত বিন্দুগুলো একটি সরলরেখায় অবস্থিত।",
+    "en": "To draw y = f(x), compute y for several values of the independent variable x from the domain, form ordered pairs, plot them in the plane, and join the points. Whether the points lie on a straight line or a curve depends on the function. For example the graph of y = 2x has points from (−3, −6) to (3, 6) lying on one straight line."
+   }
+  },
+  {
+   "id": "CH02-CON030",
+   "kind": "method",
+   "page": 39,
+   "topic": "CH02-T05",
+   "title": {
+    "bn": "অন্বয়কে তালিকা পদ্ধতিতে প্রকাশ",
+    "en": "Writing a relation in roster form"
+   },
+   "body": {
+    "bn": "সেট গঠন পদ্ধতিতে দেওয়া অন্বয়কে তালিকা পদ্ধতিতে প্রকাশ করতে হলে ডোমেনের প্রতিটি উপাদানের জন্য শর্ত ব্যবহার করে অনুরূপ মান নির্ণয় করে ক্রমজোড় লিখতে হয়। যেমন A = {4, 5, 6, 7} এবং R = {(x, y) : x ∈ A, y ∈ A এবং y = x + 1} হলে x = 4, 5, 6 এর জন্য y = 5, 6, 7 পাওয়া যায়, কিন্তু x = 7 এর জন্য y = 8 যা A তে নেই; সুতরাং R = {(4, 5), (5, 6), (6, 7)} এবং ডোমেন R = {4, 5, 6}।",
+    "en": "To write a set-builder relation in roster form, apply the condition to each domain element and list the resulting ordered pairs. For example with A = {4, 5, 6, 7} and R = {(x, y) : x ∈ A, y ∈ A and y = x + 1}, x = 4, 5, 6 give y = 5, 6, 7, but x = 7 gives y = 8 which is not in A; so R = {(4, 5), (5, 6), (6, 7)} and domain R = {4, 5, 6}."
+   }
+  }
  ],
  "formulas": [
-  {"id": "CH02-F001", "page": 28, "label": {"bn": "শক্তি সেটের উপাদান সংখ্যা", "en": "Size of a power set"},
+  {
+   "id": "CH02-F001",
+   "page": 28,
+   "label": {
+    "bn": "শক্তি সেটের উপাদান সংখ্যা",
+    "en": "Size of a power set"
+   },
    "expr": "n(P(A)) = 2^n",
-   "note": {"bn": "A সেটের উপাদান সংখ্যা n হলে শক্তি সেটের উপাদান সংখ্যা 2ⁿ। যেমন n = 0 → 1, n = 1 → 2, n = 2 → 4, n = 3 → 8।", "en": "If A has n elements its power set has 2ⁿ elements: n = 0 → 1, n = 1 → 2, n = 2 → 4, n = 3 → 8."}},
-  {"id": "CH02-F002", "page": 26, "label": {"bn": "সংযোগ, ছেদ ও অন্তর", "en": "Union, intersection and difference"},
+   "note": {
+    "bn": "A সেটের উপাদান সংখ্যা n হলে শক্তি সেটের উপাদান সংখ্যা 2ⁿ। যেমন n = 0 → 1, n = 1 → 2, n = 2 → 4, n = 3 → 8।",
+    "en": "If A has n elements its power set has 2ⁿ elements: n = 0 → 1, n = 1 → 2, n = 2 → 4, n = 3 → 8."
+   }
+  },
+  {
+   "id": "CH02-F002",
+   "page": 26,
+   "label": {
+    "bn": "সংযোগ, ছেদ ও অন্তর",
+    "en": "Union, intersection and difference"
+   },
    "expr": "A ∪ B = {x : x ∈ A অথবা x ∈ B} ;  A ∩ B = {x : x ∈ A এবং x ∈ B} ;  A − B = {x : x ∈ A, x ∉ B}",
-   "note": {"bn": "সংযোগে সাধারণ উপাদান একবার, ছেদে কেবল সাধারণ উপাদান, অন্তরে কেবল প্রথম সেটের নিজস্ব উপাদান।", "en": "Union keeps common elements once; intersection keeps only common elements; difference keeps only elements of the first set."}},
-  {"id": "CH02-F003", "page": 31, "label": {"bn": "ডি মরগানের সূত্র", "en": "De Morgan's laws"},
+   "note": {
+    "bn": "সংযোগে সাধারণ উপাদান একবার, ছেদে কেবল সাধারণ উপাদান, অন্তরে কেবল প্রথম সেটের নিজস্ব উপাদান।",
+    "en": "Union keeps common elements once; intersection keeps only common elements; difference keeps only elements of the first set."
+   }
+  },
+  {
+   "id": "CH02-F003",
+   "page": 31,
+   "label": {
+    "bn": "ডি মরগানের সূত্র",
+    "en": "De Morgan's laws"
+   },
    "expr": "(A ∪ B)′ = A′ ∩ B′  ;   (A ∩ B)′ = A′ ∪ B′",
-   "note": {"bn": "ভেনচিত্রের সাহায্যে যাচাই করা যায়; সার্বিক সেট U এর সাপেক্ষে।", "en": "Verifiable with Venn diagrams; taken with respect to the universal set U."}},
-  {"id": "CH02-F004", "page": 30, "label": {"bn": "সংযোগের উপাদান সংখ্যা", "en": "Counting a union"},
+   "note": {
+    "bn": "ভেনচিত্রের সাহায্যে যাচাই করা যায়; সার্বিক সেট U এর সাপেক্ষে।",
+    "en": "Verifiable with Venn diagrams; taken with respect to the universal set U."
+   }
+  },
+  {
+   "id": "CH02-F004",
+   "page": 30,
+   "label": {
+    "bn": "সংযোগের উপাদান সংখ্যা",
+    "en": "Counting a union"
+   },
    "expr": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B)",
-   "note": {"bn": "ভেনচিত্রভিত্তিক সমস্যায় 'উভয়ই' অংশ দুইবার গোনা ঠেকাতে বিয়োগ।", "en": "The subtraction stops the 'both' part being counted twice in Venn problems."}}
+   "note": {
+    "bn": "ভেনচিত্রভিত্তিক সমস্যায় 'উভয়ই' অংশ দুইবার গোনা ঠেকাতে বিয়োগ।",
+    "en": "The subtraction stops the 'both' part being counted twice in Venn problems."
+   }
+  }
  ],
  "theorems": [
-  {"id": "CH02-TH001", "page": 31, "title": {"bn": "ডি মরগানের সূত্র", "en": "De Morgan's Laws"},
-   "statement": {"bn": "সার্বিক সেট U এর উপসেট A ও B এর জন্য (A ∪ B)′ = A′ ∩ B′ এবং (A ∩ B)′ = A′ ∪ B′।", "en": "For subsets A and B of a universal set U, (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′."},
-   "method": {"bn": "ভেনচিত্রের সাহায্যে যাচাই", "en": "Verification with Venn diagrams"},
-   "proof_ref": "CH02-CON010"}
+  {
+   "id": "CH02-TH001",
+   "page": 31,
+   "title": {
+    "bn": "ডি মরগানের সূত্র",
+    "en": "De Morgan's Laws"
+   },
+   "statement": {
+    "bn": "সার্বিক সেট U এর উপসেট A ও B এর জন্য (A ∪ B)′ = A′ ∩ B′ এবং (A ∩ B)′ = A′ ∪ B′।",
+    "en": "For subsets A and B of a universal set U, (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′."
+   },
+   "method": {
+    "bn": "ভেনচিত্রের সাহায্যে যাচাই",
+    "en": "Verification with Venn diagrams"
+   },
+   "proof_ref": "CH02-CON010"
+  }
  ],
  "examples": [
-  {"id": "CH02-EX001", "page": 22, "source": {"bn": "উদাহরণ ১ ও ২", "en": "Examples 1 and 2"},
-   "problem": {"bn": "A = {7, 14, 21, 28} কে সেট গঠন পদ্ধতিতে এবং B = {x : x, 28 এর গুণনীয়ক} কে তালিকা পদ্ধতিতে প্রকাশ করো।",
-               "en": "Express A = {7, 14, 21, 28} by the set builder method and B = {x : x is a factor of 28} by the roster method."},
-   "steps": {"bn": ["A এর প্রত্যেকটি উপাদান 7 দ্বারা বিভাজ্য, অর্থাৎ 7 এর গুণিতক এবং 28 এর বড় নয়।", "∴ A = {x : x, 7 এর গুণিতক এবং 0 < x ≤ 28}", "আবার 28 = 1 × 28 = 2 × 14 = 4 × 7, তাই 28 এর গুণনীয়কসমূহ 1, 2, 4, 7, 14, 28।", "∴ B = {1, 2, 4, 7, 14, 28}"],
-             "en": ["Every element of A is divisible by 7, i.e. a multiple of 7, and none exceeds 28.", "∴ A = {x : x is a multiple of 7 and 0 < x ≤ 28}", "Also 28 = 1 × 28 = 2 × 14 = 4 × 7, so the factors of 28 are 1, 2, 4, 7, 14, 28.", "∴ B = {1, 2, 4, 7, 14, 28}"]},
-   "answer": {"bn": "A = {x : x, 7 এর গুণিতক এবং 0 < x ≤ 28} ; B = {1, 2, 4, 7, 14, 28}", "en": "A = {x : x is a multiple of 7 and 0 < x ≤ 28} ; B = {1, 2, 4, 7, 14, 28}"}},
-  {"id": "CH02-EX002", "page": 28, "source": {"bn": "উদাহরণ ১০", "en": "Example 10"},
-   "problem": {"bn": "A = ∅, B = {a}, C = {a, b} সেট তিনটির শক্তি সেটগুলোর উপাদান সংখ্যা কত?",
-               "en": "How many elements are there in the power sets of A = ∅, B = {a}, C = {a, b}?"},
-   "steps": {"bn": ["P(A) = {∅}, তাই A এর উপাদান সংখ্যা 0 এবং শক্তি সেটের উপাদান সংখ্যা 1 = 2⁰।", "P(B) = {{a}, ∅}, তাই B এর উপাদান সংখ্যা 1 এবং শক্তি সেটের উপাদান সংখ্যা 2 = 2¹।", "P(C) = {{a}, {b}, {a, b}, ∅}, তাই C এর উপাদান সংখ্যা 2 এবং শক্তি সেটের উপাদান সংখ্যা 4 = 2²।", "সুতরাং কোনো সেটের উপাদান সংখ্যা n হলে শক্তি সেটের উপাদান সংখ্যা হবে 2ⁿ।"],
-             "en": ["P(A) = {∅}, so A has 0 elements and its power set has 1 = 2⁰ elements.", "P(B) = {{a}, ∅}, so B has 1 element and its power set has 2 = 2¹ elements.", "P(C) = {{a}, {b}, {a, b}, ∅}, so C has 2 elements and its power set has 4 = 2² elements.", "Hence a set with n elements has a power set with 2ⁿ elements."]},
-   "answer": {"bn": "1, 2 এবং 4 ; সাধারণভাবে 2ⁿ", "en": "1, 2 and 4 ; in general 2ⁿ"}},
-  {"id": "CH02-EX003", "page": 34, "source": {"bn": "উদাহরণ ১৮", "en": "Example 18"},
-   "problem": {"bn": "f(x) = x² − 4x + 3 হলে f(−1) নির্ণয় করো।", "en": "If f(x) = x² − 4x + 3, find f(−1)."},
-   "steps": {"bn": ["দেওয়া আছে, f(x) = x² − 4x + 3", "∴ f(−1) = (−1)² − 4(−1) + 3", "= 1 + 4 + 3 = 8"],
-             "en": ["Given f(x) = x² − 4x + 3", "∴ f(−1) = (−1)² − 4(−1) + 3", "= 1 + 4 + 3 = 8"]},
-   "answer": {"bn": "f(−1) = 8", "en": "f(−1) = 8"}},
-  {"id": "CH02-EX004", "page": 35, "source": {"bn": "উদাহরণ ২০", "en": "Example 20"},
-   "problem": {"bn": "S = {(2, 1), (2, 2), (3, 2), (4, 5)} অন্বয়টির ডোমেন ও রেঞ্জ নির্ণয় করো।",
-               "en": "Find the domain and range of the relation S = {(2, 1), (2, 2), (3, 2), (4, 5)}."},
-   "steps": {"bn": ["S অন্বয়ে ক্রমজোড়গুলোর প্রথম উপাদানসমূহ 2, 2, 3, 4 এবং দ্বিতীয় উপাদানসমূহ 1, 2, 2, 5।", "পুনরাবৃত্তি বাদ দিয়ে, ডোম S = {2, 3, 4}", "এবং রেঞ্জ S = {1, 2, 5}"],
-             "en": ["The first elements of the pairs in S are 2, 2, 3, 4 and the second elements are 1, 2, 2, 5.", "Removing repetitions, domain S = {2, 3, 4}", "and range S = {1, 2, 5}"]},
-   "answer": {"bn": "ডোম S = {2, 3, 4} ; রেঞ্জ S = {1, 2, 5}", "en": "domain S = {2, 3, 4} ; range S = {1, 2, 5}"}}
+  {
+   "id": "CH02-EX001",
+   "page": 22,
+   "source": {
+    "bn": "উদাহরণ ১ ও ২",
+    "en": "Examples 1 and 2"
+   },
+   "problem": {
+    "bn": "A = {7, 14, 21, 28} কে সেট গঠন পদ্ধতিতে এবং B = {x : x, 28 এর গুণনীয়ক} কে তালিকা পদ্ধতিতে প্রকাশ করো।",
+    "en": "Express A = {7, 14, 21, 28} by the set builder method and B = {x : x is a factor of 28} by the roster method."
+   },
+   "steps": {
+    "bn": [
+     "A এর প্রত্যেকটি উপাদান 7 দ্বারা বিভাজ্য, অর্থাৎ 7 এর গুণিতক এবং 28 এর বড় নয়।",
+     "∴ A = {x : x, 7 এর গুণিতক এবং 0 < x ≤ 28}",
+     "আবার 28 = 1 × 28 = 2 × 14 = 4 × 7, তাই 28 এর গুণনীয়কসমূহ 1, 2, 4, 7, 14, 28।",
+     "∴ B = {1, 2, 4, 7, 14, 28}"
+    ],
+    "en": [
+     "Every element of A is divisible by 7, i.e. a multiple of 7, and none exceeds 28.",
+     "∴ A = {x : x is a multiple of 7 and 0 < x ≤ 28}",
+     "Also 28 = 1 × 28 = 2 × 14 = 4 × 7, so the factors of 28 are 1, 2, 4, 7, 14, 28.",
+     "∴ B = {1, 2, 4, 7, 14, 28}"
+    ]
+   },
+   "answer": {
+    "bn": "A = {x : x, 7 এর গুণিতক এবং 0 < x ≤ 28} ; B = {1, 2, 4, 7, 14, 28}",
+    "en": "A = {x : x is a multiple of 7 and 0 < x ≤ 28} ; B = {1, 2, 4, 7, 14, 28}"
+   }
+  },
+  {
+   "id": "CH02-EX002",
+   "page": 28,
+   "source": {
+    "bn": "উদাহরণ ১০",
+    "en": "Example 10"
+   },
+   "problem": {
+    "bn": "A = ∅, B = {a}, C = {a, b} সেট তিনটির শক্তি সেটগুলোর উপাদান সংখ্যা কত?",
+    "en": "How many elements are there in the power sets of A = ∅, B = {a}, C = {a, b}?"
+   },
+   "steps": {
+    "bn": [
+     "P(A) = {∅}, তাই A এর উপাদান সংখ্যা 0 এবং শক্তি সেটের উপাদান সংখ্যা 1 = 2⁰।",
+     "P(B) = {{a}, ∅}, তাই B এর উপাদান সংখ্যা 1 এবং শক্তি সেটের উপাদান সংখ্যা 2 = 2¹।",
+     "P(C) = {{a}, {b}, {a, b}, ∅}, তাই C এর উপাদান সংখ্যা 2 এবং শক্তি সেটের উপাদান সংখ্যা 4 = 2²।",
+     "সুতরাং কোনো সেটের উপাদান সংখ্যা n হলে শক্তি সেটের উপাদান সংখ্যা হবে 2ⁿ।"
+    ],
+    "en": [
+     "P(A) = {∅}, so A has 0 elements and its power set has 1 = 2⁰ elements.",
+     "P(B) = {{a}, ∅}, so B has 1 element and its power set has 2 = 2¹ elements.",
+     "P(C) = {{a}, {b}, {a, b}, ∅}, so C has 2 elements and its power set has 4 = 2² elements.",
+     "Hence a set with n elements has a power set with 2ⁿ elements."
+    ]
+   },
+   "answer": {
+    "bn": "1, 2 এবং 4 ; সাধারণভাবে 2ⁿ",
+    "en": "1, 2 and 4 ; in general 2ⁿ"
+   }
+  },
+  {
+   "id": "CH02-EX003",
+   "page": 34,
+   "source": {
+    "bn": "উদাহরণ ১৮",
+    "en": "Example 18"
+   },
+   "problem": {
+    "bn": "f(x) = x² − 4x + 3 হলে f(−1) নির্ণয় করো।",
+    "en": "If f(x) = x² − 4x + 3, find f(−1)."
+   },
+   "steps": {
+    "bn": [
+     "দেওয়া আছে, f(x) = x² − 4x + 3",
+     "∴ f(−1) = (−1)² − 4(−1) + 3",
+     "= 1 + 4 + 3 = 8"
+    ],
+    "en": [
+     "Given f(x) = x² − 4x + 3",
+     "∴ f(−1) = (−1)² − 4(−1) + 3",
+     "= 1 + 4 + 3 = 8"
+    ]
+   },
+   "answer": {
+    "bn": "f(−1) = 8",
+    "en": "f(−1) = 8"
+   }
+  },
+  {
+   "id": "CH02-EX004",
+   "page": 35,
+   "source": {
+    "bn": "উদাহরণ ২০",
+    "en": "Example 20"
+   },
+   "problem": {
+    "bn": "S = {(2, 1), (2, 2), (3, 2), (4, 5)} অন্বয়টির ডোমেন ও রেঞ্জ নির্ণয় করো।",
+    "en": "Find the domain and range of the relation S = {(2, 1), (2, 2), (3, 2), (4, 5)}."
+   },
+   "steps": {
+    "bn": [
+     "S অন্বয়ে ক্রমজোড়গুলোর প্রথম উপাদানসমূহ 2, 2, 3, 4 এবং দ্বিতীয় উপাদানসমূহ 1, 2, 2, 5।",
+     "পুনরাবৃত্তি বাদ দিয়ে, ডোম S = {2, 3, 4}",
+     "এবং রেঞ্জ S = {1, 2, 5}"
+    ],
+    "en": [
+     "The first elements of the pairs in S are 2, 2, 3, 4 and the second elements are 1, 2, 2, 5.",
+     "Removing repetitions, domain S = {2, 3, 4}",
+     "and range S = {1, 2, 5}"
+    ]
+   },
+   "answer": {
+    "bn": "ডোম S = {2, 3, 4} ; রেঞ্জ S = {1, 2, 5}",
+    "en": "domain S = {2, 3, 4} ; range S = {1, 2, 5}"
+   }
+  },
+  {
+   "id": "CH02-EX005",
+   "page": 23,
+   "source": {
+    "bn": "উদাহরণ ৪",
+    "en": "Example 4"
+   },
+   "problem": {
+    "bn": "দেখাও যে, সকল স্বাভাবিক সংখ্যার সেট একটি অসীম সেট।",
+    "en": "Show that the set of all natural numbers is an infinite set."
+   },
+   "steps": {
+    "bn": [
+     "ধরা যাক, স্বাভাবিক সংখ্যার সেট N একটি সসীম সেট।",
+     "তাহলে এর অবশ্যই একটি সর্বোচ্চ উপাদান K থাকবে, যেখানে K ∈ N।",
+     "স্বাভাবিক সংখ্যার ধারণা অনুসারে K + 1 একটি স্বাভাবিক সংখ্যা এবং K এর চেয়ে বড়।",
+     "সুতরাং K+1 ও N এর একটি উপাদান; একইভাবে K+2, K+3, … ও N এর উপাদান।",
+     "∴ N এর কোনো সর্বোচ্চ উপাদান নেই; N সসীম হতে পারে না, N অসীম সেট।"
+    ],
+    "en": [
+     "Suppose the set of natural numbers N is finite.",
+     "Then it must have a greatest element K with K ∈ N.",
+     "By the idea of natural numbers, K + 1 is also a natural number and is greater than K.",
+     "So K+1 is in N; likewise K+2, K+3, … are all in N.",
+     "∴ N has no greatest element, so it cannot be finite; N is infinite."
+    ]
+   },
+   "answer": {
+    "bn": "N অসীম সেট (প্রমাণিত)",
+    "en": "N is an infinite set (proved)"
+   }
+  },
+  {
+   "id": "CH02-EX006",
+   "page": 25,
+   "source": {
+    "bn": "উদাহরণ ৫",
+    "en": "Example 5"
+   },
+   "problem": {
+    "bn": "P = {x, y, z} এর উপসেটগুলো লেখ এবং সেগুলো থেকে প্রকৃত উপসেট বাছাই করো।",
+    "en": "List the subsets of P = {x, y, z} and pick the proper subsets."
+   },
+   "steps": {
+    "bn": [
+     "P এর উপাদানসংখ্যা n = 3, তাই উপসেট সংখ্যা 2³ = 8।",
+     "উপসেটসমূহ: {x, y, z}, {x, y}, {x, z}, {y, z}, {x}, {y}, {z}, ∅।",
+     "প্রকৃত উপসেট সংখ্যা 2³ − 1 = 7; সেগুলো: {x, y}, {x, z}, {y, z}, {x}, {y}, {z}, ∅।"
+    ],
+    "en": [
+     "P has n = 3 elements, so it has 2³ = 8 subsets.",
+     "Subsets: {x, y, z}, {x, y}, {x, z}, {y, z}, {x}, {y}, {z}, ∅.",
+     "Proper subsets number 2³ − 1 = 7: {x, y}, {x, z}, {y, z}, {x}, {y}, {z}, ∅."
+    ]
+   },
+   "answer": {
+    "bn": "উপসেট 8টি, প্রকৃত উপসেট 7টি",
+    "en": "8 subsets, 7 proper subsets"
+   }
+  },
+  {
+   "id": "CH02-EX007",
+   "page": 27,
+   "source": {
+    "bn": "উদাহরণ ৮",
+    "en": "Example 8"
+   },
+   "problem": {
+    "bn": "C = {3, 4, 5} এবং D = {4, 6, 8} হলে C ∪ D নির্ণয় করো।",
+    "en": "If C = {3, 4, 5} and D = {4, 6, 8}, find C ∪ D."
+   },
+   "steps": {
+    "bn": [
+     "সংযোগ সেটে দুই সেটের সব উপাদান একবার করে নেওয়া হয়।",
+     "C ∪ D = {3, 4, 5} ∪ {4, 6, 8} = {3, 4, 5, 6, 8}।"
+    ],
+    "en": [
+     "The union takes every element of both sets once.",
+     "C ∪ D = {3, 4, 5} ∪ {4, 6, 8} = {3, 4, 5, 6, 8}."
+    ]
+   },
+   "answer": {
+    "bn": "{3, 4, 5, 6, 8}",
+    "en": "{3, 4, 5, 6, 8}"
+   }
+  },
+  {
+   "id": "CH02-EX008",
+   "page": 27,
+   "source": {
+    "bn": "উদাহরণ ৯",
+    "en": "Example 9"
+   },
+   "problem": {
+    "bn": "P = {x ∈ N : 2 < x ≤ 6} এবং Q = {x ∈ N : x জোড় সংখ্যা এবং x ≤ 8} হলে P ∩ Q নির্ণয় করো।",
+    "en": "If P = {x ∈ N : 2 < x ≤ 6} and Q = {x ∈ N : x even and x ≤ 8}, find P ∩ Q."
+   },
+   "steps": {
+    "bn": [
+     "P = {3, 4, 5, 6}।",
+     "Q = {2, 4, 6, 8}।",
+     "P ∩ Q = {3, 4, 5, 6} ∩ {2, 4, 6, 8} = {4, 6}।"
+    ],
+    "en": [
+     "P = {3, 4, 5, 6}.",
+     "Q = {2, 4, 6, 8}.",
+     "P ∩ Q = {3, 4, 5, 6} ∩ {2, 4, 6, 8} = {4, 6}."
+    ]
+   },
+   "answer": {
+    "bn": "{4, 6}",
+    "en": "{4, 6}"
+   }
+  },
+  {
+   "id": "CH02-EX009",
+   "page": 29,
+   "source": {
+    "bn": "উদাহরণ ১২",
+    "en": "Example 12"
+   },
+   "problem": {
+    "bn": "P = {1, 2, 3}, Q = {3, 4}, R = P ∩ Q হলে P × R এবং R × Q নির্ণয় করো।",
+    "en": "If P = {1, 2, 3}, Q = {3, 4} and R = P ∩ Q, find P × R and R × Q."
+   },
+   "steps": {
+    "bn": [
+     "R = P ∩ Q = {1, 2, 3} ∩ {3, 4} = {3}।",
+     "P × R = {1, 2, 3} × {3} = {(1, 3), (2, 3), (3, 3)}।",
+     "R × Q = {3} × {3, 4} = {(3, 3), (3, 4)}।"
+    ],
+    "en": [
+     "R = P ∩ Q = {1, 2, 3} ∩ {3, 4} = {3}.",
+     "P × R = {1, 2, 3} × {3} = {(1, 3), (2, 3), (3, 3)}.",
+     "R × Q = {3} × {3, 4} = {(3, 3), (3, 4)}."
+    ]
+   },
+   "answer": {
+    "bn": "P × R = {(1, 3), (2, 3), (3, 3)}; R × Q = {(3, 3), (3, 4)}",
+    "en": "P × R = {(1, 3), (2, 3), (3, 3)}; R × Q = {(3, 3), (3, 4)}"
+   }
+  },
+  {
+   "id": "CH02-EX010",
+   "page": 33,
+   "source": {
+    "bn": "উদাহরণ ১৬",
+    "en": "Example 16"
+   },
+   "problem": {
+    "bn": "P = {2, 3, 4}, Q = {4, 6} এবং P ও Q এর উপাদানগুলোর মধ্যে y = 2x সম্পর্ক বিদ্যমান থাকলে সেই সেট নির্ণয় করো।",
+    "en": "If P = {2, 3, 4}, Q = {4, 6} and the relation y = 2x holds between their elements, find the relation set."
+   },
+   "steps": {
+    "bn": [
+     "R = {(x, y) : x ∈ P, y ∈ Q এবং y = 2x}।",
+     "P × Q = {(2, 4), (2, 6), (3, 4), (3, 6), (4, 4), (4, 6)}।",
+     "শর্ত মেনে: (2, 4) কারণ 4 = 2 × 2; (3, 6) কারণ 6 = 2 × 3; (4, 8) Q তে নেই।",
+     "∴ R = {(2, 4), (3, 6)}।"
+    ],
+    "en": [
+     "R = {(x, y) : x ∈ P, y ∈ Q and y = 2x}.",
+     "P × Q = {(2, 4), (2, 6), (3, 4), (3, 6), (4, 4), (4, 6)}.",
+     "Satisfying the condition: (2, 4) since 4 = 2 × 2; (3, 6) since 6 = 2 × 3; (4, 8) is not in Q.",
+     "∴ R = {(2, 4), (3, 6)}."
+    ]
+   },
+   "answer": {
+    "bn": "{(2, 4), (3, 6)}",
+    "en": "{(2, 4), (3, 6)}"
+   }
+  },
+  {
+   "id": "CH02-EX011",
+   "page": 33,
+   "source": {
+    "bn": "উদাহরণ ১৭",
+    "en": "Example 17"
+   },
+   "problem": {
+    "bn": "A = {1, 2, 3}, B = {0, 2, 4} এবং A ও B এর উপাদানগুলোর মধ্যে x = y − 1 সম্পর্ক বিদ্যমান থাকলে অন্বয়টি বর্ণনা করো।",
+    "en": "If A = {1, 2, 3}, B = {0, 2, 4} and x = y − 1 relates their elements, describe the relation."
+   },
+   "steps": {
+    "bn": [
+     "R = {(x, y) : x ∈ A, y ∈ B এবং x = y − 1}।",
+     "A × B = {(1, 0), (1, 2), (1, 4), (2, 0), (2, 2), (2, 4), (3, 0), (3, 2), (3, 4)}।",
+     "শর্ত মেনে: y = 2 → x = 1, y = 4 → x = 3; y = 0 → x = −1 ∉ A।",
+     "∴ R = {(1, 2), (3, 4)}।"
+    ],
+    "en": [
+     "R = {(x, y) : x ∈ A, y ∈ B and x = y − 1}.",
+     "A × B = {(1, 0), (1, 2), (1, 4), (2, 0), (2, 2), (2, 4), (3, 0), (3, 2), (3, 4)}.",
+     "Satisfying the condition: y = 2 → x = 1, y = 4 → x = 3; y = 0 → x = −1 ∉ A.",
+     "∴ R = {(1, 2), (3, 4)}."
+    ]
+   },
+   "answer": {
+    "bn": "{(1, 2), (3, 4)}",
+    "en": "{(1, 2), (3, 4)}"
+   }
+  },
+  {
+   "id": "CH02-EX012",
+   "page": 36,
+   "source": {
+    "bn": "উদাহরণ ২২",
+    "en": "Example 22"
+   },
+   "problem": {
+    "bn": "y = 2x ফাংশনের লেখচিত্র অঙ্কন করো, যেখানে −3 ≤ x ≤ 3।",
+    "en": "Draw the graph of y = 2x where −3 ≤ x ≤ 3."
+   },
+   "steps": {
+    "bn": [
+     "−3 ≤ x ≤ 3 ডোমেনে x এর কয়েকটি মানের জন্য y নির্ণয় করি।",
+     "x = −3, −2, −1, 0, 1, 2, 3 হলে y = −6, −4, −2, 0, 2, 4, 6।",
+     "ক্রমজোড়: (−3, −6), (−2, −4), (−1, −2), (0, 0), (1, 2), (2, 4), (3, 6)।",
+     "বিন্দুগুলো স্থাপন করে যোগ করলে একটি সরলরেখা পাওয়া যায়, যা মূলবিন্দুগামী।"
+    ],
+    "en": [
+     "Compute y for several x in the domain −3 ≤ x ≤ 3.",
+     "x = −3, −2, −1, 0, 1, 2, 3 give y = −6, −4, −2, 0, 2, 4, 6.",
+     "Ordered pairs: (−3, −6), (−2, −4), (−1, −2), (0, 0), (1, 2), (2, 4), (3, 6).",
+     "Plotting and joining them gives a straight line through the origin."
+    ]
+   },
+   "answer": {
+    "bn": "মূলবিন্দুগামী সরলরেখা, বিন্দু (−3, −6) থেকে (3, 6)",
+    "en": "A straight line through the origin from (−3, −6) to (3, 6)"
+   }
+  },
+  {
+   "id": "CH02-EX013",
+   "page": 37,
+   "source": {
+    "bn": "উদাহরণ ২৩",
+    "en": "Example 23"
+   },
+   "problem": {
+    "bn": "f(y) = (y³ − 3y² + 1)/(y(1 − y)) হলে দেখাও যে f(1/y) = f(1 − y)।",
+    "en": "If f(y) = (y³ − 3y² + 1)/(y(1 − y)), show that f(1/y) = f(1 − y)."
+   },
+   "steps": {
+    "bn": [
+     "f(1/y) = ((1/y)³ − 3(1/y)² + 1) / ((1/y)(1 − 1/y)) = (1 − 3y + y³)/y³ ÷ (y − 1)/y² = (1 − 3y + y³)/(y(y − 1))।",
+     "f(1 − y) = ((1 − y)³ − 3(1 − y)² + 1) / ((1 − y)(1 − (1 − y)))।",
+     "লব = 1 − 3y + 3y² − y³ − 3(1 − 2y + y²) + 1 = −1 + 3y − y³; হর = (1 − y)y।",
+     "∴ f(1 − y) = (−1 + 3y − y³)/(y(1 − y)) = (1 − 3y + y³)/(y(y − 1)) = f(1/y)।"
+    ],
+    "en": [
+     "f(1/y) = ((1/y)³ − 3(1/y)² + 1) / ((1/y)(1 − 1/y)) = (1 − 3y + y³)/y³ ÷ (y − 1)/y² = (1 − 3y + y³)/(y(y − 1)).",
+     "f(1 − y) = ((1 − y)³ − 3(1 − y)² + 1) / ((1 − y)(1 − (1 − y))).",
+     "Numerator = 1 − 3y + 3y² − y³ − 3(1 − 2y + y²) + 1 = −1 + 3y − y³; denominator = (1 − y)y.",
+     "∴ f(1 − y) = (−1 + 3y − y³)/(y(1 − y)) = (1 − 3y + y³)/(y(y − 1)) = f(1/y)."
+    ]
+   },
+   "answer": {
+    "bn": "f(1/y) = f(1 − y) (প্রমাণিত)",
+    "en": "f(1/y) = f(1 − y) (proved)"
+   }
+  },
+  {
+   "id": "CH02-EX014",
+   "page": 38,
+   "source": {
+    "bn": "উদাহরণ ২৪(ক)",
+    "en": "Example 24(ka)"
+   },
+   "problem": {
+    "bn": "U = {x : x ∈ N এবং x ≤ 6}, A = {x : x মৌলিক সংখ্যা এবং x ≤ 5} হলে Aᶜ নির্ণয় করো।",
+    "en": "If U = {x : x ∈ N and x ≤ 6} and A = {x : x is prime and x ≤ 5}, find Aᶜ."
+   },
+   "steps": {
+    "bn": [
+     "U = {1, 2, 3, 4, 5, 6}।",
+     "A = {2, 3, 5}।",
+     "Aᶜ = U \\ A = {1, 2, 3, 4, 5, 6} \\ {2, 3, 5} = {1, 4, 6}।"
+    ],
+    "en": [
+     "U = {1, 2, 3, 4, 5, 6}.",
+     "A = {2, 3, 5}.",
+     "Aᶜ = U \\ A = {1, 2, 3, 4, 5, 6} \\ {2, 3, 5} = {1, 4, 6}."
+    ]
+   },
+   "answer": {
+    "bn": "Aᶜ = {1, 4, 6}",
+    "en": "Aᶜ = {1, 4, 6}"
+   }
+  },
+  {
+   "id": "CH02-EX015",
+   "page": 39,
+   "source": {
+    "bn": "উদাহরণ ২৫",
+    "en": "Example 25"
+   },
+   "problem": {
+    "bn": "A = {4, 5, 6, 7}, B = {0, 1, 2, 3} এবং R = {(x, y) : x ∈ A, y ∈ A এবং y = x + 1}; P(B) নির্ণয় করো এবং R এর ডোমেন লেখো।",
+    "en": "A = {4, 5, 6, 7}, B = {0, 1, 2, 3} and R = {(x, y) : x ∈ A, y ∈ A and y = x + 1}; find P(B) and the domain of R."
+   },
+   "steps": {
+    "bn": [
+     "B এর উপাদান 4টি, তাই P(B) এর উপাদানসংখ্যা 2⁴ = 16।",
+     "P(B) = {∅, {0}, {1}, {2}, {3}, {0, 1}, {0, 2}, {0, 3}, {1, 2}, {1, 3}, {2, 3}, {0, 1, 2}, {0, 1, 3}, {0, 2, 3}, {1, 2, 3}, {0, 1, 2, 3}}।",
+     "R: x = 4 → y = 5, x = 5 → y = 6, x = 6 → y = 7, x = 7 → y = 8 ∉ A।",
+     "∴ R = {(4, 5), (5, 6), (6, 7)} এবং ডোমেন R = {4, 5, 6}।"
+    ],
+    "en": [
+     "B has 4 elements, so P(B) has 2⁴ = 16 elements.",
+     "P(B) = {∅, {0}, {1}, {2}, {3}, {0, 1}, {0, 2}, {0, 3}, {1, 2}, {1, 3}, {2, 3}, {0, 1, 2}, {0, 1, 3}, {0, 2, 3}, {1, 2, 3}, {0, 1, 2, 3}}.",
+     "R: x = 4 → y = 5, x = 5 → y = 6, x = 6 → y = 7, x = 7 → y = 8 ∉ A.",
+     "∴ R = {(4, 5), (5, 6), (6, 7)} and domain R = {4, 5, 6}."
+    ]
+   },
+   "answer": {
+    "bn": "P(B) এর 16টি উপাদান; R = {(4, 5), (5, 6), (6, 7)}, ডোমেন {4, 5, 6}",
+    "en": "P(B) has 16 elements; R = {(4, 5), (5, 6), (6, 7)}, domain {4, 5, 6}"
+   }
+  }
  ],
  "mistakes": {
-  "bn": ["ফাংশনের সংজ্ঞায় 'x এর প্রত্যেক মানের জন্য y এর একটিমাত্র মান' শর্ত বাদ দেওয়া — অন্বয় ও ফাংশন এক নয়।", "শক্তি সেটের উপাদান সংখ্যা 2ⁿ এর বদলে n² লেখা।", "∅ কে উপাদান হিসেবে লেখা: ∅ ∈ A নয়, ∅ ⊆ A।", "সংযোগে সাধারণ উপাদান দুইবার লেখা; ছেদ ও অন্তরের পার্থক্য গুলিয়ে ফেলা।", "ডোমেনে পুনরাবৃত্ত উপাদান দুইবার লেখা — সেটে উপাদান একবারই থাকে।"],
-  "en": ["Dropping the 'exactly one value of y for each x' condition in the definition of a function — a relation is not necessarily a function.", "Writing n² instead of 2ⁿ for the size of a power set.", "Treating ∅ as an element: ∅ ∈ A is wrong, ∅ ⊆ A is right.", "Writing a common element twice in a union; confusing intersection with difference.", "Repeating an element in the domain — a set lists each element once."]
+  "bn": [
+   "ফাংশনের সংজ্ঞায় 'x এর প্রত্যেক মানের জন্য y এর একটিমাত্র মান' শর্ত বাদ দেওয়া — অন্বয় ও ফাংশন এক নয়।",
+   "শক্তি সেটের উপাদান সংখ্যা 2ⁿ এর বদলে n² লেখা।",
+   "∅ কে উপাদান হিসেবে লেখা: ∅ ∈ A নয়, ∅ ⊆ A।",
+   "সংযোগে সাধারণ উপাদান দুইবার লেখা; ছেদ ও অন্তরের পার্থক্য গুলিয়ে ফেলা।",
+   "ডোমেনে পুনরাবৃত্ত উপাদান দুইবার লেখা — সেটে উপাদান একবারই থাকে।",
+   "অন্বয়ের ডোমেন ও রেঞ্জের উপাদান উল্টে ফেলা।",
+   "P(B) গণনায় 2ⁿ এর বদলে n² ব্যবহার করা।"
+  ],
+  "en": [
+   "Dropping the 'exactly one value of y for each x' condition in the definition of a function — a relation is not necessarily a function.",
+   "Writing n² instead of 2ⁿ for the size of a power set.",
+   "Treating ∅ as an element: ∅ ∈ A is wrong, ∅ ⊆ A is right.",
+   "Writing a common element twice in a union; confusing intersection with difference.",
+   "Repeating an element in the domain — a set lists each element once.",
+   "Swapping the domain and range elements of a relation.",
+   "Using n² instead of 2ⁿ for the power-set size."
+  ]
  },
  "concept_check": [
-  {"q": {"bn": "A = {1, 2, 3} হলে n(P(A)) = কত?", "en": "If A = {1, 2, 3}, what is n(P(A))?"}, "a": {"bn": "2³ = 8", "en": "2³ = 8"}},
-  {"q": {"bn": "∅ কি যেকোনো সেটের উপসেট?", "en": "Is ∅ a subset of every set?"}, "a": {"bn": "হ্যাঁ, ∅ ⊆ A সর্বদা সত্য", "en": "Yes, ∅ ⊆ A always holds"}},
-  {"q": {"bn": "(x, y) = (3, 5) হলে x ও y কত?", "en": "If (x, y) = (3, 5), what are x and y?"}, "a": {"bn": "x = 3, y = 5", "en": "x = 3, y = 5"}}
+  {
+   "q": {
+    "bn": "A = {1, 2, 3} হলে n(P(A)) = কত?",
+    "en": "If A = {1, 2, 3}, what is n(P(A))?"
+   },
+   "a": {
+    "bn": "2³ = 8",
+    "en": "2³ = 8"
+   }
+  },
+  {
+   "q": {
+    "bn": "∅ কি যেকোনো সেটের উপসেট?",
+    "en": "Is ∅ a subset of every set?"
+   },
+   "a": {
+    "bn": "হ্যাঁ, ∅ ⊆ A সর্বদা সত্য",
+    "en": "Yes, ∅ ⊆ A always holds"
+   }
+  },
+  {
+   "q": {
+    "bn": "(x, y) = (3, 5) হলে x ও y কত?",
+    "en": "If (x, y) = (3, 5), what are x and y?"
+   },
+   "a": {
+    "bn": "x = 3, y = 5",
+    "en": "x = 3, y = 5"
+   }
+  }
  ],
  "exercises": {
   "bn": "অনুশীলনী ২.১ (সেট) ও ২.২ (ফাংশন), পাঠ্যপুস্তক পৃষ্ঠা ৩১–৪২। অনুশীলনী ২.১ এর ৪ নং এ ডি মরগানের সূত্র যাচাই, ৫–৬ নং এ শক্তি সেট, ৭ নং এ ক্রমজোড়।",
   "en": "Exercises 2.1 (sets) and 2.2 (functions), textbook pages 31–42. Exercise 2.1 no. 4 verifies De Morgan's laws, nos. 5–6 cover power sets and no. 7 covers ordered pairs."
  },
  "questions": [
-  {"id": "CH02-Q0001", "marks": 3,
-   "source": {"type": "textbook_example_variant", "ref": {"bn": "উদাহরণ ১১ (পৃষ্ঠা ২৮)-এর ধাঁচ", "en": "Pattern of Example 11 (page 28)"}, "verified": true},
-   "concept_ids": ["CH02-CON015"],
-   "text": {"bn": "(2x + y, 3) = (6, x − y) হলে (x, y) নির্ণয় করো।", "en": "If (2x + y, 3) = (6, x − y), find (x, y)."},
-   "solution": {"given": {"bn": "(2x + y, 3) = (6, x − y)", "en": "(2x + y, 3) = (6, x − y)"},
-    "required": {"bn": "x ও y এর মান।", "en": "The values of x and y."},
-    "concept": {"bn": "ক্রমজোড়ের সমতার শর্ত: প্রথম উপাদান = প্রথম উপাদান এবং দ্বিতীয় = দ্বিতীয়।", "en": "Equality of ordered pairs: first equals first and second equals second."},
-    "formula": {"bn": "(x, y) = (a, b) হলে x = a এবং y = b", "en": "If (x, y) = (a, b) then x = a and y = b"},
-    "steps": {"bn": ["ক্রমজোড়ের শর্তমতে, 2x + y = 6 … (1)", "এবং x − y = 3 … (2)", "(1) ও (2) যোগ করে, 3x = 9 ⟹ x = 3", "x = 3, (2) এ বসিয়ে, 3 − y = 3 ⟹ y = 0", "∴ (x, y) = (3, 0)"],
-              "en": ["By equality of ordered pairs, 2x + y = 6 … (1)", "and x − y = 3 … (2)", "Adding (1) and (2): 3x = 9 ⟹ x = 3", "Putting x = 3 in (2): 3 − y = 3 ⟹ y = 0", "∴ (x, y) = (3, 0)"]},
-    "answer": {"bn": "(x, y) = (3, 0)", "en": "(x, y) = (3, 0)"},
-    "check": {"bn": "2(3) + 0 = 6 ✓ এবং 3 − 0 = 3 ✓", "en": "2(3) + 0 = 6 ✓ and 3 − 0 = 3 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: প্রতিস্থাপন পদ্ধতি", "en": "Alternative: substitution"},
-            "steps": {"bn": ["(2) থেকে y = x − 3", "(1) এ বসিয়ে, 2x + (x − 3) = 6 ⟹ 3x = 9 ⟹ x = 3", "y = 3 − 3 = 0", "∴ (x, y) = (3, 0)"],
-                      "en": ["From (2), y = x − 3", "Substituting in (1): 2x + (x − 3) = 6 ⟹ 3x = 9 ⟹ x = 3", "y = 3 − 3 = 0", "∴ (x, y) = (3, 0)"]},
-            "answer": {"bn": "(3, 0)", "en": "(3, 0)"}}]},
-
-  {"id": "CH02-Q0002", "marks": 4,
-   "source": {"type": "textbook_example", "ref": {"bn": "উদাহরণ ১৮ (পৃষ্ঠা ৩০)", "en": "Example 18 (page 30)"}, "verified": true},
-   "concept_ids": ["CH02-CON011", "CH02-CON012", "CH02-F004"],
-   "text": {"bn": "১০০ জন শিক্ষার্থীর মধ্যে কোনো পরীক্ষায় ৮৮ জন বাংলায়, ৮০ জন গণিতে এবং ৭০ জন উভয় বিষয়ে পাশ করেছে। কতজন শিক্ষার্থী উভয় বিষয়ে ফেল করেছে?",
-            "en": "Among 100 students, 88 passed Bangla, 80 passed Mathematics and 70 passed both. How many failed in both subjects?"},
-   "solution": {"given": {"bn": "n(U) = 100, n(B) = 88, n(M) = 80, n(B ∩ M) = 70", "en": "n(U) = 100, n(B) = 88, n(M) = 80, n(B ∩ M) = 70"},
-    "required": {"bn": "উভয় বিষয়ে ফেল করা শিক্ষার্থীর সংখ্যা = n((B ∪ M)′)", "en": "Number failing both = n((B ∪ M)′)"},
-    "concept": {"bn": "ভেনচিত্রে দুইটি বৃত্তের বাইরের অংশের সদস্য সংখ্যা নির্ণয়।", "en": "Find the members outside both circles in a Venn diagram."},
-    "formula": {"bn": "n(B ∪ M) = n(B) + n(M) − n(B ∩ M) ; n((B ∪ M)′) = n(U) − n(B ∪ M)", "en": "n(B ∪ M) = n(B) + n(M) − n(B ∩ M) ; n((B ∪ M)′) = n(U) − n(B ∪ M)"},
-    "steps": {"bn": ["n(B ∪ M) = 88 + 80 − 70 = 98", "∴ কমপক্ষে একটি বিষয়ে পাশ করেছে 98 জন।", "উভয় বিষয়ে ফেল করেছে = 100 − 98 = 2 জন।"],
-              "en": ["n(B ∪ M) = 88 + 80 − 70 = 98", "∴ 98 students passed at least one subject.", "Failed in both = 100 − 98 = 2 students."]},
-    "answer": {"bn": "2 জন শিক্ষার্থী", "en": "2 students"},
-    "check": {"bn": "শুধু বাংলা 88 − 70 = 18, শুধু গণিত 80 − 70 = 10, উভয় 70; যোগফল 18 + 10 + 70 = 98; 100 − 98 = 2 ✓", "en": "Bangla only 88 − 70 = 18, Mathematics only 80 − 70 = 10, both 70; total 18 + 10 + 70 = 98; 100 − 98 = 2 ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: ভেনচিত্রের অংশ ধরে ধরে", "en": "Alternative: build the Venn regions"},
-            "steps": {"bn": ["উভয় বিষয়ে পাশ = 70 (মধ্যবর্তী অংশ)।", "শুধু বাংলা = 88 − 70 = 18; শুধু গণিত = 80 − 70 = 10।", "কমপক্ষে একটি বিষয়ে পাশ = 18 + 10 + 70 = 98।", "উভয় বিষয়ে ফেল = 100 − 98 = 2।"],
-                      "en": ["Both passed = 70 (the overlap).", "Bangla only = 88 − 70 = 18; Mathematics only = 80 − 70 = 10.", "At least one subject = 18 + 10 + 70 = 98.", "Failed in both = 100 − 98 = 2."]},
-            "answer": {"bn": "2 জন", "en": "2 students"}}]},
-
-  {"id": "CH02-Q0003", "marks": 4,
-   "source": {"type": "textbook_exercise", "ref": {"bn": "অনুশীলনী ২.১, প্রশ্ন ৪ (পৃষ্ঠা ৩১)", "en": "Exercise 2.1, question 4 (page 31)"}, "verified": true},
-   "concept_ids": ["CH02-CON010", "CH02-F003", "CH02-TH001"],
-   "text": {"bn": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6} হলে যাচাই করো: (A ∪ B)′ = A′ ∩ B′।",
-            "en": "If U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}, verify that (A ∪ B)′ = A′ ∩ B′."},
-   "solution": {"given": {"bn": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}", "en": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}"},
-    "required": {"bn": "(A ∪ B)′ = A′ ∩ B′ যাচাই।", "en": "Verify (A ∪ B)′ = A′ ∩ B′."},
-    "concept": {"bn": "পূরক সেটের সংজ্ঞা ও ডি মরগানের সূত্র।", "en": "Definition of complement and De Morgan's law."},
-    "formula": {"bn": "A′ = U \\ A ; (A ∪ B)′ = U \\ (A ∪ B)", "en": "A′ = U \\ A ; (A ∪ B)′ = U \\ (A ∪ B)"},
-    "steps": {"bn": ["A ∪ B = {1, 3, 5} ∪ {2, 4, 6} = {1, 2, 3, 4, 5, 6}", "∴ (A ∪ B)′ = U \\ (A ∪ B) = {7}", "আবার A′ = {2, 4, 6, 7} এবং B′ = {1, 3, 5, 7}", "∴ A′ ∩ B′ = {7}", "দুই পক্ষ সমান, তাই (A ∪ B)′ = A′ ∩ B′ যাচাই হলো।"],
-              "en": ["A ∪ B = {1, 3, 5} ∪ {2, 4, 6} = {1, 2, 3, 4, 5, 6}", "∴ (A ∪ B)′ = U \\ (A ∪ B) = {7}", "Also A′ = {2, 4, 6, 7} and B′ = {1, 3, 5, 7}", "∴ A′ ∩ B′ = {7}", "Both sides are equal, so (A ∪ B)′ = A′ ∩ B′ is verified."]},
-    "answer": {"bn": "উভয় পক্ষই {7} — যাচাই সম্পন্ন।", "en": "Both sides equal {7} — verified."},
-    "check": {"bn": "{7} = {7} ✓", "en": "{7} = {7} ✓"}},
-   "alt": [{"title": {"bn": "বিকল্প: ভেনচিত্রে ছায়াকরণ", "en": "Alternative: shade the Venn regions"},
-            "steps": {"bn": ["U এর আয়তের ভেতর A ও B দুইটি নিশ্ছেদ বৃত্ত আঁকি (কারণ A ∩ B = ∅)।", "(A ∪ B)′ হলো দুই বৃত্তের বাইরের অংশ = {7}।", "A′ হলো A এর বাইরের অংশ, B′ হলো B এর বাইরের অংশ; ছেদ = {7}।", "∴ সমান।"],
-                      "en": ["Draw A and B as disjoint circles inside the rectangle U (since A ∩ B = ∅).", "(A ∪ B)′ is the region outside both circles = {7}.", "A′ is outside A, B′ is outside B; their overlap = {7}.", "∴ equal."]},
-            "answer": {"bn": "যাচাই সম্পন্ন।", "en": "Verified."}}]},
-
-  {"id": "CH02-Q0004", "marks": 2,
-   "source": {"type": "textbook_exercise", "ref": {"bn": "অনুশীলনী ২.১, প্রশ্ন ৫ (পৃষ্ঠা ৩১)", "en": "Exercise 2.1, question 5 (page 31)"}, "verified": true},
-   "concept_ids": ["CH02-CON014", "CH02-F001"],
-   "text": {"bn": "Q = {x, y} এবং R = {m, n, l} হলে P(Q) ও P(R) নির্ণয় করো।", "en": "If Q = {x, y} and R = {m, n, l}, find P(Q) and P(R)."},
-   "solution": {"given": {"bn": "Q = {x, y}, R = {m, n, l}", "en": "Q = {x, y}, R = {m, n, l}"},
-    "required": {"bn": "P(Q) ও P(R)", "en": "P(Q) and P(R)"},
-    "concept": {"bn": "শক্তি সেট = সকল উপসেটের সেট; উপাদান সংখ্যা 2ⁿ।", "en": "Power set = set of all subsets; its size is 2ⁿ."},
-    "formula": {"bn": "n(P(A)) = 2ⁿ", "en": "n(P(A)) = 2ⁿ"},
-    "steps": {"bn": ["Q এর উপসেট: ∅, {x}, {y}, {x, y}", "∴ P(Q) = {∅, {x}, {y}, {x, y}} — উপাদান সংখ্যা 2² = 4", "R এর উপসেট: ∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}", "∴ P(R) = {∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}} — উপাদান সংখ্যা 2³ = 8"],
-              "en": ["Subsets of Q: ∅, {x}, {y}, {x, y}", "∴ P(Q) = {∅, {x}, {y}, {x, y}} — 2² = 4 elements", "Subsets of R: ∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}", "∴ P(R) = {∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}} — 2³ = 8 elements"]},
-    "answer": {"bn": "n(P(Q)) = 4, n(P(R)) = 8", "en": "n(P(Q)) = 4, n(P(R)) = 8"},
-    "check": {"bn": "২ ও ৩ উপাদানের সেটে যথাক্রমে 4 ও 8 উপসেট — 2ⁿ সূত্রের সাথে মিলে।", "en": "Sets of 2 and 3 elements give 4 and 8 subsets, matching 2ⁿ."}},
-   "alt": [{"title": {"bn": "বিকল্প: কেবল সংখ্যা নির্ণয়", "en": "Alternative: count only"},
-            "steps": {"bn": ["প্রশ্নে P(Q) ও P(R) এর উপাদান সংখ্যা চাইলে শুধু 2ⁿ ব্যবহার করাই যথেষ্ট: 2² = 4, 2³ = 8।", "তবে পূর্ণ শক্তি সেট লিখতে হলে প্রতিটি উপসেট তালিকাভুক্ত করতে হবে।"],
-                      "en": ["If only the sizes are needed, 2ⁿ suffices: 2² = 4 and 2³ = 8.", "To write the full power set, every subset must be listed."]},
-            "answer": {"bn": "4 ও 8", "en": "4 and 8"}}]}
+  {
+   "id": "CH02-Q0001",
+   "marks": 3,
+   "source": {
+    "type": "textbook_example_variant",
+    "ref": {
+     "bn": "উদাহরণ ১১ (পৃষ্ঠা ২৮)-এর ধাঁচ",
+     "en": "Pattern of Example 11 (page 28)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON015"
+   ],
+   "text": {
+    "bn": "(2x + y, 3) = (6, x − y) হলে (x, y) নির্ণয় করো।",
+    "en": "If (2x + y, 3) = (6, x − y), find (x, y)."
+   },
+   "solution": {
+    "given": {
+     "bn": "(2x + y, 3) = (6, x − y)",
+     "en": "(2x + y, 3) = (6, x − y)"
+    },
+    "required": {
+     "bn": "x ও y এর মান।",
+     "en": "The values of x and y."
+    },
+    "concept": {
+     "bn": "ক্রমজোড়ের সমতার শর্ত: প্রথম উপাদান = প্রথম উপাদান এবং দ্বিতীয় = দ্বিতীয়।",
+     "en": "Equality of ordered pairs: first equals first and second equals second."
+    },
+    "formula": {
+     "bn": "(x, y) = (a, b) হলে x = a এবং y = b",
+     "en": "If (x, y) = (a, b) then x = a and y = b"
+    },
+    "steps": {
+     "bn": [
+      "ক্রমজোড়ের শর্তমতে, 2x + y = 6 … (1)",
+      "এবং x − y = 3 … (2)",
+      "(1) ও (2) যোগ করে, 3x = 9 ⟹ x = 3",
+      "x = 3, (2) এ বসিয়ে, 3 − y = 3 ⟹ y = 0",
+      "∴ (x, y) = (3, 0)"
+     ],
+     "en": [
+      "By equality of ordered pairs, 2x + y = 6 … (1)",
+      "and x − y = 3 … (2)",
+      "Adding (1) and (2): 3x = 9 ⟹ x = 3",
+      "Putting x = 3 in (2): 3 − y = 3 ⟹ y = 0",
+      "∴ (x, y) = (3, 0)"
+     ]
+    },
+    "answer": {
+     "bn": "(x, y) = (3, 0)",
+     "en": "(x, y) = (3, 0)"
+    },
+    "check": {
+     "bn": "2(3) + 0 = 6 ✓ এবং 3 − 0 = 3 ✓",
+     "en": "2(3) + 0 = 6 ✓ and 3 − 0 = 3 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: প্রতিস্থাপন পদ্ধতি",
+      "en": "Alternative: substitution"
+     },
+     "steps": {
+      "bn": [
+       "(2) থেকে y = x − 3",
+       "(1) এ বসিয়ে, 2x + (x − 3) = 6 ⟹ 3x = 9 ⟹ x = 3",
+       "y = 3 − 3 = 0",
+       "∴ (x, y) = (3, 0)"
+      ],
+      "en": [
+       "From (2), y = x − 3",
+       "Substituting in (1): 2x + (x − 3) = 6 ⟹ 3x = 9 ⟹ x = 3",
+       "y = 3 − 3 = 0",
+       "∴ (x, y) = (3, 0)"
+      ]
+     },
+     "answer": {
+      "bn": "(3, 0)",
+      "en": "(3, 0)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0002",
+   "marks": 4,
+   "source": {
+    "type": "textbook_example",
+    "ref": {
+     "bn": "উদাহরণ ১৮ (পৃষ্ঠা ৩০)",
+     "en": "Example 18 (page 30)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON011",
+    "CH02-CON012",
+    "CH02-F004"
+   ],
+   "text": {
+    "bn": "১০০ জন শিক্ষার্থীর মধ্যে কোনো পরীক্ষায় ৮৮ জন বাংলায়, ৮০ জন গণিতে এবং ৭০ জন উভয় বিষয়ে পাশ করেছে। কতজন শিক্ষার্থী উভয় বিষয়ে ফেল করেছে?",
+    "en": "Among 100 students, 88 passed Bangla, 80 passed Mathematics and 70 passed both. How many failed in both subjects?"
+   },
+   "solution": {
+    "given": {
+     "bn": "n(U) = 100, n(B) = 88, n(M) = 80, n(B ∩ M) = 70",
+     "en": "n(U) = 100, n(B) = 88, n(M) = 80, n(B ∩ M) = 70"
+    },
+    "required": {
+     "bn": "উভয় বিষয়ে ফেল করা শিক্ষার্থীর সংখ্যা = n((B ∪ M)′)",
+     "en": "Number failing both = n((B ∪ M)′)"
+    },
+    "concept": {
+     "bn": "ভেনচিত্রে দুইটি বৃত্তের বাইরের অংশের সদস্য সংখ্যা নির্ণয়।",
+     "en": "Find the members outside both circles in a Venn diagram."
+    },
+    "formula": {
+     "bn": "n(B ∪ M) = n(B) + n(M) − n(B ∩ M) ; n((B ∪ M)′) = n(U) − n(B ∪ M)",
+     "en": "n(B ∪ M) = n(B) + n(M) − n(B ∩ M) ; n((B ∪ M)′) = n(U) − n(B ∪ M)"
+    },
+    "steps": {
+     "bn": [
+      "n(B ∪ M) = 88 + 80 − 70 = 98",
+      "∴ কমপক্ষে একটি বিষয়ে পাশ করেছে 98 জন।",
+      "উভয় বিষয়ে ফেল করেছে = 100 − 98 = 2 জন।"
+     ],
+     "en": [
+      "n(B ∪ M) = 88 + 80 − 70 = 98",
+      "∴ 98 students passed at least one subject.",
+      "Failed in both = 100 − 98 = 2 students."
+     ]
+    },
+    "answer": {
+     "bn": "2 জন শিক্ষার্থী",
+     "en": "2 students"
+    },
+    "check": {
+     "bn": "শুধু বাংলা 88 − 70 = 18, শুধু গণিত 80 − 70 = 10, উভয় 70; যোগফল 18 + 10 + 70 = 98; 100 − 98 = 2 ✓",
+     "en": "Bangla only 88 − 70 = 18, Mathematics only 80 − 70 = 10, both 70; total 18 + 10 + 70 = 98; 100 − 98 = 2 ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভেনচিত্রের অংশ ধরে ধরে",
+      "en": "Alternative: build the Venn regions"
+     },
+     "steps": {
+      "bn": [
+       "উভয় বিষয়ে পাশ = 70 (মধ্যবর্তী অংশ)।",
+       "শুধু বাংলা = 88 − 70 = 18; শুধু গণিত = 80 − 70 = 10।",
+       "কমপক্ষে একটি বিষয়ে পাশ = 18 + 10 + 70 = 98।",
+       "উভয় বিষয়ে ফেল = 100 − 98 = 2।"
+      ],
+      "en": [
+       "Both passed = 70 (the overlap).",
+       "Bangla only = 88 − 70 = 18; Mathematics only = 80 − 70 = 10.",
+       "At least one subject = 18 + 10 + 70 = 98.",
+       "Failed in both = 100 − 98 = 2."
+      ]
+     },
+     "answer": {
+      "bn": "2 জন",
+      "en": "2 students"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0003",
+   "marks": 4,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.১, প্রশ্ন ৪ (পৃষ্ঠা ৩১)",
+     "en": "Exercise 2.1, question 4 (page 31)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON010",
+    "CH02-F003",
+    "CH02-TH001"
+   ],
+   "text": {
+    "bn": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6} হলে যাচাই করো: (A ∪ B)′ = A′ ∩ B′।",
+    "en": "If U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}, verify that (A ∪ B)′ = A′ ∩ B′."
+   },
+   "solution": {
+    "given": {
+     "bn": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}",
+     "en": "U = {1, 2, 3, 4, 5, 6, 7}, A = {1, 3, 5}, B = {2, 4, 6}"
+    },
+    "required": {
+     "bn": "(A ∪ B)′ = A′ ∩ B′ যাচাই।",
+     "en": "Verify (A ∪ B)′ = A′ ∩ B′."
+    },
+    "concept": {
+     "bn": "পূরক সেটের সংজ্ঞা ও ডি মরগানের সূত্র।",
+     "en": "Definition of complement and De Morgan's law."
+    },
+    "formula": {
+     "bn": "A′ = U \\ A ; (A ∪ B)′ = U \\ (A ∪ B)",
+     "en": "A′ = U \\ A ; (A ∪ B)′ = U \\ (A ∪ B)"
+    },
+    "steps": {
+     "bn": [
+      "A ∪ B = {1, 3, 5} ∪ {2, 4, 6} = {1, 2, 3, 4, 5, 6}",
+      "∴ (A ∪ B)′ = U \\ (A ∪ B) = {7}",
+      "আবার A′ = {2, 4, 6, 7} এবং B′ = {1, 3, 5, 7}",
+      "∴ A′ ∩ B′ = {7}",
+      "দুই পক্ষ সমান, তাই (A ∪ B)′ = A′ ∩ B′ যাচাই হলো।"
+     ],
+     "en": [
+      "A ∪ B = {1, 3, 5} ∪ {2, 4, 6} = {1, 2, 3, 4, 5, 6}",
+      "∴ (A ∪ B)′ = U \\ (A ∪ B) = {7}",
+      "Also A′ = {2, 4, 6, 7} and B′ = {1, 3, 5, 7}",
+      "∴ A′ ∩ B′ = {7}",
+      "Both sides are equal, so (A ∪ B)′ = A′ ∩ B′ is verified."
+     ]
+    },
+    "answer": {
+     "bn": "উভয় পক্ষই {7} — যাচাই সম্পন্ন।",
+     "en": "Both sides equal {7} — verified."
+    },
+    "check": {
+     "bn": "{7} = {7} ✓",
+     "en": "{7} = {7} ✓"
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ভেনচিত্রে ছায়াকরণ",
+      "en": "Alternative: shade the Venn regions"
+     },
+     "steps": {
+      "bn": [
+       "U এর আয়তের ভেতর A ও B দুইটি নিশ্ছেদ বৃত্ত আঁকি (কারণ A ∩ B = ∅)।",
+       "(A ∪ B)′ হলো দুই বৃত্তের বাইরের অংশ = {7}।",
+       "A′ হলো A এর বাইরের অংশ, B′ হলো B এর বাইরের অংশ; ছেদ = {7}।",
+       "∴ সমান।"
+      ],
+      "en": [
+       "Draw A and B as disjoint circles inside the rectangle U (since A ∩ B = ∅).",
+       "(A ∪ B)′ is the region outside both circles = {7}.",
+       "A′ is outside A, B′ is outside B; their overlap = {7}.",
+       "∴ equal."
+      ]
+     },
+     "answer": {
+      "bn": "যাচাই সম্পন্ন।",
+      "en": "Verified."
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0004",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.১, প্রশ্ন ৫ (পৃষ্ঠা ৩১)",
+     "en": "Exercise 2.1, question 5 (page 31)"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON014",
+    "CH02-F001"
+   ],
+   "text": {
+    "bn": "Q = {x, y} এবং R = {m, n, l} হলে P(Q) ও P(R) নির্ণয় করো।",
+    "en": "If Q = {x, y} and R = {m, n, l}, find P(Q) and P(R)."
+   },
+   "solution": {
+    "given": {
+     "bn": "Q = {x, y}, R = {m, n, l}",
+     "en": "Q = {x, y}, R = {m, n, l}"
+    },
+    "required": {
+     "bn": "P(Q) ও P(R)",
+     "en": "P(Q) and P(R)"
+    },
+    "concept": {
+     "bn": "শক্তি সেট = সকল উপসেটের সেট; উপাদান সংখ্যা 2ⁿ।",
+     "en": "Power set = set of all subsets; its size is 2ⁿ."
+    },
+    "formula": {
+     "bn": "n(P(A)) = 2ⁿ",
+     "en": "n(P(A)) = 2ⁿ"
+    },
+    "steps": {
+     "bn": [
+      "Q এর উপসেট: ∅, {x}, {y}, {x, y}",
+      "∴ P(Q) = {∅, {x}, {y}, {x, y}} — উপাদান সংখ্যা 2² = 4",
+      "R এর উপসেট: ∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}",
+      "∴ P(R) = {∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}} — উপাদান সংখ্যা 2³ = 8"
+     ],
+     "en": [
+      "Subsets of Q: ∅, {x}, {y}, {x, y}",
+      "∴ P(Q) = {∅, {x}, {y}, {x, y}} — 2² = 4 elements",
+      "Subsets of R: ∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}",
+      "∴ P(R) = {∅, {m}, {n}, {l}, {m, n}, {m, l}, {n, l}, {m, n, l}} — 2³ = 8 elements"
+     ]
+    },
+    "answer": {
+     "bn": "n(P(Q)) = 4, n(P(R)) = 8",
+     "en": "n(P(Q)) = 4, n(P(R)) = 8"
+    },
+    "check": {
+     "bn": "২ ও ৩ উপাদানের সেটে যথাক্রমে 4 ও 8 উপসেট — 2ⁿ সূত্রের সাথে মিলে।",
+     "en": "Sets of 2 and 3 elements give 4 and 8 subsets, matching 2ⁿ."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: কেবল সংখ্যা নির্ণয়",
+      "en": "Alternative: count only"
+     },
+     "steps": {
+      "bn": [
+       "প্রশ্নে P(Q) ও P(R) এর উপাদান সংখ্যা চাইলে শুধু 2ⁿ ব্যবহার করাই যথেষ্ট: 2² = 4, 2³ = 8।",
+       "তবে পূর্ণ শক্তি সেট লিখতে হলে প্রতিটি উপসেট তালিকাভুক্ত করতে হবে।"
+      ],
+      "en": [
+       "If only the sizes are needed, 2ⁿ suffices: 2² = 4 and 2³ = 8.",
+       "To write the full power set, every subset must be listed."
+      ]
+     },
+     "answer": {
+      "bn": "4 ও 8",
+      "en": "4 and 8"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0005",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.২, প্রশ্ন ৫, পৃষ্ঠা ৪০",
+     "en": "Exercise 2.2, question 5, page 40"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON016",
+    "CH02-CON026"
+   ],
+   "text": {
+    "bn": "যদি A = {3, 4}, B = {2, 4}, x ∈ A এবং y ∈ B হয়, তবে A ও B এর উপাদানগুলোর মধ্যে x > y সম্পর্ক বিবেচনা করে অন্বয়টি নির্ণয় করো।",
+    "en": "If A = {3, 4}, B = {2, 4}, x ∈ A and y ∈ B, find the relation on the elements of A and B given by x > y."
+   },
+   "solution": {
+    "given": {
+     "bn": "A = {3, 4}, B = {2, 4}, শর্ত x > y",
+     "en": "A = {3, 4}, B = {2, 4}, condition x > y"
+    },
+    "required": {
+     "bn": "অন্বয় নির্ণয়।",
+     "en": "Find the relation."
+    },
+    "concept": {
+     "bn": "A × B এর ক্রমজোড়গুলোর মধ্যে যেগুলোতে x > y তা বাছাই করতে হয়।",
+     "en": "From the pairs of A × B keep those with x > y."
+    },
+    "formula": {
+     "bn": "A × B = {(3, 2), (3, 4), (4, 2), (4, 4)}",
+     "en": "A × B = {(3, 2), (3, 4), (4, 2), (4, 4)}"
+    },
+    "steps": {
+     "bn": [
+      "A × B = {(3, 2), (3, 4), (4, 2), (4, 4)}।",
+      "x > y যাচাই: (3, 2): 3 > 2 ✓; (3, 4): 3 > 4 ✗; (4, 2): 4 > 2 ✓; (4, 4): 4 > 4 ✗।",
+      "∴ R = {(3, 2), (4, 2)}।"
+     ],
+     "en": [
+      "A × B = {(3, 2), (3, 4), (4, 2), (4, 4)}.",
+      "Check x > y: (3, 2): 3 > 2 ✓; (3, 4): 3 > 4 ✗; (4, 2): 4 > 2 ✓; (4, 4): 4 > 4 ✗.",
+      "∴ R = {(3, 2), (4, 2)}."
+     ]
+    },
+    "answer": {
+     "bn": "R = {(3, 2), (4, 2)}",
+     "en": "R = {(3, 2), (4, 2)}"
+    },
+    "check": {
+     "bn": "ডোমেন {3, 4}, রেঞ্জ {2} — যাচাই সম্পন্ন।",
+     "en": "Domain {3, 4}, range {2} — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: ডোমেন ধরে ধরে",
+      "en": "Alternative: fix each x"
+     },
+     "steps": {
+      "bn": [
+       "x = 3 এর জন্য y = 2 (কারণ 3 > 2), y = 4 নয়।",
+       "x = 4 এর জন্য y = 2 (কারণ 4 > 2), y = 4 নয়।",
+       "∴ R = {(3, 2), (4, 2)}।"
+      ],
+      "en": [
+       "For x = 3, y = 2 (3 > 2), not y = 4.",
+       "For x = 4, y = 2 (4 > 2), not y = 4.",
+       "∴ R = {(3, 2), (4, 2)}."
+      ]
+     },
+     "answer": {
+      "bn": "{(3, 2), (4, 2)}",
+      "en": "{(3, 2), (4, 2)}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0006",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.২, প্রশ্ন ৭, পৃষ্ঠা ৪০",
+     "en": "Exercise 2.2, question 7, page 40"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON017"
+   ],
+   "text": {
+    "bn": "f(x) = x⁴ + 5x − 3 হলে f(−1), f(2) এবং f(1/2) এর মান নির্ণয় করো।",
+    "en": "If f(x) = x⁴ + 5x − 3, find f(−1), f(2) and f(1/2)."
+   },
+   "solution": {
+    "given": {
+     "bn": "f(x) = x⁴ + 5x − 3",
+     "en": "f(x) = x⁴ + 5x − 3"
+    },
+    "required": {
+     "bn": "f(−1), f(2), f(1/2) এর মান।",
+     "en": "The values of f(−1), f(2), f(1/2)."
+    },
+    "concept": {
+     "bn": "প্রতিটি ক্ষেত্রে x এর জায়গায় মান বসিয়ে সরল করতে হয়।",
+     "en": "Substitute each value for x and simplify."
+    },
+    "formula": {
+     "bn": "f(x) = x⁴ + 5x − 3",
+     "en": "f(x) = x⁴ + 5x − 3"
+    },
+    "steps": {
+     "bn": [
+      "f(−1) = (−1)⁴ + 5(−1) − 3 = 1 − 5 − 3 = −7।",
+      "f(2) = 2⁴ + 5(2) − 3 = 16 + 10 − 3 = 23।",
+      "f(1/2) = (1/2)⁴ + 5(1/2) − 3 = 1/16 + 5/2 − 3 = −7/16।"
+     ],
+     "en": [
+      "f(−1) = (−1)⁴ + 5(−1) − 3 = 1 − 5 − 3 = −7.",
+      "f(2) = 2⁴ + 5(2) − 3 = 16 + 10 − 3 = 23.",
+      "f(1/2) = (1/2)⁴ + 5(1/2) − 3 = 1/16 + 5/2 − 3 = −7/16."
+     ]
+    },
+    "answer": {
+     "bn": "f(−1) = −7, f(2) = 23, f(1/2) = −7/16",
+     "en": "f(−1) = −7, f(2) = 23, f(1/2) = −7/16"
+    },
+    "check": {
+     "bn": "1/16 + 40/16 − 48/16 = −7/16 — যাচাই সম্পন্ন।",
+     "en": "1/16 + 40/16 − 48/16 = −7/16 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: অংশে ভাগ করে গণনা",
+      "en": "Alternative: compute in parts"
+     },
+     "steps": {
+      "bn": [
+       "f(1/2) = 1/16 + 5/2 − 3; 5/2 = 40/16, 3 = 48/16।",
+       "সুতরাং f(1/2) = (1 + 40 − 48)/16 = −7/16।"
+      ],
+      "en": [
+       "f(1/2) = 1/16 + 5/2 − 3; 5/2 = 40/16 and 3 = 48/16.",
+       "So f(1/2) = (1 + 40 − 48)/16 = −7/16."
+      ]
+     },
+     "answer": {
+      "bn": "−7/16",
+      "en": "−7/16"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0007",
+   "marks": 3,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.২, প্রশ্ন ৯, পৃষ্ঠা ৪০",
+     "en": "Exercise 2.2, question 9, page 40"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON017"
+   ],
+   "text": {
+    "bn": "f(x) = x³ − 6x² + 11x − 6 হলে x এর কোন মানের জন্য f(x) = 0 হবে?",
+    "en": "If f(x) = x³ − 6x² + 11x − 6, for which values of x is f(x) = 0?"
+   },
+   "solution": {
+    "given": {
+     "bn": "f(x) = x³ − 6x² + 11x − 6",
+     "en": "f(x) = x³ − 6x² + 11x − 6"
+    },
+    "required": {
+     "bn": "f(x) = 0 এর সমাধান।",
+     "en": "Solve f(x) = 0."
+    },
+    "concept": {
+     "bn": "উৎপাদক উপপাদ্য ব্যবহার করে একটি মূল খুঁজে উৎপাদকে বিশ্লেষণ করতে হয়।",
+     "en": "Find one root and factorise using the factor theorem."
+    },
+    "formula": {
+     "bn": "x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3)",
+     "en": "x³ − 6x² + 11x − 6 = (x − 1)(x − 2)(x − 3)"
+    },
+    "steps": {
+     "bn": [
+      "x = 1 বসিয়ে: 1 − 6 + 11 − 6 = 0; তাই (x − 1) একটি উৎপাদক।",
+      "ভাগ করে: x³ − 6x² + 11x − 6 = (x − 1)(x² − 5x + 6)।",
+      "x² − 5x + 6 = (x − 2)(x − 3)।",
+      "∴ (x − 1)(x − 2)(x − 3) = 0 → x = 1, 2, 3।"
+     ],
+     "en": [
+      "Put x = 1: 1 − 6 + 11 − 6 = 0, so (x − 1) is a factor.",
+      "Dividing: x³ − 6x² + 11x − 6 = (x − 1)(x² − 5x + 6).",
+      "x² − 5x + 6 = (x − 2)(x − 3).",
+      "∴ (x − 1)(x − 2)(x − 3) = 0 → x = 1, 2, 3."
+     ]
+    },
+    "answer": {
+     "bn": "x = 1, 2, 3",
+     "en": "x = 1, 2, 3"
+    },
+    "check": {
+     "bn": "f(2) = 8 − 24 + 22 − 6 = 0, f(3) = 27 − 54 + 33 − 6 = 0 — যাচাই সম্পন্ন।",
+     "en": "f(2) = 8 − 24 + 22 − 6 = 0 and f(3) = 27 − 54 + 33 − 6 = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: মূল অনুমান করে",
+      "en": "Alternative: guess the roots"
+     },
+     "steps": {
+      "bn": [
+       "ধ্রুবক পদ −6 এর উৎপাদক ±1, ±2, ±3, ±6 পরীক্ষা করি।",
+       "x = 1, 2, 3 তিনটিই f(x) = 0 satisfy করে।"
+      ],
+      "en": [
+       "Test the factors of the constant −6: ±1, ±2, ±3, ±6.",
+       "x = 1, 2 and 3 all satisfy f(x) = 0."
+      ]
+     },
+     "answer": {
+      "bn": "1, 2, 3",
+      "en": "1, 2, 3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0008",
+   "marks": 2,
+   "source": {
+    "type": "textbook_exercise",
+    "ref": {
+     "bn": "অনুশীলনী ২.২, প্রশ্ন ১২(ক), পৃষ্ঠা ৪১",
+     "en": "Exercise 2.2, question 12(ka), page 41"
+    },
+    "verified": true
+   },
+   "concept_ids": [
+    "CH02-CON027"
+   ],
+   "text": {
+    "bn": "R = {(2, 1), (2, 2), (2, 3)} হলে ডোমেন ও রেঞ্জ নির্ণয় করো।",
+    "en": "If R = {(2, 1), (2, 2), (2, 3)}, find the domain and range."
+   },
+   "solution": {
+    "given": {
+     "bn": "R = {(2, 1), (2, 2), (2, 3)}",
+     "en": "R = {(2, 1), (2, 2), (2, 3)}"
+    },
+    "required": {
+     "bn": "ডোমেন ও রেঞ্জ।",
+     "en": "Domain and range."
+    },
+    "concept": {
+     "bn": "প্রথম উপাদানগুলোর সেট ডোমেন, দ্বিতীয়গুলোর সেট রেঞ্জ।",
+     "en": "The first elements form the domain, the second elements the range."
+    },
+    "formula": {
+     "bn": "domain = {first elements} ; range = {second elements}",
+     "en": "domain = {first elements} ; range = {second elements}"
+    },
+    "steps": {
+     "bn": [
+      "প্রথম উপাদান: 2, 2, 2 → ডোমেন = {2}।",
+      "দ্বিতীয় উপাদান: 1, 2, 3 → রেঞ্জ = {1, 2, 3}।"
+     ],
+     "en": [
+      "First elements: 2, 2, 2 → domain = {2}.",
+      "Second elements: 1, 2, 3 → range = {1, 2, 3}."
+     ]
+    },
+    "answer": {
+     "bn": "ডোমেন {2}, রেঞ্জ {1, 2, 3}",
+     "en": "domain {2}, range {1, 2, 3}"
+    },
+    "check": {
+     "bn": "প্রতিটি ক্রমজোড়ের প্রথম উপাদান 2 — যাচাই সম্পন্ন।",
+     "en": "Every pair has first element 2 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: তালিকা থেকে সরাসরি",
+      "en": "Alternative: read off the list"
+     },
+     "steps": {
+      "bn": [
+       "তালিকার প্রথম স্থানগুলোর সেট {2}; দ্বিতীয় স্থানগুলোর সেট {1, 2, 3}।"
+      ],
+      "en": [
+       "The set of first positions is {2}; the set of second positions is {1, 2, 3}."
+      ]
+     },
+     "answer": {
+      "bn": "{2} ; {1, 2, 3}",
+      "en": "{2} ; {1, 2, 3}"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0009",
+   "marks": 1,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, বহুনির্বাচনি ১, পৃষ্ঠা ৪১",
+     "en": "Model question, MCQ 1, page 41"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH02-CON025"
+   ],
+   "text": {
+    "bn": "A = {2, 3, 4} এবং B = {1, 2} হলে (A × B) সেটের উপাদান সংখ্যা কতটি? (ক) 16টি (খ) 8টি (গ) 6টি (ঘ) 5টি",
+    "en": "If A = {2, 3, 4} and B = {1, 2}, how many elements does (A × B) have? (a) 16 (b) 8 (c) 6 (d) 5"
+   },
+   "solution": {
+    "given": {
+     "bn": "A = {2, 3, 4}, B = {1, 2}",
+     "en": "A = {2, 3, 4}, B = {1, 2}"
+    },
+    "required": {
+     "bn": "(A × B) এর উপাদানসংখ্যা।",
+     "en": "The number of elements in A × B."
+    },
+    "concept": {
+     "bn": "|A × B| = |A| × |B|।",
+     "en": "|A × B| = |A| × |B|."
+    },
+    "formula": {
+     "bn": "|A × B| = |A| × |B|",
+     "en": "|A × B| = |A| × |B|"
+    },
+    "steps": {
+     "bn": [
+      "|A| = 3 এবং |B| = 2।",
+      "|A × B| = 3 × 2 = 6।"
+     ],
+     "en": [
+      "|A| = 3 and |B| = 2.",
+      "|A × B| = 3 × 2 = 6."
+     ]
+    },
+    "answer": {
+     "bn": "6টি (গ)",
+     "en": "6 (c)"
+    },
+    "check": {
+     "bn": "A × B = {(2,1),(2,2),(3,1),(3,2),(4,1),(4,2)} — 6টি।",
+     "en": "A × B = {(2,1),(2,2),(3,1),(3,2),(4,1),(4,2)} — 6 elements."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: তালিকা করে গণনা",
+      "en": "Alternative: list and count"
+     },
+     "steps": {
+      "bn": [
+       "A × B = {(2,1),(2,2),(3,1),(3,2),(4,1),(4,2)}, মোট 6টি।"
+      ],
+      "en": [
+       "A × B = {(2,1),(2,2),(3,1),(3,2),(4,1),(4,2)}, 6 in total."
+      ]
+     },
+     "answer": {
+      "bn": "6",
+      "en": "6"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0010",
+   "marks": 4,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সৃজনশীল ৫, পৃষ্ঠা ৪২",
+     "en": "Model question, creative 5, page 42"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH02-CON017"
+   ],
+   "text": {
+    "bn": "y = f(x) = (4x − 7)/(2x − 4) একটি ফাংশন। (ক) f(−1/2) এর মান নির্ণয় করো। (খ) (f(x) + 2)/(f(x) − 1) এর মান নির্ণয় করো। (গ) দেখাও যে, f(y) = x।",
+    "en": "y = f(x) = (4x − 7)/(2x − 4) is a function. (a) Find f(−1/2). (b) Find (f(x) + 2)/(f(x) − 1). (c) Show that f(y) = x."
+   },
+   "solution": {
+    "given": {
+     "bn": "f(x) = (4x − 7)/(2x − 4)",
+     "en": "f(x) = (4x − 7)/(2x − 4)"
+    },
+    "required": {
+     "bn": "(ক) f(−1/2), (খ) অনুপাত, (গ) f(y) = x প্রমাণ।",
+     "en": "(a) f(−1/2), (b) the ratio, (c) prove f(y) = x."
+    },
+    "concept": {
+     "bn": "ফাংশনে মান বসিয়ে সরল করা এবং f(f(x)) নির্ণয় করা।",
+     "en": "Substitute into the function and simplify; compute f(f(x))."
+    },
+    "formula": {
+     "bn": "f(x) = (4x − 7)/(2x − 4)",
+     "en": "f(x) = (4x − 7)/(2x − 4)"
+    },
+    "steps": {
+     "bn": [
+      "(ক) f(−1/2) = (4(−1/2) − 7)/(2(−1/2) − 4) = (−2 − 7)/(−1 − 4) = −9/−5 = 9/5।",
+      "(খ) f(x) + 2 = (8x − 15)/(2x − 4); f(x) − 1 = (2x − 3)/(2x − 4)।",
+      "∴ (f(x) + 2)/(f(x) − 1) = (8x − 15)/(2x − 3)।",
+      "(গ) f(y) = (4y − 7)/(2y − 4), y = f(x) বসিয়ে সরল করলে f(y) = x পাওয়া যায়।"
+     ],
+     "en": [
+      "(a) f(−1/2) = (4(−1/2) − 7)/(2(−1/2) − 4) = (−2 − 7)/(−1 − 4) = −9/−5 = 9/5.",
+      "(b) f(x) + 2 = (8x − 15)/(2x − 4); f(x) − 1 = (2x − 3)/(2x − 4).",
+      "∴ (f(x) + 2)/(f(x) − 1) = (8x − 15)/(2x − 3).",
+      "(c) f(y) = (4y − 7)/(2y − 4); substituting y = f(x) and simplifying gives f(y) = x."
+     ]
+    },
+    "answer": {
+     "bn": "(ক) 9/5 (খ) (8x − 15)/(2x − 3) (গ) f(y) = x",
+     "en": "(a) 9/5 (b) (8x − 15)/(2x − 3) (c) f(y) = x"
+    },
+    "check": {
+     "bn": "f(f(x)) = (2x/(2x − 4)) ÷ (2/(2x − 4)) = x — যাচাই সম্পন্ন।",
+     "en": "f(f(x)) = (2x/(2x − 4)) ÷ (2/(2x − 4)) = x — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: (গ) সরাসরি প্রতিস্থাপন",
+      "en": "Alternative: (c) by direct substitution"
+     },
+     "steps": {
+      "bn": [
+       "f(f(x)) = (4f(x) − 7)/(2f(x) − 4)।",
+       "লব = 4(4x − 7) − 7(2x − 4) = 2x; হর = 2(4x − 7) − 4(2x − 4) = 2।",
+       "∴ f(f(x)) = 2x/2 = x।"
+      ],
+      "en": [
+       "f(f(x)) = (4f(x) − 7)/(2f(x) − 4).",
+       "Numerator = 4(4x − 7) − 7(2x − 4) = 2x; denominator = 2(4x − 7) − 4(2x − 4) = 2.",
+       "∴ f(f(x)) = 2x/2 = x."
+      ]
+     },
+     "answer": {
+      "bn": "f(f(x)) = x",
+      "en": "f(f(x)) = x"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0011",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(ঘ), পৃষ্ঠা ৪২",
+     "en": "Model question, short answer 6(gha), page 42"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH02-CON007",
+    "CH02-L006"
+   ],
+   "text": {
+    "bn": "A = {a, b, c} সেটের উপসেটগুলো নির্ণয় করো এবং তা থেকে প্রকৃত উপসেটগুলো লেখো।",
+    "en": "Find the subsets of A = {a, b, c} and write the proper subsets."
+   },
+   "solution": {
+    "given": {
+     "bn": "A = {a, b, c}",
+     "en": "A = {a, b, c}"
+    },
+    "required": {
+     "bn": "উপসেট ও প্রকৃত উপসেট।",
+     "en": "Subsets and proper subsets."
+    },
+    "concept": {
+     "bn": "n উপাদানের সেটের উপসেট 2ⁿ এবং প্রকৃত উপসেট 2ⁿ − 1।",
+     "en": "A set with n elements has 2ⁿ subsets and 2ⁿ − 1 proper subsets."
+    },
+    "formula": {
+     "bn": "subsets = 2³ = 8 ; proper = 7",
+     "en": "subsets = 2³ = 8 ; proper = 7"
+    },
+    "steps": {
+     "bn": [
+      "উপসেট: {a, b, c}, {a, b}, {a, c}, {b, c}, {a}, {b}, {c}, ∅ — মোট 8টি।",
+      "প্রকৃত উপসেট: {a, b}, {a, c}, {b, c}, {a}, {b}, {c}, ∅ — মোট 7টি (A নিজে বাদ)।"
+     ],
+     "en": [
+      "Subsets: {a, b, c}, {a, b}, {a, c}, {b, c}, {a}, {b}, {c}, ∅ — 8 in all.",
+      "Proper subsets: {a, b}, {a, c}, {b, c}, {a}, {b}, {c}, ∅ — 7 in all (A itself excluded)."
+     ]
+    },
+    "answer": {
+     "bn": "8টি উপসেট, 7টি প্রকৃত উপসেট",
+     "en": "8 subsets, 7 proper subsets"
+    },
+    "check": {
+     "bn": "2³ = 8 এবং 8 − 1 = 7 — যাচাই সম্পন্ন।",
+     "en": "2³ = 8 and 8 − 1 = 7 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উপাদান যোগ করে গঠন",
+      "en": "Alternative: build by adding elements"
+     },
+     "steps": {
+      "bn": [
+       "∅ থেকে শুরু; {a}, {b}, {c} যোগ; তারপর দুই-উপাদানের {a,b}, {a,c}, {b,c}; শেষে {a,b,c}।"
+      ],
+      "en": [
+       "Start from ∅; add {a}, {b}, {c}; then the two-element {a,b}, {a,c}, {b,c}; finally {a,b,c}."
+      ]
+     },
+     "answer": {
+      "bn": "8টি; প্রকৃত 7টি",
+      "en": "8; proper 7"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH02-Q0012",
+   "marks": 3,
+   "source": {
+    "type": "model_question",
+    "ref": {
+     "bn": "নমুনা প্রশ্ন, সংক্ষিপ্ত উত্তর ৬(গ), পৃষ্ঠা ৪২",
+     "en": "Model question, short answer 6(ga), page 42"
+    },
+    "verified": false
+   },
+   "concept_ids": [
+    "CH02-CON017"
+   ],
+   "text": {
+    "bn": "f(x) = x³ − 3x² + 3x − 1 এবং f(a) = 0 হলে a-এর মান নির্ণয় করো।",
+    "en": "If f(x) = x³ − 3x² + 3x − 1 and f(a) = 0, find a."
+   },
+   "solution": {
+    "given": {
+     "bn": "f(x) = x³ − 3x² + 3x − 1, f(a) = 0",
+     "en": "f(x) = x³ − 3x² + 3x − 1, f(a) = 0"
+    },
+    "required": {
+     "bn": "a এর মান।",
+     "en": "The value of a."
+    },
+    "concept": {
+     "bn": "রাশিটি (x − 1)³ এর বিস্তার; তাই f(a) = (a − 1)³।",
+     "en": "The expression is the expansion of (x − 1)³, so f(a) = (a − 1)³."
+    },
+    "formula": {
+     "bn": "x³ − 3x² + 3x − 1 = (x − 1)³",
+     "en": "x³ − 3x² + 3x − 1 = (x − 1)³"
+    },
+    "steps": {
+     "bn": [
+      "f(x) = x³ − 3x² + 3x − 1 = (x − 1)³।",
+      "f(a) = 0 → (a − 1)³ = 0 → a − 1 = 0 → a = 1।"
+     ],
+     "en": [
+      "f(x) = x³ − 3x² + 3x − 1 = (x − 1)³.",
+      "f(a) = 0 → (a − 1)³ = 0 → a − 1 = 0 → a = 1."
+     ]
+    },
+    "answer": {
+     "bn": "a = 1",
+     "en": "a = 1"
+    },
+    "check": {
+     "bn": "f(1) = 1 − 3 + 3 − 1 = 0 — যাচাই সম্পন্ন।",
+     "en": "f(1) = 1 − 3 + 3 − 1 = 0 — verified."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: উৎপাদক উপপাদ্য",
+      "en": "Alternative: factor theorem"
+     },
+     "steps": {
+      "bn": [
+       "x = 1 বসালে 0 হয়, তাই (x − 1) উৎপাদক; ভাগ করলে (x − 1)² পাওয়া যায়।",
+       "∴ (x − 1)³ = 0 → x = 1।"
+      ],
+      "en": [
+       "x = 1 gives 0, so (x − 1) is a factor; division gives (x − 1)².",
+       "∴ (x − 1)³ = 0 → x = 1."
+      ]
+     },
+     "answer": {
+      "bn": "1",
+      "en": "1"
+     }
+    }
+   ]
+  }
  ],
  "summary": {
-  "bn": ["সেট = সুসংজ্ঞায়িত বস্তুর সংগ্ৰহ; উপাদান ∈, অ-উপাদান ∉।", "প্রকাশের দুই পদ্ধতি: তালিকা ও সেট গঠন।", "∅ যেকোনো সেটের উপসেট; প্রত্যেক সেট নিজের উপসেট।", "সার্বিক সেট U এর সাপেক্ষে Aᶜ = U \\ A।", "A ∪ B, A ∩ B, A − B এর সংজ্ঞা ও ভেনচিত্র।", "শক্তি সেটের উপাদান সংখ্যা 2ⁿ।", "ক্রমজোড়ের সমতা: (x, y) = (a, b) ⟺ x = a, y = b।", "ফাংশন: প্রত্যেক x এর জন্য একটিমাত্র y; ডোমেন = প্রথম উপাদানের সেট, রেঞ্জ = দ্বিতীয় উপাদানের সেট।"],
-  "en": ["A set is a collection of well-defined objects; ∈ and ∉ mark membership.", "Two methods: roster and set builder.", "∅ is a subset of every set; every set is a subset of itself.", "With universal set U, Aᶜ = U \\ A.", "Definitions of A ∪ B, A ∩ B, A − B and their Venn diagrams.", "A power set has 2ⁿ elements.", "Ordered pairs are equal iff (x, y) = (a, b) ⟺ x = a and y = b.", "A function gives exactly one y for each x; domain = set of first elements, range = set of second elements."]
+  "bn": [
+   "সেট = সুসংজ্ঞায়িত বস্তুর সংগ্ৰহ; উপাদান ∈, অ-উপাদান ∉।",
+   "প্রকাশের দুই পদ্ধতি: তালিকা ও সেট গঠন।",
+   "∅ যেকোনো সেটের উপসেট; প্রত্যেক সেট নিজের উপসেট।",
+   "সার্বিক সেট U এর সাপেক্ষে Aᶜ = U \\ A।",
+   "A ∪ B, A ∩ B, A − B এর সংজ্ঞা ও ভেনচিত্র।",
+   "শক্তি সেটের উপাদান সংখ্যা 2ⁿ।",
+   "ক্রমজোড়ের সমতা: (x, y) = (a, b) ⟺ x = a, y = b।",
+   "ফাংশন: প্রত্যেক x এর জন্য একটিমাত্র y; ডোমেন = প্রথম উপাদানের সেট, রেঞ্জ = দ্বিতীয় উপাদানের সেট।",
+   "সেটে ক্রম ও পুনরাবৃত্তি পরিবর্তন করে না; A = B যদি A ⊆ B ও B ⊆ A হয়।",
+   "n উপাদানের সেটের উপসেট 2ⁿ, প্রকৃত উপসেট 2ⁿ − 1; |A × B| = |A|·|B|।"
+  ],
+  "en": [
+   "A set is a collection of well-defined objects; ∈ and ∉ mark membership.",
+   "Two methods: roster and set builder.",
+   "∅ is a subset of every set; every set is a subset of itself.",
+   "With universal set U, Aᶜ = U \\ A.",
+   "Definitions of A ∪ B, A ∩ B, A − B and their Venn diagrams.",
+   "A power set has 2ⁿ elements.",
+   "Ordered pairs are equal iff (x, y) = (a, b) ⟺ x = a and y = b.",
+   "A function gives exactly one y for each x; domain = set of first elements, range = set of second elements.",
+   "Order and repetition do not change a set; A = B when A ⊆ B and B ⊆ A.",
+   "An n-element set has 2ⁿ subsets and 2ⁿ − 1 proper subsets; |A × B| = |A|·|B|."
+  ]
  }
 }

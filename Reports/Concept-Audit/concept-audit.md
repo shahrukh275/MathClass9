@@ -27,23 +27,21 @@ Chapters audited: 17. Rules checked: page reference inside the chapter extent; b
 
 ### Chapter 02 — সেট ও ফাংশন / Sets and Functions
 
-* Textbook pages: 21–42 (22 pages), pages actually read: 9 (41%)
+* Textbook pages: 21–42 (22 pages), pages actually read: 22 (100%)
 
-* Concept detail slides: 0 of 19 concepts; signs and symbols: 6
+* Concept detail slides: 0 of 30 concepts; signs and symbols: 6
 
-* Items: 19 concepts, 4 formulas, 5 laws with reasoning, 1 theorems, 4 worked examples, 4 questions
+* Items: 30 concepts, 4 formulas, 9 laws with reasoning, 1 theorems, 15 worked examples, 12 questions
 
 * Textbook traceability: **PASS**
 
-* Concept completeness: **FAIL** — not every page of the chapter has been read, so coverage is partial
-
-* Pages not recorded as inspected: 23, 25, 27, 29, 32, 33, 36, 37, 38, 39, 40, 41, 42
+* Concept completeness: **PASS**
 
 * Language parity: **PASS** (both decks generated from one bilingual record)
 
-* note: CH02-T02 (সেটের প্রকারভেদ ও ভেনচিত্র) has no concept carrying its own id prefix
-* note: CH02-T03 (সেট প্রক্রিয়া ও শক্তি সেট) has no concept carrying its own id prefix
 * note: CH02-T04 (ক্রমজোড়, অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ) has no concept carrying its own id prefix
+* note: CH02-T05 (লেখচিত্র অঙ্কন ও অন্বয়ের সমস্যা) has no concept carrying its own id prefix
+* note: CH02-T06 (অনুশীলনী ২.২ ও নমুনা প্রশ্ন) has no concept carrying its own id prefix
 
 ### Chapter 03 — বীজগাণিতিক রাশি / Algebraic Expressions
 
