@@ -391,3 +391,25 @@ Use Python's `zipfile` module for archive inspection if `unzip` is unavailable.
 * **Bank p. 111 MCQ 01 stays rejected.** Chord 30 with r = 17 forces
   ∠POQ = 2·arcsin(15/17) = 123.86°, but the key says 120°. The gap in chapter-8
   ids (`CH08-Q0009` missing) is that rejected item — do not "fill" it.
+
+## Notes added after the knowledge-base and chapter-11 wave (2026-12-25)
+
+* **Twelve documents now hold the project state**: `MASTER_PROJECT_SPECIFICATION.md`,
+  `PROJECT_CONTEXT.md`, `MASTER_PROGRESS_TRACKER.csv/.md`, `SOURCE_REFERENCES.md`,
+  `QUESTION_BANK_INDEX.md`, `TEXTBOOK_COVERAGE.csv`, `MATHEMATICAL_VERIFICATION_REPORT.md`,
+  `POWERPOINT_QA_REPORT.md`, `GITHUB_CHANGELOG.md`, `UNRESOLVED_ISSUES.md`,
+  `NEXT_EXECUTION_TASKS.md`. Read the first two before working.
+* **`Scripts/validation/build_docs.py` regenerates the trackers**, the coverage
+  copy and the changelog from the JSON + decks + `git log`. It reads laws and
+  symbols from `Data/laws/` and `Data/symbols/` (they are *not* merged into the
+  chapter JSON on disk) and matches decks by zero-padded chapter number.
+* **Chapter 11 has no MCQ section in the Udvash bank.** p. 164 goes from the
+  chapter divider straight into the CQ theory section. Its board items are CQ
+  parts: `CH11-Q0014`/`Q0015` (13(ক), 13(খ), `[ঢ.বো. '২৫, '২০]`) and `CH11-Q0016`
+  (14(গ), `[ম.বো. '২৫; সি.বো., য.বো. '১৮]`). At 900 dpi that last tag is `'১৮`,
+  not the `'২৮` a small render suggests.
+* **The Newton PDF downloads here** (6.36 MB, 158 pp) but its text layer is
+  legacy Bijoy (`WvDb‡jvW`), so pages must be read as images. It is the planned
+  route for the nine chapters the Udvash bank does not cover.
+* **Deck sizes** (slides per language): 173, 162, 157, 108, 97, 128, 132, 131,
+  148, 85, 152, 119, 96, 114, 97, 198, 120 — 2,217 each side, 4,434 total.

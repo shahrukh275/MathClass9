@@ -18,10 +18,10 @@ do not edit the tables by hand.
 | Theorems | 36 |
 | Worked examples | 147 |
 | Signs-and-symbols entries | 102 |
-| Stored questions | 228 |
+| Stored questions | 231 |
 | — textbook-exercise sourced | 61 |
-| — board-attributed (printed tag read from a source) | 46 |
-| — model / board-pattern / supplementary | 167 |
+| — board-attributed (printed tag read from a source) | 49 |
+| — model / board-pattern / supplementary | 170 |
 | Bangla decks | 17 |
 | English decks | 17 |
 
@@ -39,7 +39,7 @@ do not edit the tables by hand.
 | 8 | Circle | COMPLETE | 22/22 | 18 | 8 | 10 | 0 | 14 | 6 | 18 | 6 |
 | 9 | Trigonometric Ratios | COMPLETE | 23/23 | 16 | 6 | 1 | 7 | 20 | 11 | 16 | 6 |
 | 10 | Distance and Elevation | COMPLETE | 8/8 | 7 | 4 | 0 | 7 | 10 | 0 | 7 | 6 |
-| 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 13 | 1 | 22 | 6 |
+| 11 | Algebraic Ratio and Proportion | COMPLETE | 19/19 | 22 | 12 | 2 | 8 | 16 | 4 | 22 | 6 |
 | 12 | Simple Simultaneous Equations in Two Variables | COMPLETE | 25/25 | 15 | 7 | 0 | 8 | 13 | 0 | 15 | 6 |
 | 13 | Finite Series | COMPLETE | 17/17 | 13 | 9 | 0 | 8 | 8 | 0 | 13 | 6 |
 | 14 | Ratio, Similarity and Symmetry | COMPLETE | 19/19 | 15 | 8 | 7 | 7 | 10 | 0 | 15 | 6 |

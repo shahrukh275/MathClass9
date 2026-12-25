@@ -60,7 +60,7 @@ chapters still carry only textbook-exercise and model questions.
 | 7 | 11 MCQ (bank p. 83, MCQ 1–9) | `CH07-Q0009` … `CH07-Q0019` | Dhaka 2025 & Sylhet 2017 (MCQ 1); Rajshahi, Chattogram & Mymensingh 2025, Dinajpur 2023 & 2016, Rajshahi 2020/2017/2015, Barishal 2017, Sylhet/Jashore/Cumilla 2016 (MCQ 2); Rajshahi & Dinajpur 2025 (MCQ 3); Sylhet 2025 (MCQ 4, 5); Barishal 2025 (MCQ 6, 7); Cumilla 2025 & 2024 (MCQ 8); Dinajpur 2025 (MCQ 9) |
 | 8 | 6 MCQ (bank p. 111, MCQ 2–7) | `CH08-Q0010` … `CH08-Q0015` | Dhaka & Sylhet 2025 (MCQ 2); Rajshahi, Chattogram & Barishal 2025 (MCQ 3); Rajshahi 2025, Jashore 2024, Dhaka 2023 & 2022, Cumilla 2020, Barishal 2019 & 2017 (MCQ 4); Rajshahi 2025 (MCQ 5); Rajshahi 2025, Jashore & Mymensingh 2023 (MCQ 6); Chattogram & Mymensingh 2025 (MCQ 7) |
 | 9 | 11 MCQ (bank p. 149, MCQ 1–11) | `Data/chapters/ch09.json` ids `CH09-Q0010` … `CH09-Q0020` | `[রা.বো. '২৩]` ×7, `[সি.বো. '২৫]` ×4, with `[ঢা.বো. '২৪]` and `[রা.বো. '২৪; ব.বো. '২৩, '১৭]` repeats |
-| 11 | 1 short item (bank p. 171, item 13(a)) | `Data/chapters/ch11.json` id `CH11-Q0013` | `[চ.বো. '১৯]` → Chattogram Board 2019 |
+| 11 | 4 CQ parts (bank pp. 165, 171) | `CH11-Q0013` … `CH11-Q0016` | p. 171 item 13(ক) `[চ.বো. '১৯]` Chattogram 2019; p. 165 item 13(ক) and 13(খ) `[ঢ.বো. '২৫, '২০]` Dhaka 2025 & 2020; p. 165 item 14(গ) `[ম.বো. '২৫; সি.বো., য.বো. '১৮]` Mymensingh 2025, Sylhet & Jashore 2018. **This chapter has no MCQ section in the bank** — p. 164 opens the CQ theory section directly |
 | 16 | 13 MCQ (bank pp. 214–215, MCQ 1–11, 13–15) | `Data/chapters/ch16.json` ids `CH16-Q0011` … `CH16-Q0023` | Dhaka, Chattogram, Sylhet, Barishal, Jashore, Cumilla, Dinajpur and Rajshahi 2025, plus Dinajpur 2023/2024, Dhaka 2022/2023, Barishal 2022/2024, Sylhet 2019/2020/2022, Jashore 2019, Cumilla 2024, all boards 2018 — each item keeps its own printed tag |
 | 17 | 3 MCQ (bank p. 266, MCQ 75, 77, 78) | `Data/chapters/ch17.json` ids `CH17-Q0010` … `CH17-Q0012` | `[সম্ভাব্য প্রশ্ন]` — **probable practice, not a board item** (reclassified 2026-12-25) |
 
@@ -86,6 +86,15 @@ unambiguous reading, which is what these decks use:
 `সি.বো.` is **not** Cumilla. Earlier rows in this repository read it as Cumilla and
 were corrected on 2026-12-25 (`CH07-Q0010`, `CH07-Q0011`, `CH08-Q0010`,
 `CH03-Q0017`).
+
+### Chapter 11 has no MCQ section (2026-12-25)
+
+p. 164 is the chapter divider plus the CQ theory section (typified analysis,
+Concept box, invertendo/alternendo/componendo/dividendo table); pp. 165–171 are
+CQ items, each part carrying its own tag. So chapter 11 gains **CQ parts**, not
+MCQs: 13(ক) ratio 4:5 with LCM 60, 13(খ) the `ax + bx − 6ab = 0` identity, and
+14(গ) the `8/p = 1/a + 1/b` identity. The bank prints no marks for a part, so
+`marks` is `"——"` rather than a guess.
 
 ### Corrections applied on 2026-12-25 (chapter 7 re-read)
 

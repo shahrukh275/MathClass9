@@ -1928,6 +1928,271 @@
      }
     }
    ]
+  },
+  {
+   "id": "CH11-Q0014",
+   "marks": "—",
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৬৫, ১৩(ক) — ঢা.বো. '২৫, '২০",
+     "en": "Udvash SSC 2026 question bank, p. 165, item 13(a) — Dhaka Board 2025, 2020"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড ২০২৫ ও ২০২০",
+     "en": "Dhaka Board 2025 and 2020"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 165,
+    "pdf_page": 171
+   },
+   "concept_ids": [
+    "CH11-CON001",
+    "CH11-CON003"
+   ],
+   "text": {
+    "bn": "দুইটি সংখ্যার অনুপাত ৪ : ৫। এদের ল.সা.গু. ৬০ হলে সংখ্যা দুইটি নির্ণয় করো।",
+    "en": "Two numbers are in the ratio 4 : 5 and their LCM is 60. Find the numbers."
+   },
+   "solution": {
+    "given": {
+     "bn": "অনুপাত ৪ : ৫, ল.সা.গু. ৬০",
+     "en": "ratio 4 : 5, LCM 60"
+    },
+    "required": {
+     "bn": "সংখ্যা দুইটি।",
+     "en": "the two numbers."
+    },
+    "concept": {
+     "bn": "অনুপাতের পদ দুটিকে ৪x ও ৫x ধরলে সাধারণ গুণনীয়ক x বেরিয়ে আসে, আর ল.সা.গু. হয় ২০x।",
+     "en": "Writing the ratio terms as 4x and 5x exposes the common factor x, and the LCM becomes 20x."
+    },
+    "formula": {
+     "bn": "ল.সা.গু.(৪x, ৫x) = ২০x",
+     "en": "LCM(4x, 5x) = 20x"
+    },
+    "steps": {
+     "bn": [
+      "ধরি সংখ্যা দুইটি ৪x ও ৫x।",
+      "এদের ল.সা.গু. = ৪ × ৫ × x = ২০x; শর্তমতে ২০x = ৬০ ⇒ x = ৩।",
+      "∴ সংখ্যা দুইটি ৪ × ৩ = ১২ এবং ৫ × ৩ = ১৫।"
+     ],
+     "en": [
+      "Let the numbers be 4x and 5x.",
+      "Their LCM = 4 × 5 × x = 20x; given 20x = 60 ⇒ x = 3.",
+      "∴ the numbers are 4 × 3 = 12 and 5 × 3 = 15."
+     ]
+    },
+    "answer": {
+     "bn": "১২ ও ১৫",
+     "en": "12 and 15"
+    },
+    "check": {
+     "bn": "ল.সা.গু.(১২, ১৫) = ৬০ ✓ এবং ১২ : ১৫ = ৪ : ৫ ✓ (SymPy)।",
+     "en": "LCM(12, 15) = 60 ✓ and 12 : 15 = 4 : 5 ✓ (SymPy)."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: গ.সা.গু. দিয়ে",
+      "en": "Alternative: through the GCD"
+     },
+     "steps": {
+      "bn": [
+       "অনুপাত ৪ : ৫ সহমৌলিক, ∴ গ.সা.গু. = x এবং ল.সা.গু. = (৪ × ৫) × গ.সা.গু.।",
+       "∴ x = ৬০ ÷ ২০ = ৩; সংখ্যা ১২ ও ১৫।"
+      ],
+      "en": [
+       "The ratio 4 : 5 is coprime, so GCD = x and LCM = (4 × 5) × GCD.",
+       "∴ x = 60 ÷ 20 = 3, giving 12 and 15."
+      ]
+     },
+     "answer": {
+      "bn": "১২ ও ১৫",
+      "en": "12 and 15"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0015",
+   "marks": "—",
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৬৫, ১৩(খ) — ঢা.বো. '২৫, '২০",
+     "en": "Udvash SSC 2026 question bank, p. 165, item 13(b) — Dhaka Board 2025, 2020"
+    },
+    "board": {
+     "bn": "ঢাকা বোর্ড ২০২৫ ও ২০২০",
+     "en": "Dhaka Board 2025 and 2020"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 165,
+    "pdf_page": 171
+   },
+   "concept_ids": [
+    "CH11-CON020",
+    "CH11-CON010"
+   ],
+   "text": {
+    "bn": "ax + bx − ৬ab = ০, a ≠ b হলে দেখাও যে, (x + ৩a)/(x − ৩a) + (x + ৩b)/(x − ৩b) = ২।",
+    "en": "If ax + bx − 6ab = 0 with a ≠ b, show that (x + 3a)/(x − 3a) + (x + 3b)/(x − 3b) = 2."
+   },
+   "solution": {
+    "given": {
+     "bn": "ax + bx − ৬ab = ০ এবং a ≠ b",
+     "en": "ax + bx − 6ab = 0 and a ≠ b"
+    },
+    "required": {
+     "bn": "(x + ৩a)/(x − ৩a) + (x + ৩b)/(x − ৩b) এর মান ২ প্রমাণ।",
+     "en": "to prove the sum equals 2."
+    },
+    "concept": {
+     "bn": "প্রথমে শর্ত থেকে x-এর মান বের করে প্রতিটি ভগ্নাংশে যোগ-বিয়োজন অনুপাত (componendo-dividendo) প্রয়োগ করতে হয়।",
+     "en": "First solve the condition for x, then apply componendo-dividendo to each fraction."
+    },
+    "formula": {
+     "bn": "যোগ-বিয়োজন: a/b = c/d ⇒ (a+b)/(a−b) = (c+d)/(c−d)",
+     "en": "componendo-dividendo: a/b = c/d ⇒ (a+b)/(a−b) = (c+d)/(c−d)"
+    },
+    "steps": {
+     "bn": [
+      "ax + bx = ৬ab ⇒ x(a + b) = ৬ab ⇒ x = ৬ab/(a + b)।",
+      "∴ x/(৩a) = ২b/(a + b), ∴ (x + ৩a)/(x − ৩a) = (২b + a + b)/(২b − a − b) = (a + ৩b)/(b − a)।",
+      "একইভাবে x/(৩b) = ২a/(a + b), ∴ (x + ৩b)/(x − ৩b) = (৩a + b)/(a − b)।",
+      "যোগ করলে: (a + ৩b)/(b − a) + (৩a + b)/(a − b) = (−a − ৩b + ৩a + b)/(a − b) = ২(a − b)/(a − b) = ২ (প্রমাণিত)।"
+     ],
+     "en": [
+      "ax + bx = 6ab ⇒ x(a + b) = 6ab ⇒ x = 6ab/(a + b).",
+      "So x/(3a) = 2b/(a + b), giving (x + 3a)/(x − 3a) = (2b + a + b)/(2b − a − b) = (a + 3b)/(b − a).",
+      "Likewise x/(3b) = 2a/(a + b), giving (x + 3b)/(x − 3b) = (3a + b)/(a − b).",
+      "Adding: (a + 3b)/(b − a) + (3a + b)/(a − b) = (−a − 3b + 3a + b)/(a − b) = 2(a − b)/(a − b) = 2 (proved)."
+     ]
+    },
+    "answer": {
+     "bn": "যোগফল = ২ (প্রমাণিত)",
+     "en": "the sum equals 2 (proved)"
+    },
+    "check": {
+     "bn": "SymPy: a = ২, b = ৩ বসালে x = ৩৬/৫ এবং দুই ভগ্নাংশের যোগফল ঠিক ২ হয়।",
+     "en": "SymPy: with a = 2, b = 3 the solution is x = 36/5 and the two fractions sum to exactly 2."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: k-পদ্ধতিতে সরাসরি",
+      "en": "Alternative: substitute x directly"
+     },
+     "steps": {
+      "bn": [
+       "x = ৬ab/(a + b) সরাসরি বসিয়ে, x + ৩a = ৩a(a + ৩b)/(a + b) এবং x − ৩a = ৩a(b − a)/(a + b)।",
+       "∴ প্রথম ভগ্নাংশ = (a + ৩b)/(b − a); প্রতিসাম্যতায় দ্বিতীয়টি = (৩a + b)/(a − b); যোগফল ২।"
+      ],
+      "en": [
+       "Substituting x = 6ab/(a + b) gives x + 3a = 3a(a + 3b)/(a + b) and x − 3a = 3a(b − a)/(a + b).",
+       "∴ the first fraction is (a + 3b)/(b − a); by symmetry the second is (3a + b)/(a − b); the sum is 2."
+      ]
+     },
+     "answer": {
+      "bn": "২",
+      "en": "2"
+     }
+    }
+   ]
+  },
+  {
+   "id": "CH11-Q0016",
+   "marks": "—",
+   "source": {
+    "type": "board",
+    "ref": {
+     "bn": "উদ্ভাস SSC ২০২৬ প্রশ্নব্যাংক, পৃ. ১৬৫, ১৪(গ) — ম.বো. '২৫",
+     "en": "Udvash SSC 2026 question bank, p. 165, item 14(c) — Mymensingh Board 2025"
+    },
+    "board": {
+     "bn": "ময়মনসিংহ ২০২৫; সিলেট ও যশোর ২০১৮",
+     "en": "Mymensingh 2025; Sylhet and Jashore 2018"
+    },
+    "year": null,
+    "verified": true,
+    "book_page": 165,
+    "pdf_page": 171
+   },
+   "concept_ids": [
+    "CH11-CON020",
+    "CH11-CON014"
+   ],
+   "text": {
+    "bn": "৮/p = ১/a + ১/b হলে প্রমাণ করো যে, (p + ৪a)/(p − ৪a) + (p + ৪b)/(p − ৪b) = ২, যেখানে a ≠ b।",
+    "en": "If 8/p = 1/a + 1/b, prove that (p + 4a)/(p − 4a) + (p + 4b)/(p − 4b) = 2, where a ≠ b."
+   },
+   "solution": {
+    "given": {
+     "bn": "৮/p = ১/a + ১/b, a ≠ b",
+     "en": "8/p = 1/a + 1/b, a ≠ b"
+    },
+    "required": {
+     "bn": "দুই ভগ্নাংশের যোগফল ২ প্রমাণ।",
+     "en": "to prove that the two fractions add to 2."
+    },
+    "concept": {
+     "bn": "শর্ত থেকে p-কে a ও b দিয়ে প্রকাশ করে প্রতিটি ভগ্নাংশে যোগ-বিয়োজন অনুপাত প্রয়োগ করতে হয়।",
+     "en": "Express p in terms of a and b, then apply componendo-dividendo to each fraction."
+    },
+    "formula": {
+     "bn": "যোগ-বিয়োজন: (p + ৪a)/(p − ৪a) = (p/(৪a) + ১)/(p/(৪a) − ১)",
+     "en": "componendo-dividendo: (p + 4a)/(p − 4a) = (p/(4a) + 1)/(p/(4a) − 1)"
+    },
+    "steps": {
+     "bn": [
+      "৮/p = ১/a + ১/b = (a + b)/(ab) ⇒ p = ৮ab/(a + b)।",
+      "∴ p/(৪a) = ২b/(a + b), ∴ (p + ৪a)/(p − ৪a) = (২b + a + b)/(২b − a − b) = (a + ৩b)/(b − a)।",
+      "একইভাবে p/(৪b) = ২a/(a + b), ∴ (p + ৪b)/(p − ৪b) = (৩a + b)/(a − b)।",
+      "যোগফল = (−a − ৩b + ৩a + b)/(a − b) = ২(a − b)/(a − b) = ২ (প্রমাণিত)।"
+     ],
+     "en": [
+      "8/p = 1/a + 1/b = (a + b)/(ab) ⇒ p = 8ab/(a + b).",
+      "So p/(4a) = 2b/(a + b), giving (p + 4a)/(p − 4a) = (2b + a + b)/(2b − a − b) = (a + 3b)/(b − a).",
+      "Likewise p/(4b) = 2a/(a + b), giving (p + 4b)/(p − 4b) = (3a + b)/(a − b).",
+      "The sum = (−a − 3b + 3a + b)/(a − b) = 2(a − b)/(a − b) = 2 (proved)."
+     ]
+    },
+    "answer": {
+     "bn": "যোগফল = ২ (প্রমাণিত)",
+     "en": "the sum equals 2 (proved)"
+    },
+    "check": {
+     "bn": "SymPy: p = ৮ab/(a + b) বসালে যোগফল সরল হয়ে ঠিক ২ হয়, যেকোনো a ≠ b-এর জন্য।",
+     "en": "SymPy: substituting p = 8ab/(a + b) reduces the sum to exactly 2 for any a ≠ b."
+    }
+   },
+   "alt": [
+    {
+     "title": {
+      "bn": "বিকল্প: হর সমান করে",
+      "en": "Alternative: common denominator"
+     },
+     "steps": {
+      "bn": [
+       "p = ৮ab/(a + b) বসিয়ে দুই ভগ্নাংশকে একত্র করলে হর হয় (b − a)(a − b)।",
+       "লব = (a + ৩b)(a − b) + (৩a + b)(b − a) = ২(a − b)(b − a), ∴ ভগ্নাংশটির মান ২।"
+      ],
+      "en": [
+       "Putting p = 8ab/(a + b) and combining, the denominator is (b − a)(a − b).",
+       "The numerator is (a + 3b)(a − b) + (3a + b)(b − a) = 2(a − b)(b − a), so the value is 2."
+      ]
+     },
+     "answer": {
+      "bn": "২",
+      "en": "2"
+     }
+    }
+   ]
   }
  ],
  "summary": {

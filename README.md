@@ -3,13 +3,42 @@
 This repository contains one NCTB Class 9–10 General Mathematics PowerPoint
 deck per chapter in Bangla and English, generated from bilingual chapter data.
 **Coverage is now complete against the textbook's body pages.** The audit
-records 17 chapters, 34 decks and 3,970 slides, every page of all 17 chapter
-extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
+records 17 chapters, 34 decks and 4,434 slides (2,217 per language), every
+page of all 17 chapter extents read (344/344), `audit_concepts.py` reporting no gate failures, and both
 decks of every chapter matching slide-for-slide. Evidence:
 [All-Chapters-Complete-2026-12-25.md](Reports/Final-QA/All-Chapters-Complete-2026-12-25.md)
 and `Reports/Textbook-Coverage/coverage.csv`. The textbook PDF is not
 committed here, and the 2025 reprint for academic year 2026 has not been
 confirmed as the official SSC 2027 edition.
+
+---
+
+## Project state and knowledge base
+
+Start with [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md) (architecture, verified
+state, technical decisions) and
+[MASTER_PROJECT_SPECIFICATION.md](MASTER_PROJECT_SPECIFICATION.md) (the full
+requirement set). Everything else that records state:
+
+| Document | What it answers |
+|---|---|
+| [MASTER_PROGRESS_TRACKER.md](MASTER_PROGRESS_TRACKER.md) / [.csv](MASTER_PROGRESS_TRACKER.csv) | per-chapter and deliverable-wise status |
+| [SYLLABUS_PROGRESS.md](SYLLABUS_PROGRESS.md) | counts generated from the chapter JSON |
+| [TEXTBOOK_COVERAGE.csv](TEXTBOOK_COVERAGE.csv) | pages read per chapter |
+| [QUESTION_BANK_INDEX.md](QUESTION_BANK_INDEX.md) | which bank items are in which chapter, with printed tags |
+| [SOURCE_REFERENCES.md](SOURCE_REFERENCES.md) | every source and what was actually done to it |
+| [MATHEMATICAL_VERIFICATION_REPORT.md](MATHEMATICAL_VERIFICATION_REPORT.md) | what was recomputed, what was caught, what is still unverified |
+| [POWERPOINT_QA_REPORT.md](POWERPOINT_QA_REPORT.md) | gate results, deck inventory, what is NOT tested |
+| [UNRESOLVED_ISSUES.md](UNRESOLVED_ISSUES.md) | defects, coverage limits, open gaps |
+| [NEXT_EXECUTION_TASKS.md](NEXT_EXECUTION_TASKS.md) | the ordered backlog |
+| [GITHUB_CHANGELOG.md](GITHUB_CHANGELOG.md) | recent commits |
+
+Current numbers: 302 concepts · 136 laws · 36 theorems · 147 worked examples ·
+231 stored questions of which **49 carry a board tag read from a printed page** ·
+344/344 textbook pages · 0 layout overflows · 0 structural problems · 0 broken
+links · bn/en parity PASS on all 17 chapters. Animation playback and a rendered
+visual pass are **not tested** (no PowerPoint or LibreOffice in the build
+container).
 
 ---
 
